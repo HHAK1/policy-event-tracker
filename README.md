@@ -1,16 +1,11 @@
-# Policy Event Tracker
+# Policy Event Tracker V3
 
-A PSL M2 Data Streaming project about a practical question: when does a political announcement become a legal change? The first case follows Armenia’s 2025 law launching its EU accession process. The law’s entry into force is a domestic legal milestone. EU membership is a separate outcome.
+PSL M2 Data Streaming prototype. Distinguishes political statements from legal milestones using a historical replay of Armenia's 2025 domestic EU accession law process. This does not imply EU membership.
 
-## First experiment
+Start with `python demo.py` and `python analytics.py`. See [QUICKSTART.md](QUICKSTART.md) for Kafka, Spark, classifier, dashboard, and tests.
 
-Replay four historical events into the Kafka topic `policy-events`: a cabinet position on a draft, an interview, parliamentary adoption and entry into force. Deliver one event late and another twice. Five messages should produce four unique milestones in event-date order.
+Current version: persistent event-ID deduplication, chronological timeline, event-date analytics, experimental TF-IDF/logistic regression classifier and auto-refreshing Streamlit dashboard. Real streaming integration and real-world classifier evaluation remain unverified.
 
-## Planned implementation
+## V3 source-linked pilot
 
-- A Python producer replays dated records with stable event IDs and source references.
-- Spark Structured Streaming validates records and aggregates counts by event time. SQLite stores the timeline by event ID so replaying a message keeps one copy of each milestone.
-- A text classifier predicts event categories. Evaluate it on separately labelled examples beyond the four demo records. Display predictions separately from source-verified legal status.
-- A Streamlit dashboard updates the timeline, counts and predictions as new records arrive.
-
-This repository currently contains the project outline. Setup instructions, evaluation results and the final report will accompany the implementation.
+12 selected events spanning 2024–2025 across EU, Russia and CSTO. Run `python demo.py --expanded` for the local replay, or `python producer.py --expanded` with Kafka and Spark running. Source links are provisional pending final verification. The classifier currently supports only the original four categories.

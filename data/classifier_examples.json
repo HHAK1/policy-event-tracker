@@ -1,0 +1,134 @@
+{
+  "train": [
+    [
+      "Cabinet approves draft legislation",
+      "government_position"
+    ],
+    [
+      "Government backs proposed bill",
+      "government_position"
+    ],
+    [
+      "Ministers endorse draft law",
+      "government_position"
+    ],
+    [
+      "Cabinet supports legislative proposal",
+      "government_position"
+    ],
+    [
+      "Government approves bill for submission",
+      "government_position"
+    ],
+    [
+      "Cabinet agrees to draft reform",
+      "government_position"
+    ],
+    [
+      "Prime minister says reform is needed",
+      "statement"
+    ],
+    [
+      "President gives interview on policy",
+      "statement"
+    ],
+    [
+      "Minister expresses support in speech",
+      "statement"
+    ],
+    [
+      "Leader announces intention to pursue reform",
+      "statement"
+    ],
+    [
+      "Official discusses plans in interview",
+      "statement"
+    ],
+    [
+      "Politician promises future changes",
+      "statement"
+    ],
+    [
+      "Parliament adopts new law",
+      "adoption"
+    ],
+    [
+      "Legislature votes to pass bill",
+      "adoption"
+    ],
+    [
+      "Lawmakers approve legislation in final vote",
+      "adoption"
+    ],
+    [
+      "Assembly passes reform bill",
+      "adoption"
+    ],
+    [
+      "Parliament votes in favor of law",
+      "adoption"
+    ],
+    [
+      "Deputies adopt legislative text",
+      "adoption"
+    ],
+    [
+      "Law enters into force today",
+      "entry_into_force"
+    ],
+    [
+      "Legislation becomes effective",
+      "entry_into_force"
+    ],
+    [
+      "New statute takes effect",
+      "entry_into_force"
+    ],
+    [
+      "Act comes into force on Monday",
+      "entry_into_force"
+    ],
+    [
+      "Legal provisions become effective",
+      "entry_into_force"
+    ],
+    [
+      "Regulation takes legal effect",
+      "entry_into_force"
+    ]
+  ],
+  "test": [
+    [
+      "Cabinet endorses proposed legislation",
+      "government_position"
+    ],
+    [
+      "Ministers approve a draft bill",
+      "government_position"
+    ],
+    [
+      "Minister says talks will continue",
+      "statement"
+    ],
+    [
+      "Leader discusses reform during interview",
+      "statement"
+    ],
+    [
+      "Assembly votes to adopt bill",
+      "adoption"
+    ],
+    [
+      "Lawmakers pass legislation",
+      "adoption"
+    ],
+    [
+      "New law takes effect today",
+      "entry_into_force"
+    ],
+    [
+      "Statute enters into force",
+      "entry_into_force"
+    ]
+  ]
+}

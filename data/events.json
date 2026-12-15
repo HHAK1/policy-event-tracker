@@ -1,0 +1,30 @@
+[
+  {
+    "event_id": "arm-eu-2025-01-09",
+    "event_date": "2025-01-09",
+    "category": "government_position",
+    "title": "Cabinet backs draft law",
+    "source": "Cabinet meeting, 9 January 2025"
+  },
+  {
+    "event_id": "arm-eu-2025-03-13",
+    "event_date": "2025-03-13",
+    "category": "statement",
+    "title": "Prime minister discusses EU accession",
+    "source": "Prime minister interview, 13 March 2025"
+  },
+  {
+    "event_id": "arm-eu-2025-03-26",
+    "event_date": "2025-03-26",
+    "category": "adoption",
+    "title": "Parliament adopts law launching accession process",
+    "source": "https://www.arlis.am/hy/acts/205203/latest"
+  },
+  {
+    "event_id": "arm-eu-2025-04-17",
+    "event_date": "2025-04-17",
+    "category": "entry_into_force",
+    "title": "Domestic law launching accession process enters into force",
+    "source": "https://www.arlis.am/hy/acts/205203/latest"
+  }
+]

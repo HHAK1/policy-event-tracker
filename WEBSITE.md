@@ -22,3 +22,6 @@ A manually triggered deployment workflow is included. In GitHub repository Setti
 
 ## Next steps
 Source audit and correction history, bilingual interface, expanding comparable historical archive coverage, and a reviewed backend refresh process. Do not automatically publish unreviewed publications or classifier predictions.
+
+## Language and deployment update
+The header offers Armenian and English interface modes via ?lang=hy or ?lang=en. Curated record summaries and actor names remain in their original stored English; the Armenian interface explicitly discloses this. Pushes to main changing website assets, reviewed datasets or build files trigger Pages deployment. Collection artifacts remain separate from the published archive. The data panel shows UTC build time and commit ID.

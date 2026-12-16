@@ -1,6 +1,15 @@
 name: Publish website to GitHub Pages
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - 'data/historical_comparison.json'
+      - 'data/research_events.json'
+      - 'build_site.py'
+      - 'storage.py'
+      - '.github/workflows/pages.yml'
 permissions:
   contents: read
   pages: write
@@ -18,7 +27,7 @@ jobs:
           python-version: '3.11'
       - uses: actions/configure-pages@v5
       - run: python build_site.py
-      - run: node --check dist/app.js && node --check dist/compare.js
+      - run: node --check dist/app.js && node --check dist/compare.js && node --check dist/i18n.js
       - run: python -m unittest discover -s tests -p 'test_website*.py' -v
       - uses: actions/upload-pages-artifact@v3
         with:

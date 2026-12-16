@@ -1,5 +1,7 @@
 """Build the static site; optionally export only exact curated/database matches."""
 import argparse
+import os
+from datetime import datetime, timezone
 import json
 import shutil
 import sqlite3
@@ -26,11 +28,11 @@ def matched_snapshot(rows,db):
 def build(destination=None,stream_db=None):
     out=Path(destination) if destination else ROOT/'dist'
     out.mkdir(parents=True,exist_ok=True)
-    for name in ('index.html','style.css','app.js','compare.js'):
+    for name in ('index.html','style.css','app.js','compare.js','i18n.js'):
         shutil.copyfile(ROOT/'site'/name,out/name)
     (out/'data').mkdir(exist_ok=True)
     counts={}
-    provenance={'mode':'repository_snapshot'}
+    provenance={'mode':'repository_snapshot','built_at':datetime.now(timezone.utc).isoformat(),'commit':os.environ.get('GITHUB_SHA')}
     for name in DATASETS:
         rows=json.loads((ROOT/'data'/name).read_text(encoding='utf-8'))
         if not isinstance(rows,list) or not rows:

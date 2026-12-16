@@ -1,0 +1,61 @@
+name: Bulk historical archive
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/bulk-archive.yml'
+permissions:
+  contents: read
+jobs:
+  collect:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - {office: pm, lang: hy, section: press-release, start: 0, end: 199}
+          - {office: pm, lang: hy, section: press-release, start: 200, end: 399}
+          - {office: pm, lang: hy, section: statements-and-messages, start: 0, end: 199}
+          - {office: pm, lang: hy, section: interviews-and-press-conferences, start: 0, end: 149}
+          - {office: pm, lang: en, section: press-release, start: 0, end: 199}
+          - {office: pm, lang: en, section: statements-and-messages, start: 0, end: 149}
+          - {office: pm, lang: en, section: interviews-and-press-conferences, start: 0, end: 149}
+          - {office: president, lang: hy, section: statements-and-messages, start: 0, end: 120}
+          - {office: president, lang: en, section: statements-and-messages, start: 0, end: 120}
+          - {office: president, lang: hy, section: press-release, start: 600, end: 799}
+          - {office: president, lang: hy, section: press-release, start: 800, end: 999}
+          - {office: president, lang: en, section: press-release, start: 600, end: 799}
+          - {office: president, lang: en, section: press-release, start: 800, end: 999}
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest discover -s tests -p test_bulk_collect.py -v
+      - run: python bulk_collect.py --office ${{ matrix.office }} --lang ${{ matrix.lang }} --section ${{ matrix.section }} --start ${{ matrix.start }} --end ${{ matrix.end }} --out shard
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shard-${{ matrix.office }}-${{ matrix.lang }}-${{ matrix.section }}-${{ matrix.start }}
+          path: shard/
+          if-no-files-found: warn
+  merge:
+    if: always()
+    needs: collect
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: shard-*
+          path: shards
+      - run: python merge_corpus.py shards corpus
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-publication-corpus
+          path: corpus/

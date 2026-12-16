@@ -1,5 +1,31 @@
 [
   {
+    "event_id": "arm-monitor-2022-10-17",
+    "event_date": "2022-10-17",
+    "category": "formal_action",
+    "title": "EU Council agrees border monitoring capacity",
+    "source": "https://www.consilium.europa.eu/en/press/press-releases/2022/10/17/armenia-azerbaijan-eu-sets-up-monitoring-capacity-along-the-international-borders/",
+    "case_id": "euma",
+    "stage": "precursor_decision",
+    "source_publication_date": "2022-10-17",
+    "publisher": "EU Council",
+    "evidence_type": "official_statement",
+    "date_basis": "documented_event_date"
+  },
+  {
+    "event_id": "arm-monitor-2022-12-19",
+    "event_date": "2022-12-19",
+    "category": "formal_action",
+    "title": "EU monitoring capacity completes mandate and transitional planning begins",
+    "source": "https://www.consilium.europa.eu/en/press/press-releases/2022/12/19/armenia-eu-monitoring-capacity-completes-its-mandate-new-planning-team-launched/",
+    "case_id": "euma",
+    "stage": "precursor_end",
+    "source_publication_date": "2022-12-19",
+    "publisher": "EU Council",
+    "evidence_type": "official_statement",
+    "date_basis": "documented_event_date"
+  },
+  {
     "event_id": "arm-euma-2023-01-23",
     "event_date": "2023-01-23",
     "category": "formal_action",
@@ -26,6 +52,19 @@
     "date_basis": "documented_event_date"
   },
   {
+    "event_id": "arm-csto-2024-02-11",
+    "event_date": "2024-02-11",
+    "category": "statement",
+    "title": "PM discusses Armenia's de jure CSTO membership",
+    "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2024/02/11/Nikol-Pashinyan-Interview-The-Telegraph/",
+    "case_id": "csto",
+    "stage": "statement",
+    "source_publication_date": "2024-02-11",
+    "publisher": "Armenian PM office",
+    "evidence_type": "official_statement",
+    "date_basis": "publication_date"
+  },
+  {
     "event_id": "arm-csto-2024-02-23",
     "event_date": "2024-02-23",
     "category": "statement",
@@ -34,6 +73,32 @@
     "case_id": "csto",
     "stage": "statement",
     "source_publication_date": "2024-02-23",
+    "publisher": "Armenian PM office",
+    "evidence_type": "official_statement",
+    "date_basis": "publication_date"
+  },
+  {
+    "event_id": "arm-csto-2024-03-26",
+    "event_date": "2024-03-26",
+    "category": "statement",
+    "title": "PM describes effective freeze of CSTO participation",
+    "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2024/03/26/Nikol-Pashinyan-interview/",
+    "case_id": "csto",
+    "stage": "statement",
+    "source_publication_date": "2024-03-26",
+    "publisher": "Armenian PM office",
+    "evidence_type": "official_statement",
+    "date_basis": "publication_date"
+  },
+  {
+    "event_id": "arm-csto-2024-04-22",
+    "event_date": "2024-04-22",
+    "category": "statement",
+    "title": "PM discusses freeze and prospects for resuming participation",
+    "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2024/04/22/Nikol-Pashinyan-interview/",
+    "case_id": "csto",
+    "stage": "statement",
+    "source_publication_date": "2024-04-22",
     "publisher": "Armenian PM office",
     "evidence_type": "official_statement",
     "date_basis": "publication_date"
@@ -60,6 +125,19 @@
     "case_id": "csto",
     "stage": "statement",
     "source_publication_date": "2024-05-14",
+    "publisher": "Armenian PM office",
+    "evidence_type": "official_statement",
+    "date_basis": "documented_event_date"
+  },
+  {
+    "event_id": "arm-csto-2024-06-13",
+    "event_date": "2024-06-13",
+    "category": "statement",
+    "title": "PM addresses parliament on CSTO security obligations",
+    "source": "https://www.primeminister.am/en/statements-and-messages/item/2024/06/13/Nikol-Pashinyan-Speech/",
+    "case_id": "csto",
+    "stage": "statement",
+    "source_publication_date": "2024-06-13",
     "publisher": "Armenian PM office",
     "evidence_type": "official_statement",
     "date_basis": "documented_event_date"
@@ -143,6 +221,19 @@
     "date_basis": "documented_event_date"
   },
   {
+    "event_id": "arm-csto-2025-02-05",
+    "event_date": "2025-02-05",
+    "category": "statement",
+    "title": "PM discusses suspension of CSTO participation at Atlantic Council",
+    "source": "https://www.primeminister.am/en/press-release/item/2025/02/05/Nikol-Pashinyan-visit-to-the-Atlantic-Council/",
+    "case_id": "csto",
+    "stage": "statement",
+    "source_publication_date": "2025-02-05",
+    "publisher": "Armenian PM office",
+    "evidence_type": "official_statement",
+    "date_basis": "documented_event_date"
+  },
+  {
     "event_id": "arm-eu-2025-03-13",
     "event_date": "2025-03-13",
     "category": "statement",
@@ -221,6 +312,45 @@
     "date_basis": "documented_event_date"
   },
   {
+    "event_id": "arm-peace-2025-08-08",
+    "event_date": "2025-08-08",
+    "category": "policy_agreement",
+    "title": "Armenia and Azerbaijan sign Washington political declaration; peace treaty initialled, not ratified",
+    "source": "https://www.primeminister.am/en/press-release/item/2025/08/09/Nikol-Pashinyan-visit-US-declaration/?ftag=MSF0951a18",
+    "case_id": "peace_process",
+    "stage": "political_declaration",
+    "source_publication_date": "2025-08-09",
+    "publisher": "Armenian PM office",
+    "evidence_type": "official_statement",
+    "date_basis": "documented_event_date"
+  },
+  {
+    "event_id": "arm-peace-2025-08-18",
+    "event_date": "2025-08-18",
+    "category": "statement",
+    "title": "PM addresses nation on Washington declaration",
+    "source": "https://www.primeminister.am/en/statements-and-messages/item/2025/08/18/Nikol-Pashinyan-Speech/",
+    "case_id": "peace_process",
+    "stage": "statement",
+    "source_publication_date": "2025-08-18",
+    "publisher": "Armenian PM office",
+    "evidence_type": "official_statement",
+    "date_basis": "documented_event_date"
+  },
+  {
+    "event_id": "arm-russia-2025-09-26",
+    "event_date": "2025-09-26",
+    "category": "meeting",
+    "title": "Armenian and Russian leaders meet in Moscow",
+    "source": "https://www.primeminister.am/en/press-release/item/2025/09/26/Nikol-Pashinyan-met-with-Vladimir-Putin/",
+    "case_id": "russia_relations",
+    "stage": "meeting",
+    "source_publication_date": "2025-09-26",
+    "publisher": "Armenian PM office",
+    "evidence_type": "official_statement",
+    "date_basis": "documented_event_date"
+  },
+  {
     "event_id": "arm-visa-2025-11-05",
     "event_date": "2025-11-05",
     "category": "formal_action",
@@ -247,6 +377,19 @@
     "date_basis": "documented_event_date"
   },
   {
+    "event_id": "arm-russia-2025-12-22",
+    "event_date": "2025-12-22",
+    "category": "meeting",
+    "title": "Armenian and Russian leaders meet in St Petersburg",
+    "source": "https://www.primeminister.am/en/press-release/item/2025/12/22/Nikol-Pashinyan-met-with-Vladimir-Putin/",
+    "case_id": "russia_relations",
+    "stage": "meeting",
+    "source_publication_date": "2025-12-22",
+    "publisher": "Armenian PM office",
+    "evidence_type": "official_statement",
+    "date_basis": "documented_event_date"
+  },
+  {
     "event_id": "arm-epf-2026-01-29",
     "event_date": "2026-01-29",
     "category": "formal_action",
@@ -256,6 +399,32 @@
     "stage": "second_decision",
     "source_publication_date": "2026-01-29",
     "publisher": "EU Council",
+    "evidence_type": "official_statement",
+    "date_basis": "documented_event_date"
+  },
+  {
+    "event_id": "arm-russia-2026-03-23",
+    "event_date": "2026-03-23",
+    "category": "meeting",
+    "title": "Armenian and Russian leaders hold telephone conversation",
+    "source": "https://www.primeminister.am/en/press-release/item/2026/03/23/Nikol-Pashinyan-Telephone-Conversation-Vladimir-Putin/",
+    "case_id": "russia_relations",
+    "stage": "call",
+    "source_publication_date": "2026-03-23",
+    "publisher": "Armenian PM office",
+    "evidence_type": "official_statement",
+    "date_basis": "documented_event_date"
+  },
+  {
+    "event_id": "arm-russia-2026-04-01",
+    "event_date": "2026-04-01",
+    "category": "meeting",
+    "title": "Armenian and Russian leaders meet at Kremlin",
+    "source": "https://www.primeminister.am/en/press-release/item/2026/04/01/Nikol-Pashinyan-Vladimir-Putin",
+    "case_id": "russia_relations",
+    "stage": "meeting",
+    "source_publication_date": "2026-04-01",
+    "publisher": "Armenian PM office",
     "evidence_type": "official_statement",
     "date_basis": "documented_event_date"
   },
@@ -284,5 +453,122 @@
     "publisher": "European Council",
     "evidence_type": "official_statement",
     "date_basis": "meeting_end_date"
+  },
+  {
+    "event_id": "arm-russia-2026-06-01",
+    "event_date": "2026-06-01",
+    "category": "meeting",
+    "title": "Armenian and Russian leaders hold telephone conversation",
+    "source": "https://www.primeminister.am/en/press-release/item/2026/06/01/Prime-Minister-Nikol-Pashinyan-Russian-President-telephone-conversation/",
+    "case_id": "russia_relations",
+    "stage": "call",
+    "source_publication_date": "2026-06-01",
+    "publisher": "Armenian PM office",
+    "evidence_type": "official_statement",
+    "date_basis": "documented_event_date"
+  },
+  {
+    "event_id": "arm-eupm-2026-06-09",
+    "event_date": "2026-06-09",
+    "category": "formal_action",
+    "title": "EU Council announces appointment of EUPM head of mission",
+    "source": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/09/armenia-council-appoints-head-of-mission-for-european-union-partnership-mission/",
+    "case_id": "eupm",
+    "stage": "appointment",
+    "source_publication_date": "2026-06-09",
+    "publisher": "EU Council",
+    "evidence_type": "official_statement",
+    "date_basis": "documented_event_date"
+  },
+  {
+    "event_id": "arm-russia-2026-07-06",
+    "event_date": "2026-07-06",
+    "category": "meeting",
+    "title": "Armenian and Russian prime ministers meet in Yekaterinburg",
+    "source": "https://www.primeminister.am/en/press-release/item/2026/07/06/Prime-Minister-Nikol-Pashinyan-meeting-Mikhail-Mishustin/",
+    "case_id": "russia_relations",
+    "stage": "meeting",
+    "source_publication_date": "2026-07-06",
+    "publisher": "Armenian PM office",
+    "evidence_type": "official_statement",
+    "date_basis": "documented_event_date"
+  },
+  {
+    "event_id": "arm-eupm-2026-07-13",
+    "event_date": "2026-07-13",
+    "category": "formal_action",
+    "title": "EU launches partnership mission EUPM",
+    "source": "https://www.consilium.europa.eu/en/press/press-releases/2026/07/13/armenia-eu-launches-partnership-mission-to-support-the-country-s-resilience-against-evolving-hybrid-threats/",
+    "case_id": "eupm",
+    "stage": "launch",
+    "source_publication_date": "2026-07-13",
+    "publisher": "EU Council",
+    "evidence_type": "official_statement",
+    "date_basis": "documented_event_date"
+  },
+  {
+    "event_id": "arm-peace-2026-08-08",
+    "event_date": "2026-08-08",
+    "category": "statement",
+    "title": "PM reports initialled peace treaty still awaiting signature and ratification",
+    "source": "https://www.primeminister.am/en/statements-and-messages/item/2026/08/08/Nikol-Pashinyan-messag/",
+    "case_id": "peace_process",
+    "stage": "statement",
+    "source_publication_date": "2026-08-08",
+    "publisher": "Armenian PM office",
+    "evidence_type": "official_statement",
+    "date_basis": "documented_event_date"
+  },
+  {
+    "event_id": "arm-russia-2026-09-01",
+    "event_date": "2026-09-01",
+    "category": "meeting",
+    "title": "Armenian and Russian leaders meet in Bishkek",
+    "source": "https://www.primeminister.am/en/press-release/item/2026/09/01/Nikol-Pashinyan-Vladimir-Putin",
+    "case_id": "russia_relations",
+    "stage": "meeting",
+    "source_publication_date": "2026-09-01",
+    "publisher": "Armenian PM office",
+    "evidence_type": "official_statement",
+    "date_basis": "documented_event_date"
+  },
+  {
+    "event_id": "arm-eu-2026-11-19",
+    "event_date": "2026-11-19",
+    "category": "meeting",
+    "title": "Seventh EU-Armenia Partnership Committee meets in Yerevan",
+    "source": "https://www.eeas.europa.eu/eeas/eu-armenia-joint-press-release-7th-meeting-partnership-committee_en",
+    "case_id": "eu_partnership",
+    "stage": "committee_meeting",
+    "source_publication_date": "2026-11-20",
+    "publisher": "EEAS",
+    "evidence_type": "official_statement",
+    "date_basis": "documented_event_date"
+  },
+  {
+    "event_id": "arm-russia-2026-11-30",
+    "event_date": "2026-11-30",
+    "category": "meeting",
+    "title": "Armenian and Russian leaders hold telephone conversation",
+    "source": "https://www.primeminister.am/en/press-release/item/2026/11/30/Nikol-Pashinyan-Telephone-Conversation-Vladimir-Putin/",
+    "case_id": "russia_relations",
+    "stage": "call",
+    "source_publication_date": "2026-11-30",
+    "publisher": "Armenian PM office",
+    "evidence_type": "official_statement",
+    "date_basis": "documented_event_date"
+  },
+  {
+    "event_id": "arm-russia-2026-12-02",
+    "event_date": "2026-12-02",
+    "category": "meeting",
+    "title": "Armenian and Russian leaders meet at Kremlin",
+    "source": "https://www.primeminister.am/en/press-release/item/2026/12/02/Nikol-Pashinyan-Vladimir-Putin",
+    "case_id": "russia_relations",
+    "stage": "meeting",
+    "source_publication_date": "2026-12-02",
+    "publisher": "Armenian PM office",
+    "evidence_type": "official_statement",
+    "date_basis": "documented_event_date"
   }
 ]

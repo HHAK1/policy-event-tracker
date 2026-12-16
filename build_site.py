@@ -1,22 +1,54 @@
-"""Build a self-contained static website from the repository data."""
+"""Build the static site; optionally export only exact curated/database matches."""
+import argparse
 import json
 import shutil
+import sqlite3
 from pathlib import Path
+from storage import FIELDS
 
 ROOT=Path(__file__).resolve().parent
 DATASETS=('historical_comparison.json','research_events.json')
-def build(destination=None):
+
+def matched_snapshot(rows,db):
+    path=Path(db).resolve()
+    if not path.is_file():
+        raise FileNotFoundError(path)
+    # Read only; never migrate or modify an input database during publication.
+    with sqlite3.connect(path.as_uri()+'?mode=ro',uri=True) as con:
+        con.row_factory=sqlite3.Row
+        columns={r[1] for r in con.execute('PRAGMA table_info(events)')}
+        if not set(FIELDS)<=columns:
+            raise ValueError('Database lacks enriched schema; replay the curated data first.')
+        stored={r['event_id']:dict(r) for r in con.execute('SELECT '+','.join(FIELDS)+' FROM events')}
+    matched=[r for r in rows if r['event_id'] in stored and all(stored[r['event_id']][k]==r.get(k) for k in FIELDS)]
+    return matched,len(stored)-len(matched)
+
+def build(destination=None,stream_db=None):
     out=Path(destination) if destination else ROOT/'dist'
     out.mkdir(parents=True,exist_ok=True)
-    for name in ('index.html','style.css','app.js'):
+    for name in ('index.html','style.css','app.js','compare.js'):
         shutil.copyfile(ROOT/'site'/name,out/name)
     (out/'data').mkdir(exist_ok=True)
+    counts={}
+    provenance={'mode':'repository_snapshot'}
     for name in DATASETS:
-        source=ROOT/'data'/name
-        rows=json.loads(source.read_text(encoding='utf-8'))
+        rows=json.loads((ROOT/'data'/name).read_text(encoding='utf-8'))
         if not isinstance(rows,list) or not rows:
             raise ValueError(f'Empty dataset: {name}')
-        shutil.copyfile(source,out/'data'/name)
+        if name=='research_events.json' and stream_db is not None:
+            rows,excluded=matched_snapshot(rows,stream_db)
+            if not rows:
+                raise ValueError('No exact curated matches in database; refusing empty database snapshot.')
+            provenance.update(mode='matched_database_snapshot',matched=len(rows),excluded=excluded)
+        counts[name]=len(rows)
+        (out/'data'/name).write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    provenance.update(historical_count=counts['historical_comparison.json'],research_count=counts['research_events.json'])
+    (out/'data'/'provenance.json').write_text(json.dumps(provenance,indent=2)+'\n',encoding='utf-8')
     return out
+
 if __name__=='__main__':
-    print('Website built:',build())
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--output')
+    parser.add_argument('--stream-db',help='Optional enriched SQLite database; exact curated matches only')
+    args=parser.parse_args()
+    print('Website built:',build(args.output,args.stream_db))

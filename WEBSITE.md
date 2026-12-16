@@ -1,17 +1,24 @@
 # Armenia Policy Watch — web prototype
 
-The site provides searchable historical and foreign-policy records, filters by period, category and topic, chronology, source links and filtered CSV export. Records are descriptive summaries, not verbatim quotes. It does not assign political ratings or infer dishonesty. The two datasets overlap. Neither constitutes a representative archive; source audit is ongoing.
+Search and filter the two curated datasets, view original sources, export CSV and choose any two historical records for side-by-side reading. The comparison tool only displays dates, record types, topics, descriptions and original links. It does not infer dishonesty, contradictions or causality. Descriptions are summaries; selected records overlap and source audits are ongoing.
 
 ## Preview
-From the repository root:
 ```sh
 python build_site.py
 python -m http.server 8000 --directory dist
 ```
-Open http://localhost:8000. No frontend packages or paid hosting needed. Do not open the HTML directly as a file: the browser needs HTTP to load JSON.
+Open http://localhost:8000. The GitHub Actions preview workflow also generates a downloadable website artifact.
 
-## Publish later
-The site build workflow uploads the generated dist directory as an Actions artifact. To publish, configure a static hosting provider (for example GitHub Pages using an appropriate Pages deployment workflow) and deploy dist. No deployment or domain has been configured by this change.
+## Optional database snapshot
+After running the enriched Kafka/Spark replay into research_stream.db:
+```sh
+python build_site.py --stream-db research_stream.db
+python -m http.server 8000 --directory dist
+```
+The build uses a read-only database connection, publishes only exact matches to the curated JSON on all eleven stored fields, and excludes changed or unknown records. It refuses an empty match set. This is a conservative publication allowlist, not proof of independent source verification. Historical data still comes from the repository. This is a snapshot handoff, not a live web service; the end-to-end Kafka/Spark connection still requires testing. Run without --stream-db for the complete curated repository snapshot.
 
-## Data architecture
-The initial website is a snapshot of the curated JSON files; it does not read Kafka or Spark directly. The eventual backend should expose reviewed records and event-window snapshots from a database populated by Spark. Keep candidate publications separate; never auto-promote a headline, model prediction or unresolved claim. Use a reviewed release workflow for public updates. The public website should expose correction history and clear source provenance, with bilingual labels and source-language metadata added in a later release.
+## GitHub Pages
+A manually triggered deployment workflow is included. In GitHub repository Settings > Pages, select GitHub Actions as the build source. Then open Actions > Publish website to GitHub Pages > Run workflow. The deployment run reports the actual public URL if successful. No public deployment or domain is confirmed yet. Review source accuracy and publication permissions before deployment. No credentials or paid hosting are needed for the static prototype.
+
+## Next steps
+Source audit and correction history, bilingual interface, expanding comparable historical archive coverage, and a reviewed backend refresh process. Do not automatically publish unreviewed publications or classifier predictions.

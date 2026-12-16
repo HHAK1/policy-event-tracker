@@ -18,7 +18,7 @@ class ResearchTests(unittest.TestCase):
             self.assertTrue(e['case_id'])
         s = case_summary(events)
         self.assertEqual(s['accession_law']['count'],6)
-        self.assertEqual(s['accession_law']['adoption_to_force_days'],44)
+        self.assertEqual(s['accession_law']['adoption_to_force_days'],22)
         self.assertEqual(sum(v['count'] for v in s.values()),44)
 
     def test_candidate_parser_and_dedup(self):

@@ -1,0 +1,29 @@
+name: Prepare Armenian annotation sample
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/armenian-annotation.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49716329485
+          pattern: shard-*
+          path: corpus-shards
+      - run: python prepare_corpus.py corpus-shards corpus
+      - run: python annotation_sample.py corpus/publications.json annotation --size 300
+      - uses: actions/upload-artifact@v4
+        with:
+          name: armenian-annotation-pilot
+          path: annotation/

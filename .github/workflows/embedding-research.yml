@@ -1,0 +1,37 @@
+name: Multilingual embedding research
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/embedding-research.yml'
+      - 'embedding_research.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  embeddings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install sentence-transformers==3.4.1 transformers==4.49.0 beautifulsoup4==4.13.4 scikit-learn==1.5.2
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49772896341
+          name: speech-annotation-pilot
+          path: pilot
+      - run: python -m unittest discover -s tests -p test_embedding_research.py -v
+      - run: python embedding_research.py pilot/reviewer_a.csv embedding-results --limit 60
+        env:
+          OMP_NUM_THREADS: '2'
+          TOKENIZERS_PARALLELISM: 'false'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: multilingual-embedding-research
+          path: embedding-results/

@@ -1,0 +1,35 @@
+name: Publication ML streaming integration
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/ml-streaming.yml'
+      - 'stream_publications.py'
+      - 'integration_ml.py'
+      - 'data/publication_labels.json'
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - run: pip install -r requirements.txt scikit-learn==1.5.2
+      - run: docker compose up -d
+      - run: python publication_model.py
+      - run: python integration_ml.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ml-streaming-evidence
+          path: ml-integration-output/
+      - if: always()
+        run: docker compose down -v

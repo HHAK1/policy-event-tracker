@@ -1,0 +1,26 @@
+name: Build website preview
+on:
+  push:
+    paths:
+      - 'site/**'
+      - 'data/**'
+      - 'build_site.py'
+      - '.github/workflows/website.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python build_site.py
+      - run: node --check dist/app.js
+      - run: python -m unittest discover -s tests -p test_website.py -v
+      - uses: actions/upload-artifact@v4
+        with:
+          name: website-preview
+          path: dist/

@@ -1,6 +1,9 @@
 name: Publish website to GitHub Pages
 on:
   workflow_dispatch:
+  workflow_run:
+    workflows: ['Bulk historical archive']
+    types: [completed]
   push:
     branches: [main]
     paths:
@@ -9,9 +12,11 @@ on:
       - 'data/research_events.json'
       - 'build_site.py'
       - 'storage.py'
+      - 'prepare_corpus.py'
       - '.github/workflows/pages.yml'
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 concurrency:
@@ -27,8 +32,17 @@ jobs:
           python-version: '3.11'
       - uses: actions/configure-pages@v5
       - run: python build_site.py
-      - run: node --check dist/app.js && node --check dist/compare.js && node --check dist/i18n.js
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49716329485
+          pattern: shard-*
+          path: corpus-shards
+      - run: pip install vaderSentiment==3.3.2
+      - run: python prepare_corpus.py corpus-shards dist/data --sentiment
+      - run: node --check dist/app.js && node --check dist/compare.js && node --check dist/i18n.js && node --check dist/corpus.js
       - run: python -m unittest discover -s tests -p 'test_website*.py' -v
+      - run: python -m unittest discover -s tests -p test_corpus_publication.py -v
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/

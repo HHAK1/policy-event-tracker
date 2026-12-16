@@ -25,3 +25,6 @@ Source audit and correction history, bilingual interface, expanding comparable h
 
 ## Language and deployment update
 The header offers Armenian and English interface modes via ?lang=hy or ?lang=en. Curated record summaries and actor names remain in their original stored English; the Armenian interface explicitly discloses this. Pushes to main changing website assets, reviewed datasets or build files trigger Pages deployment. Collection artifacts remain separate from the published archive. The data panel shows UTC build time and commit ID.
+
+## Publication dashboard V4
+The Pages build imports available shards from bulk collection run 49716329485, deduplicates URLs, and publishes original headline metadata separately from curated events. It rebuilds when that collection completes. VADER is an experimental English-only lexical baseline; no Armenian sentiment or political truth score is produced. Counts are URL records, not independent events. Local builds without imported shards show an unavailable archive notice.

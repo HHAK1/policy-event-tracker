@@ -1,0 +1,19 @@
+'use strict';
+(function(){
+const el=id=>document.getElementById(id);
+const names={hy:'Armenian',en:'English',pm:'Prime minister',president:'President','press-release':'Press releases','statements-and-messages':'Statements and speeches','interviews-and-press-conferences':'Interviews and press conferences',positive:'Positive tone',neutral:'Neutral tone',negative:'Negative tone',pre2016:'Pre-2016',pre_2018:'Pre-May 2018',prewar:'Post-revolution, pre-war',war:'2020 war',postwar:'Post-war negotiations',artsakh_crisis:'2023 Artsakh crisis',recent:'Recent foreign policy'};
+const label=k=>tr(names[k]||k);
+const fmt=n=>n.toLocaleString(language==='hy'?'hy-AM':'en-US');
+function n(tag,text,cls){const x=document.createElement(tag);if(text!==undefined)x.textContent=text;if(cls)x.className=cls;return x}
+function chart(id,obj){const root=el(id);root.replaceChildren();const max=Math.max(1,...Object.values(obj));for(const [k,v] of Object.entries(obj)){const wrap=n('div',undefined,'corpus-bar-row'),line=n('div',undefined,'corpus-bar-label'),track=n('div',undefined,'corpus-track'),bar=n('div',undefined,'corpus-fill');line.append(n('span',label(k)),n('strong',fmt(v)));bar.style.width=(100*v/max)+'%';track.append(bar);wrap.append(line,track);root.append(wrap)}}
+function options(id,values){const e=el(id);e.replaceChildren();for(const k of ['',...values]){const o=n('option',k?label(k):tr('All'));o.value=k;e.append(o)}}
+async function load(){try{const [s,rows]=await Promise.all(['corpus-summary.json','publications.json'].map(async f=>{const r=await fetch(dataURL(f));if(!r.ok)throw Error('HTTP '+r.status);return r.json()}));if(!Array.isArray(rows)||s.total!==rows.length)throw Error('Snapshot mismatch');el('corpus-status').textContent=fmt(s.total)+' · '+tr('Unreviewed publications');for(const [key,value] of [['Collected URLs',fmt(s.total)],['Earliest date',s.earliest],['Latest date',s.latest]]){const a=n('article');a.append(n('span',tr(key)),n('strong',value));el('corpus-metrics').append(a)}
+for(const [id,k] of [['languages','languages'],['sections','sections'],['offices','offices'],['periods','periods'],['years','years'],['tone','tone']])chart('chart-'+id,s[k]);
+el('tone-coverage').textContent=tr('English headlines scored')+': '+fmt(s.scored)+' / '+fmt(s.languages.en||0);
+options('pub-language',Object.keys(s.languages));options('pub-office',Object.keys(s.offices));options('pub-section',Object.keys(s.sections));options('pub-year',Object.keys(s.years).reverse());
+let limit=20;
+function draw(){const q=el('pub-search').value.trim().toLowerCase();const filters=[['pub-language','language'],['pub-office','office'],['pub-section','section']];const year=el('pub-year').value;const found=rows.filter(r=>(!q||r.headline.toLowerCase().includes(q))&&(!year||r.publication_date.startsWith(year))&&filters.every(([id,key])=>!el(id).value||el(id).value===r[key]));el('pub-results').textContent=fmt(found.length)+' / '+fmt(rows.length)+' '+tr('Unreviewed publications');const list=el('pub-list');list.replaceChildren();for(const r of found.slice(0,limit)){const a=n('article',undefined,'record');a.append(n('div',r.publication_date+' · '+label(r.office)+' · '+label(r.language),'note'),n('h3',r.headline),n('div',label(r.section),'note'));const u=new URL(r.source);if(u.protocol==='https:'){const link=n('a',tr('Read original source'));link.href=u.href;link.target='_blank';link.rel='noopener noreferrer';a.append(link)}list.append(a)}if(!found.length)list.append(n('p',tr('No matching publications.')));el('pub-more').hidden=found.length<=limit}
+for(const id of ['pub-search','pub-language','pub-office','pub-section','pub-year'])el(id).addEventListener(id==='pub-search'?'input':'change',()=>{limit=20;draw()});el('pub-more').onclick=()=>{limit+=20;draw()};draw();
+}catch(e){el('corpus-status').textContent=tr('Archive not available for this build.');console.error(e)}}
+load();
+})();

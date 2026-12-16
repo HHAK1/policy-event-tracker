@@ -1,0 +1,9 @@
+# Speech and stance pilot
+
+The first sample requests up to 120 original official speech/interview pages, stratified by language, office, period and genre. The extractor tests likely article containers, records paragraph counts and a text hash, and creates independent annotation sheets with source links. It does not publish full article text. Extraction is unreviewed: an article can include interviewer questions, several speakers, quotations or unrelated text. An institutional publisher is not necessarily the speaker. Do not assign a person's stance without checking attribution.
+
+For each selected passage, record speaker, speech date, locator (paragraph number or timestamp), target, narrowly defined proposition, stance (support/oppose/conditional/mixed/no stance/unclear), speech act (factual claim/forecast/commitment/other), stated conditions and deadline, if present. Multiple passages require separate rows with distinct locators. Annotate original text independently and reconcile after measuring agreement. Do not force a direction when the proposition is ambiguous. A statement about an event is not necessarily an endorsement of that event.
+
+Compare statements only when proposition, scope, conditions and attribution match. Distinguish revised positions from contradictions. Evaluate commitments with documented observable outcomes and explicit dates, rather than automatically judging individuals. No inference of deceptive intent from text classification. No individual score or ranking.
+
+The first sample is a coverage-oriented pilot, not representative. Before training, freeze label definitions, group translation pairs and near duplicates, and reserve an untouched temporal test set. Evaluate simple baselines before multilingual transformers. The existing headline classifier does not measure stance.

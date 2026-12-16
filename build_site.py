@@ -1,6 +1,7 @@
 """Build the static site; optionally export only exact curated/database matches."""
 import argparse
 import os
+import hashlib
 from datetime import datetime, timezone
 import json
 import shutil
@@ -30,7 +31,10 @@ def build(destination=None,stream_db=None):
     out.mkdir(parents=True,exist_ok=True)
     for name in ('index.html','style.css','app.js','compare.js','i18n.js'):
         shutil.copyfile(ROOT/'site'/name,out/name)
+    version=os.environ.get('GITHUB_SHA') or hashlib.sha256(b''.join((ROOT/'site'/n).read_bytes() for n in ('index.html','style.css','app.js','compare.js','i18n.js','translations.json'))).hexdigest()[:12]
+    (out/'index.html').write_text((out/'index.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'data').mkdir(exist_ok=True)
+    shutil.copyfile(ROOT/'site'/'translations.json',out/'data'/'translations.json')
     counts={}
     provenance={'mode':'repository_snapshot','built_at':datetime.now(timezone.utc).isoformat(),'commit':os.environ.get('GITHUB_SHA')}
     for name in DATASETS:

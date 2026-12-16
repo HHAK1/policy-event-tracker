@@ -1,5 +1,13 @@
 'use strict';
-const language=new URLSearchParams(location.search).get('lang')==='hy'?'hy':'en';
+const requestedLanguage=new URLSearchParams(location.search).get('lang');
+let savedLanguage;try{savedLanguage=localStorage.getItem('apw-language')}catch{}
+const language=(requestedLanguage||savedLanguage)==='en'?'en':'hy';
+try{localStorage.setItem('apw-language',language)}catch{}
+const assetVersion=new URL(document.currentScript.src).searchParams.get('v')||'dev';
+const dataURL=name=>'data/'+name+'?v='+encodeURIComponent(assetVersion);
+const translationsReady=fetch(dataURL('translations.json')).then(r=>{if(!r.ok)throw Error('Translations unavailable');return r.json()});
+function localizedDescription(r,translations){return language==='hy'?(translations.descriptions[r.id||r.event_id]||r.description||r.title):(r.description||r.title)}
+function localizedActor(r,translations){const a=r.actor||r.publisher||'Unknown';return language==='hy'?(translations.actors[a]||tr(a)):a}
 const armenian={
   "Methodology": "Մեթոդաբանություն",
   "OPEN RESEARCH · 2016–2026": "ԲԱՑ ՀԵՏԱԶՈՏՈՒԹՅՈՒՆ · 2016–2026",
@@ -117,5 +125,6 @@ const armenian={
   "English summaries; original sources are linked.": "Ամփոփումները անգլերեն են։ Սկզբնաղբյուրների հղումները հասանելի են։",
   "Website build: ": "Կայքի տարբերակ՝ "
 };
+Object.assign(armenian,{"Armenia Policy Watch":"Հայաստանի քաղաքականության դիտարկում","Explore archive":"Դիտել արխիվը","Compare records":"Համեմատել գրառումները","Translated research summaries; original sources are linked.":"Հետազոտական ամփոփումների թարգմանություններ։ Սկզբնաղբյուրները հասանելի են հղումներով։","Load more records":"Ցուցադրել ավելի շատ գրառումներ","Showing":"Ցուցադրվում է","OPEN RESEARCH · 2016–2026":"ԲԱՑ ՀԵՏԱԶՈՏՈՒԹՅՈՒՆ · 2016–2026","Dataset coverage":"Տվյալների ընդգրկում"});
 function tr(s){return language==='hy'?(armenian[s]||s):s;}
-(function(){document.documentElement.lang=language;const active=document.getElementById('language-'+language);active.setAttribute('aria-current','page');if(language==='hy'){const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);while(walker.nextNode()){const n=walker.currentNode;const s=n.nodeValue.trim();if(s&&armenian[s])n.nodeValue=n.nodeValue.replace(s,armenian[s]);}document.getElementById('search').placeholder='Որոնել անգլերեն՝ Artsakh, EU…';}})();
+(function(){document.documentElement.lang=language;const active=document.getElementById('language-'+language);active.setAttribute('aria-current','page');if(language==='hy'){const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);while(walker.nextNode()){const n=walker.currentNode;const s=n.nodeValue.trim();if(s&&armenian[s])n.nodeValue=n.nodeValue.replace(s,armenian[s]);}document.getElementById('search').placeholder='Արցախ, ԵՄ, հրադադար…';}})();

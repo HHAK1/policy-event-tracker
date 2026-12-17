@@ -1,4 +1,4 @@
-# Policy Event Tracker V5
+# Policy Event Tracker V9
 
 PSL M2 Data Streaming prototype: distinguish political statements, institutional actions and legal milestones.
 
@@ -8,4 +8,7 @@ PSL M2 Data Streaming prototype: distinguish political statements, institutional
 
 Run `python research.py` for the enriched replay without Kafka or Spark. For candidate discovery, run `python collect.py --source pm --pages 10` or `python collect.py --source both --pages 5`. The PM collector traverses press releases, interviews and statements; collection is broad and may include unrelated domestic publications. Candidates remain separate and unreviewed. Live archive collection still requires an internet-connected runtime test.
 
-Run `python -m unittest discover -s tests -v` after installing the UI requirements. The GitHub Actions workflow runs the local unit suite. Full Kafka/Spark integration and real-world ML evaluation remain open. The project is a purposive pilot, not a representative geopolitical index. Armenia's domestic accession-process law does not mean EU membership.
+Run `python -m unittest discover -s tests -v` after installing the UI requirements. The GitHub Actions workflow runs the local unit suite. Kafka/Spark and the small publication-type ML integration have been tested in GitHub Actions; the political evidence task has not yet been independently validated. The project is a purposive pilot, not a representative geopolitical index. Armenia's domestic accession-process law does not mean EU membership.
+
+- [Evidence register](EVIDENCE_REGISTER.md): eight documentary case studies, dated targets and source evidence; bilingual [website](https://hhak1.github.io/policy-event-tracker/evidence.html).
+- [Independent pair review](PAIR_REVIEW.md): 60 candidate pairs; independent annotations are still needed.

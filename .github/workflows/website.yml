@@ -5,6 +5,7 @@ on:
       - 'site/**'
       - 'data/**'
       - 'build_site.py'
+      - 'evidence_register.py'
       - 'tests/test_website*'
       - '.github/workflows/website.yml'
   workflow_dispatch:
@@ -19,7 +20,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: python build_site.py
-      - run: node --check dist/app.js && node --check dist/compare.js && node --check dist/review.js && node --check dist/i18n.js
+      - run: node --check dist/app.js && node --check dist/compare.js && node --check dist/review.js && node --check dist/evidence.js && node --check dist/i18n.js
       - run: python -m unittest discover -s tests -p 'test_website*.py' -v
       - uses: actions/upload-artifact@v4
         with:

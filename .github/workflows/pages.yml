@@ -11,6 +11,8 @@ on:
       - 'data/historical_comparison.json'
       - 'data/research_events.json'
       - 'data/pair_review_pool.json'
+      - 'data/evidence_register.json'
+      - 'evidence_register.py'
       - 'build_site.py'
       - 'storage.py'
       - 'prepare_corpus.py'
@@ -41,7 +43,7 @@ jobs:
           path: corpus-shards
       - run: pip install vaderSentiment==3.3.2
       - run: python prepare_corpus.py corpus-shards dist/data --sentiment
-      - run: node --check dist/app.js && node --check dist/compare.js && node --check dist/review.js && node --check dist/i18n.js && node --check dist/corpus.js && node --check dist/figures.js
+      - run: node --check dist/app.js && node --check dist/compare.js && node --check dist/review.js && node --check dist/evidence.js && node --check dist/i18n.js && node --check dist/corpus.js && node --check dist/figures.js
       - run: python -m unittest discover -s tests -p 'test_website*.py' -v
       - run: python -m unittest discover -s tests -p test_corpus_publication.py -v
       - uses: actions/upload-pages-artifact@v3

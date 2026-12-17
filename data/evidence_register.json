@@ -1,0 +1,571 @@
+{
+  "schema": "apw-evidence-v1",
+  "review_mode": "single_researcher_documentary_pilot",
+  "snapshot_date": "2026-12-17",
+  "cases": [
+    {
+      "id": "vienna-investigation",
+      "kind": "commitment",
+      "topic": "karabakh_security",
+      "actors": [
+        "Serzh Sargsyan",
+        "Ilham Aliyev"
+      ],
+      "scope": "joint",
+      "date": "2016-05-16",
+      "cutoff": "2017-01-09",
+      "title": {
+        "en": "Vienna investigation mechanism",
+        "hy": "Վիեննայի հետաքննության մեխանիզմ"
+      },
+      "statement": {
+        "en": "The two presidents agreed to finalize an OSCE investigative mechanism as soon as possible.",
+        "hy": "Երկու նախագահները համաձայնել էին հնարավորինս շուտ վերջնականացնել ԵԱՀԿ հետաքննության մեխանիզմը։"
+      },
+      "criterion": {
+        "en": "Document the actual finalization of the mechanism, not merely circulation of drafts.",
+        "hy": "Փաստագրել մեխանիզմի վերջնականացումը, ոչ միայն նախագծերի շրջանառությունը։"
+      },
+      "conditions": {
+        "en": "Joint obligation; no exact calendar deadline was specified.",
+        "hy": "Համատեղ հանձնառություն․ հստակ օրացուցային վերջնաժամկետ չի նշվել։"
+      },
+      "limit": {
+        "en": "The renewed appeal does not establish a final failure or assign responsibility to either president.",
+        "hy": "Կրկնված կոչը չի ապացուցում վերջնական ձախողում և պատասխանատվություն չի վերագրում որևէ նախագահի։"
+      },
+      "anchor": {
+        "publisher": "OSCE",
+        "url": "https://www.osce.org/mg/240316",
+        "locator": "Joint statement, commitment paragraph",
+        "document_date": "2016-05-17"
+      },
+      "deadline": null,
+      "evidence": [
+        {
+          "relation": "progress",
+          "role": "mediator",
+          "source": {
+            "publisher": "OSCE",
+            "url": "https://www.osce.org/mg/244441",
+            "locator": "Draft documents paragraph",
+            "document_date": "2016-06-03"
+          },
+          "note": {
+            "en": "The mediators delivered draft documents to the parties.",
+            "hy": "Միջնորդները կողմերին փոխանցեցին փաստաթղթերի նախագծեր։"
+          },
+          "event_date": "2016-06-03"
+        },
+        {
+          "relation": "outstanding",
+          "role": "mediator",
+          "source": {
+            "publisher": "OSCE",
+            "url": "https://www.osce.org/mg/292991",
+            "locator": "Renewed appeal to observe Vienna and St Petersburg agreements",
+            "document_date": "2017-01-09"
+          },
+          "note": {
+            "en": "The mediators again urged the leaders to finalize the mechanism.",
+            "hy": "Միջնորդները կրկին կոչ արեցին ղեկավարներին վերջնականացնել մեխանիզմը։"
+          },
+          "event_date": "2017-01-09"
+        }
+      ]
+    },
+    {
+      "id": "cepa-negotiations",
+      "kind": "factual_claim",
+      "topic": "cepa",
+      "actors": [
+        "Serzh Sargsyan"
+      ],
+      "scope": "individual",
+      "date": "2017-02-28",
+      "cutoff": "2021-03-01",
+      "title": {
+        "en": "Conclusion of CEPA negotiations",
+        "hy": "ՀԸԳՀ բանակցությունների ավարտ"
+      },
+      "statement": {
+        "en": "Sargsyan reported that negotiations on the new EU–Armenia framework agreement were essentially concluded.",
+        "hy": "Սերժ Սարգսյանը հայտնել էր, որ ԵՄ–Հայաստան նոր շրջանակային համաձայնագրի բանակցությունները հիմնականում ավարտվել են։"
+      },
+      "criterion": {
+        "en": "Check confirmation that negotiations concluded, separately from signature and entry into force.",
+        "hy": "Ստուգել բանակցությունների ավարտի հաստատումը՝ առանձին ստորագրումից և ուժի մեջ մտնելուց։"
+      },
+      "conditions": {
+        "en": "This concerns the negotiation stage, not membership or full implementation.",
+        "hy": "Խոսքը բանակցությունների փուլի մասին է, ոչ անդամակցության կամ ամբողջական իրականացման։"
+      },
+      "limit": {
+        "en": "The counterpart confirms the negotiating milestone, not the success of all reforms.",
+        "hy": "Մյուս բանակցող կողմը հաստատում է բանակցային փուլը, ոչ բոլոր բարեփոխումների հաջողությունը։"
+      },
+      "anchor": {
+        "publisher": "President of Armenia",
+        "url": "https://president.am/en/statements-and-messages/item/2017/02/28/President-Serzh-Sargsyan-remarks-at-the-Carnegie-Center/",
+        "locator": "Paragraph on the Armenia–EU framework agreement",
+        "document_date": "2017-02-28"
+      },
+      "deadline": null,
+      "evidence": [
+        {
+          "relation": "corroborates",
+          "role": "counterparty",
+          "source": {
+            "publisher": "European Council",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2017/02/27/tusk-meeting-president-armenia-sargsyan/pdf/",
+            "locator": "Remarks after the meeting; announcement of conclusion of negotiations",
+            "document_date": "2017-02-27"
+          },
+          "note": {
+            "en": "Donald Tusk had publicly announced conclusion of negotiations the previous day.",
+            "hy": "Դոնալդ Տուսկը նախորդ օրը հրապարակայնորեն հայտարարել էր բանակցությունների ավարտի մասին։"
+          },
+          "event_date": "2017-02-27"
+        },
+        {
+          "relation": "context",
+          "role": "counterparty",
+          "source": {
+            "publisher": "European Commission",
+            "url": "https://enlargement.ec.europa.eu/news/eu-and-armenia-comprehensive-and-enhanced-partnership-agreement-enters-force-2021-02-28_en",
+            "locator": "Paragraphs on signing, provisional application and entry into force",
+            "document_date": "2021-02-28"
+          },
+          "note": {
+            "en": "The Commission records the later signature and provisional application and announces full entry into force on 1 March 2021.",
+            "hy": "Հանձնաժողովն արձանագրում է հետագա ստորագրումն ու ժամանակավոր կիրառումը և հայտնում 2021 թ. մարտի 1-ին ուժի մեջ մտնելու մասին։"
+          },
+          "event_date": "2021-03-01"
+        }
+      ]
+    },
+    {
+      "id": "prague-border-meeting",
+      "kind": "commitment",
+      "topic": "border_normalisation",
+      "actors": [
+        "Nikol Pashinyan",
+        "Ilham Aliyev"
+      ],
+      "scope": "joint",
+      "date": "2022-10-06",
+      "cutoff": "2022-11-03",
+      "title": {
+        "en": "Next border commission meeting",
+        "hy": "Սահմանային հանձնաժողովների հաջորդ նիստ"
+      },
+      "statement": {
+        "en": "The Prague statement set the next border commission meeting in Brussels by the end of October.",
+        "hy": "Պրահայի հայտարարությամբ սահմանային հանձնաժողովների հաջորդ նիստը նախատեսվել էր Բրյուսելում՝ մինչև հոկտեմբերի վերջ։"
+      },
+      "criterion": {
+        "en": "The third commission meeting must take place in Brussels on or before 31 October 2022.",
+        "hy": "Հանձնաժողովների երրորդ նիստը պետք է տեղի ունենար Բրյուսելում մինչև 2022 թ. հոկտեմբերի 31-ը ներառյալ։"
+      },
+      "conditions": {
+        "en": "Joint scheduling commitment, not an undertaking to delimit the entire border.",
+        "hy": "Նիստի կազմակերպման համատեղ հանձնառություն, ոչ ամբողջ սահմանի սահմանազատման խոստում։"
+      },
+      "limit": {
+        "en": "The documented meeting was three days after the stated October target. No explanation or individual blame follows from that timing.",
+        "hy": "Փաստագրված նիստը տեղի է ունեցել նշված ժամկետից երեք օր անց։ Ժամկետը չի բացատրում պատճառները և չի վերագրում անհատական մեղք։"
+      },
+      "anchor": {
+        "publisher": "EEAS",
+        "url": "https://www.eeas.europa.eu/delegations/armenia/statement-following-quadrilateral-meeting-between-president-aliyev-prime-minister-pashinyan_en",
+        "locator": "Paragraphs on border commissions and civilian mission",
+        "document_date": "2022-10-07"
+      },
+      "deadline": "2022-10-31",
+      "evidence": [
+        {
+          "relation": "target_completed",
+          "role": "mediator",
+          "source": {
+            "publisher": "EEAS",
+            "url": "https://www.eeas.europa.eu/eeas/armenia-azerbaijan-statement-spokesperson-border-commissions-meeting_en",
+            "locator": "Opening paragraph identifying the third meeting",
+            "document_date": "2022-11-03"
+          },
+          "note": {
+            "en": "The EU reported the third meeting in Brussels on 3 November.",
+            "hy": "ԵՄ-ն հայտնել է նոյեմբերի 3-ին Բրյուսելում երրորդ նիստի մասին։"
+          },
+          "event_date": "2022-11-03"
+        },
+        {
+          "relation": "context",
+          "role": "implementer",
+          "source": {
+            "publisher": "Armenian Ministry of Foreign Affairs",
+            "url": "https://www.mfa.am/en/press-releases/2022/11/03/arm_az/11715",
+            "locator": "Opening paragraph on third commission meeting",
+            "document_date": "2022-11-03"
+          },
+          "note": {
+            "en": "The Armenian MFA also reported the meeting and the next procedural discussions.",
+            "hy": "ՀՀ ԱԳՆ-ն նույնպես հայտնել է նիստի և ընթացակարգային քննարկումների մասին։"
+          },
+          "event_date": "2022-11-03"
+        }
+      ]
+    },
+    {
+      "id": "prague-monitoring-launch",
+      "kind": "commitment",
+      "topic": "euma",
+      "actors": [
+        "Nikol Pashinyan",
+        "Ilham Aliyev"
+      ],
+      "scope": "joint",
+      "date": "2022-10-06",
+      "cutoff": "2022-12-19",
+      "title": {
+        "en": "October civilian monitoring mission",
+        "hy": "Հոկտեմբերյան քաղաքացիական դիտորդական առաքելություն"
+      },
+      "statement": {
+        "en": "The Prague agreement envisaged the start of a temporary EU civilian monitoring mission in October.",
+        "hy": "Պրահայի համաձայնությամբ նախատեսվում էր հոկտեմբերին սկսել ԵՄ ժամանակավոր քաղաքացիական դիտորդական առաքելությունը։"
+      },
+      "criterion": {
+        "en": "Document operational deployment of EUMCAP during October 2022.",
+        "hy": "Փաստագրել ԵՄ ժամանակավոր դիտորդական խմբի տեղակայումը 2022 թ. հոկտեմբերին։"
+      },
+      "conditions": {
+        "en": "Armenia agreed to facilitate the mission, Azerbaijan to cooperate as relevant, and the EU to operate it.",
+        "hy": "Հայաստանը համաձայնել էր աջակցել առաքելությանը, Ադրբեջանը՝ համագործակցել իր մասով, իսկ ԵՄ-ն՝ իրականացնել այն։"
+      },
+      "limit": {
+        "en": "Only the launch target is assessed; this is not a measure of security or peace outcomes.",
+        "hy": "Գնահատվում է միայն մեկնարկի նպատակը, ոչ անվտանգության կամ խաղաղության արդյունքը։"
+      },
+      "anchor": {
+        "publisher": "EEAS",
+        "url": "https://www.eeas.europa.eu/delegations/armenia/statement-following-quadrilateral-meeting-between-president-aliyev-prime-minister-pashinyan_en",
+        "locator": "Paragraphs on border commissions and civilian mission",
+        "document_date": "2022-10-07"
+      },
+      "deadline": "2022-10-31",
+      "evidence": [
+        {
+          "relation": "progress",
+          "role": "implementer",
+          "source": {
+            "publisher": "EU Council",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2022/10/17/armenia-azerbaijan-eu-sets-up-monitoring-capacity-along-the-international-borders/pdf/",
+            "locator": "Council decision announcing monitoring capacity",
+            "document_date": "2022-10-17"
+          },
+          "note": {
+            "en": "The EU Council set up the monitoring capacity on 17 October.",
+            "hy": "ԵՄ խորհուրդը հոկտեմբերի 17-ին ստեղծեց դիտորդական կարողությունը։"
+          },
+          "event_date": "2022-10-17"
+        },
+        {
+          "relation": "target_completed",
+          "role": "implementer",
+          "source": {
+            "publisher": "EU Council",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2022/12/19/armenia-eu-monitoring-capacity-completes-its-mandate-new-planning-team-launched/pdf/",
+            "locator": "Opening paragraphs and background",
+            "document_date": "2022-12-19"
+          },
+          "note": {
+            "en": "The EU Council records actual deployment on 20 October and completion of the temporary mandate in December.",
+            "hy": "ԵՄ խորհուրդը փաստագրում է հոկտեմբերի 20-ի տեղակայումն ու ժամանակավոր մանդատի ավարտը դեկտեմբերին։"
+          },
+          "event_date": "2022-10-20"
+        }
+      ]
+    },
+    {
+      "id": "csto-participation",
+      "kind": "commitment",
+      "topic": "csto",
+      "actors": [
+        "Government of Armenia",
+        "Nikol Pashinyan"
+      ],
+      "scope": "institutional",
+      "date": "2021-08-18",
+      "cutoff": "2024-06-13",
+      "title": {
+        "en": "CSTO engagement versus participation freeze",
+        "hy": "ՀԱՊԿ ներգրավվածությունն ու մասնակցության սառեցումը"
+      },
+      "statement": {
+        "en": "The 2021–2026 government programme envisaged continuing active engagement in the CSTO and improving collective security mechanisms.",
+        "hy": "Կառավարության 2021–2026 թթ. ծրագրով նախատեսվում էր շարունակել ակտիվ ներգրավվածությունը ՀԱՊԿ-ում և կատարելագործել հավաքական անվտանգության մեխանիզմները։"
+      },
+      "criterion": {
+        "en": "Distinguish actual engagement from a reported freeze and examine the government's stated rationale.",
+        "hy": "Տարբերել իրական ներգրավվածությունը հայտարարված սառեցումից և ուսումնասիրել կառավարության ներկայացրած հիմնավորումը։"
+      },
+      "conditions": {
+        "en": "Programme-level policy direction, not an unconditional promise to remain a treaty member indefinitely.",
+        "hy": "Կառավարության ծրագրային ուղղություն, ոչ պայմանագրային անդամակցությունը անվերապահորեն պահպանելու հավերժական խոստում։"
+      },
+      "limit": {
+        "en": "The prime minister's own account documents a policy departure and his explanation; no independent participation audit or legal finding of withdrawal is made here.",
+        "hy": "Վարչապետի սեփական խոսքը փաստագրում է քաղաքական ուղղության փոփոխությունն ու հիմնավորումը․ այստեղ չկա մասնակցության անկախ աուդիտ կամ իրավական եզրակացություն դուրս գալու մասին։"
+      },
+      "anchor": {
+        "publisher": "Government of Armenia",
+        "url": "https://www.gov.am/files/docs/4737.pdf#page=6",
+        "locator": "Government Decision 1363-N, Annex, page 6: CSTO membership",
+        "document_date": "2021-08-18"
+      },
+      "deadline": null,
+      "evidence": [
+        {
+          "relation": "reported_departure",
+          "role": "same_party",
+          "source": {
+            "publisher": "Armenian Prime Minister's Office",
+            "url": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2024/02/23/Nikol-Pashinyan-Interview-France-24/",
+            "locator": "Answer on the CSTO",
+            "document_date": "2024-02-23"
+          },
+          "note": {
+            "en": "Pashinyan described Armenia's participation as effectively frozen.",
+            "hy": "Նիկոլ Փաշինյանը հայտնել է, որ Հայաստանի մասնակցությունը գործնականում սառեցվել է։"
+          },
+          "event_date": "2024-02-23"
+        },
+        {
+          "relation": "context",
+          "role": "same_party",
+          "source": {
+            "publisher": "Armenian Prime Minister's Office",
+            "url": "https://www.primeminister.am/en/statements-and-messages/item/2024/06/13/Nikol-Pashinyan-Speech/",
+            "locator": "Discussion of 2021–2026 programme and CSTO policy",
+            "document_date": "2024-06-13"
+          },
+          "note": {
+            "en": "He argued that the change followed attempts to make the security mechanisms work and was compatible with the programme's purpose.",
+            "hy": "Նա հիմնավորել է, որ փոփոխությունը հետևել է անվտանգության մեխանիզմները գործարկելու փորձերին և համահունչ է ծրագրի նպատակին։"
+          },
+          "event_date": "2024-06-13"
+        }
+      ]
+    },
+    {
+      "id": "border-regulation-alignment",
+      "kind": "commitment",
+      "topic": "border_normalisation",
+      "actors": [
+        "Armenia and Azerbaijan border commissions"
+      ],
+      "scope": "joint",
+      "date": "2024-04-19",
+      "cutoff": "2024-11-01",
+      "title": {
+        "en": "Draft border commission regulation",
+        "hy": "Սահմանային հանձնաժողովների կանոնակարգի նախագիծ"
+      },
+      "statement": {
+        "en": "The commissions agreed to finish aligning the draft joint-activity regulation by 1 July 2024.",
+        "hy": "Հանձնաժողովները համաձայնել էին մինչև 2024 թ. հուլիսի 1-ը ավարտել համատեղ գործունեության կանոնակարգի նախագծի համաձայնեցումը։"
+      },
+      "criterion": {
+        "en": "Document completion of draft alignment and its actual date; signature is a separate step.",
+        "hy": "Փաստագրել նախագծի համաձայնեցման ավարտը և դրա իրական ամսաթիվը․ ստորագրումը առանձին քայլ է։"
+      },
+      "conditions": {
+        "en": "The deadline applies to draft alignment, not signature or entry into force.",
+        "hy": "Վերջնաժամկետը վերաբերում էր նախագծի համաձայնեցմանը, ոչ ստորագրմանը կամ ուժի մեջ մտնելուն։"
+      },
+      "limit": {
+        "en": "Completion had been reported by 30 August, but the exact alignment date is not stated. Do not infer a missed deadline from the signature date.",
+        "hy": "Ավարտի մասին հայտարարվել էր մինչև օգոստոսի 30-ը, բայց համաձայնեցման ճշգրիտ ամսաթիվը նշված չէ։ Ստորագրման ամսաթվից չի կարելի եզրակացնել ժամկետի խախտում։"
+      },
+      "anchor": {
+        "publisher": "Armenian Ministry of Foreign Affairs",
+        "url": "https://www.mfa.am/en/press-releases/2024/04/19/8th_meeting/12606",
+        "locator": "Bullet concerning alignment of the draft regulation by 1 July",
+        "document_date": "2024-04-19"
+      },
+      "deadline": "2024-07-01",
+      "evidence": [
+        {
+          "relation": "target_completed",
+          "role": "implementer",
+          "source": {
+            "publisher": "Armenian Ministry of Foreign Affairs",
+            "url": "https://www.mfa.am/en/press-releases/2024/08/30/Delimitation/12775",
+            "locator": "Two paragraphs on alignment and signature",
+            "document_date": "2024-08-30"
+          },
+          "note": {
+            "en": "The ministry reports that the alignment was completed and the regulation was signed on 30 August; it does not date the alignment itself.",
+            "hy": "ԱԳՆ-ն հայտնել է համաձայնեցման ավարտի և օգոստոսի 30-ի ստորագրման մասին՝ չնշելով համաձայնեցման ճշգրիտ օրը։"
+          },
+          "event_date": null
+        },
+        {
+          "relation": "context",
+          "role": "implementer",
+          "source": {
+            "publisher": "Armenian Ministry of Foreign Affairs",
+            "url": "https://www.mfa.am/en/press-releases/2024/11/01/Arm_Az/12928",
+            "locator": "Paragraphs on exchange of notifications and entry into force",
+            "document_date": "2024-11-01"
+          },
+          "note": {
+            "en": "The parties confirmed the regulation entered into force on 1 November.",
+            "hy": "Կողմերը հաստատել են, որ կանոնակարգն ուժի մեջ է մտել նոյեմբերի 1-ին։"
+          },
+          "event_date": "2024-11-01"
+        }
+      ]
+    },
+    {
+      "id": "visa-dialogue-start",
+      "kind": "factual_claim",
+      "topic": "visa",
+      "actors": [
+        "Nikol Pashinyan"
+      ],
+      "scope": "individual",
+      "date": "2024-09-09",
+      "cutoff": "2025-11-05",
+      "title": {
+        "en": "Visa liberalisation dialogue begins",
+        "hy": "Վիզաների ազատականացման երկխոսության մեկնարկ"
+      },
+      "statement": {
+        "en": "Pashinyan said negotiations on visa liberalisation were starting in September 2024.",
+        "hy": "Նիկոլ Փաշինյանը հայտնել էր, որ 2024 թ. սեպտեմբերին սկսվում էին վիզաների ազատականացման բանակցությունները։"
+      },
+      "criterion": {
+        "en": "Check official EU confirmation that dialogue began in September 2024.",
+        "hy": "Ստուգել ԵՄ պաշտոնական հաստատումը, որ երկխոսությունը սկսվել է 2024 թ. սեպտեմբերին։"
+      },
+      "conditions": {
+        "en": "The claim concerns starting dialogue, not obtaining visa-free travel.",
+        "hy": "Պնդումը վերաբերում է երկխոսության մեկնարկին, ոչ առանց վիզայի ճանապարհորդությանը։"
+      },
+      "limit": {
+        "en": "The later action plan documents benchmarks, not fulfilment of every requirement or introduction of a visa-free regime.",
+        "hy": "Հետագա գործողությունների ծրագիրը ներկայացնում է չափանիշները, ոչ բոլոր պահանջների կատարումը կամ առանց վիզայի ռեժիմը։"
+      },
+      "anchor": {
+        "publisher": "Armenian Prime Minister's Office",
+        "url": "https://www.primeminister.am/en/press-release/item/2024/09/09/Nikol-Pashinyan-meeting/",
+        "locator": "PM remarks on visa dialogue and wider relations",
+        "document_date": "2024-09-09"
+      },
+      "deadline": null,
+      "evidence": [
+        {
+          "relation": "context",
+          "role": "counterparty",
+          "source": {
+            "publisher": "EEAS",
+            "url": "https://www.eeas.europa.eu/delegations/armenia/operational-phase-visa-liberalisation-dialogue-launched-senior-officials%E2%80%99-meeting-yerevan_en",
+            "locator": "Introduction describing the operational phase",
+            "document_date": "2024-12-13"
+          },
+          "note": {
+            "en": "The EU delegation reported launch of the operational phase in December 2024.",
+            "hy": "ԵՄ պատվիրակությունը հայտնել է 2024 թ. դեկտեմբերին գործնական փուլի մեկնարկի մասին։"
+          },
+          "event_date": "2024-12-11"
+        },
+        {
+          "relation": "corroborates",
+          "role": "counterparty",
+          "source": {
+            "publisher": "EEAS",
+            "url": "https://www.eeas.europa.eu/delegations/armenia/commission-presents-action-plan-visa-liberalisation-armenia_en",
+            "locator": "Paragraph confirming dialogue began in September 2024 and explaining benchmarks",
+            "document_date": "2025-11-05"
+          },
+          "note": {
+            "en": "The EU delegation confirms the dialogue was launched in September 2024.",
+            "hy": "ԵՄ պատվիրակությունը հաստատում է, որ երկխոսությունը սկսվել է 2024 թ. սեպտեմբերին։"
+          },
+          "event_date": null
+        }
+      ]
+    },
+    {
+      "id": "accession-law-distinction",
+      "kind": "factual_claim",
+      "topic": "accession_law",
+      "actors": [
+        "Nikol Pashinyan"
+      ],
+      "scope": "individual",
+      "date": "2025-03-13",
+      "cutoff": "2025-04-17",
+      "title": {
+        "en": "Accession-process law versus EU membership",
+        "hy": "Անդամակցության գործընթացի օրենքն ու ԵՄ անդամակցությունը"
+      },
+      "statement": {
+        "en": "Pashinyan explained that adopting the domestic bill would not by itself make Armenia an EU member.",
+        "hy": "Նիկոլ Փաշինյանը բացատրել էր, որ ներպետական օրինագծի ընդունումն ինքնին Հայաստանը ԵՄ անդամ չի դարձնի։"
+      },
+      "criterion": {
+        "en": "Compare the domestic law's actual legal text with the EU accession procedure.",
+        "hy": "Համեմատել ներպետական օրենքի բովանդակությունը ԵՄ անդամակցության ընթացակարգի հետ։"
+      },
+      "conditions": {
+        "en": "This is a narrow legal distinction, not a forecast of eventual membership.",
+        "hy": "Սա նեղ իրավական տարբերակում է, ոչ ապագա անդամակցության կանխատեսում։"
+      },
+      "limit": {
+        "en": "The law's entry into force does not establish EU candidate status or actual accession.",
+        "hy": "Օրենքի ուժի մեջ մտնելը չի հաստատում ԵՄ թեկնածուի կարգավիճակ կամ անդամակցություն։"
+      },
+      "anchor": {
+        "publisher": "Armenian Prime Minister's Office",
+        "url": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2025/03/13/Nikol-Pashinyan-Interview/",
+        "locator": "Answer on EU accession and the bill",
+        "document_date": "2025-03-13"
+      },
+      "deadline": null,
+      "evidence": [
+        {
+          "relation": "corroborates",
+          "role": "legal_authority",
+          "source": {
+            "publisher": "EUR-Lex",
+            "url": "https://eur-lex.europa.eu/eli/treaty/teu_2012/art_49/oj/eng",
+            "locator": "Treaty on European Union, Article 49",
+            "document_date": "2012-10-26"
+          },
+          "note": {
+            "en": "EU treaty rules require a separate accession procedure and ratification.",
+            "hy": "ԵՄ պայմանագրային կանոններով նախատեսված են անդամակցության առանձին ընթացակարգ և վավերացում։"
+          },
+          "event_date": null
+        },
+        {
+          "relation": "corroborates",
+          "role": "legal_authority",
+          "source": {
+            "publisher": "ARLIS",
+            "url": "https://www.arlis.am/hy/acts/205203/latest",
+            "locator": "Law HO-70-N text and official date metadata",
+            "document_date": "2025-04-07"
+          },
+          "note": {
+            "en": "Law HO-70-N declares the start of the domestic process; official metadata records entry into force on 17 April.",
+            "hy": "ՀՕ-70-Ն օրենքը հայտարարում է գործընթացի մեկնարկը, իսկ պաշտոնական տվյալներով այն ուժի մեջ է մտել ապրիլի 17-ին։"
+          },
+          "event_date": "2025-04-17"
+        }
+      ]
+    }
+  ]
+}

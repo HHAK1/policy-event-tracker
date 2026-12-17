@@ -1,4 +1,4 @@
-# Policy Event Tracker V9
+# Policy Event Tracker V10
 
 PSL M2 Data Streaming prototype: distinguish political statements, institutional actions and legal milestones.
 
@@ -12,3 +12,6 @@ Run `python -m unittest discover -s tests -v` after installing the UI requiremen
 
 - [Evidence register](EVIDENCE_REGISTER.md): eight documentary case studies, dated targets and source evidence; bilingual [website](https://hhak1.github.io/policy-event-tracker/evidence.html).
 - [Independent pair review](PAIR_REVIEW.md): 60 candidate pairs; independent annotations are still needed.
+
+
+- [Controlled multilingual NLP experiment](CONTROLLED_NLP.md): two tasks, hypothetical bilingual data, scenario-held-out evaluation and [interactive results](https://hhak1.github.io/policy-event-tracker/nlp.html).

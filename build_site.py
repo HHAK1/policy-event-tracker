@@ -9,6 +9,7 @@ import sqlite3
 from pathlib import Path
 from storage import FIELDS
 from evidence_register import compile_register
+from controlled_nlp import verify_report
 
 ROOT=Path(__file__).resolve().parent
 DATASETS=('historical_comparison.json','research_events.json')
@@ -30,13 +31,19 @@ def matched_snapshot(rows,db):
 def build(destination=None,stream_db=None):
     out=Path(destination) if destination else ROOT/'dist'
     out.mkdir(parents=True,exist_ok=True)
-    for name in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js'):
+    for name in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js'):
         shutil.copyfile(ROOT/'site'/name,out/name)
-    version=os.environ.get('GITHUB_SHA') or hashlib.sha256(b''.join((ROOT/'site'/n).read_bytes() for n in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','translations.json'))).hexdigest()[:12]
+    version=os.environ.get('GITHUB_SHA') or hashlib.sha256(b''.join((ROOT/'site'/n).read_bytes() for n in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','translations.json'))).hexdigest()[:12]
     (out/'index.html').write_text((out/'index.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'review.html').write_text((out/'review.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'evidence.html').write_text((out/'evidence.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
+    (out/'nlp.html').write_text((out/'nlp.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'data').mkdir(exist_ok=True)
+    nlp_data=json.loads((ROOT/'data'/'nlp_challenge.json').read_text(encoding='utf-8'))
+    nlp_report=json.loads((ROOT/'data'/'nlp_results.json').read_text(encoding='utf-8'))
+    verify_report(nlp_data,nlp_report)
+    for name in ('nlp_challenge.json','nlp_results.json'):
+        shutil.copyfile(ROOT/'data'/name,out/'data'/name)
     compiled=compile_register(json.loads((ROOT/'data'/'evidence_register.json').read_text(encoding='utf-8')))
     (out/'data'/'evidence_register.json').write_text(json.dumps(compiled,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     shutil.copyfile(ROOT/'data'/'pair_review_pool.json',out/'data'/'pair_review_pool.json')
@@ -64,4 +71,5 @@ if __name__=='__main__':
     parser.add_argument('--stream-db',help='Optional enriched SQLite database; exact curated matches only')
     args=parser.parse_args()
     print('Website built:',build(args.output,args.stream_db))
+
 

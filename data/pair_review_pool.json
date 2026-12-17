@@ -1,0 +1,1510 @@
+{
+  "schema": "apw-pairs-v1",
+  "provenance": {
+    "run_id": "49817497826",
+    "artifact_id": "17009303634"
+  },
+  "pairs": [
+    {
+      "pair_id": "02337aa710badd889ee8",
+      "topic": "border_peace",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/07/21/Nikol-Pashinyan-interview-France-Press-Agence/",
+        "document_id": "84eae7caeb42478d495f",
+        "locator": 6,
+        "publication_date": "2023-07-21",
+        "text_sha256": "d352f26bda71495ef126a42070c3bf0be965bcbce31a2ff0f05a6a41a2aaadc1",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/10/25/Nikol-Pashinyan-Interview-The-Well-Street-Journal/",
+        "document_id": "45e89610061049c1b27c",
+        "locator": 4,
+        "publication_date": "2023-10-25",
+        "text_sha256": "515efe5e08de3f8de8716f54bc9ae04aac302abd92e171eaa77d7ff202428a06",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "05e208108898edfa5ce0",
+      "topic": "csto",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2021/04/06/Nikol-Pashinyan-interview-RIA-Novosti/",
+        "document_id": "a9141fdbc753dd089b3c",
+        "locator": 9,
+        "publication_date": "2021-04-06",
+        "text_sha256": "be8c9a7db1a67c058a887478ece2ba4d81bb33128ecb7ab1e2d178ed053f9849",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/10/10/Nikol-Pashinyan-Interview-Petros-Ghazaryan/",
+        "document_id": "c4573b4e36e586b52bfc",
+        "locator": 98,
+        "publication_date": "2023-10-10",
+        "text_sha256": "a4a8ba8270c478339b4a452cebf4f95718c5dc310e4d3371f96415f100797ed8",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "069f6c1875c8be66fbe5",
+      "topic": "eu_integration",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/04/17/Prime-Minister-answered-the-questions-the-members-of-Parliament/",
+        "document_id": "5943913ba0a210d927c1",
+        "locator": 6,
+        "publication_date": "2018-04-17",
+        "text_sha256": "346e6306bac975b5477585c1a7f7dc54d39522122d255af61294b93c443975b6",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/10/10/Nikol-Pashinyan-Interview-Petros-Ghazaryan/",
+        "document_id": "53a6ddeebda65dec9f74",
+        "locator": 61,
+        "publication_date": "2023-10-10",
+        "text_sha256": "0b7e8d200c11023e198ce3d2ab39680014c5af180353454b22da17c3d6b8524d",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "07d7c2bddb332d6742f8",
+      "topic": "border_peace",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.president.am/hy/statements-and-messages/item/2017/10/06/President-Serzh-Sargsyan-made-a-statement-on-Armenian-Russian-regional-congress/",
+        "document_id": "e023054190bfec4f31ba",
+        "locator": 1,
+        "publication_date": "2017-10-06",
+        "text_sha256": "d3812c1a406e86e1421b03ecdb43d051bc4e40a0bed7a29190cd7d426a251fd8",
+        "office": "president",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/04/25/Acting-Prime-Ministers-interview/",
+        "document_id": "72d8a0d5648320b4c546",
+        "locator": 2,
+        "publication_date": "2018-04-25",
+        "text_sha256": "f6d4c8273441eebd46f4f26e9e78d17edbfaf8344f962c5852721743be10b2c9",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      }
+    },
+    {
+      "pair_id": "08e48237c20bc7248cfd",
+      "topic": "csto",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.president.am/hy/statements-and-messages/item/2017/10/06/President-Serzh-Sargsyan-made-a-statement-on-Armenian-Russian-regional-congress/",
+        "document_id": "e023054190bfec4f31ba",
+        "locator": 1,
+        "publication_date": "2017-10-06",
+        "text_sha256": "d3812c1a406e86e1421b03ecdb43d051bc4e40a0bed7a29190cd7d426a251fd8",
+        "office": "president",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/statements-and-messages/item/2025/12/03/Nikol-Pashinyan-Speech/",
+        "document_id": "a73c1fa124c9cf8431f7",
+        "locator": 15,
+        "publication_date": "2025-12-03",
+        "text_sha256": "dd5305df83b1e807e579a6552fb8a7eb8e61ed7f3e7c8e8cd7a87c66aca8e94b",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "recent"
+      }
+    },
+    {
+      "pair_id": "0d5c08c2a9ca7533aa24",
+      "topic": "border_peace",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/04/17/Prime-Minister-answered-the-questions-the-members-of-Parliament/",
+        "document_id": "5943913ba0a210d927c1",
+        "locator": 2,
+        "publication_date": "2018-04-17",
+        "text_sha256": "346e6306bac975b5477585c1a7f7dc54d39522122d255af61294b93c443975b6",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/10/03/Nikol-Pashinyan-interview-Aljazeera/",
+        "document_id": "2aec3f258f8f49016154",
+        "locator": 12,
+        "publication_date": "2020-10-03",
+        "text_sha256": "9df9c41f148f785d98f9a32d76dce77729fb1aca0fdc9f5ea93c81a4acfeab1f",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "war"
+      }
+    },
+    {
+      "pair_id": "1db0041f55234aa47ecf",
+      "topic": "eu_integration",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.president.am/hy/statements-and-messages/item/2017/10/06/President-Serzh-Sargsyan-made-a-statement-on-Armenian-Russian-regional-congress/",
+        "document_id": "e023054190bfec4f31ba",
+        "locator": 1,
+        "publication_date": "2017-10-06",
+        "text_sha256": "d3812c1a406e86e1421b03ecdb43d051bc4e40a0bed7a29190cd7d426a251fd8",
+        "office": "president",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/10/10/Nikol-Pashinyan-Interview-Petros-Ghazaryan/",
+        "document_id": "53a6ddeebda65dec9f74",
+        "locator": 61,
+        "publication_date": "2023-10-10",
+        "text_sha256": "0b7e8d200c11023e198ce3d2ab39680014c5af180353454b22da17c3d6b8524d",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "2168f00f2a641724572a",
+      "topic": "csto",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/05/22/Nikol-Pashinyan-Press-Conference/",
+        "document_id": "400ce3689dee4c92e4e5",
+        "locator": 9,
+        "publication_date": "2023-05-22",
+        "text_sha256": "eb6fe32c8eac933042eaa9dd2f9ef03db82952855546128da966612982a78748",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/statements-and-messages/item/2025/12/03/Nikol-Pashinyan-Speech/",
+        "document_id": "a73c1fa124c9cf8431f7",
+        "locator": 15,
+        "publication_date": "2025-12-03",
+        "text_sha256": "dd5305df83b1e807e579a6552fb8a7eb8e61ed7f3e7c8e8cd7a87c66aca8e94b",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "recent"
+      }
+    },
+    {
+      "pair_id": "23c1c4ce468683199ab7",
+      "topic": "karabakh_security",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2018/04/27/interview-ShantTV-Karen-Karapetyan/",
+        "document_id": "f0ae53369092ae75e1be",
+        "locator": 5,
+        "publication_date": "2018-04-27",
+        "text_sha256": "53342ffb7fe1fac04487ca180dbe53835a37a8ca7fd7772cab8ae897214d6f3f",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/10/25/Nikol-Pashinyan-Interview-The-Well-Street-Journal/",
+        "document_id": "45e89610061049c1b27c",
+        "locator": 30,
+        "publication_date": "2023-10-25",
+        "text_sha256": "515efe5e08de3f8de8716f54bc9ae04aac302abd92e171eaa77d7ff202428a06",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "25b624fac25e5e705b0e",
+      "topic": "karabakh_security",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/04/17/Prime-Minister-answered-the-questions-the-members-of-Parliament/",
+        "document_id": "5943913ba0a210d927c1",
+        "locator": 2,
+        "publication_date": "2018-04-17",
+        "text_sha256": "346e6306bac975b5477585c1a7f7dc54d39522122d255af61294b93c443975b6",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/10/10/Nikol-Pashinyan-Interview-Petros-Ghazaryan/",
+        "document_id": "53a6ddeebda65dec9f74",
+        "locator": 51,
+        "publication_date": "2023-10-10",
+        "text_sha256": "0b7e8d200c11023e198ce3d2ab39680014c5af180353454b22da17c3d6b8524d",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "2bb578e16e8343892302",
+      "topic": "csto",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/04/17/Prime-Minister-answered-the-questions-the-members-of-Parliament/",
+        "document_id": "5943913ba0a210d927c1",
+        "locator": 3,
+        "publication_date": "2018-04-17",
+        "text_sha256": "346e6306bac975b5477585c1a7f7dc54d39522122d255af61294b93c443975b6",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/statements-and-messages/item/2025/12/03/Nikol-Pashinyan-Speech/",
+        "document_id": "a73c1fa124c9cf8431f7",
+        "locator": 15,
+        "publication_date": "2025-12-03",
+        "text_sha256": "dd5305df83b1e807e579a6552fb8a7eb8e61ed7f3e7c8e8cd7a87c66aca8e94b",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "recent"
+      }
+    },
+    {
+      "pair_id": "32436dd97679d67b108b",
+      "topic": "csto",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/04/17/Prime-Minister-answered-the-questions-the-members-of-Parliament/",
+        "document_id": "5943913ba0a210d927c1",
+        "locator": 9,
+        "publication_date": "2018-04-17",
+        "text_sha256": "346e6306bac975b5477585c1a7f7dc54d39522122d255af61294b93c443975b6",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/05/22/Nikol-Pashinyan-Press-Conference/",
+        "document_id": "400ce3689dee4c92e4e5",
+        "locator": 9,
+        "publication_date": "2023-05-22",
+        "text_sha256": "eb6fe32c8eac933042eaa9dd2f9ef03db82952855546128da966612982a78748",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      }
+    },
+    {
+      "pair_id": "3a77ae14a12787cadde6",
+      "topic": "border_peace",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2021/04/06/Nikol-Pashinyan-interview-RIA-Novosti/",
+        "document_id": "a9141fdbc753dd089b3c",
+        "locator": 9,
+        "publication_date": "2021-04-06",
+        "text_sha256": "be8c9a7db1a67c058a887478ece2ba4d81bb33128ecb7ab1e2d178ed053f9849",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2024/11/22/Nikol-Pashinyan-Interview/",
+        "document_id": "56592caaa15cd9f3c102",
+        "locator": 82,
+        "publication_date": "2024-11-22",
+        "text_sha256": "a18200dbe5a855f739fc3298d90a7b5c4bd4a9c448654415d216e585afbbdbd9",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "recent"
+      }
+    },
+    {
+      "pair_id": "3b2fd1c0d20655776b0f",
+      "topic": "csto",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/07/21/Nikol-Pashinyan-interview-France-Press-Agence/",
+        "document_id": "84eae7caeb42478d495f",
+        "locator": 31,
+        "publication_date": "2023-07-21",
+        "text_sha256": "d352f26bda71495ef126a42070c3bf0be965bcbce31a2ff0f05a6a41a2aaadc1",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/10/10/Nikol-Pashinyan-Interview-Petros-Ghazaryan/",
+        "document_id": "c4573b4e36e586b52bfc",
+        "locator": 98,
+        "publication_date": "2023-10-10",
+        "text_sha256": "a4a8ba8270c478339b4a452cebf4f95718c5dc310e4d3371f96415f100797ed8",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "3c9245ae3d6b852cb71d",
+      "topic": "karabakh_security",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/04/25/Acting-Prime-Ministers-interview/",
+        "document_id": "72d8a0d5648320b4c546",
+        "locator": 2,
+        "publication_date": "2018-04-25",
+        "text_sha256": "f6d4c8273441eebd46f4f26e9e78d17edbfaf8344f962c5852721743be10b2c9",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/05/22/Nikol-Pashinyan-Press-Conference/",
+        "document_id": "400ce3689dee4c92e4e5",
+        "locator": 9,
+        "publication_date": "2023-05-22",
+        "text_sha256": "eb6fe32c8eac933042eaa9dd2f9ef03db82952855546128da966612982a78748",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      }
+    },
+    {
+      "pair_id": "463175aa072d79d3f8d4",
+      "topic": "csto",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.president.am/hy/statements-and-messages/item/2017/10/06/President-Serzh-Sargsyan-made-a-statement-on-Armenian-Russian-regional-congress/",
+        "document_id": "e023054190bfec4f31ba",
+        "locator": 1,
+        "publication_date": "2017-10-06",
+        "text_sha256": "d3812c1a406e86e1421b03ecdb43d051bc4e40a0bed7a29190cd7d426a251fd8",
+        "office": "president",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/04/17/Prime-Minister-answered-the-questions-the-members-of-Parliament/",
+        "document_id": "5943913ba0a210d927c1",
+        "locator": 9,
+        "publication_date": "2018-04-17",
+        "text_sha256": "346e6306bac975b5477585c1a7f7dc54d39522122d255af61294b93c443975b6",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      }
+    },
+    {
+      "pair_id": "48f5768f292b58bfd485",
+      "topic": "eu_integration",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.president.am/en/statements-and-messages/item/2014/10/13/President-Serzh-Sargsyan-speech-conference/",
+        "document_id": "9c1fa3c46aeedca4fd51",
+        "locator": 2,
+        "publication_date": "2014-10-13",
+        "text_sha256": "583306514c7f0034c2c091f39b7f415ea5727e239c12e1436ef3f93a27c1e85c",
+        "office": "president",
+        "selector": ".news-text",
+        "period": "pre2016"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/10/03/Nikol-Pashinyan-interview-Aljazeera/",
+        "document_id": "3b5f60819b121715756b",
+        "locator": 29,
+        "publication_date": "2020-10-03",
+        "text_sha256": "90e1c0344804bc1fe58ac031c79a35332c781e42903b6484879c8124f48a6b62",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "war"
+      }
+    },
+    {
+      "pair_id": "4dafeffde725cb871ec9",
+      "topic": "karabakh_security",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/10/03/Nikol-Pashinyan-interview-Aljazeera/",
+        "document_id": "2aec3f258f8f49016154",
+        "locator": 3,
+        "publication_date": "2020-10-03",
+        "text_sha256": "9df9c41f148f785d98f9a32d76dce77729fb1aca0fdc9f5ea93c81a4acfeab1f",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "war"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/12/16/Nikol-Pashinyan-interview/",
+        "document_id": "e88ed50dd1049448b332",
+        "locator": 10,
+        "publication_date": "2020-12-16",
+        "text_sha256": "83a96432357bac419f0fc71d09bed495a51ffe9c95db4b4f4e92ca61087ebd0e",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      }
+    },
+    {
+      "pair_id": "51fa6f839a444a5b5516",
+      "topic": "eu_integration",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.president.am/en/statements-and-messages/item/2014/10/13/President-Serzh-Sargsyan-speech-conference/",
+        "document_id": "9c1fa3c46aeedca4fd51",
+        "locator": 2,
+        "publication_date": "2014-10-13",
+        "text_sha256": "583306514c7f0034c2c091f39b7f415ea5727e239c12e1436ef3f93a27c1e85c",
+        "office": "president",
+        "selector": ".news-text",
+        "period": "pre2016"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/10/07/Nikol-Pashinyan-interview-RBK/",
+        "document_id": "e399b199075239357987",
+        "locator": 36,
+        "publication_date": "2020-10-07",
+        "text_sha256": "4cc196f8429210f9f851c7c55ec605023d764507da3471a22c046c11fadfaf1f",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "war"
+      }
+    },
+    {
+      "pair_id": "52dc679cc9379e8d194b",
+      "topic": "karabakh_security",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/04/17/Prime-Minister-answered-the-questions-the-members-of-Parliament/",
+        "document_id": "5943913ba0a210d927c1",
+        "locator": 2,
+        "publication_date": "2018-04-17",
+        "text_sha256": "346e6306bac975b5477585c1a7f7dc54d39522122d255af61294b93c443975b6",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/05/22/Nikol-Pashinyan-Press-Conference/",
+        "document_id": "400ce3689dee4c92e4e5",
+        "locator": 9,
+        "publication_date": "2023-05-22",
+        "text_sha256": "eb6fe32c8eac933042eaa9dd2f9ef03db82952855546128da966612982a78748",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      }
+    },
+    {
+      "pair_id": "596f4c17ce332ac4183d",
+      "topic": "eu_integration",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.president.am/hy/statements-and-messages/item/2017/10/06/President-Serzh-Sargsyan-made-a-statement-on-Armenian-Russian-regional-congress/",
+        "document_id": "e023054190bfec4f31ba",
+        "locator": 1,
+        "publication_date": "2017-10-06",
+        "text_sha256": "d3812c1a406e86e1421b03ecdb43d051bc4e40a0bed7a29190cd7d426a251fd8",
+        "office": "president",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/04/17/Prime-Minister-answered-the-questions-the-members-of-Parliament/",
+        "document_id": "5943913ba0a210d927c1",
+        "locator": 6,
+        "publication_date": "2018-04-17",
+        "text_sha256": "346e6306bac975b5477585c1a7f7dc54d39522122d255af61294b93c443975b6",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      }
+    },
+    {
+      "pair_id": "5e1b7cbdbf9a6b9670e2",
+      "topic": "economic_policy",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.president.am/hy/statements-and-messages/item/2017/10/06/President-Serzh-Sargsyan-made-a-statement-on-Armenian-Russian-regional-congress/",
+        "document_id": "e023054190bfec4f31ba",
+        "locator": 1,
+        "publication_date": "2017-10-06",
+        "text_sha256": "d3812c1a406e86e1421b03ecdb43d051bc4e40a0bed7a29190cd7d426a251fd8",
+        "office": "president",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/05/22/Nikol-Pashinyan-Press-Conference/",
+        "document_id": "400ce3689dee4c92e4e5",
+        "locator": 9,
+        "publication_date": "2023-05-22",
+        "text_sha256": "eb6fe32c8eac933042eaa9dd2f9ef03db82952855546128da966612982a78748",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      }
+    },
+    {
+      "pair_id": "5f5de072cc1c694b2afa",
+      "topic": "eu_integration",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/10/03/Nikol-Pashinyan-interview-Aljazeera/",
+        "document_id": "3b5f60819b121715756b",
+        "locator": 29,
+        "publication_date": "2020-10-03",
+        "text_sha256": "90e1c0344804bc1fe58ac031c79a35332c781e42903b6484879c8124f48a6b62",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "war"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/07/21/Nikol-Pashinyan-interview-France-Press-Agence/",
+        "document_id": "84eae7caeb42478d495f",
+        "locator": 37,
+        "publication_date": "2023-07-21",
+        "text_sha256": "d352f26bda71495ef126a42070c3bf0be965bcbce31a2ff0f05a6a41a2aaadc1",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      }
+    },
+    {
+      "pair_id": "638bbbf169a7a051b4f0",
+      "topic": "karabakh_security",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/10/07/Nikol-Pashinyan-interview-RBK/",
+        "document_id": "e399b199075239357987",
+        "locator": 47,
+        "publication_date": "2020-10-07",
+        "text_sha256": "4cc196f8429210f9f851c7c55ec605023d764507da3471a22c046c11fadfaf1f",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "war"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/07/21/Nikol-Pashinyan-interview-France-Press-Agence/",
+        "document_id": "84eae7caeb42478d495f",
+        "locator": 6,
+        "publication_date": "2023-07-21",
+        "text_sha256": "d352f26bda71495ef126a42070c3bf0be965bcbce31a2ff0f05a6a41a2aaadc1",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      }
+    },
+    {
+      "pair_id": "7123de479f124e3974c9",
+      "topic": "border_peace",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/10/25/Nikol-Pashinyan-Interview-The-Well-Street-Journal/",
+        "document_id": "45e89610061049c1b27c",
+        "locator": 5,
+        "publication_date": "2023-10-25",
+        "text_sha256": "515efe5e08de3f8de8716f54bc9ae04aac302abd92e171eaa77d7ff202428a06",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2024/11/22/Nikol-Pashinyan-Interview/",
+        "document_id": "56592caaa15cd9f3c102",
+        "locator": 82,
+        "publication_date": "2024-11-22",
+        "text_sha256": "a18200dbe5a855f739fc3298d90a7b5c4bd4a9c448654415d216e585afbbdbd9",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "recent"
+      }
+    },
+    {
+      "pair_id": "7839df18461e24afca78",
+      "topic": "eu_integration",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/04/17/Prime-Minister-answered-the-questions-the-members-of-Parliament/",
+        "document_id": "5943913ba0a210d927c1",
+        "locator": 6,
+        "publication_date": "2018-04-17",
+        "text_sha256": "346e6306bac975b5477585c1a7f7dc54d39522122d255af61294b93c443975b6",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/05/22/Nikol-Pashinyan-Press-Conference/",
+        "document_id": "400ce3689dee4c92e4e5",
+        "locator": 9,
+        "publication_date": "2023-05-22",
+        "text_sha256": "eb6fe32c8eac933042eaa9dd2f9ef03db82952855546128da966612982a78748",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      }
+    },
+    {
+      "pair_id": "7d836194830e55806c3a",
+      "topic": "economic_policy",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/05/22/Nikol-Pashinyan-Press-Conference/",
+        "document_id": "400ce3689dee4c92e4e5",
+        "locator": 9,
+        "publication_date": "2023-05-22",
+        "text_sha256": "eb6fe32c8eac933042eaa9dd2f9ef03db82952855546128da966612982a78748",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/statements-and-messages/item/2025/12/03/Nikol-Pashinyan-Speech/",
+        "document_id": "a73c1fa124c9cf8431f7",
+        "locator": 10,
+        "publication_date": "2025-12-03",
+        "text_sha256": "dd5305df83b1e807e579a6552fb8a7eb8e61ed7f3e7c8e8cd7a87c66aca8e94b",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "recent"
+      }
+    },
+    {
+      "pair_id": "7dade41ff805c1484b80",
+      "topic": "border_peace",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/04/17/Prime-Minister-answered-the-questions-the-members-of-Parliament/",
+        "document_id": "5943913ba0a210d927c1",
+        "locator": 15,
+        "publication_date": "2018-04-17",
+        "text_sha256": "346e6306bac975b5477585c1a7f7dc54d39522122d255af61294b93c443975b6",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/10/10/Nikol-Pashinyan-Interview-Petros-Ghazaryan/",
+        "document_id": "53a6ddeebda65dec9f74",
+        "locator": 46,
+        "publication_date": "2023-10-10",
+        "text_sha256": "0b7e8d200c11023e198ce3d2ab39680014c5af180353454b22da17c3d6b8524d",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "8063fe3fa05c7bf04ad0",
+      "topic": "economic_policy",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2021/04/06/Nikol-Pashinyan-interview-RIA-Novosti/",
+        "document_id": "a9141fdbc753dd089b3c",
+        "locator": 9,
+        "publication_date": "2021-04-06",
+        "text_sha256": "be8c9a7db1a67c058a887478ece2ba4d81bb33128ecb7ab1e2d178ed053f9849",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/10/10/Nikol-Pashinyan-Interview-Petros-Ghazaryan/",
+        "document_id": "c4573b4e36e586b52bfc",
+        "locator": 95,
+        "publication_date": "2023-10-10",
+        "text_sha256": "a4a8ba8270c478339b4a452cebf4f95718c5dc310e4d3371f96415f100797ed8",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "92b0345a32605276ea49",
+      "topic": "economic_policy",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/04/17/Prime-Minister-answered-the-questions-the-members-of-Parliament/",
+        "document_id": "5943913ba0a210d927c1",
+        "locator": 4,
+        "publication_date": "2018-04-17",
+        "text_sha256": "346e6306bac975b5477585c1a7f7dc54d39522122d255af61294b93c443975b6",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/statements-and-messages/item/2025/12/03/Nikol-Pashinyan-Speech/",
+        "document_id": "a73c1fa124c9cf8431f7",
+        "locator": 6,
+        "publication_date": "2025-12-03",
+        "text_sha256": "dd5305df83b1e807e579a6552fb8a7eb8e61ed7f3e7c8e8cd7a87c66aca8e94b",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "recent"
+      }
+    },
+    {
+      "pair_id": "9420df5b74fa2cbf4f0d",
+      "topic": "eu_integration",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.president.am/hy/statements-and-messages/item/2017/10/06/President-Serzh-Sargsyan-made-a-statement-on-Armenian-Russian-regional-congress/",
+        "document_id": "e023054190bfec4f31ba",
+        "locator": 1,
+        "publication_date": "2017-10-06",
+        "text_sha256": "d3812c1a406e86e1421b03ecdb43d051bc4e40a0bed7a29190cd7d426a251fd8",
+        "office": "president",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/05/22/Nikol-Pashinyan-Press-Conference/",
+        "document_id": "400ce3689dee4c92e4e5",
+        "locator": 9,
+        "publication_date": "2023-05-22",
+        "text_sha256": "eb6fe32c8eac933042eaa9dd2f9ef03db82952855546128da966612982a78748",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      }
+    },
+    {
+      "pair_id": "954cca3a6abb17898d49",
+      "topic": "csto",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2021/04/06/Nikol-Pashinyan-interview-RIA-Novosti/",
+        "document_id": "a9141fdbc753dd089b3c",
+        "locator": 9,
+        "publication_date": "2021-04-06",
+        "text_sha256": "be8c9a7db1a67c058a887478ece2ba4d81bb33128ecb7ab1e2d178ed053f9849",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/10/25/Nikol-Pashinyan-Interview-The-Well-Street-Journal/",
+        "document_id": "45e89610061049c1b27c",
+        "locator": 32,
+        "publication_date": "2023-10-25",
+        "text_sha256": "515efe5e08de3f8de8716f54bc9ae04aac302abd92e171eaa77d7ff202428a06",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "963fdc88973c032e2216",
+      "topic": "border_peace",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/04/25/Acting-Prime-Ministers-interview/",
+        "document_id": "72d8a0d5648320b4c546",
+        "locator": 2,
+        "publication_date": "2018-04-25",
+        "text_sha256": "f6d4c8273441eebd46f4f26e9e78d17edbfaf8344f962c5852721743be10b2c9",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/05/22/Nikol-Pashinyan-Press-Conference/",
+        "document_id": "400ce3689dee4c92e4e5",
+        "locator": 9,
+        "publication_date": "2023-05-22",
+        "text_sha256": "eb6fe32c8eac933042eaa9dd2f9ef03db82952855546128da966612982a78748",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      }
+    },
+    {
+      "pair_id": "9d61451b32c5379a65fa",
+      "topic": "karabakh_security",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/10/03/Nikol-Pashinyan-interview-Aljazeera/",
+        "document_id": "3b5f60819b121715756b",
+        "locator": 4,
+        "publication_date": "2020-10-03",
+        "text_sha256": "90e1c0344804bc1fe58ac031c79a35332c781e42903b6484879c8124f48a6b62",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "war"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/10/25/Nikol-Pashinyan-Interview-The-Well-Street-Journal/",
+        "document_id": "45e89610061049c1b27c",
+        "locator": 30,
+        "publication_date": "2023-10-25",
+        "text_sha256": "515efe5e08de3f8de8716f54bc9ae04aac302abd92e171eaa77d7ff202428a06",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "a46833ec4414846a882a",
+      "topic": "economic_policy",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.president.am/en/statements-and-messages/item/2013/05/08/President-Serzh-Satgsyan-meeting-members-of-new-government-speech/",
+        "document_id": "786be274a03b36708ea1",
+        "locator": 5,
+        "publication_date": "2013-05-08",
+        "text_sha256": "5827f079de87840afdc78fc38724c1a700427bfa0ef6bce5a82c7cfde5e3cbd1",
+        "office": "president",
+        "selector": ".news-text",
+        "period": "pre2016"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2018/04/20/First-Deputy-Prime-Minister-Karen-Karapetyans-interview/",
+        "document_id": "fabadd54febd3c40ad8e",
+        "locator": 10,
+        "publication_date": "2018-04-20",
+        "text_sha256": "7968d97b6f184e80a7a50eab684ac30a82cc3ebeb75f095aadc3baa1b0f8dcdb",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      }
+    },
+    {
+      "pair_id": "a7c2f7b7b2b6d4f105bb",
+      "topic": "eu_integration",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/07/21/Nikol-Pashinyan-interview-France-Press-Agence/",
+        "document_id": "84eae7caeb42478d495f",
+        "locator": 37,
+        "publication_date": "2023-07-21",
+        "text_sha256": "d352f26bda71495ef126a42070c3bf0be965bcbce31a2ff0f05a6a41a2aaadc1",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/10/10/Nikol-Pashinyan-Interview-Petros-Ghazaryan/",
+        "document_id": "c4573b4e36e586b52bfc",
+        "locator": 95,
+        "publication_date": "2023-10-10",
+        "text_sha256": "a4a8ba8270c478339b4a452cebf4f95718c5dc310e4d3371f96415f100797ed8",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "aaf665b1566842f8fa9a",
+      "topic": "csto",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/10/07/Nikol-Pashinyan-interview-RBK/",
+        "document_id": "e399b199075239357987",
+        "locator": 39,
+        "publication_date": "2020-10-07",
+        "text_sha256": "4cc196f8429210f9f851c7c55ec605023d764507da3471a22c046c11fadfaf1f",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "war"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/10/25/Nikol-Pashinyan-Interview-The-Well-Street-Journal/",
+        "document_id": "45e89610061049c1b27c",
+        "locator": 31,
+        "publication_date": "2023-10-25",
+        "text_sha256": "515efe5e08de3f8de8716f54bc9ae04aac302abd92e171eaa77d7ff202428a06",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "ae0bfc2c17b2bf75f446",
+      "topic": "border_peace",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/04/17/Prime-Minister-answered-the-questions-the-members-of-Parliament/",
+        "document_id": "5943913ba0a210d927c1",
+        "locator": 2,
+        "publication_date": "2018-04-17",
+        "text_sha256": "346e6306bac975b5477585c1a7f7dc54d39522122d255af61294b93c443975b6",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/12/16/Nikol-Pashinyan-interview/",
+        "document_id": "e88ed50dd1049448b332",
+        "locator": 10,
+        "publication_date": "2020-12-16",
+        "text_sha256": "83a96432357bac419f0fc71d09bed495a51ffe9c95db4b4f4e92ca61087ebd0e",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      }
+    },
+    {
+      "pair_id": "b7cee463c100f59c42a7",
+      "topic": "economic_policy",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/10/10/Nikol-Pashinyan-Interview-Petros-Ghazaryan/",
+        "document_id": "c4573b4e36e586b52bfc",
+        "locator": 95,
+        "publication_date": "2023-10-10",
+        "text_sha256": "a4a8ba8270c478339b4a452cebf4f95718c5dc310e4d3371f96415f100797ed8",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2024/11/22/Nikol-Pashinyan-Interview/",
+        "document_id": "56592caaa15cd9f3c102",
+        "locator": 63,
+        "publication_date": "2024-11-22",
+        "text_sha256": "a18200dbe5a855f739fc3298d90a7b5c4bd4a9c448654415d216e585afbbdbd9",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "recent"
+      }
+    },
+    {
+      "pair_id": "c12a5d7f808c8aa36240",
+      "topic": "eu_integration",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/10/03/Nikol-Pashinyan-interview-Aljazeera/",
+        "document_id": "2aec3f258f8f49016154",
+        "locator": 24,
+        "publication_date": "2020-10-03",
+        "text_sha256": "9df9c41f148f785d98f9a32d76dce77729fb1aca0fdc9f5ea93c81a4acfeab1f",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "war"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/10/10/Nikol-Pashinyan-Interview-Petros-Ghazaryan/",
+        "document_id": "53a6ddeebda65dec9f74",
+        "locator": 61,
+        "publication_date": "2023-10-10",
+        "text_sha256": "0b7e8d200c11023e198ce3d2ab39680014c5af180353454b22da17c3d6b8524d",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "c21321e922795609d530",
+      "topic": "csto",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.president.am/hy/statements-and-messages/item/2017/10/06/President-Serzh-Sargsyan-made-a-statement-on-Armenian-Russian-regional-congress/",
+        "document_id": "e023054190bfec4f31ba",
+        "locator": 1,
+        "publication_date": "2017-10-06",
+        "text_sha256": "d3812c1a406e86e1421b03ecdb43d051bc4e40a0bed7a29190cd7d426a251fd8",
+        "office": "president",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/05/22/Nikol-Pashinyan-Press-Conference/",
+        "document_id": "400ce3689dee4c92e4e5",
+        "locator": 9,
+        "publication_date": "2023-05-22",
+        "text_sha256": "eb6fe32c8eac933042eaa9dd2f9ef03db82952855546128da966612982a78748",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      }
+    },
+    {
+      "pair_id": "c2a6ada1916a23583a0e",
+      "topic": "economic_policy",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/04/17/Prime-Minister-answered-the-questions-the-members-of-Parliament/",
+        "document_id": "5943913ba0a210d927c1",
+        "locator": 4,
+        "publication_date": "2018-04-17",
+        "text_sha256": "346e6306bac975b5477585c1a7f7dc54d39522122d255af61294b93c443975b6",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/05/22/Nikol-Pashinyan-Press-Conference/",
+        "document_id": "400ce3689dee4c92e4e5",
+        "locator": 9,
+        "publication_date": "2023-05-22",
+        "text_sha256": "eb6fe32c8eac933042eaa9dd2f9ef03db82952855546128da966612982a78748",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      }
+    },
+    {
+      "pair_id": "c33cc60d4ed7afa686d4",
+      "topic": "karabakh_security",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2018/04/27/interview-ShantTV-Karen-Karapetyan/",
+        "document_id": "f0ae53369092ae75e1be",
+        "locator": 5,
+        "publication_date": "2018-04-27",
+        "text_sha256": "53342ffb7fe1fac04487ca180dbe53835a37a8ca7fd7772cab8ae897214d6f3f",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/07/21/Nikol-Pashinyan-interview-France-Press-Agence/",
+        "document_id": "84eae7caeb42478d495f",
+        "locator": 5,
+        "publication_date": "2023-07-21",
+        "text_sha256": "d352f26bda71495ef126a42070c3bf0be965bcbce31a2ff0f05a6a41a2aaadc1",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      }
+    },
+    {
+      "pair_id": "c74e5197e0f1ef536007",
+      "topic": "karabakh_security",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/04/25/Acting-Prime-Ministers-interview/",
+        "document_id": "72d8a0d5648320b4c546",
+        "locator": 2,
+        "publication_date": "2018-04-25",
+        "text_sha256": "f6d4c8273441eebd46f4f26e9e78d17edbfaf8344f962c5852721743be10b2c9",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/10/10/Nikol-Pashinyan-Interview-Petros-Ghazaryan/",
+        "document_id": "53a6ddeebda65dec9f74",
+        "locator": 51,
+        "publication_date": "2023-10-10",
+        "text_sha256": "0b7e8d200c11023e198ce3d2ab39680014c5af180353454b22da17c3d6b8524d",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "d5f62d3debdc4ed79765",
+      "topic": "border_peace",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/07/21/Nikol-Pashinyan-interview-France-Press-Agence/",
+        "document_id": "84eae7caeb42478d495f",
+        "locator": 24,
+        "publication_date": "2023-07-21",
+        "text_sha256": "d352f26bda71495ef126a42070c3bf0be965bcbce31a2ff0f05a6a41a2aaadc1",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/10/10/Nikol-Pashinyan-Interview-Petros-Ghazaryan/",
+        "document_id": "c4573b4e36e586b52bfc",
+        "locator": 36,
+        "publication_date": "2023-10-10",
+        "text_sha256": "a4a8ba8270c478339b4a452cebf4f95718c5dc310e4d3371f96415f100797ed8",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "d6300d2d6de6b67af676",
+      "topic": "economic_policy",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2021/04/06/Nikol-Pashinyan-interview-RIA-Novosti/",
+        "document_id": "a9141fdbc753dd089b3c",
+        "locator": 9,
+        "publication_date": "2021-04-06",
+        "text_sha256": "be8c9a7db1a67c058a887478ece2ba4d81bb33128ecb7ab1e2d178ed053f9849",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2024/11/22/Nikol-Pashinyan-Interview/",
+        "document_id": "56592caaa15cd9f3c102",
+        "locator": 63,
+        "publication_date": "2024-11-22",
+        "text_sha256": "a18200dbe5a855f739fc3298d90a7b5c4bd4a9c448654415d216e585afbbdbd9",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "recent"
+      }
+    },
+    {
+      "pair_id": "df339a99dc32ea4639f9",
+      "topic": "eu_integration",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.president.am/en/statements-and-messages/item/2014/10/13/President-Serzh-Sargsyan-speech-conference/",
+        "document_id": "9c1fa3c46aeedca4fd51",
+        "locator": 2,
+        "publication_date": "2014-10-13",
+        "text_sha256": "583306514c7f0034c2c091f39b7f415ea5727e239c12e1436ef3f93a27c1e85c",
+        "office": "president",
+        "selector": ".news-text",
+        "period": "pre2016"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2021/04/06/Nikol-Pashinyan-interview-RIA-Novosti/",
+        "document_id": "a9141fdbc753dd089b3c",
+        "locator": 11,
+        "publication_date": "2021-04-06",
+        "text_sha256": "be8c9a7db1a67c058a887478ece2ba4d81bb33128ecb7ab1e2d178ed053f9849",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      }
+    },
+    {
+      "pair_id": "e299fe3d1fa03cfc7bb8",
+      "topic": "economic_policy",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.president.am/hy/statements-and-messages/item/2017/10/06/President-Serzh-Sargsyan-made-a-statement-on-Armenian-Russian-regional-congress/",
+        "document_id": "e023054190bfec4f31ba",
+        "locator": 1,
+        "publication_date": "2017-10-06",
+        "text_sha256": "d3812c1a406e86e1421b03ecdb43d051bc4e40a0bed7a29190cd7d426a251fd8",
+        "office": "president",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/statements-and-messages/item/2024/12/13/Nikol-Pashinyan-Eurasian-Intergovernmental-Council-meeting/",
+        "document_id": "5670b0058c0b4e1f9f86",
+        "locator": 12,
+        "publication_date": "2024-12-13",
+        "text_sha256": "0c5caa0b2d77ff68968981c01e16bb93a601fc06222db40852c76e1eef37e2ce",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "recent"
+      }
+    },
+    {
+      "pair_id": "e36e2738199c398837aa",
+      "topic": "economic_policy",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2018/04/20/First-Deputy-Prime-Minister-Karen-Karapetyans-interview/",
+        "document_id": "fabadd54febd3c40ad8e",
+        "locator": 9,
+        "publication_date": "2018-04-20",
+        "text_sha256": "7968d97b6f184e80a7a50eab684ac30a82cc3ebeb75f095aadc3baa1b0f8dcdb",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/10/10/Nikol-Pashinyan-Interview-Petros-Ghazaryan/",
+        "document_id": "c4573b4e36e586b52bfc",
+        "locator": 95,
+        "publication_date": "2023-10-10",
+        "text_sha256": "a4a8ba8270c478339b4a452cebf4f95718c5dc310e4d3371f96415f100797ed8",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "e8e5b7588a01d1635341",
+      "topic": "economic_policy",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.president.am/hy/statements-and-messages/item/2017/10/06/President-Serzh-Sargsyan-made-a-statement-on-Armenian-Russian-regional-congress/",
+        "document_id": "e023054190bfec4f31ba",
+        "locator": 1,
+        "publication_date": "2017-10-06",
+        "text_sha256": "d3812c1a406e86e1421b03ecdb43d051bc4e40a0bed7a29190cd7d426a251fd8",
+        "office": "president",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/04/17/Prime-Minister-answered-the-questions-the-members-of-Parliament/",
+        "document_id": "5943913ba0a210d927c1",
+        "locator": 5,
+        "publication_date": "2018-04-17",
+        "text_sha256": "346e6306bac975b5477585c1a7f7dc54d39522122d255af61294b93c443975b6",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      }
+    },
+    {
+      "pair_id": "eb8c29d556769be22f51",
+      "topic": "csto",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/07/21/Nikol-Pashinyan-interview-France-Press-Agence/",
+        "document_id": "84eae7caeb42478d495f",
+        "locator": 31,
+        "publication_date": "2023-07-21",
+        "text_sha256": "d352f26bda71495ef126a42070c3bf0be965bcbce31a2ff0f05a6a41a2aaadc1",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/10/25/Nikol-Pashinyan-Interview-The-Well-Street-Journal/",
+        "document_id": "45e89610061049c1b27c",
+        "locator": 32,
+        "publication_date": "2023-10-25",
+        "text_sha256": "515efe5e08de3f8de8716f54bc9ae04aac302abd92e171eaa77d7ff202428a06",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "eddd63bdd2392972ad4b",
+      "topic": "csto",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/10/07/Nikol-Pashinyan-interview-RBK/",
+        "document_id": "e399b199075239357987",
+        "locator": 39,
+        "publication_date": "2020-10-07",
+        "text_sha256": "4cc196f8429210f9f851c7c55ec605023d764507da3471a22c046c11fadfaf1f",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "war"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/07/21/Nikol-Pashinyan-interview-France-Press-Agence/",
+        "document_id": "84eae7caeb42478d495f",
+        "locator": 30,
+        "publication_date": "2023-07-21",
+        "text_sha256": "d352f26bda71495ef126a42070c3bf0be965bcbce31a2ff0f05a6a41a2aaadc1",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      }
+    },
+    {
+      "pair_id": "ef6bfdcf5e5981e4dd1d",
+      "topic": "border_peace",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/07/21/Nikol-Pashinyan-interview-France-Press-Agence/",
+        "document_id": "84eae7caeb42478d495f",
+        "locator": 6,
+        "publication_date": "2023-07-21",
+        "text_sha256": "d352f26bda71495ef126a42070c3bf0be965bcbce31a2ff0f05a6a41a2aaadc1",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2024/11/22/Nikol-Pashinyan-Interview/",
+        "document_id": "56592caaa15cd9f3c102",
+        "locator": 82,
+        "publication_date": "2024-11-22",
+        "text_sha256": "a18200dbe5a855f739fc3298d90a7b5c4bd4a9c448654415d216e585afbbdbd9",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "recent"
+      }
+    },
+    {
+      "pair_id": "f3984897ad45ead2c812",
+      "topic": "economic_policy",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2018/04/20/First-Deputy-Prime-Minister-Karen-Karapetyans-interview/",
+        "document_id": "fabadd54febd3c40ad8e",
+        "locator": 10,
+        "publication_date": "2018-04-20",
+        "text_sha256": "7968d97b6f184e80a7a50eab684ac30a82cc3ebeb75f095aadc3baa1b0f8dcdb",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2024/11/22/Nikol-Pashinyan-Interview/",
+        "document_id": "56592caaa15cd9f3c102",
+        "locator": 82,
+        "publication_date": "2024-11-22",
+        "text_sha256": "a18200dbe5a855f739fc3298d90a7b5c4bd4a9c448654415d216e585afbbdbd9",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "recent"
+      }
+    },
+    {
+      "pair_id": "f71824ceabedf9645918",
+      "topic": "karabakh_security",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/07/21/Nikol-Pashinyan-interview-France-Press-Agence/",
+        "document_id": "84eae7caeb42478d495f",
+        "locator": 6,
+        "publication_date": "2023-07-21",
+        "text_sha256": "d352f26bda71495ef126a42070c3bf0be965bcbce31a2ff0f05a6a41a2aaadc1",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/10/25/Nikol-Pashinyan-Interview-The-Well-Street-Journal/",
+        "document_id": "45e89610061049c1b27c",
+        "locator": 30,
+        "publication_date": "2023-10-25",
+        "text_sha256": "515efe5e08de3f8de8716f54bc9ae04aac302abd92e171eaa77d7ff202428a06",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "f776ab9716bf4c7f6c5e",
+      "topic": "border_peace",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/04/17/Prime-Minister-answered-the-questions-the-members-of-Parliament/",
+        "document_id": "5943913ba0a210d927c1",
+        "locator": 2,
+        "publication_date": "2018-04-17",
+        "text_sha256": "346e6306bac975b5477585c1a7f7dc54d39522122d255af61294b93c443975b6",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "pre_2018"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/05/22/Nikol-Pashinyan-Press-Conference/",
+        "document_id": "400ce3689dee4c92e4e5",
+        "locator": 9,
+        "publication_date": "2023-05-22",
+        "text_sha256": "eb6fe32c8eac933042eaa9dd2f9ef03db82952855546128da966612982a78748",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      }
+    },
+    {
+      "pair_id": "f7d0b4029acdd35f98fe",
+      "topic": "karabakh_security",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/10/07/Nikol-Pashinyan-interview-RBK/",
+        "document_id": "e399b199075239357987",
+        "locator": 37,
+        "publication_date": "2020-10-07",
+        "text_sha256": "4cc196f8429210f9f851c7c55ec605023d764507da3471a22c046c11fadfaf1f",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "war"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/10/25/Nikol-Pashinyan-Interview-The-Well-Street-Journal/",
+        "document_id": "45e89610061049c1b27c",
+        "locator": 26,
+        "publication_date": "2023-10-25",
+        "text_sha256": "515efe5e08de3f8de8716f54bc9ae04aac302abd92e171eaa77d7ff202428a06",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "fa84fec87e7c3ae99c59",
+      "topic": "eu_integration",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/10/07/Nikol-Pashinyan-interview-RBK/",
+        "document_id": "e399b199075239357987",
+        "locator": 36,
+        "publication_date": "2020-10-07",
+        "text_sha256": "4cc196f8429210f9f851c7c55ec605023d764507da3471a22c046c11fadfaf1f",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "war"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2021/04/06/Nikol-Pashinyan-interview-RIA-Novosti/",
+        "document_id": "a9141fdbc753dd089b3c",
+        "locator": 11,
+        "publication_date": "2021-04-06",
+        "text_sha256": "be8c9a7db1a67c058a887478ece2ba4d81bb33128ecb7ab1e2d178ed053f9849",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      }
+    },
+    {
+      "pair_id": "fc1c8ec904d3f1a90d7e",
+      "topic": "karabakh_security",
+      "language": "hy",
+      "earlier": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/05/22/Nikol-Pashinyan-Press-Conference/",
+        "document_id": "400ce3689dee4c92e4e5",
+        "locator": 9,
+        "publication_date": "2023-05-22",
+        "text_sha256": "eb6fe32c8eac933042eaa9dd2f9ef03db82952855546128da966612982a78748",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/10/10/Nikol-Pashinyan-Interview-Petros-Ghazaryan/",
+        "document_id": "53a6ddeebda65dec9f74",
+        "locator": 51,
+        "publication_date": "2023-10-10",
+        "text_sha256": "0b7e8d200c11023e198ce3d2ab39680014c5af180353454b22da17c3d6b8524d",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "artsakh_crisis"
+      }
+    },
+    {
+      "pair_id": "ff9f3623e557049cb74f",
+      "topic": "border_peace",
+      "language": "en",
+      "earlier": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2021/04/06/Nikol-Pashinyan-interview-RIA-Novosti/",
+        "document_id": "a9141fdbc753dd089b3c",
+        "locator": 9,
+        "publication_date": "2021-04-06",
+        "text_sha256": "be8c9a7db1a67c058a887478ece2ba4d81bb33128ecb7ab1e2d178ed053f9849",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      },
+      "later": {
+        "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/07/21/Nikol-Pashinyan-interview-France-Press-Agence/",
+        "document_id": "84eae7caeb42478d495f",
+        "locator": 6,
+        "publication_date": "2023-07-21",
+        "text_sha256": "d352f26bda71495ef126a42070c3bf0be965bcbce31a2ff0f05a6a41a2aaadc1",
+        "office": "pm",
+        "selector": ".news-text",
+        "period": "postwar"
+      }
+    }
+  ],
+  "packet_id": "313e044780f8c0ae3667574c235a02ff993d5836136b4cae9e8616cff9f1a688"
+}

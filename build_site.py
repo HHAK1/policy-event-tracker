@@ -29,11 +29,13 @@ def matched_snapshot(rows,db):
 def build(destination=None,stream_db=None):
     out=Path(destination) if destination else ROOT/'dist'
     out.mkdir(parents=True,exist_ok=True)
-    for name in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js'):
+    for name in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js'):
         shutil.copyfile(ROOT/'site'/name,out/name)
-    version=os.environ.get('GITHUB_SHA') or hashlib.sha256(b''.join((ROOT/'site'/n).read_bytes() for n in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','translations.json'))).hexdigest()[:12]
+    version=os.environ.get('GITHUB_SHA') or hashlib.sha256(b''.join((ROOT/'site'/n).read_bytes() for n in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','translations.json'))).hexdigest()[:12]
     (out/'index.html').write_text((out/'index.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
+    (out/'review.html').write_text((out/'review.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'data').mkdir(exist_ok=True)
+    shutil.copyfile(ROOT/'data'/'pair_review_pool.json',out/'data'/'pair_review_pool.json')
     shutil.copyfile(ROOT/'site'/'translations.json',out/'data'/'translations.json')
     counts={}
     provenance={'mode':'repository_snapshot','built_at':datetime.now(timezone.utc).isoformat(),'commit':os.environ.get('GITHUB_SHA')}
@@ -58,3 +60,4 @@ if __name__=='__main__':
     parser.add_argument('--stream-db',help='Optional enriched SQLite database; exact curated matches only')
     args=parser.parse_args()
     print('Website built:',build(args.output,args.stream_db))
+

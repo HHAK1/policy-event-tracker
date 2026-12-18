@@ -60,8 +60,26 @@ def build(destination=None,stream_db=None):
     compile_discourse(ROOT/'data',out/'data')
     if (ROOT/'data'/'semantic_results.json').exists():
         from semantic_retrieval import verify_report as verify_semantic
-        verify_semantic(json.loads((ROOT/'data'/'semantic_packet.json').read_text(encoding='utf-8')),json.loads((ROOT/'data'/'semantic_results.json').read_text(encoding='utf-8')))
+        semantic_packet=json.loads((ROOT/'data'/'semantic_packet.json').read_text(encoding='utf-8'))
+        semantic_result=json.loads((ROOT/'data'/'semantic_results.json').read_text(encoding='utf-8'))
+        verify_semantic(semantic_packet,semantic_result)
         shutil.copyfile(ROOT/'data'/'semantic_results.json',out/'data'/'semantic.json')
+        # Blind union of top-three candidate documents across methods: no rank,
+        # score, known-source flag, or model identity in the annotation template.
+        queries={q['id']:q for q in semantic_packet['queries']}
+        source_dates={r['source']:r['date'] for r in semantic_packet['rows']}
+        slots={}
+        for language,report in semantic_result['languages'].items():
+            for method in report['methods'].values():
+                for detail in method['details']:
+                    for hit in detail['top']:
+                        key=(language,detail['id'],hit['source'])
+                        slots[key]=dict(language=language,query_id=detail['id'],query=queries[detail['id']][language],source=hit['source'],publication_date=source_dates[hit['source']])
+        fields=['review_id','language','query_id','query','source','publication_date','reviewer_id','relevant','same_speaker','same_proposition','stance','passage_locator','notes']
+        with (out/'data'/'semantic-review.csv').open('w',encoding='utf-8-sig',newline='') as f:
+            writer=csv.DictWriter(f,fieldnames=fields);writer.writeheader()
+            for key,slot in sorted(slots.items(),key=lambda item:hashlib.sha256(str(item[0]).encode()).hexdigest()):
+                writer.writerow(dict(slot,review_id=hashlib.sha256(str(key).encode()).hexdigest()[:20]))
     packet=json.loads((ROOT/'data'/'speech_inventory_packet.json').read_text(encoding='utf-8'))
     pool=json.loads((ROOT/'data'/'pair_review_pool.json').read_text(encoding='utf-8'))
     provenance=json.loads((ROOT/'data'/'speech_extraction_provenance.json').read_text(encoding='utf-8'))

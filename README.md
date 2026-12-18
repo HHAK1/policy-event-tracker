@@ -1,4 +1,4 @@
-# Policy Event Tracker V13
+# Policy Event Tracker V14
 
 PSL M2 Data Streaming prototype: distinguish political statements, institutional actions and legal milestones.
 
@@ -25,3 +25,7 @@ Run `python -m unittest discover -s tests -v` after installing the UI requiremen
 [Statement research workspace](https://hhak1.github.io/policy-event-tracker/statements.html) · [Blinded annotation](https://hhak1.github.io/policy-event-tracker/statement-review.html) · [Protocol](STATEMENT_WORKBENCH.md).
 
 The development-only pilot separates draft propositions, stance, speech acts, conditions and deadlines. Independent coding exports can be compared using the agreement CLI; AI-assisted drafts are never treated as independent human labels. The post-2023 reserve remains excluded.
+
+### V14: Armenian-language political discourse and ML
+
+[Armenian research lab](https://hhak1.github.io/policy-event-tracker/armenian-research.html) · [Codebook and model card](ARMENIAN_ML.md). A source-anchored 49-statement development pilot, actual original-language text experiments, four held-out split regimes, a target-only leakage diagnostic, fixed blinded review sheet and 525 unfilled discovery slots. This is exploratory draft-label replication, not validated accuracy. V13 remains intact; 2024+ evaluation reserve remains untouched.

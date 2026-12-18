@@ -14,6 +14,7 @@ from controlled_nlp import verify_report
 from corpus_audit import audit
 from speech_snapshot import compile_snapshot
 from statement_workbench import build as build_statements
+from armenian_ml import compile_packet as compile_armenian, verify_report as verify_armenian, write_review_templates
 
 ROOT=Path(__file__).resolve().parent
 DATASETS=('historical_comparison.json','research_events.json')
@@ -35,16 +36,16 @@ def matched_snapshot(rows,db):
 def build(destination=None,stream_db=None):
     out=Path(destination) if destination else ROOT/'dist'
     out.mkdir(parents=True,exist_ok=True)
-    for name in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js'):
+    for name in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','armenian-research.html','armenian-research.js'):
         shutil.copyfile(ROOT/'site'/name,out/name)
-    version=os.environ.get('GITHUB_SHA') or hashlib.sha256(b''.join((ROOT/'site'/n).read_bytes() for n in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','translations.json'))).hexdigest()[:12]
+    version=os.environ.get('GITHUB_SHA') or hashlib.sha256(b''.join((ROOT/'site'/n).read_bytes() for n in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','armenian-research.html','armenian-research.js','translations.json'))).hexdigest()[:12]
     (out/'index.html').write_text((out/'index.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'review.html').write_text((out/'review.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'evidence.html').write_text((out/'evidence.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'nlp.html').write_text((out/'nlp.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'audit.html').write_text((out/'audit.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'speech.html').write_text((out/'speech.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
-    for page in ('statements.html','statement-review.html'):
+    for page in ('statements.html','statement-review.html','armenian-research.html'):
         (out/page).write_text((out/page).read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'data').mkdir(exist_ok=True)
     packet=json.loads((ROOT/'data'/'speech_inventory_packet.json').read_text(encoding='utf-8'))
@@ -56,6 +57,14 @@ def build(destination=None,stream_db=None):
     (out/'data'/'speech_inventory.json').write_text(json.dumps(inventory,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     statement_packet, statement_labels=build_statements(inventory,json.loads((ROOT/'data'/'statement_drafts.json').read_text(encoding='utf-8')))
     for name,value in [('statement_review_packet.json',statement_packet),('statement_drafts.json',statement_labels)]:
+        (out/'data'/name).write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    armenian_data=json.loads((ROOT/'data'/'armenian_statement_pilot.json').read_text(encoding='utf-8'))
+    armenian_results=json.loads((ROOT/'data'/'armenian_ml_results.json').read_text(encoding='utf-8'))
+    armenian_packet,armenian_drafts=compile_armenian(armenian_data,inventory)
+    verify_armenian(armenian_data,inventory,armenian_results)
+    discovery_slots=write_review_templates(out/'data',armenian_packet,inventory)
+    for name,value in [('armenian_review_packet.json',armenian_packet),('armenian_drafts.json',armenian_drafts),
+                       ('armenian_ml_results.json',armenian_results),('armenian_summary.json',{'discovery_slots':discovery_slots})]:
         (out/'data'/name).write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     shutil.copyfile(ROOT/'data'/'speech_inventory_packet.json',out/'data'/'speech_inventory_packet.json')
     fields=['packet_id','sample_partition','source','family','publication_date','language','office','section','period','selector','paragraph_count','text_sha256','reviewer_id','source_status','speaker','speech_date','passage_locator','target','proposition','stance','speech_act','conditions','deadline','review_notes']

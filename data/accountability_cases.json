@@ -1,0 +1,289 @@
+{
+  "schema": "apw-evidence-v1",
+  "review_mode": "single_researcher_documentary_pilot",
+  "snapshot_date": "2026-12-18",
+  "cases": [
+    {
+      "id": "snap-election-december-2018",
+      "kind": "commitment",
+      "topic": "elections",
+      "actors": [
+        "Nikol Pashinyan"
+      ],
+      "scope": "individual",
+      "date": "2018-10-16",
+      "cutoff": "2018-12-10",
+      "deadline": "2018-12-31",
+      "title": {
+        "en": "Early parliamentary election in December 2018",
+        "hy": "2018 թ. դեկտեմբերի արտահերթ խորհրդարանական ընտրություն"
+      },
+      "statement": {
+        "en": "Pashinyan announced his resignation as part of a plan to hold early parliamentary elections in December.",
+        "hy": "Փաշինյանը հայտարարեց հրաժարականի մասին՝ դեկտեմբերին արտահերթ խորհրդարանական ընտրություններ անցկացնելու ծրագրի շրջանակում։"
+      },
+      "criterion": {
+        "en": "Verify that the early election took place in December 2018.",
+        "hy": "Ստուգել՝ արդյոք արտահերթ ընտրությունն անցկացվել է 2018 թ. դեկտեմբերին։"
+      },
+      "conditions": {
+        "en": "The December window is explicit; the end of the month is its upper bound, not an announced election day. Other institutions must act.",
+        "hy": "Դեկտեմբեր ամսվա ժամկետը հստակ է․ ամսվա վերջին օրը դրա վերին սահմանն է, ոչ թե հայտարարված ընտրության օրը։ Անհրաժեշտ էին նաև այլ մարմինների գործողություններ։"
+      },
+      "limit": {
+        "en": "Holding the election does not establish the fulfillment of all electoral or political promises.",
+        "hy": "Ընտրության անցկացումը չի հաստատում բոլոր ընտրական կամ քաղաքական խոստումների կատարումը։"
+      },
+      "anchor": {
+        "publisher": "Prime Minister of Armenia",
+        "url": "https://www.primeminister.am/en/statements-and-messages/item/2018/10/16/Nikol-Pashinyan-message-16-10/",
+        "locator": "Address, roadmap paragraphs and December reference",
+        "document_date": "2018-10-16"
+      },
+      "evidence": [
+        {
+          "relation": "progress",
+          "role": "legal_authority",
+          "source": {
+            "publisher": "President of Armenia",
+            "url": "https://www.president.am/hy/decrees/item/4688/",
+            "locator": "Decree NH-475-N, point 1",
+            "document_date": "2018-11-01"
+          },
+          "event_date": "2018-11-01",
+          "note": {
+            "en": "The President called the election for December 9.",
+            "hy": "Նախագահը ընտրությունը նշանակեց դեկտեմբերի 9-ին։"
+          }
+        },
+        {
+          "relation": "target_completed",
+          "role": "legal_authority",
+          "source": {
+            "publisher": "President of Armenia",
+            "url": "https://www.president.am/en/statements-and-messages/item/2018/12/10/President-Armen-Sarkissian-message-after-Elections/",
+            "locator": "Opening paragraph of the President’s message",
+            "document_date": "2018-12-10"
+          },
+          "event_date": "2018-12-09",
+          "note": {
+            "en": "The President reported that the early election had taken place on December 9.",
+            "hy": "Նախագահը հայտնեց, որ արտահերթ ընտրությունն անցկացվել է դեկտեմբերի 9-ին։"
+          }
+        },
+        {
+          "relation": "context",
+          "role": "observer",
+          "source": {
+            "publisher": "OSCE/ODIHR",
+            "url": "https://odihr.osce.org/odihr/elections/405893",
+            "locator": "Preliminary election observation statement",
+            "document_date": "2018-12-10"
+          },
+          "event_date": "2018-12-09",
+          "note": {
+            "en": "International observers independently recorded the election and provided a qualified assessment of its conduct.",
+            "hy": "Միջազգային դիտորդներն անկախ արձանագրեցին ընտրության անցկացումը և ներկայացրին դրա ընթացքի վերապահումներով գնահատականը։"
+          }
+        }
+      ]
+    },
+    {
+      "id": "anti-corruption-committee-2021",
+      "kind": "commitment",
+      "topic": "anti_corruption",
+      "actors": [
+        "Government of Armenia",
+        "Rustam Badasyan"
+      ],
+      "scope": "institutional",
+      "date": "2019-10-03",
+      "cutoff": "2024-06-06",
+      "deadline": "2021-12-31",
+      "title": {
+        "en": "Creation of the Anti-Corruption Committee",
+        "hy": "Հակակոռուպցիոն կոմիտեի ստեղծում"
+      },
+      "statement": {
+        "en": "Justice Minister Rustam Badasyan presented the government’s plan for a dedicated anti-corruption investigative body in 2021.",
+        "hy": "Արդարադատության նախարար Ռուստամ Բադասյանը ներկայացրեց 2021-ին մասնագիտացված հակակոռուպցիոն քննչական մարմին ստեղծելու կառավարության ծրագիրը։"
+      },
+      "criterion": {
+        "en": "Check that the Committee was created in 2021.",
+        "hy": "Ստուգել՝ արդյոք կոմիտեն ստեղծվել է 2021 թվականին։"
+      },
+      "conditions": {
+        "en": "Institutional commitment, communicated by the justice minister; end of 2021 is the upper bound of the year specified.",
+        "hy": "Ինստիտուցիոնալ հանձնառություն՝ ներկայացված արդարադատության նախարարի կողմից․ 2021 թ. ավարտը նշված տարվա վերին սահմանն է։"
+      },
+      "limit": {
+        "en": "Creation is not proof of institutional independence, investigative quality or reduced corruption.",
+        "hy": "Ստեղծումը չի ապացուցում ինստիտուցիոնալ անկախություն, քննության որակ կամ կոռուպցիայի նվազում։"
+      },
+      "anchor": {
+        "publisher": "Prime Minister of Armenia",
+        "url": "https://www.primeminister.am/en/press-release/item/2019/10/03/Cabinet-meeting/",
+        "locator": "Cabinet report, Justice Minister’s statement",
+        "document_date": "2019-10-03"
+      },
+      "evidence": [
+        {
+          "relation": "target_completed",
+          "role": "implementer",
+          "source": {
+            "publisher": "Anti-Corruption Committee of Armenia",
+            "url": "https://www.anticorruption.am/en/post/speech-of-sasun-khachatryan-chairman-of-the-ra-anti-corruption-committee",
+            "locator": "Chairman’s first-anniversary speech",
+            "document_date": "2022-10-24"
+          },
+          "event_date": "2021-10-23",
+          "note": {
+            "en": "The Committee chairman dated the start of operations to 23 October 2021.",
+            "hy": "Կոմիտեի նախագահը գործունեության սկիզբը թվագրեց 2021 թ. հոկտեմբերի 23-ով։"
+          }
+        },
+        {
+          "relation": "context",
+          "role": "observer",
+          "source": {
+            "publisher": "PACE Monitoring Committee",
+            "url": "https://pace.coe.int/en/files/33567/html",
+            "locator": "Doc. 15994, paragraphs 84 and 86",
+            "document_date": "2024-06-06"
+          },
+          "event_date": null,
+          "note": {
+            "en": "The Council of Europe monitoring report confirms the month of establishment and describes the institution as operational; it does not independently establish the day.",
+            "hy": "ԵԽ մոնիթորինգի զեկույցը հաստատում է ստեղծման ամիսը և մարմնի գործունեությունը, ոչ թե անկախ կերպով ճշգրիտ օրը։"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rome-statute-ratification",
+      "kind": "commitment",
+      "topic": "rome_statute",
+      "actors": [
+        "Government of Armenia",
+        "Nikol Pashinyan"
+      ],
+      "scope": "institutional",
+      "date": "2023-09-24",
+      "cutoff": "2024-02-01",
+      "deadline": null,
+      "title": {
+        "en": "Rome Statute ratification",
+        "hy": "Հռոմի ստատուտի վավերացում"
+      },
+      "statement": {
+        "en": "Pashinyan reaffirmed the decision to ratify the Rome Statute as an additional security instrument.",
+        "hy": "Փաշինյանը վերահաստատեց Հռոմի ստատուտի վավերացման որոշումը՝ որպես անվտանգության լրացուցիչ գործիք։"
+      },
+      "criterion": {
+        "en": "Verify international deposit of the instrument of ratification; distinguish the later effective date.",
+        "hy": "Ստուգել վավերացման փաստաթղթի միջազգային ի պահ հանձնումը՝ առանձնացնելով ուժի մեջ մտնելու հետագա օրը։"
+      },
+      "conditions": {
+        "en": "No specific completion deadline in the September speech. Ratification requires state institutions.",
+        "hy": "Սեպտեմբերի ելույթում կոնկրետ ժամկետ չի նշվել։ Վավերացման համար անհրաժեշտ են պետական մարմինների գործողություններ։"
+      },
+      "limit": {
+        "en": "This narrow legal milestone does not establish an improvement in security or actual enforcement.",
+        "hy": "Այս նեղ իրավական հանգրվանը չի հաստատում անվտանգության բարելավում կամ փաստացի կիրարկում։"
+      },
+      "anchor": {
+        "publisher": "Prime Minister of Armenia",
+        "url": "https://www.primeminister.am/en/statements-and-messages/item/2023/09/24/Nikol-Pashinyan-messages/",
+        "locator": "Paragraphs discussing the Rome Statute decision",
+        "document_date": "2023-09-24"
+      },
+      "evidence": [
+        {
+          "relation": "progress",
+          "role": "implementer",
+          "source": {
+            "publisher": "Prime Minister of Armenia",
+            "url": "https://www.primeminister.am/en/press-release/item/2023/10/17/Nikol-Pashinyan-Roberta-Metsola/",
+            "locator": "Remarks on Parliament’s 3 October vote",
+            "document_date": "2023-10-17"
+          },
+          "event_date": "2023-10-03",
+          "note": {
+            "en": "Pashinyan reported adoption of the ratification law by Parliament.",
+            "hy": "Փաշինյանը հայտնեց խորհրդարանի կողմից վավերացման օրենքի ընդունման մասին։"
+          }
+        },
+        {
+          "relation": "target_completed",
+          "role": "legal_authority",
+          "source": {
+            "publisher": "UN Treaty Depositary",
+            "url": "https://treaties.un.org/doc/Publication/CN/2023/CN.471.2023-Eng.pdf",
+            "locator": "Depositary notification C.N.471.2023.TREATIES-XVIII.10",
+            "document_date": "2023-11-14"
+          },
+          "event_date": "2023-11-14",
+          "note": {
+            "en": "The UN depositary notified the ratification and specified the later effective date of 1 February 2024.",
+            "hy": "ՄԱԿ-ի ավանդապահը տեղեկացրեց վավերացման մասին և նշեց հետագա ուժի մեջ մտնելու օրը՝ 2024 թ. փետրվարի 1-ը։"
+          }
+        }
+      ]
+    },
+    {
+      "id": "protocol-13-parliament-vote",
+      "kind": "factual_claim",
+      "topic": "human_rights",
+      "actors": [
+        "Nikol Pashinyan"
+      ],
+      "scope": "individual",
+      "date": "2023-10-17",
+      "cutoff": "2023-10-19",
+      "deadline": null,
+      "title": {
+        "en": "Protocol 13 parliamentary vote",
+        "hy": "Թիվ 13 արձանագրության խորհրդարանական քվեարկություն"
+      },
+      "statement": {
+        "en": "Pashinyan stated that Parliament had voted on September 12 to ratify Protocol 13 on abolition of the death penalty in all circumstances.",
+        "hy": "Փաշինյանը նշեց, որ սեպտեմբերի 12-ին խորհրդարանը քվեարկել էր բոլոր հանգամանքներում մահապատժի վերացման մասին թիվ 13 արձանագրության վավերացման օգտին։"
+      },
+      "criterion": {
+        "en": "Check the reported parliamentary vote date, not the later international effective date.",
+        "hy": "Ստուգել նշված խորհրդարանական քվեարկության օրը, ոչ թե հետագա միջազգային ուժի մեջ մտնելու օրը։"
+      },
+      "conditions": {
+        "en": "The claim concerns a dated parliamentary action.",
+        "hy": "Պնդումը վերաբերում է խորհրդարանի թվագրված գործողությանը։"
+      },
+      "limit": {
+        "en": "Confirmation of the vote does not independently assess the entire human-rights record.",
+        "hy": "Քվեարկության հաստատումը մարդու իրավունքների ամբողջ պատկերի անկախ գնահատում չէ։"
+      },
+      "anchor": {
+        "publisher": "Prime Minister of Armenia",
+        "url": "https://www.primeminister.am/en/press-release/item/2023/10/17/Nikol-Pashinyan-Roberta-Metsola/",
+        "locator": "Statement, Protocol 13 paragraph",
+        "document_date": "2023-10-17"
+      },
+      "evidence": [
+        {
+          "relation": "corroborates",
+          "role": "legal_authority",
+          "source": {
+            "publisher": "Council of Europe Treaty Office / Council of Europe",
+            "url": "https://www.coe.int/en/web/human-rights-rule-of-law/-/armenia-becomes-45th-member-state-of-the-council-of-europe-to-abolish-the-death-penalty-in-all-circumstances",
+            "locator": "Announcement, parliamentary vote and deposit paragraphs",
+            "document_date": "2023-10-19"
+          },
+          "event_date": "2023-09-12",
+          "note": {
+            "en": "The Council of Europe confirmed the parliamentary vote on 12 September and the later deposit on 19 October.",
+            "hy": "Եվրոպայի խորհուրդը հաստատեց սեպտեմբերի 12-ի խորհրդարանական քվեարկությունը և հոկտեմբերի 19-ի հետագա ի պահ հանձնումը։"
+          }
+        }
+      ]
+    }
+  ]
+}

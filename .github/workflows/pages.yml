@@ -32,6 +32,9 @@ on:
       - 'corpus_atlas.py'
       - 'discourse_validation.py'
       - 'genre_benchmark.py'
+      - 'accountability.py'
+      - 'data/accountability_cases.json'
+      - 'tests/test_website_accountability.py'
       - 'data/discourse_*.json'
       - 'tests/test_website_discourse.py'
       - 'prepare_corpus.py'
@@ -87,7 +90,15 @@ jobs:
           OPENBLAS_NUM_THREADS: '2'
           OMP_NUM_THREADS: '2'
       - run: python genre_benchmark.py dist/data/publications.json dist/data/genre-benchmark.json --verify
-      - run: node --check dist/app.js && node --check dist/compare.js && node --check dist/review.js && node --check dist/evidence.js && node --check dist/nlp.js && node --check dist/audit.js && node --check dist/speech.js && node --check dist/statements.js && node --check dist/statement-review.js && node --check dist/armenian-research.js && node --check dist/discourse.js && node --check dist/atlas.js && node --check dist/observatory.js && node --check dist/research-v16.js && node --check dist/validation.js && node --check dist/i18n.js && node --check dist/corpus.js && node --check dist/figures.js
+      - run: python accountability.py dist/data/publications.json dist/data
+        env:
+          OPENBLAS_NUM_THREADS: '2'
+          OMP_NUM_THREADS: '2'
+      - run: python accountability.py dist/data/publications.json dist/data --verify
+        env:
+          OPENBLAS_NUM_THREADS: '2'
+          OMP_NUM_THREADS: '2'
+      - run: node --check dist/accountability.js && node --check dist/app.js && node --check dist/compare.js && node --check dist/review.js && node --check dist/evidence.js && node --check dist/nlp.js && node --check dist/audit.js && node --check dist/speech.js && node --check dist/statements.js && node --check dist/statement-review.js && node --check dist/armenian-research.js && node --check dist/discourse.js && node --check dist/atlas.js && node --check dist/observatory.js && node --check dist/research-v16.js && node --check dist/validation.js && node --check dist/i18n.js && node --check dist/corpus.js && node --check dist/figures.js
       - run: python -m unittest discover -s tests -p 'test_website*.py' -v
       - run: python -m unittest discover -s tests -p test_corpus_publication.py -v
       - uses: actions/upload-pages-artifact@v3

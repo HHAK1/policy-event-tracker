@@ -20,6 +20,10 @@ on:
       - 'fiscal_replay.py'
       - 'observatory.py'
       - 'corpus_atlas.py'
+      - 'discourse_validation.py'
+      - 'genre_benchmark.py'
+      - 'data/discourse_*.json'
+      - 'tests/test_website_discourse.py'
       - 'prepare_corpus.py'
       - 'tests/test_website_atlas.py'
       - 'requirements-atlas.txt'
@@ -60,7 +64,13 @@ jobs:
           OPENBLAS_NUM_THREADS: '2'
           OMP_NUM_THREADS: '2'
       - run: python corpus_atlas.py dist/data/publications.json dist/data/corpus-atlas.json --verify
-      - run: node --check dist/app.js && node --check dist/compare.js && node --check dist/review.js && node --check dist/evidence.js && node --check dist/nlp.js && node --check dist/audit.js && node --check dist/speech.js && node --check dist/statements.js && node --check dist/statement-review.js && node --check dist/armenian-research.js && node --check dist/atlas.js && node --check dist/observatory.js && node --check dist/research-v16.js && node --check dist/validation.js && node --check dist/i18n.js
+      - run: python discourse_validation.py data dist/data/publications.json
+      - run: python genre_benchmark.py dist/data/publications.json dist/data/genre-benchmark.json
+        env:
+          OPENBLAS_NUM_THREADS: '2'
+          OMP_NUM_THREADS: '2'
+      - run: python genre_benchmark.py dist/data/publications.json dist/data/genre-benchmark.json --verify
+      - run: node --check dist/app.js && node --check dist/compare.js && node --check dist/review.js && node --check dist/evidence.js && node --check dist/nlp.js && node --check dist/audit.js && node --check dist/speech.js && node --check dist/statements.js && node --check dist/statement-review.js && node --check dist/armenian-research.js && node --check dist/discourse.js && node --check dist/atlas.js && node --check dist/observatory.js && node --check dist/research-v16.js && node --check dist/validation.js && node --check dist/i18n.js
       - run: python -m unittest discover -s tests -p 'test_website*.py' -v
       - uses: actions/upload-artifact@v4
         with:

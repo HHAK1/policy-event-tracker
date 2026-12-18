@@ -9,6 +9,11 @@ const translationsReady=fetch(dataURL('translations.json')).then(r=>{if(!r.ok)th
 function localizedDescription(r,translations){return language==='hy'?(translations.descriptions[r.id||r.event_id]||r.description||r.title):(r.description||r.title)}
 function localizedActor(r,translations){const a=r.actor||r.publisher||'Unknown';return language==='hy'?(translations.actors[a]||tr(a)):a}
 const armenian={
+ "V19 · Discourse Lab":"V19 · Խոսույթի հետազոտություն",
+ "V19 · DISCOURSE LAB":"V19 · ԽՈՍՈՒՅԹԻ ՀԵՏԱԶՈՏՈՒԹՅՈՒՆ",
+ "From headlines to source evidence":"Վերնագրերից մինչև սկզբնաղբյուր",
+ "Open V19":"Բացել V19-ը",
+ "Article-body extraction, source-linked evaluative-language contexts, and a temporally held-out bilingual publication-genre benchmark with a lexical shortcut audit. Nearby cues are not verified political stance.":"Հոդվածի տեքստի մշակում, սկզբնաղբյուրներով գնահատողական բառային համատեքստեր և երկլեզու հրապարակման ժանրի ժամանակային փորձարկում։ Բառային ազդակները հաստատված քաղաքական դիրքորոշումներ չեն։",
  "V18 · Corpus Atlas":"V18 · Հրապարակումների ատլաս",
  "V18 · CORPUS ATLAS":"V18 · ՀՐԱՊԱՐԱԿՈՒՄՆԵՐԻ ԱՏԼԱՍ",
  "Explore the political corpus":"Ուսումնասիրել քաղաքական հրապարակումները",

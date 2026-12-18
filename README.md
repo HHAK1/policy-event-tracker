@@ -1,4 +1,4 @@
-# Armenia Policy Watch · Policy Event Tracker V18
+# Armenia Policy Watch · Policy Event Tracker V19
 
 PSL M2 Data Streaming prototype: distinguish political statements, institutional actions and legal milestones.
 
@@ -38,3 +38,6 @@ The development-only pilot separates draft propositions, stance, speech acts, co
 
 ## V18 corpus atlas
 [Explore the live Atlas](https://hhak1.github.io/policy-event-tracker/atlas.html?lang=en) · [Methodology and measured results](V18_RESEARCH.md). 10,937 actual archive editions, 6,190 language-neutral URL families, 20 bilingual lexical entity rules, 10 topic rules, interactive co-mention networks, longitudinal counts and denominator-aware rates, source drill-down and two language-specific unsupervised TF-IDF + NMF experiments. No full-text or causal relationship inference; all documentary case research remains available.
+
+## V19 discourse lab
+[Explore the live Discourse Lab](https://hhak1.github.io/policy-event-tracker/discourse.html?lang=en) · [Research protocol and measured results](V19_RESEARCH.md). 96 new pre-2024 families sampled, 81 retained article bodies, 1,300 paragraphs and 805 entity–sentence contexts. Bilingual cue/abstention diagnostics are linked to original source locators, not inferred stances. The chronological publication-genre experiment uses actual archive section labels and a genre-word masking control. A label-hidden review sheet is available for independent coding.

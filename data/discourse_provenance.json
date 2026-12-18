@@ -1,0 +1,11 @@
+{
+  "source_run": 50381847752,
+  "source_commit": "2a2da542fbe9182e4e0609ea55434be9ecb75035",
+  "artifact_id": 17264936152,
+  "artifact_sha256": "f3098fd1cfd1db7a49ed7809c89634ed6b3a692a2c764cd17add9f3141986feb",
+  "file_sha256": {
+    "discourse_packet.json": "d5660eef720be7a2ba261c85102591b33adb45215ec1f79f6dd1b285d5ca690d",
+    "discourse_pm.json": "726ae8336c512657183c62ff801a9deecc4b6bbc055ef11551b436a7c53e39d6",
+    "discourse_president.json": "cbbc8eb2a9bb93921b96c7491d30a071f1c5c3fc9584057a36bfb0d0a9918093"
+  }
+}

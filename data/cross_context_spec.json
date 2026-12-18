@@ -1,0 +1,25 @@
+{
+  "schema": "apw-cross-context-v1",
+  "origin": "AI-assisted topic-mismatch construction; independent adjudication required",
+  "controls": {
+    "hy-7e95c4173e9a57cc": "hy-6c61014ab9b281be",
+    "hy-6c61014ab9b281be": "hy-7e95c4173e9a57cc",
+    "hy-9b07db88cc2d1609": "hy-42aaa2cbad0bd923",
+    "hy-42aaa2cbad0bd923": "hy-9b07db88cc2d1609",
+    "hy-8cc5e07e61be08e3": "hy-96fb1f700a146fa5",
+    "hy-96fb1f700a146fa5": "hy-8cc5e07e61be08e3",
+    "hy-2d4f7f6cf7117d61": "hy-1f892903fb7e4884",
+    "hy-1f892903fb7e4884": "hy-2d4f7f6cf7117d61",
+    "hy-9c923e93908fc2ee": "hy-7297f26560999e37",
+    "hy-7297f26560999e37": "hy-9c923e93908fc2ee",
+    "hy-f629343e13643cbc": "hy-aae63f7d6c2f054d",
+    "hy-aae63f7d6c2f054d": "hy-f629343e13643cbc",
+    "hy-4493eea12392364b": "hy-d207e1a2aee0a510",
+    "hy-d207e1a2aee0a510": "hy-4493eea12392364b",
+    "hy-ff3da47f4df47a6b": "hy-80fa88f5cc1b7111",
+    "hy-80fa88f5cc1b7111": "hy-ff3da47f4df47a6b",
+    "hy-13d5a290bcc39766": "hy-19d91f2fb902faba",
+    "hy-19d91f2fb902faba": "hy-70fa6ac75f34de31",
+    "hy-70fa6ac75f34de31": "hy-13d5a290bcc39766"
+  }
+}

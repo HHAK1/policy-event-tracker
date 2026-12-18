@@ -14,6 +14,22 @@ Reuses V20's source-linked provisional coding and case-specific verification. Ma
 ## Matched full-text retrieval experiment
 Frozen data/semantic_packet.json selects 23 known source families from previous provisional paraphrases and 22 new paired distractor families matched on year, office, and section when possible (90 requested editions). No independently judged relevance labels. Use an identical same-language retained candidate set for five methods, comparing word and character TF-IDF on anchors, character TF-IDF on article body chunks, and pinned multilingual E5-small on anchors and body chunks. Body score is maximum chunk similarity; chunks are non-overlapping within source paragraphs. Known-source rank is the retrieval target. Hit@k and reciprocal rank are recomputed by verify_report. Source text stays in runner memory; only URL, SHA256, acquisition and retrieval metadata/locators are exported. No new model training. The frozen report is published only after verification.
 
+### Completed run and results
+
+[GitHub Actions run 50409049164](https://github.com/HHAK1/policy-event-tracker/actions/runs/50409049164), artifact 17277535388. Artifact ZIP SHA-256: `a37b80e4c6dfc6119190ec1737403da75d15deb6c38e49b93f306439af18a2d4`. Frozen report SHA-256: `500a0163542b78d09278e5b1bda571bbb82e4d92e45a7bf94edb71ab178b066e`.
+
+82 of 90 requested editions retained (40 English, 42 Armenian); seven fetch errors and one article-container miss. 1,483 retained paragraphs split into 1,609 chunks. Eligible query denominators are 46/49 EN and 44/49 HY.
+
+| Method | English Hit@5 | English MRR | Armenian Hit@5 | Armenian MRR |
+|---|---:|---:|---:|---:|
+| Anchor word TF-IDF | 17/46 | .284 | 11/44 | .226 |
+| Anchor char TF-IDF | 16/46 | .320 | 18/44 | .316 |
+| Body char TF-IDF | 44/46 | .820 | 42/44 | .763 |
+| Anchor E5-small | 14/46 | .290 | 9/44 | .191 |
+| Body E5-small | 39/46 | .691 | 34/44 | .642 |
+
+Within this matched source recovery task, body char TF-IDF is the strongest tested model in both languages. Model comparison uses only identical candidate sets and the same eligible queries; the easier candidate pool is distinct from the full archive benchmark. The blinded review CSV samples the union of each method's top-three candidates with model identity, scores, ranks and known-source flag withheld. Independent review fields are blank.
+
 ## Reproduce
 ```sh
 python build_site.py

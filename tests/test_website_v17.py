@@ -87,6 +87,9 @@ class ObservatoryTests(unittest.TestCase):
     def test_wages(self):
         rows=self.obs['wages'];self.assertEqual([(r['previous'],r['new']) for r in rows],[(55000,68000),(68000,75000)])
         self.assertEqual([r['effective'] for r in rows],['2020-01-01','2023-01-01'])
+    def test_replay_measured_on_build(self):
+        r=self.obs['fiscal_replay'];self.assertEqual((r['raw_messages'],r['unique_observations']),(40,36))
+        self.assertEqual([x['observations'] for x in r['cutoffs']],[0,12,24,36])
     def test_site_provenance(self):
         self.assertEqual(self.obs['register_sha256'],self.reg['input_sha256'])
         self.assertEqual(self.obs['coverage']['cases'],18);self.assertEqual(self.obs['coverage']['source_links'],53)

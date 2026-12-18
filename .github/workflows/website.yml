@@ -17,6 +17,7 @@ on:
       - 'contrast_lab.py'
       - 'context_challenge.py'
       - 'fiscal_audit.py'
+      - 'fiscal_replay.py'
       - 'observatory.py'
       - 'data/election_turnout_2021.json'
       - 'data/cross_context_*.json'

@@ -7,6 +7,7 @@ from datetime import datetime, timezone
 import json
 import shutil
 import sqlite3
+import tempfile
 from pathlib import Path
 from storage import FIELDS
 from evidence_register import compile_register
@@ -21,6 +22,7 @@ from position_ledger import compile_ledger
 from fiscal_audit import compile_fiscal
 from context_challenge import validate_report
 from observatory import compile_observatory
+from fiscal_replay import replay as fiscal_replay
 
 ROOT=Path(__file__).resolve().parent
 DATASETS=('historical_comparison.json','research_events.json')
@@ -130,6 +132,8 @@ def build(destination=None,stream_db=None):
         (out/'data'/name).write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     load=lambda name:json.loads((out/'data'/name).read_text(encoding='utf-8'))
     obs=compile_observatory(compiled,inventory,load('position_ledger.json'),fiscal,load('matched_encoder_summary.json'),crossed,report,armenian_drafts,load('historical_comparison.json'),load('research_events.json'),json.loads((ROOT/'data'/'election_turnout_2021.json').read_text(encoding='utf-8')))
+    with tempfile.TemporaryDirectory() as replay_dir:
+        obs['fiscal_replay']=fiscal_replay(Path(replay_dir)/'observations.db',fiscal)
     (out/'data'/'observatory.json').write_text(json.dumps(obs,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
     provenance.update(historical_count=counts['historical_comparison.json'],research_count=counts['research_events.json'])
     (out/'data'/'provenance.json').write_text(json.dumps(provenance,indent=2)+'\n',encoding='utf-8')

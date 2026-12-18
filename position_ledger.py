@@ -24,5 +24,5 @@ def compile_ledger(data,inventory,annotations,evidence):
     for sid,r in rows.items():
         if r['speech_act'] not in ('factual_claim','commitment','forecast'):continue
         c=cases.get(sid)
-        queue.append(dict(r,case_id=c['id'] if c else None,assessment=c['assessment'] if c else None))
+        queue.append(dict(r,case_id=c['id'] if c else None,assessment=c['assessment'] if c else None,case_limit=c['limit'] if c else None))
     return dict(schema=annotations['schema'],origin=annotations['origin'],packet_id=packet['packet_id'],pairs=sorted(pairs,key=lambda p:(p['a']['speaker'],p['a']['publication_date'],p['b']['publication_date'])),queue=sorted(queue,key=lambda r:r['publication_date']),independent_reviews=0)

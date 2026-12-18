@@ -1,4 +1,4 @@
-# Policy Event Tracker V14
+# Armenia Policy Watch · Policy Event Tracker V17
 
 PSL M2 Data Streaming prototype: distinguish political statements, institutional actions and legal milestones.
 
@@ -32,3 +32,6 @@ The development-only pilot separates draft propositions, stance, speech acts, co
 
 ## V16 research release
 [Open the fiscal and crossed-context dashboard](https://hhak1.github.io/policy-event-tracker/research-v16.html?lang=en) · [Methods and measured results](V16_RESEARCH.md). 36 source-transcribed fiscal values, 13 documentary cases, and 76 controlled source/hypothesis examples; inspect model predictions and download an independent annotation template. Run `python fiscal_replay.py --db fiscal-demo.db` for the deterministic idempotent approval-date replay (not a Kafka/Spark execution).
+
+## V17 evidence observatory
+[Live Evidence Observatory](https://hhak1.github.io/policy-event-tracker/observatory.html?lang=en) · [Research notes and protocol](V17_RESEARCH.md). 18 narrow source-backed cases, 53 distinct source URLs across cases, 36 actual documentary retrieval records, source-date cutoff histories, legal wage values, reconciled official 2021 election turnout and an actual-case metadata retrieval experiment. The constructed language diagnostics are separated from documentary conclusions. All previous research workspaces remain available.

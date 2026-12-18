@@ -1,0 +1,23 @@
+{
+  "schema": "apw-cec-turnout-v1",
+  "election_date": "2021-06-20",
+  "publisher": "Central Electoral Commission of Armenia",
+  "url": "https://res.elections.am/images/doc/reg20.06.21v_en.pdf#page=1",
+  "locator": "Information on voting results, page 1, total electors and voting participants columns",
+  "publication_date": null,
+  "total": {"electors": 2595512, "participants": 1281997},
+  "rows": [
+    {"name":"Yerevan","hy":"Երևան","electors":859490,"participants":443218},
+    {"name":"Aragatsotn","hy":"Արագածոտն","electors":117506,"participants":58651},
+    {"name":"Ararat","hy":"Արարատ","electors":223437,"participants":113720},
+    {"name":"Armavir","hy":"Արմավիր","electors":235873,"participants":104991},
+    {"name":"Gegharkunik","hy":"Գեղարքունիք","electors":189568,"participants":86209},
+    {"name":"Lori","hy":"Լոռի","electors":234183,"participants":109129},
+    {"name":"Kotayk","hy":"Կոտայք","electors":242102,"participants":121110},
+    {"name":"Shirak","hy":"Շիրակ","electors":226775,"participants":93517},
+    {"name":"Syunik","hy":"Սյունիք","electors":109749,"participants":66145},
+    {"name":"Vayots Dzor","hy":"Վայոց ձոր","electors":46637,"participants":26130},
+    {"name":"Tavush","hy":"Տավուշ","electors":109692,"participants":58677},
+    {"name":"E-vote","hy":"Էլեկտրոնային քվեարկություն","electors":500,"participants":500}
+  ]
+}

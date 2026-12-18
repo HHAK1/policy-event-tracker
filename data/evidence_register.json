@@ -891,6 +891,387 @@
           "event_date": "2020-10-09"
         }
       ]
+    },
+    {
+      "id": "sargsyan-premiership-2014-2018",
+      "kind": "commitment",
+      "topic": "constitutional_governance",
+      "scope": "individual",
+      "date": "2014-04-10",
+      "cutoff": "2018-04-17",
+      "actors": [
+        "Serzh Sargsyan"
+      ],
+      "title": {
+        "en": "Conditional refusal of the premiership",
+        "hy": "Վարչապետի պաշտոնին չհավակնելու պայմանական հայտարարությունը"
+      },
+      "statement": {
+        "en": "In April 2014, Sargsyan said he would not claim the premiership if constitutional discussions led to the parliamentary model he did not then favor.",
+        "hy": "2014 թ. ապրիլին Սարգսյանը հայտարարեց, որ չի հավակնի վարչապետի պաշտոնին, եթե քննարկումների արդյունքում ընտրվի իր այն ժամանակվա պատկերացումներին չհամապատասխանող խորհրդարանական մոդելը։"
+      },
+      "criterion": {
+        "en": "Establish whether the parliamentary model took effect and whether he subsequently accepted the premiership.",
+        "hy": "Պարզել՝ անցում կատարվե՞լ է խորհրդարանական մոդելի, և արդյոք նա հետագայում ընդունել է վարչապետի պաշտոնը։"
+      },
+      "conditions": {
+        "en": "The condition is the parliamentary model, not an unconditional pledge never to hold office.",
+        "hy": "Պայմանը խորհրդարանական մոդելն է, ոչ թե որևէ պաշտոն երբևէ չզբաղեցնելու անվերապահ խոստումը։"
+      },
+      "limit": {
+        "en": "The 2018 nomination and appointment document a departure from the conditional 2014 position. This does not establish intent in 2014, or assess legality or performance.",
+        "hy": "2018 թ. առաջադրումն ու նշանակումը փաստագրում են 2014 թ. պայմանական դիրքորոշումից շեղումը։ Սա չի հաստատում 2014 թ. մտադրությունը և չի գնահատում օրինականությունը կամ գործունեությունը։"
+      },
+      "anchor": {
+        "publisher": "President of Armenia",
+        "url": "https://www.president.am/en/press-release/item/2014/04/10/President-Serzh-Sargsyan-meeting-Commission-on-Constitutional-reforms/",
+        "locator": "Commission meeting; conditional statement on prime minister",
+        "document_date": "2014-04-10"
+      },
+      "deadline": null,
+      "evidence": [
+        {
+          "relation": "context",
+          "role": "same_party",
+          "source": {
+            "publisher": "President of Armenia",
+            "url": "https://www.president.am/en/interviews-and-press-conferences/item/2015/12/03/President-Serzh-Sargsyan-interview/",
+            "locator": "TV interview, Aram Abrahamian question about 2014 remarks",
+            "document_date": "2015-12-03"
+          },
+          "event_date": "2015-12-03",
+          "note": {
+            "en": "Asked whether he withdrew his earlier words, he answered negatively while qualifying that he would not say never.",
+            "hy": "Նախորդ խոսքերից հրաժարվելու հարցին պատասխանեց բացասաբար՝ նշելով, որ չէր ասի՝ երբեք։"
+          }
+        },
+        {
+          "relation": "context",
+          "role": "legal_authority",
+          "source": {
+            "publisher": "President of Armenia",
+            "url": "https://www.president.am/en/constitution-2015/",
+            "locator": "Constitution, transitional Article 209 and Article 149",
+            "document_date": "2015-12-06"
+          },
+          "event_date": "2015-12-06",
+          "note": {
+            "en": "The amended Constitution sets the parliamentary appointment procedure and dates the institutional transition to the incoming president’s term.",
+            "hy": "Փոփոխված Սահմանադրությունը սահմանում է խորհրդարանական նշանակման ընթացակարգը և ինստիտուցիոնալ անցումը կապում նոր նախագահի պաշտոնավարման սկզբի հետ։"
+          }
+        },
+        {
+          "relation": "context",
+          "role": "same_party",
+          "source": {
+            "publisher": "Prime Minister of Armenia",
+            "url": "https://www.primeminister.am/en/statements-and-messages/item/2018/04/17/parliament-speech/",
+            "locator": "Candidate address to National Assembly",
+            "document_date": "2018-04-17"
+          },
+          "event_date": "2018-04-17",
+          "note": {
+            "en": "In his candidate address he acknowledged nomination for prime minister.",
+            "hy": "Թեկնածուի ելույթում նա ընդունեց վարչապետի պաշտոնում առաջադրման փաստը։"
+          }
+        },
+        {
+          "relation": "reported_departure",
+          "role": "legal_authority",
+          "source": {
+            "publisher": "President of Armenia",
+            "url": "https://president.am/en/decrees/item/4498/",
+            "locator": "Decree NH-263-A, National Assembly election and appointment under Article 149(5)",
+            "document_date": "2018-04-17"
+          },
+          "event_date": "2018-04-17",
+          "note": {
+            "en": "The decree appoints him prime minister, based on the National Assembly election.",
+            "hy": "Հրամանագրով նա նշանակվել է վարչապետ՝ Ազգային ժողովի ընտրության հիման վրա։"
+          }
+        }
+      ]
+    },
+    {
+      "id": "early-election-june-2021",
+      "kind": "commitment",
+      "topic": "elections",
+      "scope": "institutional",
+      "date": "2021-03-18",
+      "cutoff": "2021-07-22",
+      "actors": [
+        "Nikol Pashinyan"
+      ],
+      "title": {
+        "en": "Early parliamentary election date",
+        "hy": "Արտահերթ խորհրդարանական ընտրությունների օրը"
+      },
+      "statement": {
+        "en": "The prime minister’s office announced agreement after consultations to hold an early parliamentary election on 20 June 2021.",
+        "hy": "Վարչապետի աշխատակազմը խորհրդակցություններից հետո հայտնել է 2021 թ. հունիսի 20-ին արտահերթ խորհրդարանական ընտրություն անցկացնելու համաձայնության մասին։"
+      },
+      "criterion": {
+        "en": "Verify that the early election was held on the announced day.",
+        "hy": "Ստուգել՝ արտահերթ ընտրությունն անցկացվե՞լ է հայտարարված օրը։"
+      },
+      "conditions": {
+        "en": "A joint institutional process involving resignation, parliamentary dissolution, election scheduling and the electoral authority.",
+        "hy": "Համատեղ ինստիտուցիոնալ գործընթաց՝ հրաժարական, խորհրդարանի արձակում, ընտրության նշանակում և ընտրական մարմնի աշխատանք։"
+      },
+      "limit": {
+        "en": "The date was achieved; this is not a judgment on electoral quality or exclusively the prime minister’s action. ODIHR separately recorded both strengths and problems.",
+        "hy": "Ընտրության օրը պահպանվել է. սա ընտրության որակի կամ բացառապես վարչապետի գործողության գնահատում չէ։ ԺՀՄԻԳ-ը առանձին արձանագրել է և՛ դրական, և՛ խնդրահարույց կողմեր։"
+      },
+      "anchor": {
+        "publisher": "Prime Minister of Armenia",
+        "url": "https://www.primeminister.am/en/press-release/item/2021/03/18/Nikol-Pashinyan-Gagik-Tsarukyan/",
+        "locator": "Announcement of June 20 election",
+        "document_date": "2021-03-18"
+      },
+      "deadline": "2021-06-20",
+      "evidence": [
+        {
+          "relation": "progress",
+          "role": "legal_authority",
+          "source": {
+            "publisher": "President of Armenia",
+            "url": "https://www.president.am/en/decrees/item/5249/",
+            "locator": "Decree NH-99-N, assigns election date",
+            "document_date": "2021-05-10"
+          },
+          "event_date": "2021-05-10",
+          "note": {
+            "en": "The presidential decree schedules the early election for June 20.",
+            "hy": "Նախագահի հրամանագիրը արտահերթ ընտրությունը նշանակում է հունիսի 20-ին։"
+          }
+        },
+        {
+          "relation": "context",
+          "role": "observer",
+          "source": {
+            "publisher": "OSCE/ODIHR",
+            "url": "https://odihr.osce.org/odihr/elections/490364",
+            "locator": "International observation statement, June 21",
+            "document_date": "2021-06-21"
+          },
+          "event_date": "2021-06-20",
+          "note": {
+            "en": "Observers reported a competitive, well-managed election with intense polarization and aggressive rhetoric.",
+            "hy": "Դիտորդները արձանագրեցին մրցակցային ու լավ կազմակերպված ընտրություն, միաժամանակ՝ բևեռացում և ագրեսիվ հռետորաբանություն։"
+          }
+        },
+        {
+          "relation": "target_completed",
+          "role": "legal_authority",
+          "source": {
+            "publisher": "Constitutional Court of Armenia",
+            "url": "https://www.arlis.am/hy/acts/154581/print/act",
+            "locator": "Decision dated July 17, published July 22; election date and CEC decision 184-A",
+            "document_date": "2021-07-22"
+          },
+          "event_date": "2021-06-20",
+          "note": {
+            "en": "The court records that the early parliamentary election took place on June 20.",
+            "hy": "Դատարանը նշում է, որ արտահերթ խորհրդարանական ընտրությունը կայացել է հունիսի 20-ին։"
+          }
+        }
+      ]
+    },
+    {
+      "id": "constitutional-referendum-april-2020",
+      "kind": "commitment",
+      "topic": "constitutional_governance",
+      "scope": "institutional",
+      "date": "2020-02-09",
+      "cutoff": "2020-06-19",
+      "actors": [
+        "Armen Sarkissian"
+      ],
+      "title": {
+        "en": "Scheduled constitutional referendum postponed",
+        "hy": "Նշանակված սահմանադրական հանրաքվեի հետաձգում"
+      },
+      "statement": {
+        "en": "The president signed the decree scheduling the constitutional referendum for 5 April 2020 after Parliament’s decision.",
+        "hy": "Նախագահը խորհրդարանի որոշումից հետո ստորագրել է սահմանադրական հանրաքվեն 2020 թ. ապրիլի 5-ին նշանակելու հրամանագիրը։"
+      },
+      "criterion": {
+        "en": "Check whether the referendum occurred on its scheduled day.",
+        "hy": "Ստուգել՝ հանրաքվեն կայացե՞լ է նշանակված օրը։"
+      },
+      "conditions": {
+        "en": "This was a legally assigned scheduling function, not a personal political pledge. A public-health emergency intervened.",
+        "hy": "Սա իրավական նշանակման գործառույթ էր, ոչ անձնական քաղաքական խոստում։ Միջամտել է հանրային առողջապահական արտակարգ դրությունը։"
+      },
+      "limit": {
+        "en": "The April poll was postponed because of the COVID-19 emergency. The case documents a schedule departure, not blame or wilful non-compliance; it does not claim a later referendum result.",
+        "hy": "Ապրիլյան քվեարկությունը հետաձգվել է COVID-19-ի արտակարգ դրության պատճառով։ Դեպքը փաստագրում է ժամանակացույցի փոփոխություն, ոչ մեղավորություն կամ դիտավորյալ խախտում, և չի պնդում հետագա հանրաքվեի արդյունք։"
+      },
+      "anchor": {
+        "publisher": "President of Armenia",
+        "url": "https://www.president.am/en/press-release/item/2020/02/09/Announcement-/",
+        "locator": "Announcement on date under Constitution Article 206",
+        "document_date": "2020-02-09"
+      },
+      "deadline": "2020-04-05",
+      "evidence": [
+        {
+          "relation": "reported_departure",
+          "role": "observer",
+          "source": {
+            "publisher": "Venice Commission",
+            "url": "https://docs-venice.coe.int/api/Document?pdffile=CDL-AD%282020%29016-e#page=7",
+            "locator": "CDL-AD(2020)016, referendum postponement; opinion adopted June 19",
+            "document_date": "2020-06-19"
+          },
+          "event_date": null,
+          "note": {
+            "en": "The Commission records postponement due to the state of emergency declared in response to COVID-19. Exact postponement decision date is not coded.",
+            "hy": "Հանձնաժողովն արձանագրում է COVID-19-ի պատճառով հայտարարված արտակարգ դրության հետևանքով հետաձգումը։ Հետաձգման որոշման ճշգրիտ օրը չի կոդավորվում։"
+          }
+        }
+      ]
+    },
+    {
+      "id": "minimum-wage-68000",
+      "kind": "commitment",
+      "topic": "minimum_wage",
+      "scope": "institutional",
+      "date": "2019-06-27",
+      "cutoff": "2020-01-01",
+      "actors": [
+        "Government of Armenia"
+      ],
+      "title": {
+        "en": "AMD 68,000 minimum wage proposal",
+        "hy": "68 000 դրամ նվազագույն աշխատավարձի առաջարկ"
+      },
+      "statement": {
+        "en": "The Cabinet endorsed an amendment proposal raising the monthly minimum wage from AMD 55,000 to AMD 68,000, higher than the initial bill’s AMD 63,000.",
+        "hy": "Կառավարությունն աջակցեց նվազագույն ամսական աշխատավարձը 55 000-ից 68 000 դրամ դարձնելու առաջարկին՝ նախնական նախագծի 63 000-ի փոխարեն։"
+      },
+      "criterion": {
+        "en": "Verify that a statutory monthly minimum of AMD 68,000 entered into force.",
+        "hy": "Ստուգել՝ 68 000 դրամ նվազագույն ամսական աշխատավարձի իրավական դրույթն ուժի մեջ մտե՞լ է։"
+      },
+      "conditions": {
+        "en": "Government proposal requiring parliamentary adoption, presidential signature and entry into force. No deadline is attributed to the June announcement.",
+        "hy": "Կառավարության առաջարկ՝ պահանջելով ԱԺ ընդունում, նախագահի ստորագրում և ուժի մեջ մտնելը։ Հունիսյան հայտարարությանը ժամկետ չի վերագրվում։"
+      },
+      "limit": {
+        "en": "The law establishes the nominal statutory floor; not proof of actual wage compliance, real wages, employment or poverty effects.",
+        "hy": "Օրենքը սահմանում է անվանական իրավական շեմը, ոչ թե փաստացի աշխատավարձերի համապատասխանությունը, իրական աշխատավարձը, զբաղվածությունը կամ աղքատության ազդեցությունը։"
+      },
+      "anchor": {
+        "publisher": "Government of Armenia",
+        "url": "https://www.primeminister.am/en/press-release/item/2019/06/27/Cabinet-meeting/",
+        "locator": "Cabinet approval of response to minimum wage bill",
+        "document_date": "2019-06-27"
+      },
+      "deadline": null,
+      "evidence": [
+        {
+          "relation": "progress",
+          "role": "legal_authority",
+          "source": {
+            "publisher": "National Assembly of Armenia",
+            "url": "https://old.parliament.am/news.php?NewsID=12093&cat_id=2&day=02&lang=arm&month=10&year=2019",
+            "locator": "October 2 sitting, first-reading debate",
+            "document_date": "2019-10-02"
+          },
+          "event_date": "2019-10-02",
+          "note": {
+            "en": "Parliament discussed the revised proposal of AMD 68,000.",
+            "hy": "ԱԺ-ն քննարկեց 68 000 դրամի վերանայված առաջարկը։"
+          }
+        },
+        {
+          "relation": "legal_effect",
+          "role": "legal_authority",
+          "source": {
+            "publisher": "National Assembly of Armenia (ARLIS)",
+            "url": "https://arlis.am/hy/acts/136979",
+            "locator": "HO-223-N: Article 1 value; Article 3 effective date; official gazette 11 December",
+            "document_date": "2019-12-11"
+          },
+          "event_date": "2020-01-01",
+          "note": {
+            "en": "Adopted November 19, signed December 3, published December 11, effective January 1: the floor changes from 55,000 to 68,000 AMD.",
+            "hy": "Ընդունվել է նոյեմբերի 19-ին, ստորագրվել դեկտեմբերի 3-ին, հրապարակվել դեկտեմբերի 11-ին, ուժի մեջ մտել հունվարի 1-ին՝ շեմը 55 000-ից 68 000 դրամ դարձնելով։"
+          }
+        }
+      ]
+    },
+    {
+      "id": "minimum-wage-75000",
+      "kind": "commitment",
+      "topic": "minimum_wage",
+      "scope": "institutional",
+      "date": "2022-11-15",
+      "cutoff": "2023-01-01",
+      "actors": [
+        "Government of Armenia",
+        "Ruben Sargsyan"
+      ],
+      "title": {
+        "en": "AMD 75,000 minimum wage proposal",
+        "hy": "75 000 դրամ նվազագույն աշխատավարձի առաջարկ"
+      },
+      "statement": {
+        "en": "Deputy Labour Minister Ruben Sargsyan presented a proposal to raise the monthly minimum from AMD 68,000 to AMD 75,000 on 1 January 2023.",
+        "hy": "Աշխատանքի նախարարի տեղակալ Ռուբեն Սարգսյանը ներկայացրեց 2023 թ. հունվարի 1-ից նվազագույն ամսական աշխատավարձը 68 000-ից 75 000 դրամ դարձնելու առաջարկը։"
+      },
+      "criterion": {
+        "en": "Verify the new statutory monthly minimum and its stated effective date.",
+        "hy": "Ստուգել նոր իրավական շեմն ու ուժի մեջ մտնելու նախատեսված օրը։"
+      },
+      "conditions": {
+        "en": "Institutional proposal, not a unilateral ministerial guarantee; applies to the nominal legal floor.",
+        "hy": "Ինստիտուցիոնալ առաջարկ է, ոչ նախարարի միակողմանի երաշխիք. վերաբերում է անվանական իրավական շեմին։"
+      },
+      "limit": {
+        "en": "The floor entered into force on the proposed date; no claim about purchasing power, coverage or enforcement.",
+        "hy": "Շեմն ուժի մեջ է մտել առաջարկված օրը. գնողունակության, ընդգրկման կամ կիրառման մասին եզրակացություն չի արվում։"
+      },
+      "anchor": {
+        "publisher": "National Assembly of Armenia",
+        "url": "https://old.parliament.am/news.php?NewsID=17661&cat_id=2&day=15&lang=arm&month=11&view=print&year=2022",
+        "locator": "November 15 plenary debate, Deputy Minister Ruben Sargsyan",
+        "document_date": "2022-11-15"
+      },
+      "deadline": "2023-01-01",
+      "evidence": [
+        {
+          "relation": "progress",
+          "role": "legal_authority",
+          "source": {
+            "publisher": "National Assembly of Armenia",
+            "url": "https://old.parliament.am/news.php?NewsID=17811&cat_id=2&day=2&month=12&year=2022",
+            "locator": "December 2 committee hearing, positive opinion",
+            "document_date": "2022-12-02"
+          },
+          "event_date": "2022-12-02",
+          "note": {
+            "en": "The committee supported the legislative package in second reading.",
+            "hy": "Հանձնաժողովը դրական եզրակացություն է տվել օրենսդրական փաթեթի երկրորդ ընթերցմանը։"
+          }
+        },
+        {
+          "relation": "legal_effect",
+          "role": "legal_authority",
+          "source": {
+            "publisher": "National Assembly of Armenia (ARLIS)",
+            "url": "https://www.arlis.am/en/acts/172110",
+            "locator": "HO-501-N, Article 1 value, Article 5 effective date, published December 22",
+            "document_date": "2022-12-22"
+          },
+          "event_date": "2023-01-01",
+          "note": {
+            "en": "Adopted December 7, signed December 21, published December 22: Article 1 raises the floor to 75,000 AMD as of January 1.",
+            "hy": "Ընդունվել է դեկտեմբերի 7-ին, ստորագրվել 21-ին, հրապարակվել 22-ին. 1-ին հոդվածը հունվարի 1-ից շեմը դարձնում է 75 000 դրամ։"
+          }
+        }
+      ]
     }
   ]
 }

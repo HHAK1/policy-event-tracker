@@ -15,7 +15,7 @@ KINDS = {'factual_claim', 'commitment'}
 SCOPES = {'individual', 'joint', 'institutional'}
 ROLES = {'counterparty', 'mediator', 'legal_authority', 'statistical_authority', 'implementer', 'same_party', 'observer'}
 CLAIM_RELATIONS = {'corroborates', 'contradicts', 'context'}
-COMMITMENT_RELATIONS = {'target_completed', 'progress', 'outstanding', 'reported_departure', 'context', 'mixed_outcome'}
+COMMITMENT_RELATIONS = {'target_completed', 'progress', 'outstanding', 'reported_departure', 'context', 'mixed_outcome', 'legal_effect'}
 TEXT_FIELDS = ('title', 'statement', 'criterion', 'conditions', 'limit')
 SOURCE_FIELDS = ('publisher', 'url', 'locator', 'document_date')
 
@@ -70,7 +70,7 @@ def derive(case):
         else:
             status = 'insufficient_evidence'
         return {'status': status, 'timing': 'not_applicable', 'days_from_deadline': None}
-    completions = [e for e in case['evidence'] if e['relation'] == 'target_completed']
+    completions = [e for e in case['evidence'] if e['relation'] in {'target_completed','legal_effect'}]
     timing, delta = 'not_applicable', None
     if completions and ('reported_departure' in relations or 'outstanding' in relations or 'mixed_outcome' in relations):
         status = 'conflicting_evidence'
@@ -139,6 +139,9 @@ def validate_case(case, snapshot):
             raise ValueError('Evidence action after observation cutoff')
         if e['relation']=='mixed_outcome' and e['role']!='observer':
             raise ValueError('Mixed observation requires an independent observer role')
+        if e['relation'] == 'legal_effect':
+            if e['role'] != 'legal_authority' or when is None or not start <= pub <= when <= cutoff:
+                raise ValueError('Prospective statutory effect requires legal authority and an explicit effective date')
         if e['relation'] == 'target_completed':
             if e['role'] not in {'implementer', 'mediator', 'legal_authority', 'counterparty'}:
                 raise ValueError('Completion requires an operative documentary source')

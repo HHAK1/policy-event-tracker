@@ -1,0 +1,139 @@
+{
+  "schema": "apw-contrast-v1",
+  "origin": "AI-assisted scoped normative propositions; negation is constructed, not a second historical quotation",
+  "items": [
+    {
+      "statement_id": "hy-7e95c4173e9a57cc",
+      "target_family": "diversification",
+      "proposition_hy": "շարունակել տնտեսության դիվերսիֆիկացումն ու արդիականացումը",
+      "proposition_en": "continue diversifying and modernizing the economy",
+      "scope": "Broad strategy, not an outcome."
+    },
+    {
+      "statement_id": "hy-9b07db88cc2d1609",
+      "target_family": "csto_coordination",
+      "proposition_hy": "ուժեղացնել ՀԱՊԿ անդամ պետությունների անվտանգության հարցերով համակարգումը",
+      "proposition_en": "strengthen security coordination among CSTO member states",
+      "scope": "Security and external policy coordination, not accession."
+    },
+    {
+      "statement_id": "hy-8cc5e07e61be08e3",
+      "target_family": "force_settlement",
+      "proposition_hy": "Ուկրաինայի ճգնաժամը լուծել ուժի կիրառմամբ",
+      "proposition_en": "resolve the Ukrainian crisis through force",
+      "scope": "Ukraine-specific; not directly comparable to Karabakh."
+    },
+    {
+      "statement_id": "hy-2d4f7f6cf7117d61",
+      "target_family": "force_settlement",
+      "proposition_hy": "Լեռնային Ղարաբաղի հակամարտությունը լուծել ուժի կիրառմամբ",
+      "proposition_en": "resolve the Nagorno-Karabakh conflict through force",
+      "scope": "Karabakh-specific; do not aggregate with Ukraine."
+    },
+    {
+      "statement_id": "hy-9c923e93908fc2ee",
+      "target_family": "equal_law",
+      "proposition_hy": "ապահովել բոլորի հավասարությունն օրենքի առջև",
+      "proposition_en": "ensure equal treatment before the law",
+      "scope": "Principle, not evidence that equality was achieved."
+    },
+    {
+      "statement_id": "hy-42aaa2cbad0bd923",
+      "target_family": "constitutional_rights",
+      "proposition_hy": "անհիմն մեղադրված պաշտոնյաների համար ապահովել օբյեկտիվ քննություն",
+      "proposition_en": "provide objectively conducted investigations for wrongly accused officials",
+      "scope": "Specific due-process principle."
+    },
+    {
+      "statement_id": "hy-f629343e13643cbc",
+      "target_family": "political_cooperation",
+      "proposition_hy": "Երևանի ավագանու կազմում ապահովել տարբեր քաղաքական ուժերի ներկայացվածությունը",
+      "proposition_en": "ensure representation of different political forces in Yerevan's city council",
+      "scope": "Municipal representation; narrower than national coalition formation."
+    },
+    {
+      "statement_id": "hy-1f892903fb7e4884",
+      "target_family": "education",
+      "proposition_hy": "զարգացնել ժամանակակից կրթությունը Հայաստանում",
+      "proposition_en": "develop modern education in Armenia",
+      "scope": "General education priority, not a particular budget proposal."
+    },
+    {
+      "statement_id": "hy-6c61014ab9b281be",
+      "target_family": "constitutional_rights",
+      "proposition_hy": "Սահմանադրությամբ երաշխավորել մարդու ազատությունները",
+      "proposition_en": "guarantee individual liberties through the constitution",
+      "scope": "Institutional principle, not actual rights compliance."
+    },
+    {
+      "statement_id": "hy-4493eea12392364b",
+      "target_family": "constitutional_rights",
+      "proposition_hy": "Սահմանադրությամբ պաշտպանել մարդու իրավունքները",
+      "proposition_en": "protect individual rights through the constitution",
+      "scope": "Principle, not a measured rights outcome."
+    },
+    {
+      "statement_id": "hy-96fb1f700a146fa5",
+      "target_family": "eaeu_digital",
+      "proposition_hy": "իրականացնել ԵԱՏՄ թվային օրակարգը",
+      "proposition_en": "implement the EAEU digital agenda",
+      "scope": "Sectoral integration, not stance on EU membership."
+    },
+    {
+      "statement_id": "hy-ff3da47f4df47a6b",
+      "target_family": "military_politics",
+      "proposition_hy": "թույլ տալ զինված ուժերին զբաղվել քաղաքականությամբ",
+      "proposition_en": "allow the armed forces to participate in politics",
+      "scope": "Same document as prior statement; grouped jointly."
+    },
+    {
+      "statement_id": "hy-13d5a290bcc39766",
+      "target_family": "extraterritorial_transit",
+      "proposition_hy": "հրաժարվել սահմանային վերահսկողությունից հանուն միջանցքային տրամաբանության",
+      "proposition_en": "give up border controls in favor of corridor logic",
+      "scope": "Specific negotiations and transit scope."
+    },
+    {
+      "statement_id": "hy-d207e1a2aee0a510",
+      "target_family": "peace_agenda",
+      "proposition_hy": "շարունակել խաղաղության օրակարգը",
+      "proposition_en": "continue the peace agenda",
+      "scope": "General reaffirmation, not a signed treaty."
+    },
+    {
+      "statement_id": "hy-19d91f2fb902faba",
+      "target_family": "political_retribution",
+      "proposition_hy": "արդարադատությունն իրականացնել արտաինստիտուցիոնալ վրեժխնդրության միջոցով",
+      "proposition_en": "pursue justice through extrainstitutional retribution",
+      "scope": "Explicit institutional conception of justice."
+    },
+    {
+      "statement_id": "hy-7297f26560999e37",
+      "target_family": "peace_agenda",
+      "proposition_hy": "Ադրբեջանի հետ կնքել խաղաղության պայմանագիր",
+      "proposition_en": "conclude a peace treaty with Azerbaijan",
+      "scope": "Policy advocacy; no enacted treaty."
+    },
+    {
+      "statement_id": "hy-80fa88f5cc1b7111",
+      "target_family": "karabakh_dialogue",
+      "proposition_hy": "երկխոսություն վարել Լեռնային Ղարաբաղի ժողովրդի իրավունքների և անվտանգության հարցերի շուրջ",
+      "proposition_en": "conduct dialogue on the rights and security of the people of Nagorno-Karabakh",
+      "scope": "Scope distinct from full participation in interstate negotiations."
+    },
+    {
+      "statement_id": "hy-70fa6ac75f34de31",
+      "target_family": "constitutional_reform",
+      "proposition_hy": "նախապատվություն տալ խորհրդարանական կառավարման համակարգին",
+      "proposition_en": "prefer a parliamentary system of government",
+      "scope": "2018 PM candidate speech; PM office provenance does not imply Pashinyan."
+    },
+    {
+      "statement_id": "hy-aae63f7d6c2f054d",
+      "target_family": "prisoners_return",
+      "proposition_hy": "ապահովել գերիների և պատանդների շուտափույթ վերադարձը",
+      "proposition_en": "secure the speedy return of prisoners and hostages",
+      "scope": "Request to government, not personally controlled pledge."
+    }
+  ]
+}

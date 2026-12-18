@@ -1,0 +1,35 @@
+name: Scoped Armenian stance contrast challenge
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'contrast_lab.py'
+      - 'data/stance_contrast_spec.json'
+      - '.github/workflows/stance-contrast.yml'
+permissions:
+  contents: read
+jobs:
+  contrast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '2'
+      HF_HUB_DISABLE_XET: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'torch==2.6.0' --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install 'beautifulsoup4==4.13.4' 'scikit-learn==1.6.1' 'sentence-transformers==3.4.1' 'transformers==4.48.3' 'sentencepiece==0.2.0' 'protobuf==5.29.4'
+      - run: python build_site.py --output preview
+      - run: python contrast_lab.py data/armenian_statement_pilot.json preview/data/speech_inventory.json data/stance_contrast_spec.json contrast-results --neural
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stance-contrast-results
+          path: contrast-results/*.json
+          if-no-files-found: warn

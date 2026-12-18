@@ -15,6 +15,8 @@ on:
       - 'data/nlp_challenge.json'
       - 'data/nlp_results.json'
       - 'controlled_nlp.py'
+      - 'corpus_audit.py'
+      - 'pair_review.py'
       - 'evidence_register.py'
       - 'build_site.py'
       - 'storage.py'
@@ -46,7 +48,7 @@ jobs:
           path: corpus-shards
       - run: pip install vaderSentiment==3.3.2
       - run: python prepare_corpus.py corpus-shards dist/data --sentiment
-      - run: node --check dist/app.js && node --check dist/compare.js && node --check dist/review.js && node --check dist/evidence.js && node --check dist/nlp.js && node --check dist/i18n.js && node --check dist/corpus.js && node --check dist/figures.js
+      - run: node --check dist/app.js && node --check dist/compare.js && node --check dist/review.js && node --check dist/evidence.js && node --check dist/nlp.js && node --check dist/audit.js && node --check dist/i18n.js && node --check dist/corpus.js && node --check dist/figures.js
       - run: python -m unittest discover -s tests -p 'test_website*.py' -v
       - run: python -m unittest discover -s tests -p test_corpus_publication.py -v
       - uses: actions/upload-pages-artifact@v3

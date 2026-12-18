@@ -9,6 +9,7 @@ const translationsReady=fetch(dataURL('translations.json')).then(r=>{if(!r.ok)th
 function localizedDescription(r,translations){return language==='hy'?(translations.descriptions[r.id||r.event_id]||r.description||r.title):(r.description||r.title)}
 function localizedActor(r,translations){const a=r.actor||r.publisher||'Unknown';return language==='hy'?(translations.actors[a]||tr(a)):a}
 const armenian={
+  "View corpus independence audit": "Դիտել աղբյուրների անկախության աուդիտը",
   "Methodology": "Մեթոդաբանություն",
   "OPEN RESEARCH · 2016–2026": "ԲԱՑ ՀԵՏԱԶՈՏՈՒԹՅՈՒՆ · 2016–2026",
   "Political words.": "Քաղաքական խոսք։",

@@ -25,7 +25,16 @@ jobs:
           python-version: '3.11'
       - run: pip install 'torch==2.6.0' --index-url https://download.pytorch.org/whl/cpu
       - run: pip install 'beautifulsoup4==4.13.4' 'scikit-learn==1.6.1' 'sentence-transformers==3.4.1' 'transformers==4.48.3' 'sentencepiece==0.2.0' 'protobuf==5.29.4'
-      - run: python build_site.py --output preview
+      - run: |
+          mkdir -p preview/data
+          python - <<'PYCODE'
+          from pathlib import Path
+          from armenian_ml import read,write
+          from speech_snapshot import compile_snapshot
+          p=Path('data')
+          reports=[read(p/('speech_extraction_'+o+'.json')) for o in ('pm','president') if (p/('speech_extraction_'+o+'.json')).is_file()]
+          write('preview/data/speech_inventory.json',compile_snapshot(read(p/'speech_inventory_packet.json'),reports,read(p/'pair_review_pool.json'),read(p/'speech_extraction_provenance.json')))
+          PYCODE
       - run: python context_challenge.py data/armenian_statement_pilot.json preview/data/speech_inventory.json data/stance_contrast_spec.json data/cross_context_spec.json cross-results --neural
       - uses: actions/upload-artifact@v4
         if: always()

@@ -9,11 +9,15 @@ const translationsReady=fetch(dataURL('translations.json')).then(r=>{if(!r.ok)th
 function localizedDescription(r,translations){return language==='hy'?(translations.descriptions[r.id||r.event_id]||r.description||r.title):(r.description||r.title)}
 function localizedActor(r,translations){const a=r.actor||r.publisher||'Unknown';return language==='hy'?(translations.actors[a]||tr(a)):a}
 const armenian={
+ "V16 · Fiscal audit & context challenge":"V16 · Բյուջեի ստուգում և համատեքստի փորձ",
+ "V16: Which models use speech context?":"V16. Ո՞ր մոդելներն են օգտագործում ելույթի համատեքստը։",
+ "Crossed-source inference experiment, source-linked fiscal execution and a forecast audit.":"Համատեքստի խաչաձև փորձ, բյուջեի փաստացի կատարում և կանխատեսման ստուգում։",
+ "Explore V16 research":"Բացել V16 հետազոտությունը",
  "Research validation & position ledger":"Հետազոտության վավերացում և դիրքորոշումների համեմատություն",
  "V15: Do models understand the proposition?":"V15. Արդյո՞ք մոդելները հասկանում են պնդումը։",
  "Matched-source encoder audit, contrastive target challenge and longitudinal comparison of statements. Includes a new domestic policy evidence register.":"Նույն սկզբնաղբյուրներով կոդավորիչի փորձարկում, հակադիր պնդումների ստուգում և հայտարարությունների երկայնական համեմատություն՝ ներքին քաղաքականության փաստաթղթային նոր դեպքերով։",
  "Explore the V15 validation lab":"Բացել V15 վավերացման լաբորատորիան",
- "Eleven narrowly defined cases connect original statements to legal and institutional evidence. Deadlines, shared authority and unresolved outcomes are explicitly recorded.":"Տասնմեկ հստակ սահմանված դեպքեր կապում են հայտարարությունները իրավական և ինստիտուցիոնալ ապացույցների հետ։ Ժամկետները, համատեղ պատասխանատվությունը և չպարզված արդյունքները նշված են։",
+ "Thirteen narrowly defined cases connect original statements to legal and institutional evidence. Deadlines, shared authority and unresolved outcomes are explicitly recorded.":"Տասներեք հստակ սահմանված դեպքեր կապում են հայտարարությունները իրավական և ինստիտուցիոնալ ապացույցների հետ։ Ժամկետները, համատեղ պատասխանատվությունը և չպարզված արդյունքները նշված են։",
 
   "Explore expanded speech corpus": "Ուսումնասիրել ելույթների ընդլայնված շտեմարանը",
   "View corpus independence audit": "Դիտել աղբյուրների անկախության աուդիտը",

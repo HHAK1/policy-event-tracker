@@ -1,0 +1,136 @@
+{
+  "schema": "apw-fiscal-v1",
+  "unit": "thousand AMD",
+  "scope": "Republic of Armenia state budget revenue, nominal",
+  "review_mode": "single-researcher documentary transcription",
+  "years": [
+    {
+      "year": 2018,
+      "source": {
+        "publisher": "Ministry of Finance of Armenia (ARLIS annual execution report)",
+        "url": "https://arlis.am/acts/files/191630/789b1330ddd8984e1d9c449ca934bd4a539c55c424a54d0a54c46bee36fea615#page=2",
+        "locator": "Annual revenue table: statutory annual plan, revised annual plan, actual (date is parliamentary approval, not archival PDF upload date)",
+        "document_date": "2019-06-20"
+      },
+      "values": {
+        "total": {
+          "original": "1308284867.7",
+          "revised": "1365332345.7",
+          "actual": "1341690590.9"
+        },
+        "tax_duties": {
+          "original": "1248500000.0",
+          "revised": "1262051721.1",
+          "actual": "1258121178.4"
+        },
+        "grants": {
+          "original": "35823846.8",
+          "revised": "38563264.0",
+          "actual": "11239984.4"
+        },
+        "other": {
+          "original": "23961020.9",
+          "revised": "64717360.6",
+          "actual": "72329428.1"
+        }
+      },
+      "approval_source": "https://www.minfin.am/en/content/the_ra_national_assembly_approved_2018_budget_execution_/"
+    },
+    {
+      "year": 2019,
+      "source": {
+        "publisher": "Ministry of Finance of Armenia (ARLIS annual execution report)",
+        "url": "https://www.arlis.am/acts/files/212770/a06ef8ad8ee6a39cc402bf78e4b4ef22cde1d525ad854b2bceee37e751f323d5#page=3",
+        "locator": "Annual revenue table: statutory annual plan, revised annual plan, actual (date is parliamentary approval, not archival PDF upload date)",
+        "document_date": "2020-06-26"
+      },
+      "values": {
+        "total": {
+          "original": "1496463122.3",
+          "revised": "1609097675.4",
+          "actual": "1565488916.8"
+        },
+        "tax_duties": {
+          "original": "1401875600.6",
+          "revised": "1488681258.5",
+          "actual": "1464315757.4"
+        },
+        "grants": {
+          "original": "39464914.4",
+          "revised": "40110852.3",
+          "actual": "12372721.4"
+        },
+        "other": {
+          "original": "55122607.3",
+          "revised": "80305564.7",
+          "actual": "88800438.0"
+        }
+      },
+      "approval_source": "https://www.minfin.am/en/content/the_execution_of_the_state_budget_for_2019_was_approved_by_the_national_assembly_/"
+    },
+    {
+      "year": 2020,
+      "source": {
+        "publisher": "Ministry of Finance of Armenia (ARLIS annual execution report)",
+        "url": "https://www.arlis.am/acts/files/236776/7d88c27291d71d4602cda2cfff50cdc7f61d2a6d5351cc6729eba085617b29c9#page=3",
+        "locator": "Annual revenue table: statutory annual plan, revised annual plan, actual (date is parliamentary approval, not archival PDF upload date)",
+        "document_date": "2021-07-01"
+      },
+      "values": {
+        "total": {
+          "original": "1695009852.1",
+          "revised": "1563075416.8",
+          "actual": "1560655340.8"
+        },
+        "tax_duties": {
+          "original": "1602252712.8",
+          "revised": "1380842319.8",
+          "actual": "1385205429.1"
+        },
+        "grants": {
+          "original": "35324420.2",
+          "revised": "61907143.9",
+          "actual": "53203692.6"
+        },
+        "other": {
+          "original": "57432719.1",
+          "revised": "120325953.1",
+          "actual": "122246219.2"
+        }
+      },
+      "approval_source": "https://www.minfin.am/en/content/national_assembly_approved_the_report_on_the_execution_of_the_2020_state_budget/"
+    }
+  ],
+  "forecast": {
+    "id": "budget-2019-62bn",
+    "statement_id": "hy-f4e7542176ef8ef1",
+    "actor": "Nikol Pashinyan",
+    "year": 2019,
+    "increment_billion_amd": "62",
+    "rounding_tolerance_billion_amd": "0.5",
+    "anchor": {
+      "publisher": "Prime Minister of Armenia",
+      "url": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2019/05/08/Nikol-Pashinyan-Press-Conference/",
+      "locator": "100 facts, budget revenue forecast",
+      "document_date": "2019-05-08"
+    },
+    "clarification": {
+      "publisher": "Prime Minister of Armenia",
+      "url": "https://www.primeminister.am/en/statements-and-messages/item/2020/06/05/Nikol-Pashinyan-Speech/",
+      "locator": "2020 parliamentary budget performance statement, tax receipts and VAT refunds",
+      "document_date": "2020-06-05"
+    },
+    "statement": {
+      "en": "Pashinyan forecast an extra AMD 62 billion in budget revenues by year end.",
+      "hy": "Փաշինյանը կանխատեսել է տարեվերջին բյուջեի եկամուտների 62 մլրդ դրամ գերակատարում։"
+    },
+    "interpretation": {
+      "en": "The speech says budget revenues; the later explanation distinguishes net tax revenue from VAT debt refunds. Compare both total revenue and taxes and duties against the original plan; revised-plan comparisons are descriptive alternatives, not the forecast baseline.",
+      "hy": "Ելույթում նշվում են բյուջեի եկամուտները, իսկ հետագա պարզաբանման մեջ տարբերակվում են զուտ հարկային եկամուտները և ԱԱՀ պարտքի վերադարձը։ Համեմատել ընդհանուր եկամուտներն ու հարկերը և տուրքերը սկզբնական պլանի հետ։ Ճշտված պլանի համեմատությունը նկարագրական է, ոչ թե կանխատեսման հիմք։"
+    },
+    "limit": {
+      "en": "The narrow tax-and-duties reading is consistent with the rounded forecast; the broader total-revenue reading differs. The retrospective explanation is not independent proof of the VAT debt figure. Budget figures are nominal and depend on accounting definitions, policy changes and shocks; they do not establish causal credit or fault.",
+      "hy": "Հարկերի և տուրքերի նեղ մեկնաբանությունը համապատասխանում է կլորացված կանխատեսմանը, իսկ ընդհանուր եկամուտների լայն մեկնաբանությունը տարբերվում է։ Հետադարձ պարզաբանումը ԱԱՀ պարտքի թվի անկախ ապացույց չէ։ Բյուջեի թվերը անվանական են և կախված են հաշվապահական սահմանումներից, քաղաքական փոփոխություններից ու շոկերից. դրանք չեն ապացուցում պատճառական պատասխանատվություն։"
+    }
+  }
+}

@@ -52,7 +52,7 @@ class ValidationTests(unittest.TestCase):
     def test_ledger(self):
         r=read(self.out/'data/position_ledger.json')
         self.assertEqual((len(r['pairs']),len(r['queue'])),(13,18))
-        self.assertEqual(sum(bool(x['case_id']) for x in r['queue']),3)
+        self.assertEqual(sum(bool(x['case_id']) for x in r['queue']),5)
         self.assertTrue(all(x['case_limit'] for x in r['queue'] if x['case_id']))
         self.assertEqual(sum(x['relation']=='aligned_in_scope' for x in r['pairs']),2)
         self.assertTrue(all(x['a']['family']!=x['b']['family'] and x['a']['publication_date']<x['b']['publication_date'] for x in r['pairs']))

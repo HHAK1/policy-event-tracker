@@ -4,7 +4,7 @@ from armenian_ml import compile_packet
 from pair_review import digest
 RELATIONS={'aligned_in_scope','refinement','different_scope','different_act','candidate_reversal','unresolved'}
 
-def compile_ledger(data,inventory,annotations,evidence):
+def compile_ledger(data,inventory,annotations,evidence,fiscal=None):
     packet,drafts=compile_packet(data,inventory)
     if annotations['schema']!='apw-position-comparisons-v1': raise ValueError('Bad ledger input')
     rows={r['statement_id']:dict(r,**drafts['drafts'][r['statement_id']]) for r in packet['items']}
@@ -24,5 +24,6 @@ def compile_ledger(data,inventory,annotations,evidence):
     for sid,r in rows.items():
         if r['speech_act'] not in ('factual_claim','commitment','forecast'):continue
         c=cases.get(sid)
-        queue.append(dict(r,case_id=c['id'] if c else None,assessment=c['assessment'] if c else None,case_limit=c['limit'] if c else None))
+        f=fiscal['forecast'] if fiscal and fiscal['forecast']['statement_id']==sid else None
+        queue.append(dict(r,case_id=c['id'] if c else None,assessment=c['assessment'] if c else None,case_limit=c['limit'] if c else f['limit'] if f else None,fiscal_id=f['id'] if f else None))
     return dict(schema=annotations['schema'],origin=annotations['origin'],packet_id=packet['packet_id'],pairs=sorted(pairs,key=lambda p:(p['a']['speaker'],p['a']['publication_date'],p['b']['publication_date'])),queue=sorted(queue,key=lambda r:r['publication_date']),independent_reviews=0)

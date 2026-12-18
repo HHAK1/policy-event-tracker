@@ -749,6 +749,148 @@
           "event_date": null
         }
       ]
+    },
+    {
+      "id": "election-quality-2017",
+      "statement_id": "hy-9c904636793d130b",
+      "kind": "commitment",
+      "topic": "election_quality",
+      "scope": "institutional",
+      "date": "2017-02-28",
+      "cutoff": "2017-07-10",
+      "actors": [
+        "Serzh Sargsyan"
+      ],
+      "title": {
+        "en": "2017 parliamentary election quality",
+        "hy": "2017 թվականի խորհրդարանական ընտրությունների որակ"
+      },
+      "statement": {
+        "en": "Sargsyan set the goal of democratic, free, fair and transparent parliamentary elections.",
+        "hy": "Սերժ Սարգսյանը նպատակ է դրել անցկացնել ժողովրդավարական, ազատ, արդար և թափանցիկ խորհրդարանական ընտրություններ։"
+      },
+      "criterion": {
+        "en": "Compare the stated quality goal with the contemporaneous international observation mission, not simply the occurrence of voting.",
+        "hy": "Համեմատել ընտրությունների որակի նպատակը ժամանակակից միջազգային դիտորդական առաքելության գնահատականի հետ, ոչ միայն քվեարկության փաստի։"
+      },
+      "conditions": {
+        "en": "The goal concerns the April 2017 election process; institutional responsibilities are shared.",
+        "hy": "Նպատակը վերաբերում է 2017 թվականի ապրիլի ընտրական գործընթացին. ինստիտուցիոնալ պատասխանատվությունը համատեղ է։"
+      },
+      "limit": {
+        "en": "ODIHR observes both improvements and material concerns. Credible reports of pressure and vote-buying are not attribution of personal conduct to Sargsyan; do not infer intent or declare a legal finding.",
+        "hy": "ԺՀՄԻԳ-ը նշում է և՛ բարելավումներ, և՛ էական մտահոգություններ։ Ճնշման և ընտրակաշառքի մասին արժանահավատ տեղեկությունները չեն վերագրում անձնական վարք Սարգսյանին. չի կարելի եզրակացնել մտադրության կամ իրավական խախտման մասին։"
+      },
+      "anchor": {
+        "publisher": "President of Armenia",
+        "url": "https://www.president.am/hy/statements-and-messages/item/2017/02/28/President-Serzh-Sargsyan-remarks-at-the-Carnegie-Center/",
+        "locator": "Carnegie Center address, election quality goal",
+        "document_date": "2017-02-28"
+      },
+      "deadline": null,
+      "evidence": [
+        {
+          "relation": "mixed_outcome",
+          "role": "observer",
+          "source": {
+            "publisher": "OSCE/ODIHR",
+            "url": "https://odihr.osce.org/office-for-democratic-institutions-and-human-rights/elections/309161",
+            "locator": "International observation mission preliminary findings",
+            "document_date": "2017-04-03"
+          },
+          "note": {
+            "en": "Observers described the election as well administered and freedoms generally respected, but identified credible information about vote-buying and pressure.",
+            "hy": "Դիտորդները ընտրությունները գնահատել են լավ կազմակերպված, հիմնական ազատությունները՝ ընդհանուր առմամբ պահպանված, սակայն արձանագրել են ընտրակաշառքի և ճնշման մասին արժանահավատ տեղեկություններ։"
+          },
+          "event_date": "2017-04-02"
+        },
+        {
+          "relation": "context",
+          "role": "observer",
+          "source": {
+            "publisher": "OSCE/ODIHR",
+            "url": "https://odihr.osce.org/odihr/elections/armenia/328556",
+            "locator": "Final report summary, public trust and recommendations",
+            "document_date": "2017-07-10"
+          },
+          "note": {
+            "en": "The final report noted insufficient public trust and recommended measures against vote-buying and pressure.",
+            "hy": "Վերջնական զեկույցում նշվել է հանրային վստահության պակասը և առաջարկվել են ընտրակաշառքի ու ճնշման կանխարգելման միջոցներ։"
+          },
+          "event_date": null
+        }
+      ]
+    },
+    {
+      "id": "eaeu-council-hosting-2020",
+      "statement_id": "hy-1d14366e1666a190",
+      "kind": "commitment",
+      "topic": "economic_diplomacy",
+      "scope": "institutional",
+      "date": "2020-01-31",
+      "cutoff": "2020-10-12",
+      "actors": [
+        "Nikol Pashinyan"
+      ],
+      "title": {
+        "en": "EAEU council hosting in 2020",
+        "hy": "ԵԱՏՄ միջկառավարական խորհրդի նիստի հյուրընկալումը 2020-ին"
+      },
+      "statement": {
+        "en": "Pashinyan expressed Armenia’s readiness to host a subsequent council meeting during 2020.",
+        "hy": "Փաշինյանը հայտնել է 2020 թվականին խորհրդի հաջորդ նիստերից մեկը Հայաստանում անցկացնելու պատրաստակամությունը։"
+      },
+      "criterion": {
+        "en": "Confirm one Eurasian Intergovernmental Council meeting held in Armenia within calendar 2020.",
+        "hy": "Հաստատել ԵԱՏՄ միջկառավարական խորհրդի առնվազն մեկ նիստի անցկացումը Հայաստանում 2020 օրացուցային տարում։"
+      },
+      "conditions": {
+        "en": "An offer of readiness, not a guarantee of other member states’ participation; calendar-year horizon is operationalized as 31 December.",
+        "hy": "Պատրաստակամության առաջարկ, ոչ այլ անդամների մասնակցության երաշխիք. օրացուցային տարին ավարտվում է դեկտեմբերի 31-ին։"
+      },
+      "limit": {
+        "en": "The hosting milestone occurred. This case does not measure diplomatic accomplishments, integration policy, or unilateral causation.",
+        "hy": "Նիստի հյուրընկալման փաստը հաստատվում է։ Դեպքը չի չափում դիվանագիտական արդյունքները, ինտեգրման քաղաքականությունը կամ միակողմանի պատճառականությունը։"
+      },
+      "anchor": {
+        "publisher": "Prime Minister of Armenia",
+        "url": "https://www.primeminister.am/hy/statements-and-messages/item/2020/01/31/Nikol-Pashinyan-meeting-of-the-Eurasian-Intergovernmental-Council/",
+        "locator": "Almaty council address, closing offer",
+        "document_date": "2020-01-31"
+      },
+      "deadline": "2020-12-31",
+      "evidence": [
+        {
+          "relation": "target_completed",
+          "role": "implementer",
+          "source": {
+            "publisher": "Eurasian Economic Commission",
+            "url": "https://eec.eaeunion.org/upload/medialibrary/768/3.protokol-3_23_KK-ot-12.10.2020.pdf#page=1",
+            "locator": "Consultative Committee minutes, item 1(2)",
+            "document_date": "2020-10-12"
+          },
+          "note": {
+            "en": "The Commission minutes identify the 9 October 2020 Intergovernmental Council meeting in Yerevan, Armenia.",
+            "hy": "Հանձնաժողովի արձանագրությունում նշվում է 2020 թվականի հոկտեմբերի 9-ին Երևանում կայացած միջկառավարական խորհրդի նիստը։"
+          },
+          "event_date": "2020-10-09"
+        },
+        {
+          "relation": "context",
+          "role": "same_party",
+          "source": {
+            "publisher": "Government of Armenia",
+            "url": "https://www.primeminister.am/en/press-release/item/2020/10/09/Nikol-Pashinyan-EAEU-09-10/",
+            "locator": "Meeting announcement, venue and attendees",
+            "document_date": "2020-10-09"
+          },
+          "note": {
+            "en": "Armenia’s executive also reported the meeting taking place in Yerevan.",
+            "hy": "Հայաստանի գործադիրը ևս հայտնել է Երևանում նիստի կայացման մասին։"
+          },
+          "event_date": "2020-10-09"
+        }
+      ]
     }
   ]
 }

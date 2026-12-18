@@ -9,6 +9,7 @@ document.documentElement.lang=lang;
 $(lang).setAttribute('aria-current','page');
 $('home').href='index.html?lang='+lang;
 const words={
+observer:["Independent observer","Անկախ դիտորդ"],election_quality:["Election quality","Ընտրությունների որակ"],economic_diplomacy:["Economic diplomacy","Տնտեսական դիվանագիտություն"],mixed_outcome:["Mixed documented outcome","Խառը փաստագրված արդյունք"],mixed_outcome_reported:["Mixed outcome reported","Խառը արդյունք է արձանագրվել"],
 eyebrow:['DOCUMENTARY RESEARCH','ՓԱՍՏԱԹՂԹԱՅԻՆ ՀԵՏԱԶՈՏՈՒԹՅՈՒՆ'],
 heading:['Statements, commitments & outcomes','Հայտարարություններ, հանձնառություններ և արդյունքներ'],
 intro:['Follow a specific statement from original source to documented evidence. Evaluate the exact proposition or undertaking, not the person.','Հետևեք կոնկրետ հայտարարությանը սկզբնաղբյուրից մինչև փաստագրված արդյունք։ Գնահատեք կոնկրետ պնդումը կամ հանձնառությունը, ոչ անձին։'],

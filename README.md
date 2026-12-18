@@ -29,3 +29,6 @@ The development-only pilot separates draft propositions, stance, speech acts, co
 ### V14: Armenian-language political discourse and ML
 
 [Armenian research lab](https://hhak1.github.io/policy-event-tracker/armenian-research.html) · [Codebook and model card](ARMENIAN_ML.md). A source-anchored 49-statement development pilot, actual original-language text experiments, four held-out split regimes, a target-only leakage diagnostic, fixed blinded review sheet and 525 unfilled discovery slots. This is exploratory draft-label replication, not validated accuracy. V13 remains intact; 2024+ evaluation reserve remains untouched.
+
+## V16 research release
+[Open the fiscal and crossed-context dashboard](https://hhak1.github.io/policy-event-tracker/research-v16.html?lang=en) · [Methods and measured results](V16_RESEARCH.md). 36 source-transcribed fiscal values, 13 documentary cases, and 76 controlled source/hypothesis examples; inspect model predictions and download an independent annotation template. Run `python fiscal_replay.py --db fiscal-demo.db` for the deterministic idempotent approval-date replay (not a Kafka/Spark execution).

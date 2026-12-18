@@ -13,9 +13,9 @@ from urllib.parse import urlsplit
 SCHEMA = 'apw-evidence-v1'
 KINDS = {'factual_claim', 'commitment'}
 SCOPES = {'individual', 'joint', 'institutional'}
-ROLES = {'counterparty', 'mediator', 'legal_authority', 'statistical_authority', 'implementer', 'same_party'}
+ROLES = {'counterparty', 'mediator', 'legal_authority', 'statistical_authority', 'implementer', 'same_party', 'observer'}
 CLAIM_RELATIONS = {'corroborates', 'contradicts', 'context'}
-COMMITMENT_RELATIONS = {'target_completed', 'progress', 'outstanding', 'reported_departure', 'context'}
+COMMITMENT_RELATIONS = {'target_completed', 'progress', 'outstanding', 'reported_departure', 'context', 'mixed_outcome'}
 TEXT_FIELDS = ('title', 'statement', 'criterion', 'conditions', 'limit')
 SOURCE_FIELDS = ('publisher', 'url', 'locator', 'document_date')
 
@@ -72,7 +72,7 @@ def derive(case):
         return {'status': status, 'timing': 'not_applicable', 'days_from_deadline': None}
     completions = [e for e in case['evidence'] if e['relation'] == 'target_completed']
     timing, delta = 'not_applicable', None
-    if completions and ('reported_departure' in relations or 'outstanding' in relations):
+    if completions and ('reported_departure' in relations or 'outstanding' in relations or 'mixed_outcome' in relations):
         status = 'conflicting_evidence'
     elif completions:
         status = 'completion_documented'
@@ -84,6 +84,8 @@ def derive(case):
                 timing = 'on_time' if delta <= 0 else 'after_deadline'
             else:
                 timing = 'timing_unresolved'
+    elif 'mixed_outcome' in relations:
+        status = 'mixed_outcome_reported'
     elif 'reported_departure' in relations:
         status = 'reported_departure'
     elif 'progress' in relations:
@@ -135,6 +137,8 @@ def validate_case(case, snapshot):
         when = day(e['event_date']) if e['event_date'] is not None else None
         if when and when > cutoff:
             raise ValueError('Evidence action after observation cutoff')
+        if e['relation']=='mixed_outcome' and e['role']!='observer':
+            raise ValueError('Mixed observation requires an independent observer role')
         if e['relation'] == 'target_completed':
             if e['role'] not in {'implementer', 'mediator', 'legal_authority', 'counterparty'}:
                 raise ValueError('Completion requires an operative documentary source')

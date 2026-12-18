@@ -5,6 +5,7 @@ from collections import Counter, defaultdict
 from datetime import datetime
 import hashlib
 import json
+import math
 from pathlib import Path
 import re
 import unicodedata
@@ -236,7 +237,7 @@ def verify_report(data,inventory,report):
         observed.add(k)
         pp=[p for p in predictions.values() if (p['regime'],p['task'],p['method'])==k]
         base=metrics([p['expected'] for p in pp],[p['predicted'] for p in pp],TASKS[m['task']])
-        if any(m[x]!=v for x,v in base.items()) or m['unseen_label_n']!=sum(not p['label_seen_in_train'] for p in pp) or m['folds']!=len({p['fold'] for p in pp}):
+        if any(not math.isclose(m[x],v,rel_tol=0,abs_tol=1e-12) if x=='macro_f1' else m[x]!=v for x,v in base.items()) or m['unseen_label_n']!=sum(not p['label_seen_in_train'] for p in pp) or m['folds']!=len({p['fold'] for p in pp}):
             raise ValueError('Metric does not match exported predictions')
     if observed!={(r,t,m) for r,h in actual for t in TASKS for m in METHODS[t]}: raise ValueError('Incomplete metrics')
     return report

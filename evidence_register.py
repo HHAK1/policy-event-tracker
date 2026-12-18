@@ -13,7 +13,7 @@ from urllib.parse import urlsplit
 SCHEMA = 'apw-evidence-v1'
 KINDS = {'factual_claim', 'commitment'}
 SCOPES = {'individual', 'joint', 'institutional'}
-ROLES = {'counterparty', 'mediator', 'legal_authority', 'implementer', 'same_party'}
+ROLES = {'counterparty', 'mediator', 'legal_authority', 'statistical_authority', 'implementer', 'same_party'}
 CLAIM_RELATIONS = {'corroborates', 'contradicts', 'context'}
 COMMITMENT_RELATIONS = {'target_completed', 'progress', 'outstanding', 'reported_departure', 'context'}
 TEXT_FIELDS = ('title', 'statement', 'criterion', 'conditions', 'limit')
@@ -59,7 +59,7 @@ def derive(case):
     if case['kind'] == 'factual_claim':
         # The same party repeating an assertion cannot corroborate it.
         elig = {e['relation'] for e in case['evidence'] if e['role'] in
-                {'counterparty', 'mediator', 'legal_authority'}
+                {'counterparty', 'mediator', 'legal_authority', 'statistical_authority'}
                 and e['source']['publisher'] != case['anchor']['publisher']}
         if {'corroborates', 'contradicts'} <= elig:
             status = 'conflicting_evidence'

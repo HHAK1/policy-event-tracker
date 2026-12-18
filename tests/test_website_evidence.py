@@ -18,8 +18,8 @@ class EvidenceRegisterTests(unittest.TestCase):
 
     def test_seed_register(self):
         rows = self.cases()
-        self.assertEqual(len(rows),8)
-        self.assertEqual(sum(r['assessment']['status']=='supported' for r in rows.values()),3)
+        self.assertEqual(len(rows),11)
+        self.assertEqual(sum(r['assessment']['status']=='supported' for r in rows.values()),5)
         self.assertEqual(rows['vienna-investigation']['assessment']['status'],'progress_documented')
         self.assertEqual(rows['csto-participation']['assessment']['status'],'reported_departure')
         for r in rows.values():

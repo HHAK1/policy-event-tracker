@@ -1,0 +1,123 @@
+{
+  "schema": "apw-position-comparisons-v1",
+  "origin": "AI-assisted analytical screening, not independently adjudicated",
+  "rows": [
+    {
+      "a": "hy-8cc5e07e61be08e3",
+      "b": "hy-2d4f7f6cf7117d61",
+      "relation": "different_scope",
+      "note": {
+        "en": "Similar opposition to force, but Ukraine and Karabakh are distinct conflicts; no same-proposition consistency inference.",
+        "hy": "Ուժի կիրառման նկատմամբ նման դիրքորոշում, բայց Ուկրաինան և Ղարաբաղը տարբեր հակամարտություններ են․ նույն պնդման հետևողականությունը չի գնահատվում։"
+      }
+    },
+    {
+      "a": "hy-d2ca07b87d0a1dbc",
+      "b": "hy-70fa6ac75f34de31",
+      "relation": "different_act",
+      "note": {
+        "en": "A planned legislative transition and later endorsement of parliamentary government are separate propositions.",
+        "hy": "Օրենսդրական անցման ծրագիրը և խորհրդարանական կառավարման հետագա պաշտպանությունը տարբեր պնդումներ են։"
+      }
+    },
+    {
+      "a": "hy-d2ca07b87d0a1dbc",
+      "b": "hy-440e7d8b8ec4f4bc",
+      "relation": "different_act",
+      "note": {
+        "en": "A legislative deadline does not conflict with a qualified statement about constitutional standards.",
+        "hy": "Օրենսդրական ժամկետը չի հակասում սահմանադրական չափանիշների մասին պայմանական դիրքորոշմանը։"
+      }
+    },
+    {
+      "a": "hy-6c61014ab9b281be",
+      "b": "hy-4493eea12392364b",
+      "relation": "aligned_in_scope",
+      "note": {
+        "en": "Both Constitution Day addresses endorse constitutional protection of liberties and rights; later emphasis on duties adds context.",
+        "hy": "Սահմանադրության օրվան նվիրված երկու ուղերձներն էլ կարևորում են իրավունքների և ազատությունների սահմանադրական պաշտպանությունը․ պարտականությունների շեշտադրումը լրացուցիչ համատեքստ է։"
+      }
+    },
+    {
+      "a": "hy-dd9bbfc295551e5f",
+      "b": "hy-d6d971562fc444e0",
+      "relation": "different_scope",
+      "note": {
+        "en": "Both discuss constitutional history but do not assert identical historical facts.",
+        "hy": "Երկուսն էլ առնչվում են սահմանադրական պատմությանը, բայց չեն պնդում նույն փաստը։"
+      }
+    },
+    {
+      "a": "hy-ed049a407020bf81",
+      "b": "hy-f04b73d08f6df762",
+      "relation": "different_act",
+      "note": {
+        "en": "A claim about past conduct is not tested by a later pledge against vendettas.",
+        "hy": "Անցած վարքի մասին պնդումը չի ստուգվում վրեժխնդրությունից հրաժարվելու հետագա հանձնառությամբ։"
+      }
+    },
+    {
+      "a": "hy-ed049a407020bf81",
+      "b": "hy-19d91f2fb902faba",
+      "relation": "different_act",
+      "note": {
+        "en": "A factual assertion of no vendettas differs from a normative conception of justice.",
+        "hy": "Վրեժխնդրության բացակայության փաստական պնդումը տարբերվում է արդարադատության նորմատիվ պատկերացումից։"
+      }
+    },
+    {
+      "a": "hy-5199bf6704bf017b",
+      "b": "hy-f04b73d08f6df762",
+      "relation": "different_scope",
+      "note": {
+        "en": "Mass personnel purges and political vendettas overlap conceptually but are not the same undertaking.",
+        "hy": "Կադրային զանգվածային զտումները և քաղաքական վրեժխնդրությունը փոխկապակցված են, բայց նույն հանձնառությունը չեն։"
+      }
+    },
+    {
+      "a": "hy-5199bf6704bf017b",
+      "b": "hy-19d91f2fb902faba",
+      "relation": "different_act",
+      "note": {
+        "en": "A recalled pledge against mass purges differs from a general claim about institutional justice.",
+        "hy": "Զանգվածային զտումներից հրաժարվելու հիշատակված հանձնառությունը տարբերվում է ինստիտուցիոնալ արդարադատության ընդհանուր դիրքորոշումից։"
+      }
+    },
+    {
+      "a": "hy-3c79b1f758a1e2af",
+      "b": "hy-e20557ac9dc6d519",
+      "relation": "refinement",
+      "note": {
+        "en": "The later connectivity project elaborates an earlier reopening goal; compare the accompanying sovereignty conditions before inferring a shift.",
+        "hy": "Հետագա կապուղիների ծրագիրը զարգացնում է վերաբացման նախկին նպատակը․ փոփոխություն ենթադրելուց առաջ համեմատել ինքնիշխանության պայմանները։"
+      }
+    },
+    {
+      "a": "hy-3c79b1f758a1e2af",
+      "b": "hy-3d81b2434bcfdf28",
+      "relation": "aligned_in_scope",
+      "note": {
+        "en": "Both anchor regional connectivity in sovereignty and jurisdiction. The shared condition is consistent in these excerpts, not evidence of delivery.",
+        "hy": "Երկու դիրքորոշումներն էլ տարածաշրջանային կապերը կապում են ինքնիշխանության և իրավազորության հետ։ Այս հատվածներում պայմանը համընկնում է, բայց կատարումը չի հաստատվում։"
+      }
+    },
+    {
+      "a": "hy-3c79b1f758a1e2af",
+      "b": "hy-51ce64c2376dd31b",
+      "relation": "different_act",
+      "note": {
+        "en": "A normative condition and a planned enforcement unit concern related policy, but different testable propositions.",
+        "hy": "Նորմատիվ պայմանը և նախատեսվող իրավապահ ստորաբաժանումը կապված են, բայց տարբեր ստուգելի պնդումներ են։"
+      }
+    },
+    {
+      "a": "hy-d207e1a2aee0a510",
+      "b": "hy-7297f26560999e37",
+      "relation": "refinement",
+      "note": {
+        "en": "The treaty objective is a more specific expression of the broader peace agenda, not a directly identical proposition.",
+        "hy": "Խաղաղության պայմանագրի նպատակը խաղաղության ավելի լայն օրակարգի կոնկրետացում է, ոչ նույնական պնդում։"
+      }
+    }
+  ]
+}

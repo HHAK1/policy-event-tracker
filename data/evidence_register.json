@@ -1,7 +1,7 @@
 {
   "schema": "apw-evidence-v1",
   "review_mode": "single_researcher_documentary_pilot",
-  "snapshot_date": "2026-12-17",
+  "snapshot_date": "2026-12-18",
   "cases": [
     {
       "id": "vienna-investigation",
@@ -564,6 +564,189 @@
             "hy": "ՀՕ-70-Ն օրենքը հայտարարում է գործընթացի մեկնարկը, իսկ պաշտոնական տվյալներով այն ուժի մեջ է մտել ապրիլի 17-ին։"
           },
           "event_date": "2025-04-17"
+        }
+      ]
+    },
+    {
+      "id": "real-gdp-2012",
+      "statement_id": "hy-4aedd7706ae0e7fa",
+      "kind": "factual_claim",
+      "topic": "economic_statistics",
+      "scope": "individual",
+      "date": "2013-06-05",
+      "cutoff": "2013-07-31",
+      "actors": [
+        "Serzh Sargsyan"
+      ],
+      "title": {
+        "en": "Real GDP growth in 2012",
+        "hy": "2012 թվականի իրական ՀՆԱ-ի աճ"
+      },
+      "statement": {
+        "en": "Sargsyan reported economic growth of 7.2% in 2012.",
+        "hy": "Սերժ Սարգսյանը հայտնել է 2012 թվականին 7.2% տնտեսական աճի մասին։"
+      },
+      "criterion": {
+        "en": "Find the annual real GDP growth rate in a contemporary external statistical assessment.",
+        "hy": "Գտնել իրական ՀՆԱ-ի տարեկան աճը ժամանակակից արտաքին վիճակագրական գնահատման մեջ։"
+      },
+      "conditions": {
+        "en": "Calendar year 2012; real GDP growth, rounded to one decimal place.",
+        "hy": "2012 օրացուցային տարի, իրական ՀՆԱ-ի աճ՝ մեկ տասնորդական նիշով։"
+      },
+      "limit": {
+        "en": "The IMF also uses Armenian official data; a separate publication is not independent measurement. Later GDP revisions and policy causation are outside this case.",
+        "hy": "ԱՄՀ-ն ևս օգտվում է ՀՀ պաշտոնական տվյալներից։ Առանձին հրապարակումը անկախ չափում չէ։ Հետագա վերանայումներն ու քաղաքականության պատճառական ազդեցությունն այստեղ չեն գնահատվում։"
+      },
+      "anchor": {
+        "publisher": "President of Armenia",
+        "url": "https://www.president.am/hy/statements-and-messages/item/2013/06/05/President-Serzh-Sargsyan-invited-a-meeting-of-the-National-Security-Council-speech/",
+        "locator": "Opening remarks, economic growth paragraph",
+        "document_date": "2013-06-05"
+      },
+      "deadline": null,
+      "evidence": [
+        {
+          "relation": "corroborates",
+          "role": "statistical_authority",
+          "source": {
+            "publisher": "International Monetary Fund",
+            "url": "https://www.imf.org/external/pubs/ft/scr/2013/cr13238.pdf",
+            "locator": "Country Report 13/238, Recent Economic Developments, paragraph 3",
+            "document_date": "2013-06-07"
+          },
+          "note": {
+            "en": "The IMF staff report records 7.2% real growth in 2012.",
+            "hy": "ԱՄՀ զեկույցում 2012 թվականի իրական աճը նշված է 7.2%։"
+          },
+          "event_date": null
+        }
+      ]
+    },
+    {
+      "id": "constitution-adoption-date",
+      "statement_id": "hy-d6d971562fc444e0",
+      "kind": "factual_claim",
+      "topic": "constitutional_history",
+      "scope": "individual",
+      "date": "2023-07-05",
+      "cutoff": "2023-07-05",
+      "actors": [
+        "Vahagn Khachaturyan"
+      ],
+      "title": {
+        "en": "Constitution adoption date",
+        "hy": "Սահմանադրության ընդունման օրը"
+      },
+      "statement": {
+        "en": "Khachaturyan stated that the Constitution was adopted on 5 July 1995.",
+        "hy": "Վահագն Խաչատուրյանը նշել է, որ Սահմանադրությունն ընդունվել է 1995 թվականի հուլիսի 5-ին։"
+      },
+      "criterion": {
+        "en": "Verify the date against the original constitution in the Constitutional Court archive.",
+        "hy": "Ամսաթիվը ստուգել Սահմանադրական դատարանի արխիվում առկա սկզբնական Սահմանադրությամբ։"
+      },
+      "conditions": {
+        "en": "Original adoption, not a later amendment or current constitutional arrangement.",
+        "hy": "Սկզբնական ընդունում, ոչ թե հետագա փոփոխություն կամ գործող կառավարման կարգ։"
+      },
+      "limit": {
+        "en": "Only the date is checked, not the broader interpretation of sovereignty or constitutional performance.",
+        "hy": "Ստուգվում է միայն ամսաթիվը, ոչ թե ինքնիշխանության կամ սահմանադրական արդյունավետության մեկնաբանությունը։"
+      },
+      "anchor": {
+        "publisher": "President of Armenia",
+        "url": "https://www.president.am/hy/statements-and-messages/item/2023/07/05/President-Vahagn-Khachaturyans-message/",
+        "locator": "Constitution Day address, historical paragraph",
+        "document_date": "2023-07-05"
+      },
+      "deadline": null,
+      "evidence": [
+        {
+          "relation": "corroborates",
+          "role": "legal_authority",
+          "source": {
+            "publisher": "Constitutional Court of Armenia",
+            "url": "https://www.concourt.am/en/normative-legal-bases/constitution-of-ra/sahmanadrowt-yown-endownvats-1995-t-vakani-howlisi-5-i-hanrak-veov",
+            "locator": "Original Constitution, heading identifying the referendum date",
+            "document_date": "1995-07-05"
+          },
+          "note": {
+            "en": "The original constitution identifies the referendum as 5 July 1995.",
+            "hy": "Սկզբնական Սահմանադրությունում նշված է 1995 թվականի հուլիսի 5-ի հանրաքվեն։"
+          },
+          "event_date": "1995-07-05"
+        }
+      ]
+    },
+    {
+      "id": "teacher-pay-september-2019",
+      "statement_id": "hy-d4db7f6244b67919",
+      "kind": "commitment",
+      "topic": "education_pay",
+      "scope": "institutional",
+      "date": "2019-05-08",
+      "cutoff": "2020-02-28",
+      "actors": [
+        "Nikol Pashinyan"
+      ],
+      "title": {
+        "en": "Teacher pay increase from September 2019",
+        "hy": "Ուսուցիչների աշխատավարձերի բարձրացում 2019-ի սեպտեմբերից"
+      },
+      "statement": {
+        "en": "Pashinyan announced that teacher wages would increase effective 1 September 2019.",
+        "hy": "Նիկոլ Փաշինյանը հայտարարել է, որ ուսուցիչների աշխատավարձերը կբարձրանան 2019 թվականի սեպտեմբերի 1-ից։"
+      },
+      "criterion": {
+        "en": "Document the applicable wage increase and its effective date; verify actual payments separately from the government report.",
+        "hy": "Փաստագրել աշխատավարձի բարձրացումը և կիրառման օրը, իսկ իրական վճարումները ստուգել կառավարության զեկույցից անկախ։"
+      },
+      "conditions": {
+        "en": "Institutional delivery through the executive and education institutions; the effective date is distinct from the decision date.",
+        "hy": "Կատարումը կառավարության և կրթական հաստատությունների միջոցով է։ Կիրառման օրը տարբերվում է որոշման ամսաթվից։"
+      },
+      "limit": {
+        "en": "Budget allocation and the government’s retrospective account are documented. No independent payroll or audit evidence is included; actual receipt and exact timing are unresolved.",
+        "hy": "Բյուջետային հատկացումն ու կառավարության հետադարձ հաշվետվությունը փաստագրված են։ Անկախ վճարացուցակներ կամ աուդիտ չկան, ուստի փաստացի ստացումն ու ճշգրիտ ժամկետը դեռ հաստատված չեն։"
+      },
+      "anchor": {
+        "publisher": "Prime Minister of Armenia",
+        "url": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2019/05/08/Nikol-Pashinyan-Press-Conference/",
+        "locator": "100 facts, item 8",
+        "document_date": "2019-05-08"
+      },
+      "deadline": "2019-09-01",
+      "evidence": [
+        {
+          "relation": "progress",
+          "role": "implementer",
+          "source": {
+            "publisher": "Government of Armenia",
+            "url": "https://www.primeminister.am/en/press-release/item/2019/09/05/Cabinet-meeting/",
+            "locator": "Cabinet meeting, allocation for a 10% wage increase",
+            "document_date": "2019-09-05"
+          },
+          "note": {
+            "en": "The cabinet announced an AMD 1.666 billion allocation to fund a 10% increase effective September 1. The meeting occurred September 5.",
+            "hy": "Կառավարությունը հայտարարել է մոտ 1.666 մլրդ դրամ հատկացման մասին՝ սեպտեմբերի 1-ից 10% բարձրացման համար։ Նիստը կայացել է սեպտեմբերի 5-ին։"
+          },
+          "event_date": "2019-09-05"
+        },
+        {
+          "relation": "context",
+          "role": "same_party",
+          "source": {
+            "publisher": "Government of Armenia (ARLIS)",
+            "url": "https://www.arlis.am/hy/acts/139644",
+            "locator": "Decision 199-A, annex, section 1, wage paragraph",
+            "document_date": "2020-02-27"
+          },
+          "note": {
+            "en": "The 2019 implementation report says wages for about 38,000 public-school teachers, alongside other groups, rose from September 1; this is government self-reporting.",
+            "hy": "2019 թվականի կատարման զեկույցում նշվում է սեպտեմբերի 1-ից շուրջ 38 հազար հանրակրթական դպրոցի ուսուցիչների ու այլ խմբերի աշխատավարձերի բարձրացման մասին։ Սա կառավարության սեփական հաշվետվությունն է։"
+          },
+          "event_date": null
         }
       ]
     }

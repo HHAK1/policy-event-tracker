@@ -16,6 +16,9 @@ from speech_snapshot import compile_snapshot
 from statement_workbench import build as build_statements
 from armenian_ml import compile_packet as compile_armenian, verify_report as verify_armenian, write_review_templates
 
+from validation_lab import compile_audit, compile_contrast_audit
+from position_ledger import compile_ledger
+
 ROOT=Path(__file__).resolve().parent
 DATASETS=('historical_comparison.json','research_events.json')
 
@@ -36,16 +39,16 @@ def matched_snapshot(rows,db):
 def build(destination=None,stream_db=None):
     out=Path(destination) if destination else ROOT/'dist'
     out.mkdir(parents=True,exist_ok=True)
-    for name in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','armenian-research.html','armenian-research.js'):
+    for name in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','armenian-research.html','armenian-research.js','validation.html','validation.js','validation.css'):
         shutil.copyfile(ROOT/'site'/name,out/name)
-    version=os.environ.get('GITHUB_SHA') or hashlib.sha256(b''.join((ROOT/'site'/n).read_bytes() for n in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','armenian-research.html','armenian-research.js','translations.json'))).hexdigest()[:12]
+    version=os.environ.get('GITHUB_SHA') or hashlib.sha256(b''.join((ROOT/'site'/n).read_bytes() for n in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','armenian-research.html','armenian-research.js','validation.html','validation.js','validation.css','translations.json'))).hexdigest()[:12]
     (out/'index.html').write_text((out/'index.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'review.html').write_text((out/'review.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'evidence.html').write_text((out/'evidence.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'nlp.html').write_text((out/'nlp.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'audit.html').write_text((out/'audit.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'speech.html').write_text((out/'speech.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
-    for page in ('statements.html','statement-review.html','armenian-research.html'):
+    for page in ('statements.html','statement-review.html','armenian-research.html','validation.html'):
         (out/page).write_text((out/page).read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'data').mkdir(exist_ok=True)
     packet=json.loads((ROOT/'data'/'speech_inventory_packet.json').read_text(encoding='utf-8'))
@@ -83,6 +86,21 @@ def build(destination=None,stream_db=None):
         shutil.copyfile(ROOT/'data'/name,out/'data'/name)
     compiled=compile_register(json.loads((ROOT/'data'/'evidence_register.json').read_text(encoding='utf-8')))
     (out/'data'/'evidence_register.json').write_text(json.dumps(compiled,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    matched=json.loads((ROOT/'data'/'matched_encoder_audit.json').read_text(encoding='utf-8'))
+    contrast_spec=json.loads((ROOT/'data'/'stance_contrast_spec.json').read_text(encoding='utf-8'))
+    contrast_result=json.loads((ROOT/'data'/'stance_contrast_results.json').read_text(encoding='utf-8'))
+    for name,value in [('matched_encoder_summary.json',compile_audit(armenian_data,inventory,matched)),
+                       ('stance_contrast_audit.json',compile_contrast_audit(armenian_data,inventory,contrast_spec,contrast_result,matched)),
+                       ('position_ledger.json',compile_ledger(armenian_data,inventory,json.loads((ROOT/'data'/'position_comparisons.json').read_text(encoding='utf-8')),compiled))]:
+        (out/'data'/name).write_text(json.dumps(value,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
+
+    challenge=compile_contrast_audit(armenian_data,inventory,contrast_spec,contrast_result,matched)['challenge']
+    with (out/'data'/'contrast_review_template.csv').open('w',encoding='utf-8-sig',newline='') as f:
+        fields=['challenge_id','variant_id','source','date','anchor','target_hy','reviewer_id','source_status','stance','scope','review_notes']
+        writer=csv.DictWriter(f,fieldnames=fields,extrasaction='ignore');writer.writeheader()
+        for pair in challenge['pairs']:
+            for variant in pair['variants']:
+                writer.writerow(dict(pair,challenge_id=challenge['challenge_id'],variant_id=variant['id'],target_hy=variant['target_hy'],scope=''))
     shutil.copyfile(ROOT/'data'/'pair_review_pool.json',out/'data'/'pair_review_pool.json')
     shutil.copyfile(ROOT/'site'/'translations.json',out/'data'/'translations.json')
     counts={}

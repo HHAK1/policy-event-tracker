@@ -10,6 +10,8 @@ on:
       - 'corpus_audit.py'
       - 'speech_inventory.py'
       - 'speech_snapshot.py'
+      - 'statement_workbench.py'
+      - 'data/statement_drafts.json'
       - 'pair_review.py'
       - 'tests/test_website*'
       - '.github/workflows/website.yml'
@@ -25,7 +27,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: python build_site.py
-      - run: node --check dist/app.js && node --check dist/compare.js && node --check dist/review.js && node --check dist/evidence.js && node --check dist/nlp.js && node --check dist/audit.js && node --check dist/speech.js && node --check dist/i18n.js
+      - run: node --check dist/app.js && node --check dist/compare.js && node --check dist/review.js && node --check dist/evidence.js && node --check dist/nlp.js && node --check dist/audit.js && node --check dist/speech.js && node --check dist/statements.js && node --check dist/statement-review.js && node --check dist/i18n.js
       - run: python -m unittest discover -s tests -p 'test_website*.py' -v
       - uses: actions/upload-artifact@v4
         with:

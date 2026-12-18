@@ -13,6 +13,7 @@ from evidence_register import compile_register
 from controlled_nlp import verify_report
 from corpus_audit import audit
 from speech_snapshot import compile_snapshot
+from statement_workbench import build as build_statements
 
 ROOT=Path(__file__).resolve().parent
 DATASETS=('historical_comparison.json','research_events.json')
@@ -34,15 +35,17 @@ def matched_snapshot(rows,db):
 def build(destination=None,stream_db=None):
     out=Path(destination) if destination else ROOT/'dist'
     out.mkdir(parents=True,exist_ok=True)
-    for name in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js'):
+    for name in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js'):
         shutil.copyfile(ROOT/'site'/name,out/name)
-    version=os.environ.get('GITHUB_SHA') or hashlib.sha256(b''.join((ROOT/'site'/n).read_bytes() for n in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','translations.json'))).hexdigest()[:12]
+    version=os.environ.get('GITHUB_SHA') or hashlib.sha256(b''.join((ROOT/'site'/n).read_bytes() for n in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','translations.json'))).hexdigest()[:12]
     (out/'index.html').write_text((out/'index.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'review.html').write_text((out/'review.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'evidence.html').write_text((out/'evidence.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'nlp.html').write_text((out/'nlp.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'audit.html').write_text((out/'audit.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'speech.html').write_text((out/'speech.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
+    for page in ('statements.html','statement-review.html'):
+        (out/page).write_text((out/page).read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'data').mkdir(exist_ok=True)
     packet=json.loads((ROOT/'data'/'speech_inventory_packet.json').read_text(encoding='utf-8'))
     pool=json.loads((ROOT/'data'/'pair_review_pool.json').read_text(encoding='utf-8'))
@@ -51,6 +54,9 @@ def build(destination=None,stream_db=None):
     reports=[json.loads(path.read_text(encoding='utf-8')) for path in paths if path.is_file()]
     inventory=compile_snapshot(packet,reports,pool,provenance)
     (out/'data'/'speech_inventory.json').write_text(json.dumps(inventory,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    statement_packet, statement_labels=build_statements(inventory,json.loads((ROOT/'data'/'statement_drafts.json').read_text(encoding='utf-8')))
+    for name,value in [('statement_review_packet.json',statement_packet),('statement_drafts.json',statement_labels)]:
+        (out/'data'/name).write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     shutil.copyfile(ROOT/'data'/'speech_inventory_packet.json',out/'data'/'speech_inventory_packet.json')
     fields=['packet_id','sample_partition','source','family','publication_date','language','office','section','period','selector','paragraph_count','text_sha256','reviewer_id','source_status','speaker','speech_date','passage_locator','target','proposition','stance','speech_act','conditions','deadline','review_notes']
     for partition,filename in (('development','speech_annotation_template.csv'),('reserve','speech_annotation_reserve.csv')):

@@ -1,4 +1,4 @@
-# Policy Event Tracker V12
+# Policy Event Tracker V13
 
 PSL M2 Data Streaming prototype: distinguish political statements, institutional actions and legal milestones.
 
@@ -19,3 +19,9 @@ Run `python -m unittest discover -s tests -v` after installing the UI requiremen
 - [Corpus dependence audit](CORPUS_AUDIT.md): 60 pairs share 20 URLs in 18 heuristic source families, all connected; [temporal split diagnostics](https://hhak1.github.io/policy-event-tracker/audit.html).
 
 - [Expanded speech corpus](SPEECH_INVENTORY.md): 216 retained from 240 selected document families, 3,380 paragraph locators, source extraction metadata and independent coding sheets; [corpus explorer](https://hhak1.github.io/policy-event-tracker/speech.html).
+
+### V13: original-source statement annotation
+
+[Statement research workspace](https://hhak1.github.io/policy-event-tracker/statements.html) · [Blinded annotation](https://hhak1.github.io/policy-event-tracker/statement-review.html) · [Protocol](STATEMENT_WORKBENCH.md).
+
+The development-only pilot separates draft propositions, stance, speech acts, conditions and deadlines. Independent coding exports can be compared using the agreement CLI; AI-assisted drafts are never treated as independent human labels. The post-2023 reserve remains excluded.

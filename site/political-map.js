@@ -4,7 +4,7 @@ const $=id=>document.getElementById(id), E=x=>String(x??'').replace(/[&<>"']/g,c
 let remembered;try{remembered=localStorage.getItem('apw-language')}catch{}
 const lang=(new URLSearchParams(location.search).get('lang')||remembered||'en')==='hy'?'hy':'en',T=(en,hy)=>lang==='hy'?hy:en;
 try{localStorage.setItem('apw-language',lang)}catch{}
-document.documentElement.lang=lang;$('lang-'+lang).setAttribute('aria-current','page');
+document.documentElement.lang=lang;$('language-'+lang).setAttribute('aria-current','page');
 if(lang==='hy')document.querySelectorAll('[data-hy]').forEach(x=>x.textContent=x.dataset.hy);
 document.querySelectorAll('a[href$=".html"],a[href="./"]').forEach(a=>{const u=new URL(a.href);if(u.origin===location.origin){u.searchParams.set('lang',lang);a.href=u.href}});
 const version=new URL(document.currentScript.src).searchParams.get('v')||'dev';

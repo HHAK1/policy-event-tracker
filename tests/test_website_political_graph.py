@@ -28,7 +28,7 @@ class TestPoliticalGraph(unittest.TestCase):
             def handle_starttag(self,tag,attrs):
                 a=dict(attrs)
                 if 'id' in a:self.ids.append(a['id'])
-        p=Parser();p.feed(Path('site/political-map.html').read_text())
+        p=Parser();p.feed(Path('site/index.html').read_text())
         self.assertEqual(len(p.ids),len(set(p.ids)))
         for k in ('election-graph','discourse-graph','year-from','year-to','position-matrix','case-replay','ml-body'):
             self.assertIn(k,p.ids)
@@ -38,3 +38,24 @@ class TestPoliticalGraph(unittest.TestCase):
             self.assertIn('political_graph.py dist/data/publications.json dist/data --verify',s)
             self.assertIn('node --check dist/political-map.js',s)
         self.assertIn('political-map.html',Path('build_site.py').read_text())
+
+class UnifiedWebsiteTests(unittest.TestCase):
+    def test_one_homepage_and_legacy_redirect(self):
+        main=Path('site/index.html').read_text(encoding='utf-8')
+        legacy=Path('site/political-map.html').read_text(encoding='utf-8')
+        self.assertIn('id="discourse-graph"',main)
+        self.assertIn('id="research"',main)
+        self.assertIn('rel="canonical" href="https://hhak1.github.io/policy-event-tracker/"',main)
+        self.assertIn('location.replace("./"+location.search+location.hash)',legacy)
+        self.assertNotIn('id="discourse-graph"',legacy)
+        self.assertNotIn('atlas-intro',main)
+        self.assertIn('location.replace("archive.html"+location.search+h)',main)
+
+    def test_focused_source_archive(self):
+        source=Path('site/archive.html').read_text(encoding='utf-8')
+        for field in ('publications','archive','comparison','figures','stream-status','search','pub-search'):
+            self.assertIn('id="'+field+'"',source)
+        self.assertNotIn('atlas-intro',source)
+        self.assertNotIn('id="research-progress"',source)
+        self.assertIn('href="index.html"',source)
+        self.assertIn('archive.html',Path('build_site.py').read_text())

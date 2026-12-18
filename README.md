@@ -1,6 +1,10 @@
+## Armenia Policy Watch · Unified platform
+
+[Open the main dashboard](https://hhak1.github.io/policy-event-tracker/) · [Source archive](https://hhak1.github.io/policy-event-tracker/archive.html). The atlas is the canonical homepage; the former atlas URL redirects with language and section intact. Duplicate release landing panels have been removed. Unique research workspaces are linked by function under Research, and earlier releases remain reproducible through the Git history.
+
 ## V21 · Political Atlas
 
-[Interactive political atlas](https://hhak1.github.io/policy-event-tracker/political-map.html?lang=en) · [Research protocol](V21_RESEARCH.md). Electoral-register graph for four parliamentary elections; 45 entity/party rules, resliceable source-linked co-mentions, stance matrix, evidence replay, and matched-candidate full-text retrieval experiment.
+[Interactive political atlas](https://hhak1.github.io/policy-event-tracker/?lang=en) · [Research protocol](V21_RESEARCH.md). Electoral-register graph for four parliamentary elections; 45 entity/party rules, resliceable source-linked co-mentions, stance matrix, evidence replay, and matched-candidate full-text retrieval experiment.
 
 ## V20 · Political profiles and documentary accountability
 
@@ -39,7 +43,7 @@ The development-only pilot separates draft propositions, stance, speech acts, co
 [Armenian research lab](https://hhak1.github.io/policy-event-tracker/armenian-research.html) · [Codebook and model card](ARMENIAN_ML.md). A source-anchored 49-statement development pilot, actual original-language text experiments, four held-out split regimes, a target-only leakage diagnostic, fixed blinded review sheet and 525 unfilled discovery slots. This is exploratory draft-label replication, not validated accuracy. V13 remains intact; 2024+ evaluation reserve remains untouched.
 
 ## V16 research release
-[Open the fiscal and crossed-context dashboard](https://hhak1.github.io/policy-event-tracker/research-v16.html?lang=en) · [Methods and measured results](V16_RESEARCH.md). 36 source-transcribed fiscal values, 13 documentary cases, and 76 controlled source/hypothesis examples; inspect model predictions and download an independent annotation template. Run `python fiscal_replay.py --db fiscal-demo.db` for the deterministic idempotent approval-date replay (not a Kafka/Spark execution).
+[Open the fiscal and crossed-context dashboard](https://hhak1.github.io/policy-event-tracker/fiscal-research.html?lang=en) · [Methods and measured results](V16_RESEARCH.md). 36 source-transcribed fiscal values, 13 documentary cases, and 76 controlled source/hypothesis examples; inspect model predictions and download an independent annotation template. Run `python fiscal_replay.py --db fiscal-demo.db` for the deterministic idempotent approval-date replay (not a Kafka/Spark execution).
 
 ## V17 evidence observatory
 [Live Evidence Observatory](https://hhak1.github.io/policy-event-tracker/observatory.html?lang=en) · [Research notes and protocol](V17_RESEARCH.md). 18 narrow source-backed cases, 53 distinct source URLs across cases, 36 actual documentary retrieval records, source-date cutoff histories, legal wage values, reconciled official 2021 election turnout and an actual-case metadata retrieval experiment. The constructed language diagnostics are separated from documentary conclusions. All previous research workspaces remain available.

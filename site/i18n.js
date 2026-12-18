@@ -1,7 +1,7 @@
 'use strict';
 const requestedLanguage=new URLSearchParams(location.search).get('lang');
 let savedLanguage;try{savedLanguage=localStorage.getItem('apw-language')}catch{}
-const language=(requestedLanguage||savedLanguage)==='en'?'en':'hy';
+const language=(requestedLanguage||savedLanguage)==='hy'?'hy':'en';
 try{localStorage.setItem('apw-language',language)}catch{}
 const assetVersion=new URL(document.currentScript.src).searchParams.get('v')||'dev';
 const dataURL=name=>'data/'+name+'?v='+encodeURIComponent(assetVersion);
@@ -9,17 +9,17 @@ const translationsReady=fetch(dataURL('translations.json')).then(r=>{if(!r.ok)th
 function localizedDescription(r,translations){return language==='hy'?(translations.descriptions[r.id||r.event_id]||r.description||r.title):(r.description||r.title)}
 function localizedActor(r,translations){const a=r.actor||r.publisher||'Unknown';return language==='hy'?(translations.actors[a]||tr(a)):a}
 const armenian={
- "V19 · Discourse Lab":"V19 · Խոսույթի հետազոտություն",
+ "Discourse Lab":"V19 · Խոսույթի հետազոտություն",
  "V19 · DISCOURSE LAB":"V19 · ԽՈՍՈՒՅԹԻ ՀԵՏԱԶՈՏՈՒԹՅՈՒՆ",
  "From headlines to source evidence":"Վերնագրերից մինչև սկզբնաղբյուր",
  "Open V19":"Բացել V19-ը",
  "Article-body extraction, source-linked evaluative-language contexts, and a temporally held-out bilingual publication-genre benchmark with a lexical shortcut audit. Nearby cues are not verified political stance.":"Հոդվածի տեքստի մշակում, սկզբնաղբյուրներով գնահատողական բառային համատեքստեր և երկլեզու հրապարակման ժանրի ժամանակային փորձարկում։ Բառային ազդակները հաստատված քաղաքական դիրքորոշումներ չեն։",
- "V18 · Corpus Atlas":"V18 · Հրապարակումների ատլաս",
+ "Corpus Atlas":"V18 · Հրապարակումների ատլաս",
  "V18 · CORPUS ATLAS":"V18 · ՀՐԱՊԱՐԱԿՈՒՄՆԵՐԻ ԱՏԼԱՍ",
  "Explore the political corpus":"Ուսումնասիրել քաղաքական հրապարակումները",
  "Open V18":"Բացել V18-ը",
  "Interactive networks, normalized mention trends, policy-topic comparisons, original source records and bilingual unsupervised topic discovery across the historical publication archive. Co-mentions are not inferred political relationships.":"Ինտերակտիվ ցանցեր, հիշատակումների դինամիկա, թեմաների համեմատություն, բնօրինակ աղբյուրներ և երկլեզու թեմաների չվերահսկվող բացահայտում պատմական արխիվում։ Համատեղ հիշատակումները քաղաքական կապերի ապացույց չեն։",
- "V17 · Evidence Observatory":"V17 · Ապացույցների դիտարան",
+ "Evidence Observatory":"V17 · Ապացույցների դիտարան",
  "V17 · EVIDENCE OBSERVATORY":"V17 · ԱՊԱՑՈՒՅՑՆԵՐԻ ԴԻՏԱՐԱՆ",
  "Explore the documented research":"Ուսումնասիրել փաստագրված հետազոտությունը",
  "Open V17":"Բացել V17-ը",
@@ -163,7 +163,8 @@ Object.assign(armenian,{"Claims and commitments":"Պնդումներ և հանձ
 Object.assign(armenian,{"NLP research lab":"Տեքստային վերլուծության լաբորատորիա","Controlled multilingual classifier experiment":"Վերահսկվող բազմալեզու դասակարգչի փորձարկում","192 hypothetical examples, two classification tasks, eight training and four held-out scenarios. Inspect English and Armenian performance, confusion matrices and individual errors. No real-speaker accuracy is inferred.":"192 հիպոթետիկ օրինակ, երկու դասակարգման առաջադրանք, ութ ուսուցման և չորս առանձնացված սցենար։ Դիտեք անգլերեն ու հայերեն արդյունքները, սխալների մատրիցները և առանձին սխալները։ Իրական խոսողների վերաբերյալ ճշգրտություն չի ենթադրվում։","Open NLP research lab":"Բացել տեքստային վերլուծության լաբորատորիան"});
 Object.assign(armenian, {"V21 · Political Atlas":"V21 · Քաղաքական ատլաս","V21 · POLITICAL ATLAS":"V21 · ՔԱՂԱՔԱԿԱՆ ԱՏԼԱՍ","Politics, mapped.":"Քաղաքականությունը՝ տվյալների միջոցով։","Open V21":"Բացել V21","Explore election results, temporal political networks, position timelines, documented outcomes and measured model performance in one interactive workspace.":"Ընտրական արդյունքներ, ժամանակային քաղաքական ցանցեր, դիրքորոշումներ, փաստագրված արդյունքներ և մոդելների չափված կատարողականություն։"});
 Object.assign(armenian, {"V20 · Political Profiles":"V20 · Քաղաքական գործիչներ","V20 · POLITICAL PROFILES":"V20 · ՔԱՂԱՔԱԿԱՆ ԳՈՐԾԻՉՆԵՐ","Politics through documented evidence":"Քաղաքականությունը փաստագրված ապացույցների միջոցով","Open V20":"Բացել V20","Actor profiles, case-level evidence replay, bilingual name-match audit, scope-aware statement comparisons and a known-source retrieval experiment on the full archive.":"Գործիչների էջեր, դեպքերի ապացույցների վերարտադրում, երկլեզու անվան համեմատություն, հայտարարությունների համատեքստային համեմատություն և ամբողջ արխիվի աղբյուրների որոնման փորձարկում։"});
+Object.assign(armenian, {"SOURCE ARCHIVE": "ՍԿԶԲՆԱՂԲՅՈՒՐՆԵՐԻ ՇՏԵՄԱՐԱՆ", "Search the evidence.": "Որոնել ապացույցները։", "Browse original publications, filter curated events, compare source records and export evidence for further research.": "Դիտել բնօրինակ հրապարակումները, զտել ընտրված իրադարձությունները, համեմատել աղբյուրները և ներբեռնել տվյալները։", "Explore publications": "Ուսումնասիրել հրապարակումները", "Back to Political Atlas": "Վերադառնալ քաղաքական ատլաս", "Political Atlas": "Քաղաքական ատլաս", "Publications": "Հրապարակումներ"});
 function tr(s){return language==='hy'?(armenian[s]||s):s;}
-(function(){document.documentElement.lang=language;const active=document.getElementById('language-'+language);active.setAttribute('aria-current','page');if(language==='hy'){const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);while(walker.nextNode()){const n=walker.currentNode;const s=n.nodeValue.trim();if(s&&armenian[s])n.nodeValue=n.nodeValue.replace(s,armenian[s]);}document.getElementById('search').placeholder='Արցախ, ԵՄ, հրադադար…';}})();
+(function(){document.documentElement.lang=language;const active=document.getElementById('language-'+language);active.setAttribute('aria-current','page');document.querySelectorAll('a[href$=".html"]').forEach(a=>{const u=new URL(a.href);if(u.origin===location.origin){u.searchParams.set('lang',language);a.href=u.href}});if(language==='hy'){const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);while(walker.nextNode()){const n=walker.currentNode;const s=n.nodeValue.trim();if(s&&armenian[s])n.nodeValue=n.nodeValue.replace(s,armenian[s]);}document.getElementById('search').placeholder='Արցախ, ԵՄ, հրադադար…';}})();
 
 

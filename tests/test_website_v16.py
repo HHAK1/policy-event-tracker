@@ -86,6 +86,7 @@ class V16Tests(unittest.TestCase):
             with self.assertRaises(ValueError):ingest(db,[bad])
             self.assertEqual(len(as_of(db,'2021-12-31')),36)
     def test_page(self):
-        self.assertIn('research-v16.html',(self.out/'index.html').read_text())
-        self.assertNotIn('__VERSION__',(self.out/'research-v16.html').read_text())
+        self.assertIn('fiscal-research.html',(self.out/'index.html').read_text())
+        self.assertIn('location.replace("fiscal-research.html"',(self.out/'research-v16.html').read_text())
+        self.assertNotIn('__VERSION__',(self.out/'fiscal-research.html').read_text())
 if __name__=='__main__':unittest.main()

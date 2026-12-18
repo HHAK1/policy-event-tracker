@@ -6,7 +6,7 @@ const lang=(new URLSearchParams(location.search).get('lang')||remembered||'en')=
 try{localStorage.setItem('apw-language',lang)}catch{}
 document.documentElement.lang=lang;$('lang-'+lang).setAttribute('aria-current','page');
 if(lang==='hy')document.querySelectorAll('[data-hy]').forEach(x=>x.textContent=x.dataset.hy);
-document.querySelectorAll('a[href$=".html"]').forEach(a=>{const u=new URL(a.href);if(u.origin===location.origin){u.searchParams.set('lang',lang);a.href=u.href}});
+document.querySelectorAll('a[href$=".html"],a[href="./"]').forEach(a=>{const u=new URL(a.href);if(u.origin===location.origin){u.searchParams.set('lang',lang);a.href=u.href}});
 const version=new URL(document.currentScript.src).searchParams.get('v')||'dev';
 const get=async name=>{const r=await fetch('data/'+name+'?v='+encodeURIComponent(version));if(!r.ok)throw Error(name);return r.json()};
 const url=s=>{try{const u=new URL(s);return u.protocol==='https:'?E(u.href):'#'}catch{return '#'}},link=(u,v)=>'<a href="'+url(u)+'" target="_blank" rel="noopener noreferrer">'+E(v)+'</a>';

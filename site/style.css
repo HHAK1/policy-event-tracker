@@ -14,3 +14,10 @@
 textarea{display:block;width:100%;margin-top:5px;border:1px solid #b8c5d0;border-radius:7px;padding:10px;font:inherit;font-size:16px;color:var(--ink);resize:vertical}[hidden]{display:none!important}
 
 .v14-distributions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 20px;margin-top:18px;padding:12px;background:#f8fafc;border:1px solid var(--line);border-radius:8px}.v14-bar{display:grid;grid-template-columns:minmax(90px,130px) minmax(0,1fr) 44px;align-items:center;gap:8px;font-size:12px}.v14-bar strong{text-align:right;font-variant-numeric:tabular-nums}.v14-target{font-weight:600;color:var(--accent);font-size:13px}.v14-statement h3{margin-top:8px}.v14-statement .meta{flex-wrap:wrap}#model-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#model-results h3{overflow-wrap:anywhere}#matrix table td:not(:first-child){font-variant-numeric:tabular-nums;text-align:center}#matrix table th{min-width:76px}#error-list{max-height:620px;overflow:auto}@media(max-width:680px){.v14-distributions,#model-results{grid-template-columns:1fr}.v14-bar{grid-template-columns:minmax(85px,115px) minmax(0,1fr) 40px}}
+/* The focused source archive shares the atlas palette and typography. */
+.archive-workspace{--ink:#172e3b;--muted:#60717a;--line:#dce4df;--accent:#236e72;--bg:#f3f5f2}
+.archive-workspace .shell{max-width:1440px;padding-left:40px;padding-right:40px}
+.archive-workspace .hero,.archive-workspace .brand-mark,.archive-workspace .language-switch a[aria-current=page]{background:#102d38}
+.archive-workspace .hero h1,.archive-workspace h2{font-family:Georgia,"Times New Roman",serif;font-weight:400}.archive-workspace .primary{background:#d9b677;color:#192f37}.archive-workspace .hero .eyebrow{color:#c7c7a6}
+@media(max-width:900px){.archive-workspace .shell{padding-left:22px;padding-right:22px}}
+@media(max-width:620px){.archive-workspace .shell{padding-left:12px;padding-right:12px}.archive-workspace .nav{flex-wrap:wrap;padding-top:8px;padding-bottom:8px}.archive-workspace .nav-tools{flex-wrap:wrap;gap:8px}.archive-workspace header{position:static}.archive-workspace .hero{padding:24px 20px}}

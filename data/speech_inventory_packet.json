@@ -1,0 +1,2228 @@
+{
+  "schema": "apw-speech-inventory-v1",
+  "archive_run": 49716329485,
+  "archive_artifact": 16965636409,
+  "prior_pair_packet": "313e044780f8c0ae3667574c235a02ff993d5836136b4cae9e8616cff9f1a688",
+  "prior_family_count": 52,
+  "prior_families": [
+    "www.president.am/statements-and-messages/item/2013/03/19/president-serzh-sargsyan-letter-cinema",
+    "www.president.am/statements-and-messages/item/2013/05/08/president-serzh-satgsyan-meeting-members-of-new-government-speech",
+    "www.president.am/statements-and-messages/item/2014/09/17/president-serzh-sargsyan-visit-academy-speech",
+    "www.president.am/statements-and-messages/item/2014/09/21/president-serzh-sargsyan-september-21-speech",
+    "www.president.am/statements-and-messages/item/2014/10/13/president-serzh-sargsyan-speech-conference",
+    "www.president.am/statements-and-messages/item/2017/08/29/president-serzh-sargsyan-speech-at-the-meeting-with-childeren",
+    "www.president.am/statements-and-messages/item/2017/09/10/president-serzh-sargsyan-on-300th-anniversary-of-mekhitarist-congregation-establishment-on-saint-lazarus-island",
+    "www.president.am/statements-and-messages/item/2017/10/06/president-serzh-sargsyan-made-a-statement-on-armenian-russian-regional-congress",
+    "www.president.am/statements-and-messages/item/2017/12/22/president-serzh-sargsyans-speech-at-press-hosting-ceremony",
+    "www.president.am/statements-and-messages/item/2018/03/10/president-serzh-sargsyans-speech-at-the-opening-ceremony-of-the-fide-world-chess-candidates-tournament",
+    "www.president.am/statements-and-messages/item/2019/07/05/president-armen-sarkissians-message-for-the-constitution-day-",
+    "www.president.am/statements-and-messages/item/2019/09/21/president-armen-sarkissians-message",
+    "www.president.am/statements-and-messages/item/2020/05/28/president-armen-sarkissians-message",
+    "www.president.am/statements-and-messages/item/2020/09/27/president-armen-sarkissian-message-",
+    "www.president.am/statements-and-messages/item/2020/10/04/president-armen-sarkissians-message-",
+    "www.president.am/statements-and-messages/item/2020/10/05/president-armen-sarkissians-message-",
+    "www.president.am/statements-and-messages/item/2021/03/08/president-armen-sarkissians-message",
+    "www.president.am/statements-and-messages/item/2022/03/13/president-vahagn-khachaturyans-speech",
+    "www.president.am/statements-and-messages/item/2022/05/28/president-vahagn-khachaturyans-message",
+    "www.president.am/statements-and-messages/item/2022/12/07/president-vahagn-khachaturyans-congratulatory-message",
+    "www.president.am/statements-and-messages/item/2023/09/21/president-vahagn-khachaturyans-message",
+    "www.president.am/statements-and-messages/item/2023/11/29/president-vahagn-khachaturyans-message",
+    "www.president.am/statements-and-messages/item/2023/12/07/president-vahagn-khachaturyan-",
+    "www.president.am/statements-and-messages/item/2023/12/31/president-vahagn-khachaturyans-new-year-message",
+    "www.president.am/statements-and-messages/item/2024/03/08/president-vahagn-khachaturyans-message",
+    "www.president.am/statements-and-messages/item/2024/10/13/president-vahagn-khachaturyans-message",
+    "www.president.am/statements-and-messages/item/2025/04/07/president-vahagn-khachaturyans-message",
+    "www.president.am/statements-and-messages/item/2026/01/28/president-vahagn-khachaturyans-message",
+    "www.primeminister.am/interviews-and-press-conferences/item/2018/04/17/prime-minister-answered-the-questions-the-members-of-parliament",
+    "www.primeminister.am/interviews-and-press-conferences/item/2018/04/20/first-deputy-prime-minister-karen-karapetyans-interview",
+    "www.primeminister.am/interviews-and-press-conferences/item/2018/04/25/acting-prime-ministers-interview",
+    "www.primeminister.am/interviews-and-press-conferences/item/2018/04/27/interview-shanttv-karen-karapetyan",
+    "www.primeminister.am/interviews-and-press-conferences/item/2020/06/09/nikol-pashinyan-briefing",
+    "www.primeminister.am/interviews-and-press-conferences/item/2020/06/26/nikol-pashinyan-briefing",
+    "www.primeminister.am/interviews-and-press-conferences/item/2020/07/06/nikol-pashinyan-briefing",
+    "www.primeminister.am/interviews-and-press-conferences/item/2020/07/29/nikol-pashinyan-briefing",
+    "www.primeminister.am/interviews-and-press-conferences/item/2020/10/03/nikol-pashinyan-interview-aljazeera",
+    "www.primeminister.am/interviews-and-press-conferences/item/2020/10/07/nikol-pashinyan-interview-rbk",
+    "www.primeminister.am/interviews-and-press-conferences/item/2020/10/08/nikol-pashinyan-interview-spiegel",
+    "www.primeminister.am/interviews-and-press-conferences/item/2020/12/16/nikol-pashinyan-interview",
+    "www.primeminister.am/interviews-and-press-conferences/item/2021/04/06/nikol-pashinyan-interview-ria-novosti",
+    "www.primeminister.am/interviews-and-press-conferences/item/2023/03/14/nikol-pashinyan-press-conference",
+    "www.primeminister.am/interviews-and-press-conferences/item/2023/05/22/nikol-pashinyan-press-conference",
+    "www.primeminister.am/interviews-and-press-conferences/item/2023/07/21/nikol-pashinyan-interview-france-press-agence",
+    "www.primeminister.am/interviews-and-press-conferences/item/2023/10/10/nikol-pashinyan-interview-petros-ghazaryan",
+    "www.primeminister.am/interviews-and-press-conferences/item/2023/10/25/nikol-pashinyan-interview-the-well-street-journal",
+    "www.primeminister.am/interviews-and-press-conferences/item/2023/11/24/nikol-pashinyan-24-11-2023",
+    "www.primeminister.am/interviews-and-press-conferences/item/2024/11/22/nikol-pashinyan-interview",
+    "www.primeminister.am/statements-and-messages/item/2018/10/10/nikol-pashinyan-participated-business-forum",
+    "www.primeminister.am/statements-and-messages/item/2024/12/13/nikol-pashinyan-eurasian-intergovernmental-council-meeting",
+    "www.primeminister.am/statements-and-messages/item/2025/08/23/nikol-pashinyan-message",
+    "www.primeminister.am/statements-and-messages/item/2025/12/03/nikol-pashinyan-speech"
+  ],
+  "archive_candidates": 2549,
+  "archive_url_families": 1312,
+  "seed": 12001,
+  "requested_per_office": 120,
+  "rows": [
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/12/19/Nikol-Pashinyan-Interview-Petros-Ghazaryan/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2023/12/19/nikol-pashinyan-interview-petros-ghazaryan",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2023-12-19",
+      "period": "artsakh_crisis"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2023/11/18/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2023/11/18/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2023-11-18",
+      "period": "artsakh_crisis"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/09/19/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2023/09/19/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2023-09-19",
+      "period": "artsakh_crisis"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/08/01/Nikol-Pashinyan-interview-Euronews/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2023/08/01/nikol-pashinyan-interview-euronews",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2023-08-01",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2020/12/04/Nikol-Pashinyan-EAEU-speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2020/12/04/nikol-pashinyan-eaeu-speech",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2020-12-04",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/07/25/Nikol-Pashinyan-Press-Conference/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2023/07/25/nikol-pashinyan-press-conference",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2023-07-25",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/04/06/Cabinet-meeting-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2023/04/06/cabinet-meeting-speech",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2023-04-06",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2018/04/19/Prime-Minister-Serzh-Sargsyans-interview-to-Shant/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2018/04/19/prime-minister-serzh-sargsyans-interview-to-shant",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2018-04-19",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2018/04/17/Prime-Minister-Serzh-Sargsyans-final-speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2018/04/17/prime-minister-serzh-sargsyans-final-speech",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2018-04-17",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2018/04/24/Acting-Prime-Ministers-address-on-the-Commemoration-Day-for-the-victims-of-the-Armenian-Genocide/",
+      "family": "www.primeminister.am/statements-and-messages/item/2018/04/24/acting-prime-ministers-address-on-the-commemoration-day-for-the-victims-of-the-armenian-genocide",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2018-04-24",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/06/13/Nikol-Pashinyan-briefing/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/06/13/nikol-pashinyan-briefing",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-06-13",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2019/06/06/Nikol-Pashinyan-Armenian-community/",
+      "family": "www.primeminister.am/statements-and-messages/item/2019/06/06/nikol-pashinyan-armenian-community",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2019-06-06",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2019/05/08/Nikol-Pashinyan-Press-Conference/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2019/05/08/nikol-pashinyan-press-conference",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2019-05-08",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2020/07/01/Nikol-Pashinyan-message/",
+      "family": "www.primeminister.am/statements-and-messages/item/2020/07/01/nikol-pashinyan-message",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2020-07-01",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2026/10/17/Nikol-Pashinyan-President-of-Kyrgyzstan-Annuansment/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2026/10/17/nikol-pashinyan-president-of-kyrgyzstan-annuansment",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2026-10-17",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2024/04/27/Nikol-Pashinyan-Congratulations/",
+      "family": "www.primeminister.am/statements-and-messages/item/2024/04/27/nikol-pashinyan-congratulations",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2024-04-27",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2025/11/27/Nikol-Pashinyan-briefing/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2025/11/27/nikol-pashinyan-briefing",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2025-11-27",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2024/11/13/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2024/11/13/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2024-11-13",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/10/02/Nikol-Pashinyan-interview-Le-Figaro/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/10/02/nikol-pashinyan-interview-le-figaro",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-10-02",
+      "period": "war"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2020/10/03/Nikol-Pashinyan-message/",
+      "family": "www.primeminister.am/statements-and-messages/item/2020/10/03/nikol-pashinyan-message",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2020-10-03",
+      "period": "war"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/10/23/Nikol-Pashinyan-interview-EFE/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/10/23/nikol-pashinyan-interview-efe",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-10-23",
+      "period": "war"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2020/09/27/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2020/09/27/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2020-09-27",
+      "period": "war"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2023/10/13/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2023/10/13/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2023-10-13",
+      "period": "artsakh_crisis"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/09/21/Nikol-Pashinyan-Speech-21-09/",
+      "family": "www.primeminister.am/statements-and-messages/item/2023/09/21/nikol-pashinyan-speech-21-09",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2023-09-21",
+      "period": "artsakh_crisis"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/09/11/Nikol-Pashinyan-Interview-Petros-Ghazaryan/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2023/09/11/nikol-pashinyan-interview-petros-ghazaryan",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2023-09-11",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2021/01/28/Nikol-Pashinyan-visit-to-Ministry-of-Defense/",
+      "family": "www.primeminister.am/statements-and-messages/item/2021/01/28/nikol-pashinyan-visit-to-ministry-of-defense",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2021-01-28",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2021/04/06/Nikol-Pashinyan-interview-Interfax/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2021/04/06/nikol-pashinyan-interview-interfax",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2021-04-06",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/08/11/Cabinet-meeting-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2023/08/11/cabinet-meeting-speech",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2023-08-11",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2018/04/17/serzh-sargsyan-final-speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2018/04/17/serzh-sargsyan-final-speech",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2018-04-17",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2018/04/17/parliament-speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2018/04/17/parliament-speech",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2018-04-17",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2018/09/08/Nikol-Pashinyan-interview-Zinuj/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2018/09/08/nikol-pashinyan-interview-zinuj",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2018-09-08",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2018/09/24/Nikol-Pashinyan-speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2018/09/24/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2018-09-24",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/08/05/Nikol-Pashinyan-briefing/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/08/05/nikol-pashinyan-briefing",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-08-05",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2020/01/31/Nikol-Pashinyan-meeting-of-the-Eurasian-Intergovernmental-Council/",
+      "family": "www.primeminister.am/statements-and-messages/item/2020/01/31/nikol-pashinyan-meeting-of-the-eurasian-intergovernmental-council",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2020-01-31",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2026/03/04/Nikol-Pashinyan-Irakli-Kobakhidze-Joint-Statement/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2026/03/04/nikol-pashinyan-irakli-kobakhidze-joint-statement",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2026-03-04",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2024/08/23/Nikol-Pashinyan-Announcement/",
+      "family": "www.primeminister.am/statements-and-messages/item/2024/08/23/nikol-pashinyan-announcement",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2024-08-23",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2026/05/05/Nikol-Pashinyan-joint-statement/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2026/05/05/nikol-pashinyan-joint-statement",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2026-05-05",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2026/12/10/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2026/12/10/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2026-12-10",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/10/07/Nikol-Pashinyan-interview/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/10/07/nikol-pashinyan-interview",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-10-07",
+      "period": "war"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2020/10/21/Nikol-Pashinyan/",
+      "family": "www.primeminister.am/statements-and-messages/item/2020/10/21/nikol-pashinyan",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2020-10-21",
+      "period": "war"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/10/31/Nikol-Pashinyan-Interview-Al-Arabiya/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/10/31/nikol-pashinyan-interview-al-arabiya",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-10-31",
+      "period": "war"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2020/10/14/Nikol-Pashinyan-message-to-the-nation/",
+      "family": "www.primeminister.am/statements-and-messages/item/2020/10/14/nikol-pashinyan-message-to-the-nation",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2020-10-14",
+      "period": "war"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2023/10/17/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2023/10/17/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2023-10-17",
+      "period": "artsakh_crisis"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/12/06/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2023/12/06/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2023-12-06",
+      "period": "artsakh_crisis"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2021/01/04/Nikol-Pashinyan-04-01/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2021/01/04/nikol-pashinyan-04-01",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2021-01-04",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2021/05/09/Nikol-Pashinyan-Message/",
+      "family": "www.primeminister.am/statements-and-messages/item/2021/05/09/nikol-pashinyan-message",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2021-05-09",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2022/09/30/Nikol-Pashinyan-Interview-Puclic-Television/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2022/09/30/nikol-pashinyan-interview-puclic-television",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2022-09-30",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2021/05/10/Nikol-Pashinyan-Speech./",
+      "family": "www.primeminister.am/statements-and-messages/item/2021/05/10/nikol-pashinyan-speech.",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2021-05-10",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/06/22/Nikol-Pashinyan-briefing/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/06/22/nikol-pashinyan-briefing",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-06-22",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2018/10/21/Nikol-Pashinyan-Holy-Liturgy/",
+      "family": "www.primeminister.am/statements-and-messages/item/2018/10/21/nikol-pashinyan-holy-liturgy",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2018-10-21",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/02/20/Nikol-Pashinyan-Interview/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/02/20/nikol-pashinyan-interview",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-02-20",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2019/08/28/Nikol-Pashinyan-meeting/",
+      "family": "www.primeminister.am/statements-and-messages/item/2019/08/28/nikol-pashinyan-meeting",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2019-08-28",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2026/08/27/Nikol-Pashinyan-briefing/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2026/08/27/nikol-pashinyan-briefing",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2026-08-27",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2024/07/05/Nikol-Pashinyan-message-Constitution-Day/",
+      "family": "www.primeminister.am/statements-and-messages/item/2024/07/05/nikol-pashinyan-message-constitution-day",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2024-07-05",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2026/06/18/Nikol-Pashinyan-briefing/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2026/06/18/nikol-pashinyan-briefing",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2026-06-18",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2024/09/23/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2024/09/23/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2024-09-23",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/09/29/Nikol-Pashinyan-interview-The-Spectator/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/09/29/nikol-pashinyan-interview-the-spectator",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-09-29",
+      "period": "war"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2020/10/27/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2020/10/27/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2020-10-27",
+      "period": "war"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/10/07/Nikol-Pashinyan-interview-BBC/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/10/07/nikol-pashinyan-interview-bbc",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-10-07",
+      "period": "war"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2020/09/27/Nikol-Pashinyan-message/",
+      "family": "www.primeminister.am/statements-and-messages/item/2020/09/27/nikol-pashinyan-message",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2020-09-27",
+      "period": "war"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2023/09/21/Nikol-Pashinyan-21-09-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2023/09/21/nikol-pashinyan-21-09-speech",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2023-09-21",
+      "period": "artsakh_crisis"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/09/28/Cabinet-meeting-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2023/09/28/cabinet-meeting-speech",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2023-09-28",
+      "period": "artsakh_crisis"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/11/13/Nikol-Pashinyan-Interview/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/11/13/nikol-pashinyan-interview",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-11-13",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2023/04/13/Cabinet-meeting-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2023/04/13/cabinet-meeting-speech",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2023-04-13",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2022/01/24/Nikol-Pashinyan-Press-Conference/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2022/01/24/nikol-pashinyan-press-conference",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2022-01-24",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2021/05/10/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2021/05/10/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2021-05-10",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2019/10/24/Nikol-Pashinyan-Interview/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2019/10/24/nikol-pashinyan-interview",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2019-10-24",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2018/07/13/Nikol-Pashinyan-Armenian-Church-in-Brussels/",
+      "family": "www.primeminister.am/statements-and-messages/item/2018/07/13/nikol-pashinyan-armenian-church-in-brussels",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2018-07-13",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/03/18/Nikol-Pashinyan-Interview/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/03/18/nikol-pashinyan-interview",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-03-18",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2019/05/07/Nikol-Pashinyan-visit-to-Arm-Radio/",
+      "family": "www.primeminister.am/statements-and-messages/item/2019/05/07/nikol-pashinyan-visit-to-arm-radio",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2019-05-07",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2026/10/08/Nikol-Pashinyan-briefing/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2026/10/08/nikol-pashinyan-briefing",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2026-10-08",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2024/10/28/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2024/10/28/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2024-10-28",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2026/09/11/Nikol-Pashinyan-briefing/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2026/09/11/nikol-pashinyan-briefing",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2026-09-11",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2025/04/26/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2025/04/26/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2025-04-26",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/11/01/Nikol-Pashinyan-interview-Al-Jazeera/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/11/01/nikol-pashinyan-interview-al-jazeera",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-11-01",
+      "period": "war"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2020/09/27/Cabinet-meeting-Speech-27-09/",
+      "family": "www.primeminister.am/statements-and-messages/item/2020/09/27/cabinet-meeting-speech-27-09",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2020-09-27",
+      "period": "war"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/10/25/Nikol-Pashinyan-interview-WION/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/10/25/nikol-pashinyan-interview-wion",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-10-25",
+      "period": "war"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2023/09/20/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2023/09/20/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2023-09-20",
+      "period": "artsakh_crisis"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/10/30/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2023/10/30/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2023-10-30",
+      "period": "artsakh_crisis"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2022/06/27/Nikol-Pashinyan-Press-Conference/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2022/06/27/nikol-pashinyan-press-conference",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2022-06-27",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2021/08/24/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2021/08/24/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2021-08-24",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/09/13/Nikol-Pashinyan-Interview-POLITICO-Europe/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2023/09/13/nikol-pashinyan-interview-politico-europe",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2023-09-13",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2021/11/11/Cabinet-meeting-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2021/11/11/cabinet-meeting-speech",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2021-11-11",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2018/05/09/Prime-Minister-Nikol-Pashinyans-press-conferance/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2018/05/09/prime-minister-nikol-pashinyans-press-conferance",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2018-05-09",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2020/04/14/Nikol-Pashinyan-meeting-EAEU/",
+      "family": "www.primeminister.am/statements-and-messages/item/2020/04/14/nikol-pashinyan-meeting-eaeu",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2020-04-14",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/06/16/Nikol-Pashinyan-briefing/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/06/16/nikol-pashinyan-briefing",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-06-16",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2018/09/22/K8uOX6PcFIo/",
+      "family": "www.primeminister.am/statements-and-messages/item/2018/09/22/k8uox6pcfio",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2018-09-22",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2026/03/26/Nikol-Pashinyan-briefing/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2026/03/26/nikol-pashinyan-briefing",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2026-03-26",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2025/12/09/Nikol-Pashinyan-German-Society-for-Foreign-Affairs/",
+      "family": "www.primeminister.am/statements-and-messages/item/2025/12/09/nikol-pashinyan-german-society-for-foreign-affairs",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2025-12-09",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2024/04/22/Nikol-Pashinyan-interview/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2024/04/22/nikol-pashinyan-interview",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2024-04-22",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2024/05/28/Nikol-Pashinyan-Congratulation-May-28/",
+      "family": "www.primeminister.am/statements-and-messages/item/2024/05/28/nikol-pashinyan-congratulation-may-28",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2024-05-28",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/10/10/Nikol-Pashinyan-interview/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/10/10/nikol-pashinyan-interview",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-10-10",
+      "period": "war"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/10/15/Nikol-Pashinyan-interview-RT/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/10/15/nikol-pashinyan-interview-rt",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-10-15",
+      "period": "war"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2023/09/24/Nikol-Pashinyan-messages/",
+      "family": "www.primeminister.am/statements-and-messages/item/2023/09/24/nikol-pashinyan-messages",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2023-09-24",
+      "period": "artsakh_crisis"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/09/22/Cabinet-meeting-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2023/09/22/cabinet-meeting-speech",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2023-09-22",
+      "period": "artsakh_crisis"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/09/02/Nikol-Pashinyan-interview-La-Republica/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2023/09/02/nikol-pashinyan-interview-la-republica",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2023-09-02",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2021/02/25/Nikol-Pashinyan-Speech./",
+      "family": "www.primeminister.am/statements-and-messages/item/2021/02/25/nikol-pashinyan-speech.",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2021-02-25",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/07/24/Nikol-Pashinyan/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2023/07/24/nikol-pashinyan",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2023-07-24",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2021/02/25/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2021/02/25/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2021-02-25",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/05/16/Nikol-Pashinyan-Press-Conference/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/05/16/nikol-pashinyan-press-conference",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-05-16",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2019/08/25/Nikol-Pashinyan-Gyumri/",
+      "family": "www.primeminister.am/statements-and-messages/item/2019/08/25/nikol-pashinyan-gyumri",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2019-08-25",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/06/21/Nikol-Pashinyan-interview-MIR/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2018/06/21/nikol-pashinyan-interview-mir",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2018-06-21",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2018/05/23/Prime-Minister-Nikol-Pashinyan-participated-in-UITE-event/",
+      "family": "www.primeminister.am/statements-and-messages/item/2018/05/23/prime-minister-nikol-pashinyan-participated-in-uite-event",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2018-05-23",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2025/02/10/Nikol-Pashinyan-article/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2025/02/10/nikol-pashinyan-article",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2025-02-10",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2026/04/15/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2026/04/15/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2026-04-15",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2026/02/10/Nikol-Pashinyan-interview/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2026/02/10/nikol-pashinyan-interview",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2026-02-10",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2024/10/24/Nikol-Pashinyan-Speech-BRICS/",
+      "family": "www.primeminister.am/statements-and-messages/item/2024/10/24/nikol-pashinyan-speech-brics",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2024-10-24",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/10/09/Nikol-Pashinyan-interview-La-Republica/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/10/09/nikol-pashinyan-interview-la-republica",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-10-09",
+      "period": "war"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/09/28/Nikol-Pashinyan-interview-H1/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/09/28/nikol-pashinyan-interview-h1",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-09-28",
+      "period": "war"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2023/11/16/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2023/11/16/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2023-11-16",
+      "period": "artsakh_crisis"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/10/26/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2023/10/26/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2023-10-26",
+      "period": "artsakh_crisis"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2021/10/04/Nikol-Pashinyan-Press-Conference/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2021/10/04/nikol-pashinyan-press-conference",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2021-10-04",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2022/11/23/Nikol-Pashinyan-CSTO-meeting/",
+      "family": "www.primeminister.am/statements-and-messages/item/2022/11/23/nikol-pashinyan-csto-meeting",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2022-11-23",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/12/27/Nikol-Pashinyan-Interview-Petros-Ghazaryan/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/12/27/nikol-pashinyan-interview-petros-ghazaryan",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-12-27",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2022/09/19/Nikol-Pashinyan-Speech/",
+      "family": "www.primeminister.am/statements-and-messages/item/2022/09/19/nikol-pashinyan-speech",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2022-09-19",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2018/11/20/Nikol-Pashinyan-Conference/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2018/11/20/nikol-pashinyan-conference",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2018-11-20",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2018/10/07/Nikol-Pashinyan-visit-to-Ejmiatsin/",
+      "family": "www.primeminister.am/statements-and-messages/item/2018/10/07/nikol-pashinyan-visit-to-ejmiatsin",
+      "office": "pm",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2018-10-07",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/06/05/Nikol-Pashinyan-briefing/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2020/06/05/nikol-pashinyan-briefing",
+      "office": "pm",
+      "language": "hy",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2020-06-05",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2019/11/20/Nikol-Pashinyan-Armenian-Church-of-Milan-Armenian-Community/",
+      "family": "www.primeminister.am/statements-and-messages/item/2019/11/20/nikol-pashinyan-armenian-church-of-milan-armenian-community",
+      "office": "pm",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2019-11-20",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2026/10/22/Nikol-Pashinyan-briefing/",
+      "family": "www.primeminister.am/interviews-and-press-conferences/item/2026/10/22/nikol-pashinyan-briefing",
+      "office": "pm",
+      "language": "en",
+      "section": "interviews-and-press-conferences",
+      "publication_date": "2026-10-22",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2023/01/28/President-Vahagn-Khachaturyans-message-message-on-the-Army-Day/",
+      "family": "www.president.am/statements-and-messages/item/2023/01/28/president-vahagn-khachaturyans-message-message-on-the-army-day",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2023-01-28",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2022/09/13/Announcement/",
+      "family": "www.president.am/statements-and-messages/item/2022/09/13/announcement",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2022-09-13",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2013/05/28/Address-by-President-Serzh-Sargsyan-on-occasion-of-the-Republic-day/",
+      "family": "www.president.am/statements-and-messages/item/2013/05/28/address-by-president-serzh-sargsyan-on-occasion-of-the-republic-day",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2013-05-28",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2013/10/11/President-Serzh-Sargsyan-speech-to-conference-Armenology-participants/",
+      "family": "www.president.am/statements-and-messages/item/2013/10/11/president-serzh-sargsyan-speech-to-conference-armenology-participants",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2013-10-11",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2016/09/16/President-Serzh-Sargsyan-speech-Kyrgyzstan/",
+      "family": "www.president.am/statements-and-messages/item/2016/09/16/president-serzh-sargsyan-speech-kyrgyzstan",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2016-09-16",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/07/13/President-Serzh-Sargsyan-speech-at-final-of-discussions-of-Ditaket-Esem-Pativunem/",
+      "family": "www.president.am/statements-and-messages/item/2017/07/13/president-serzh-sargsyan-speech-at-final-of-discussions-of-ditaket-esem-pativunem",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2017-07-13",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2018/09/02/President-Armen-Sarkissian-sent-a-congratulatory-message-on-the-occasion-of-Artsakh-Day/",
+      "family": "www.president.am/statements-and-messages/item/2018/09/02/president-armen-sarkissian-sent-a-congratulatory-message-on-the-occasion-of-artsakh-day",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2018-09-02",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2020/02/20/President-Armen-Sarkissians-message--/",
+      "family": "www.president.am/statements-and-messages/item/2020/02/20/president-armen-sarkissians-message--",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2020-02-20",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2024/05/01/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2024/05/01/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2024-05-01",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2026/10/27/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2026/10/27/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2026-10-27",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2020/11/06/President-Armen-Sarkissians-message-/",
+      "family": "www.president.am/statements-and-messages/item/2020/11/06/president-armen-sarkissians-message-",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2020-11-06",
+      "period": "war"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2023/02/27/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2023/02/27/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2023-02-27",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2021/09/01/President-Armen-Sarkissians-congratulatory-message-on-the-occasion-of-Knowledge-and-Schooling-Day-/",
+      "family": "www.president.am/statements-and-messages/item/2021/09/01/president-armen-sarkissians-congratulatory-message-on-the-occasion-of-knowledge-and-schooling-day-",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2021-09-01",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2011/03/11/news-88/",
+      "family": "www.president.am/statements-and-messages/item/2011/03/11/news-88",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2011-03-11",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2012/09/19/President-Serzh-Sargsyan-Komitas-museum-speech/",
+      "family": "www.president.am/statements-and-messages/item/2012/09/19/president-serzh-sargsyan-komitas-museum-speech",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2012-09-19",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2017/04/20/President-Serzh-Sargsyan-speech-at-the-Nation-Army-2017-congress/",
+      "family": "www.president.am/statements-and-messages/item/2017/04/20/president-serzh-sargsyan-speech-at-the-nation-army-2017-congress",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2017-04-20",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/04/07/President-Serzh-Sargsyan-sent-congratulatory-message-on-the-occasion-of-Motherhood-and-Beauty-Day/",
+      "family": "www.president.am/statements-and-messages/item/2017/04/07/president-serzh-sargsyan-sent-congratulatory-message-on-the-occasion-of-motherhood-and-beauty-day",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2017-04-07",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2020/04/11/President-Armen-Sarkissians-message--/",
+      "family": "www.president.am/statements-and-messages/item/2020/04/11/president-armen-sarkissians-message--",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2020-04-11",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2020/09/21/President-Armen-Sarkissian/",
+      "family": "www.president.am/statements-and-messages/item/2020/09/21/president-armen-sarkissian",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2020-09-21",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2026/05/01/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2026/05/01/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2026-05-01",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2024/01/28/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2024/01/28/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2024-01-28",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2021/11/02/President-Armen-Sarkissians-speech-in-COP26-/",
+      "family": "www.president.am/statements-and-messages/item/2021/11/02/president-armen-sarkissians-speech-in-cop26-",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2021-11-02",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2023/07/05/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2023/07/05/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2023-07-05",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2010/06/19/news-65/",
+      "family": "www.president.am/statements-and-messages/item/2010/06/19/news-65",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2010-06-19",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2012/06/07/news-129/",
+      "family": "www.president.am/statements-and-messages/item/2012/06/07/news-129",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2012-06-07",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2018/01/16/President-Serzh-Sargsyan-speech-on-awarding-Homeland-Medal-to-Hovhannes-Chekijyan/",
+      "family": "www.president.am/statements-and-messages/item/2018/01/16/president-serzh-sargsyan-speech-on-awarding-homeland-medal-to-hovhannes-chekijyan",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2018-01-16",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/11/15/President-Serzh-Sargsyan-speech-delivered-at-the-opening-of-the-Days-of-Armenian-Culture-in-Russia/",
+      "family": "www.president.am/statements-and-messages/item/2017/11/15/president-serzh-sargsyan-speech-delivered-at-the-opening-of-the-days-of-armenian-culture-in-russia",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2017-11-15",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2018/05/21/President-Armen-Sarkissians-address/",
+      "family": "www.president.am/statements-and-messages/item/2018/05/21/president-armen-sarkissians-address",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2018-05-21",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2018/12/31/President-Armen-Sarkissian-message-on-the-occasion-of-New-Year/",
+      "family": "www.president.am/statements-and-messages/item/2018/12/31/president-armen-sarkissian-message-on-the-occasion-of-new-year",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2018-12-31",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2025/05/01/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2025/05/01/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2025-05-01",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2026/07/05/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2026/07/05/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2026-07-05",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2023/09/02/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2023/09/02/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2023-09-02",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2022/01/28/President-Armen-Sarkissians-message-on-the-Army-Day-/",
+      "family": "www.president.am/statements-and-messages/item/2022/01/28/president-armen-sarkissians-message-on-the-army-day-",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2022-01-28",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2010/06/22/news-66/",
+      "family": "www.president.am/statements-and-messages/item/2010/06/22/news-66",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2010-06-22",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2013/06/05/President-Serzh-Sargsyan-invited-a-meeting-of-the-National-Security-Council-speech/",
+      "family": "www.president.am/statements-and-messages/item/2013/06/05/president-serzh-sargsyan-invited-a-meeting-of-the-national-security-council-speech",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2013-06-05",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2016/10/26/President-Serzh-Sargsyan-visit-CIBJO-conference-speech/",
+      "family": "www.president.am/statements-and-messages/item/2016/10/26/president-serzh-sargsyan-visit-cibjo-conference-speech",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2016-10-26",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/02/28/President-Serzh-Sargsyan-remarks-at-the-Carnegie-Center/",
+      "family": "www.president.am/statements-and-messages/item/2017/02/28/president-serzh-sargsyan-remarks-at-the-carnegie-center",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2017-02-28",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2020/04/23/President-Armen-Sarkissian-message--/",
+      "family": "www.president.am/statements-and-messages/item/2020/04/23/president-armen-sarkissian-message--",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2020-04-23",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2018/09/21/President-Armen-Sarkissian-message-on-the-occasion-of-the-National-Day/",
+      "family": "www.president.am/statements-and-messages/item/2018/09/21/president-armen-sarkissian-message-on-the-occasion-of-the-national-day",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2018-09-21",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2025/12/31/President-Vahagn-Khachaturyans-New-Year-message/",
+      "family": "www.president.am/statements-and-messages/item/2025/12/31/president-vahagn-khachaturyans-new-year-message",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2025-12-31",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2026/05/08/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2026/05/08/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2026-05-08",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2022/05/01/President-Vahagn-Khachaturyans-message-on-the-occasion-of-Labor-Day/",
+      "family": "www.president.am/statements-and-messages/item/2022/05/01/president-vahagn-khachaturyans-message-on-the-occasion-of-labor-day",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2022-05-01",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2022/09/24/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2022/09/24/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2022-09-24",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2008/12/31/news-27/",
+      "family": "www.president.am/statements-and-messages/item/2008/12/31/news-27",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2008-12-31",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2015/11/10/President-Serzh-Sargsyan-congratulation-to-Dinamo-NGO-90-anniversary/",
+      "family": "www.president.am/statements-and-messages/item/2015/11/10/president-serzh-sargsyan-congratulation-to-dinamo-ngo-90-anniversary",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2015-11-10",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2016/04/23/Presdident-Serzh-Sargsyans-statement-at-genocide-forum/",
+      "family": "www.president.am/statements-and-messages/item/2016/04/23/presdident-serzh-sargsyans-statement-at-genocide-forum",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2016-04-23",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/05/09/President-Serzh-Sargsyan-address-on-on-the-occasion-of-Victory-and-Peace-Day/",
+      "family": "www.president.am/statements-and-messages/item/2017/05/09/president-serzh-sargsyan-address-on-on-the-occasion-of-victory-and-peace-day",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2017-05-09",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2020/05/01/President-Armen-Sarkissians-message-/",
+      "family": "www.president.am/statements-and-messages/item/2020/05/01/president-armen-sarkissians-message-",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2020-05-01",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2018/10/01/President-Armen-Sarkissian-message-on-the-occasion-of-the-elections/",
+      "family": "www.president.am/statements-and-messages/item/2018/10/01/president-armen-sarkissian-message-on-the-occasion-of-the-elections",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2018-10-01",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2026/04/07/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2026/04/07/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2026-04-07",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2025/04/19/President-Vahagn-Khachaturyan----/",
+      "family": "www.president.am/statements-and-messages/item/2025/04/19/president-vahagn-khachaturyan----",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2025-04-19",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2020/11/16/President-Armen-Sarkissians-message--/",
+      "family": "www.president.am/statements-and-messages/item/2020/11/16/president-armen-sarkissians-message--",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2020-11-16",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2020/12/31/President-Armen-Sarkissians-message/",
+      "family": "www.president.am/statements-and-messages/item/2020/12/31/president-armen-sarkissians-message",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2020-12-31",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2013/09/21/President-Serzh-Sargsyan-speech-on-the-occasion-of-Independence-Day/",
+      "family": "www.president.am/statements-and-messages/item/2013/09/21/president-serzh-sargsyan-speech-on-the-occasion-of-independence-day",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2013-09-21",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2013/07/05/President-Serzh-Sargsyan-speech-panarmenian-conferance/",
+      "family": "www.president.am/statements-and-messages/item/2013/07/05/president-serzh-sargsyan-speech-panarmenian-conferance",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2013-07-05",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2017/10/11/President-Serzh-Sargsyan-speech-at-CIS-council-meeting-in-Sochi/",
+      "family": "www.president.am/statements-and-messages/item/2017/10/11/president-serzh-sargsyan-speech-at-cis-council-meeting-in-sochi",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2017-10-11",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2016/11/05/President-Serzh-Sargsyan-speech-RPA-women-forum/",
+      "family": "www.president.am/statements-and-messages/item/2016/11/05/president-serzh-sargsyan-speech-rpa-women-forum",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2016-11-05",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2020/08/23/President-Armen-Sarkissian-Address-on-the-30th-anniversary-of-Declaration-of-Independence/",
+      "family": "www.president.am/statements-and-messages/item/2020/08/23/president-armen-sarkissian-address-on-the-30th-anniversary-of-declaration-of-independence",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2020-08-23",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2018/05/09/President-Armen-Sarkissians-address/",
+      "family": "www.president.am/statements-and-messages/item/2018/05/09/president-armen-sarkissians-address",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2018-05-09",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2025/05/28/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2025/05/28/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2025-05-28",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2025/01/05/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2025/01/05/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2025-01-05",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2021/09/02/President-Armen-Sarkissians-congratulatory-message-of-the-occasion-of-Artsakh-Independence-Day-/",
+      "family": "www.president.am/statements-and-messages/item/2021/09/02/president-armen-sarkissians-congratulatory-message-of-the-occasion-of-artsakh-independence-day-",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2021-09-02",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2022/09/01/President-Vahagn-Khachaturyans-congratulatory-message-on-the-occasion-of-Knowledge-and-Schooling-Day/",
+      "family": "www.president.am/statements-and-messages/item/2022/09/01/president-vahagn-khachaturyans-congratulatory-message-on-the-occasion-of-knowledge-and-schooling-day",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2022-09-01",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2012/02/18/news-122/",
+      "family": "www.president.am/statements-and-messages/item/2012/02/18/news-122",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2012-02-18",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2010/02/10/news-57/",
+      "family": "www.president.am/statements-and-messages/item/2010/02/10/news-57",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2010-02-10",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2018/03/05/President-Serzh-Sargsyans-congratulatory-message-to-the-the-new-members-of-the-Young-Homeland-Defenders/",
+      "family": "www.president.am/statements-and-messages/item/2018/03/05/president-serzh-sargsyans-congratulatory-message-to-the-the-new-members-of-the-young-homeland-defenders",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2018-03-05",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/12/21/President-Serzh-Sargsyans-speech-at-businessman-hosting-ceremony/",
+      "family": "www.president.am/statements-and-messages/item/2017/12/21/president-serzh-sargsyans-speech-at-businessman-hosting-ceremony",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2017-12-21",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2019/09/20/President-Armen-Sarkissian-message/",
+      "family": "www.president.am/statements-and-messages/item/2019/09/20/president-armen-sarkissian-message",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2019-09-20",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2018/11/16/President-Armen-Sarkissian-statement-for-participants-of-the-summit-in-Los-Angeles/",
+      "family": "www.president.am/statements-and-messages/item/2018/11/16/president-armen-sarkissian-statement-for-participants-of-the-summit-in-los-angeles",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2018-11-16",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2025/08/09/President-Vahagn-Khachaturyan/",
+      "family": "www.president.am/statements-and-messages/item/2025/08/09/president-vahagn-khachaturyan",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2025-08-09",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2026/06/08/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2026/06/08/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2026-06-08",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2023/08/23/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2023/08/23/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2023-08-23",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2021/05/28/President-Armen-Sarkissians-message-on-the-occasion-of-the-Republic-Day-/",
+      "family": "www.president.am/statements-and-messages/item/2021/05/28/president-armen-sarkissians-message-on-the-occasion-of-the-republic-day-",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2021-05-28",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2013/10/16/President-Serzh-Sargsyan-Address-session-of-the-Council-of-the-Heads-of-the-security-agencies-and-special-services/",
+      "family": "www.president.am/statements-and-messages/item/2013/10/16/president-serzh-sargsyan-address-session-of-the-council-of-the-heads-of-the-security-agencies-and-special-services",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2013-10-16",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2014/05/08/President-Serzh-Sargsyan-visit-Moscow-speech/",
+      "family": "www.president.am/statements-and-messages/item/2014/05/08/president-serzh-sargsyan-visit-moscow-speech",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2014-05-08",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2017/12/31/President-Serzh-Sargsyans-address-on-the-occasion-of-New-Year-and-Christmas/",
+      "family": "www.president.am/statements-and-messages/item/2017/12/31/president-serzh-sargsyans-address-on-the-occasion-of-new-year-and-christmas",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2017-12-31",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/11/28/President-Serzh-Sargsyans-speech-at-special-meeting-in-Special-Investigation-Service/",
+      "family": "www.president.am/statements-and-messages/item/2017/11/28/president-serzh-sargsyans-speech-at-special-meeting-in-special-investigation-service",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2017-11-28",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2019/01/28/President-Armen-Sarkissian-statement-Award-Ceremony-January-28/",
+      "family": "www.president.am/statements-and-messages/item/2019/01/28/president-armen-sarkissian-statement-award-ceremony-january-28",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2019-01-28",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2020/04/01/President-Armen-Sarkissians-message--/",
+      "family": "www.president.am/statements-and-messages/item/2020/04/01/president-armen-sarkissians-message--",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2020-04-01",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2026/03/08/President-Vahagn-Khachaturyans-message-on-International-Womens-Day/",
+      "family": "www.president.am/statements-and-messages/item/2026/03/08/president-vahagn-khachaturyans-message-on-international-womens-day",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2026-03-08",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2026/05/09/President-Vahagn-Khachaturyans-Message/",
+      "family": "www.president.am/statements-and-messages/item/2026/05/09/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2026-05-09",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2021/09/21/President-Armen-Sarkissians-congratulatory-message-on-the-occasion-of-Armenias-Independence-Day-/",
+      "family": "www.president.am/statements-and-messages/item/2021/09/21/president-armen-sarkissians-congratulatory-message-on-the-occasion-of-armenias-independence-day-",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2021-09-21",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2021/05/09/President-Armen-Sarkissians-congratulatory-message-on-the-occasion-of-Victory-and-Peace-/",
+      "family": "www.president.am/statements-and-messages/item/2021/05/09/president-armen-sarkissians-congratulatory-message-on-the-occasion-of-victory-and-peace-",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2021-05-09",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2010/10/16/news-71/",
+      "family": "www.president.am/statements-and-messages/item/2010/10/16/news-71",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2010-10-16",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2013/09/24/President-Serzh-Sargsyan-participated-at-Assembly-at-the-Holy-See-of-Saint-Etchmiadzin-speech/",
+      "family": "www.president.am/statements-and-messages/item/2013/09/24/president-serzh-sargsyan-participated-at-assembly-at-the-holy-see-of-saint-etchmiadzin-speech",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2013-09-24",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2016/07/09/President-Serzh-Sargsyan-speech-at-NATO-summit-in-Poland/",
+      "family": "www.president.am/statements-and-messages/item/2016/07/09/president-serzh-sargsyan-speech-at-nato-summit-in-poland",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2016-07-09",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/05/28/President-Serzh-Sargsyan-statement-at-the-Sardarapat/",
+      "family": "www.president.am/statements-and-messages/item/2017/05/28/president-serzh-sargsyan-statement-at-the-sardarapat",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2017-05-28",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2020/04/07/President-Armen-Sarkissians-message--/",
+      "family": "www.president.am/statements-and-messages/item/2020/04/07/president-armen-sarkissians-message--",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2020-04-07",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2020/02/28/President-Armen-Sarkissians-message--/",
+      "family": "www.president.am/statements-and-messages/item/2020/02/28/president-armen-sarkissians-message--",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2020-02-28",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2025/10/05/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2025/10/05/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2025-10-05",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2026/04/04/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2026/04/04/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2026-04-04",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2022/12/31/President-Vahagn-Khachaturyans-New-Year-Congratulatory-Message/",
+      "family": "www.president.am/statements-and-messages/item/2022/12/31/president-vahagn-khachaturyans-new-year-congratulatory-message",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2022-12-31",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2022/07/05/President-Vahagn-Khachaturyans-message-on-the-occasion-of-the-Constitution-Day/",
+      "family": "www.president.am/statements-and-messages/item/2022/07/05/president-vahagn-khachaturyans-message-on-the-occasion-of-the-constitution-day",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2022-07-05",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2008/09/24/news-18/",
+      "family": "www.president.am/statements-and-messages/item/2008/09/24/news-18",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2008-09-24",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2013/08/27/President-Serzh-Sargsyan-speech-at-the-meeting-with-medal-winners/",
+      "family": "www.president.am/statements-and-messages/item/2013/08/27/president-serzh-sargsyan-speech-at-the-meeting-with-medal-winners",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2013-08-27",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2018/04/19/President-Armen-Sarkissian-made-a-statement/",
+      "family": "www.president.am/statements-and-messages/item/2018/04/19/president-armen-sarkissian-made-a-statement",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2018-04-19",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/04/24/President-Serzh-Sargsyan-address-on-the-Commemoration-Day-for-the-victims-of-the-Armenian-Genocide/",
+      "family": "www.president.am/statements-and-messages/item/2017/04/24/president-serzh-sargsyan-address-on-the-commemoration-day-for-the-victims-of-the-armenian-genocide",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2017-04-24",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2019/03/06/President-Armen-Sarkissian-attended-concert/",
+      "family": "www.president.am/statements-and-messages/item/2019/03/06/president-armen-sarkissian-attended-concert",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2019-03-06",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2019/05/17/President-Armen-Sarkissian-announcement/",
+      "family": "www.president.am/statements-and-messages/item/2019/05/17/president-armen-sarkissian-announcement",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2019-05-17",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2024/03/29/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2024/03/29/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2024-03-29",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2025/09/21/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2025/09/21/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2025-09-21",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2023/05/25/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2023/05/25/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2023-05-25",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2021/01/28/President-Armen-Sarkissians-message/",
+      "family": "www.president.am/statements-and-messages/item/2021/01/28/president-armen-sarkissians-message",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2021-01-28",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2012/11/30/President-Serzh-Sargsyan-speech-at-EPP-summit-Yerevan/",
+      "family": "www.president.am/statements-and-messages/item/2012/11/30/president-serzh-sargsyan-speech-at-epp-summit-yerevan",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2012-11-30",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2014/03/29/President-Serzh-Sargsyan-statement-29-March/",
+      "family": "www.president.am/statements-and-messages/item/2014/03/29/president-serzh-sargsyan-statement-29-march",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2014-03-29",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2016/11/26/President_Serzh-Sargsyan-RPA-16th-Convention-November-26-speech/",
+      "family": "www.president.am/statements-and-messages/item/2016/11/26/president_serzh-sargsyan-rpa-16th-convention-november-26-speech",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2016-11-26",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/06/29/President-Serzh-Sargsyan-statement-at-the-Government-Session/",
+      "family": "www.president.am/statements-and-messages/item/2017/06/29/president-serzh-sargsyan-statement-at-the-government-session",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2017-06-29",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2018/10/23/President-Armen-Sarkissian-announcement/",
+      "family": "www.president.am/statements-and-messages/item/2018/10/23/president-armen-sarkissian-announcement",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2018-10-23",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2020/01/29/President-Armen-Sarkissians-message/",
+      "family": "www.president.am/statements-and-messages/item/2020/01/29/president-armen-sarkissians-message",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2020-01-29",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2025/03/08/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2025/03/08/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2025-03-08",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2024/05/09/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2024/05/09/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2024-05-09",
+      "period": "recent"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2021/06/19/President-Armen-Sarkissians-message-/",
+      "family": "www.president.am/statements-and-messages/item/2021/06/19/president-armen-sarkissians-message-",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2021-06-19",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2022/04/07/President-Vahagn-Khachaturyans-congratulatory-message-on-the-occasion-of-Motherhood-and-Beauty-Day/",
+      "family": "www.president.am/statements-and-messages/item/2022/04/07/president-vahagn-khachaturyans-congratulatory-message-on-the-occasion-of-motherhood-and-beauty-day",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2022-04-07",
+      "period": "postwar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2010/04/12/news-59/",
+      "family": "www.president.am/statements-and-messages/item/2010/04/12/news-59",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2010-04-12",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2012/09/07/President-Serzh-Sargsyan-speech-meeting-OSCE-ambassadors/",
+      "family": "www.president.am/statements-and-messages/item/2012/09/07/president-serzh-sargsyan-speech-meeting-osce-ambassadors",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2012-09-07",
+      "period": "pre2016"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2017/09/02/President-Serzh-Sargsyan-statement-on-Artsakh-independence-day/",
+      "family": "www.president.am/statements-and-messages/item/2017/09/02/president-serzh-sargsyan-statement-on-artsakh-independence-day",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2017-09-02",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2018/01/19/President-made-a-speech-at-the-state-awards-ceremony/",
+      "family": "www.president.am/statements-and-messages/item/2018/01/19/president-made-a-speech-at-the-state-awards-ceremony",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2018-01-19",
+      "period": "pre_2018"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2018/10/05/President-Armen-Sarkissian-sent-a-congratulation-message-on-the-occasion-of-the-Techers-Day/",
+      "family": "www.president.am/statements-and-messages/item/2018/10/05/president-armen-sarkissian-sent-a-congratulation-message-on-the-occasion-of-the-techers-day",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2018-10-05",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/hy/statements-and-messages/item/2020/07/05/President-Armen-Sarkissians-address-on-the-occasion-of-the-Constitution-Day-/",
+      "family": "www.president.am/statements-and-messages/item/2020/07/05/president-armen-sarkissians-address-on-the-occasion-of-the-constitution-day-",
+      "office": "president",
+      "language": "hy",
+      "section": "statements-and-messages",
+      "publication_date": "2020-07-05",
+      "period": "prewar"
+    },
+    {
+      "source": "https://www.president.am/en/statements-and-messages/item/2026/05/28/President-Vahagn-Khachaturyans-message/",
+      "family": "www.president.am/statements-and-messages/item/2026/05/28/president-vahagn-khachaturyans-message",
+      "office": "president",
+      "language": "en",
+      "section": "statements-and-messages",
+      "publication_date": "2026-05-28",
+      "period": "recent"
+    }
+  ],
+  "packet_id": "25f6d9af470ef30e2ed56831eaa487167d9eb38a7b715242da9a84bf16380f1c"
+}

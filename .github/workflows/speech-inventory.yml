@@ -1,0 +1,50 @@
+name: Expanded speech source extraction
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'speech_inventory.py'
+      - 'data/speech_inventory_packet.json'
+      - '.github/workflows/speech-inventory.yml'
+permissions:
+  contents: read
+jobs:
+  extract:
+    strategy:
+      fail-fast: false
+      matrix:
+        office: [pm, president]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install beautifulsoup4==4.13.4
+      - run: python speech_inventory.py retrieve data/speech_inventory_packet.json ${{ matrix.office }} extraction/${{ matrix.office }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: extraction-${{ matrix.office }}
+          path: extraction/
+  assemble:
+    needs: extract
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: extraction-*
+          merge-multiple: true
+          path: extraction
+      - run: python speech_inventory.py summarize data/speech_inventory_packet.json data/pair_review_pool.json inventory-results.json extraction/*.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: speech-inventory-results
+          path: |
+            inventory-results.json
+            extraction/

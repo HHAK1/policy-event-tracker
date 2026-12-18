@@ -1,0 +1,274 @@
+{
+  "scope": "All represented electoral lists and selected non-represented lists. Vote percentages as published; seat percentages calculated from final seats. Election-specific links only.",
+  "people": {
+    "pashinyan": [
+      "Nikol Pashinyan",
+      "Նիկոլ Փաշինյան"
+    ],
+    "sargsyan": [
+      "Serzh Sargsyan",
+      "Սերժ Սարգսյան"
+    ],
+    "kocharyan": [
+      "Robert Kocharyan",
+      "Ռոբերտ Քոչարյան"
+    ],
+    "tsarukyan": [
+      "Gagik Tsarukyan",
+      "Գագիկ Ծառուկյան"
+    ],
+    "marukyan": [
+      "Edmon Marukyan",
+      "Էդմոն Մարուքյան"
+    ]
+  },
+  "elections": [
+    {
+      "year": 2017,
+      "date": "2017-04-02",
+      "seats": 105,
+      "turnout_pct": 60.9,
+      "votes_source": "https://odihr.osce.org/sites/default/files/f/documents/6/7/328226.pdf#page=30",
+      "seats_source": "https://odihr.osce.org/sites/default/files/f/documents/6/7/328226.pdf#page=30",
+      "groups": [
+        {
+          "id": "rpa",
+          "votes": 770441,
+          "vote_pct": 49.15,
+          "seats": 58
+        },
+        {
+          "id": "tsarukyan-bloc",
+          "votes": 428836,
+          "vote_pct": 27.36,
+          "seats": 31
+        },
+        {
+          "id": "yelk",
+          "votes": 122065,
+          "vote_pct": 7.79,
+          "seats": 9
+        },
+        {
+          "id": "arf",
+          "votes": 103048,
+          "vote_pct": 6.57,
+          "seats": 7
+        }
+      ],
+      "links": [
+        {
+          "from": "sargsyan",
+          "to": "rpa",
+          "relation_en": "Party leadership",
+          "relation_hy": "Կուսակցության ղեկավարում",
+          "source": "https://data.ipu.org/parliament/AM/AM-LC01/election/AM-LC01-E20170402/"
+        },
+        {
+          "from": "tsarukyan",
+          "to": "tsarukyan-bloc",
+          "relation_en": "Alliance leader",
+          "relation_hy": "Դաշինքի ղեկավար",
+          "source": "https://data.ipu.org/parliament/AM/AM-LC01/election/AM-LC01-E20170402/"
+        },
+        {
+          "from": "pashinyan",
+          "to": "yelk",
+          "relation_en": "Elected on list; faction head from May",
+          "relation_hy": "Ընտրվել է ցուցակով, մայիսից՝ խմբակցության ղեկավար",
+          "source": "https://www.primeminister.am/en/pm-pashinyan/"
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "date": "2018-12-09",
+      "seats": 132,
+      "turnout_pct": 48.63,
+      "votes_source": "https://old.parliament.am/parliament.php/parliament.php?id=parliament&lang=eng&view=print",
+      "seats_source": "https://data.ipu.org/parliament/AM/AM-LC01/election/AM-LC01-E20181209/",
+      "groups": [
+        {
+          "id": "my-step",
+          "votes": 884864,
+          "vote_pct": 70.42,
+          "seats": 88
+        },
+        {
+          "id": "prosperous",
+          "votes": 103801,
+          "vote_pct": 8.26,
+          "seats": 26
+        },
+        {
+          "id": "bright",
+          "votes": 80047,
+          "vote_pct": 6.37,
+          "seats": 18
+        },
+        {
+          "id": "rpa",
+          "votes": 59083,
+          "vote_pct": 4.7,
+          "seats": 0
+        },
+        {
+          "id": "arf",
+          "votes": 48816,
+          "vote_pct": 3.88,
+          "seats": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "civil",
+          "to": "my-step",
+          "relation_en": "Party included in alliance",
+          "relation_hy": "Կուսակցությունը դաշինքի կազմում",
+          "source": "https://data.ipu.org/parliament/AM/AM-LC01/election/AM-LC01-E20181209/"
+        },
+        {
+          "from": "pashinyan",
+          "to": "my-step",
+          "relation_en": "Alliance includes his party",
+          "relation_hy": "Դաշինքում է նրա կուսակցությունը",
+          "source": "https://data.ipu.org/parliament/AM/AM-LC01/election/AM-LC01-E20181209/"
+        },
+        {
+          "from": "tsarukyan",
+          "to": "prosperous",
+          "relation_en": "Party leader",
+          "relation_hy": "Կուսակցության ղեկավար",
+          "source": "https://data.ipu.org/parliament/AM/AM-LC01/election/AM-LC01-E20181209/"
+        },
+        {
+          "from": "marukyan",
+          "to": "bright",
+          "relation_en": "Party leader",
+          "relation_hy": "Կուսակցության ղեկավար",
+          "source": "https://data.ipu.org/parliament/AM/AM-LC01/election/AM-LC01-E20181209/"
+        },
+        {
+          "from": "sargsyan",
+          "to": "rpa",
+          "relation_en": "Party leader",
+          "relation_hy": "Կուսակցության ղեկավար",
+          "source": "https://data.ipu.org/parliament/AM/AM-LC01/election/AM-LC01-E20181209/"
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "date": "2021-06-20",
+      "seats": 107,
+      "turnout_pct": 49.4,
+      "votes_source": "https://www.osce.org/sites/default/files/f/documents/5/4/502386_0.pdf#page=33",
+      "seats_source": "https://www.osce.org/sites/default/files/f/documents/5/4/502386_0.pdf#page=33",
+      "groups": [
+        {
+          "id": "civil",
+          "votes": 688761,
+          "vote_pct": 53.9,
+          "seats": 71
+        },
+        {
+          "id": "armenia-alliance",
+          "votes": 269481,
+          "vote_pct": 21.1,
+          "seats": 29
+        },
+        {
+          "id": "honor",
+          "votes": 66650,
+          "vote_pct": 5.2,
+          "seats": 7
+        },
+        {
+          "id": "prosperous",
+          "votes": 50444,
+          "vote_pct": 4.0,
+          "seats": 0
+        },
+        {
+          "id": "bright",
+          "votes": 15591,
+          "vote_pct": 1.2,
+          "seats": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "pashinyan",
+          "to": "civil",
+          "relation_en": "Party affiliation",
+          "relation_hy": "Կուսակցական պատկանելություն",
+          "source": "https://data.ipu.org/parliament/AM/AM-LC01/election/AM-LC01-E20210620/"
+        },
+        {
+          "from": "kocharyan",
+          "to": "armenia-alliance",
+          "relation_en": "Alliance leader",
+          "relation_hy": "Դաշինքի ղեկավար",
+          "source": "https://data.ipu.org/parliament/AM/AM-LC01/election/AM-LC01-E20210620/"
+        },
+        {
+          "from": "rpa",
+          "to": "honor",
+          "relation_en": "Party included in alliance",
+          "relation_hy": "Կուսակցությունը դաշինքի կազմում",
+          "source": "https://data.ipu.org/parliament/AM/AM-LC01/election/AM-LC01-E20210620/"
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "date": "2026-06-07",
+      "seats": 105,
+      "turnout_pct": 58.9,
+      "votes_source": "https://pace.coe.int/en/files/36276/html",
+      "seats_source": "https://data.ipu.org/parliament/AM/AM-LC01/election/AM-LC01-E20260607/",
+      "groups": [
+        {
+          "id": "civil",
+          "votes": 726819,
+          "vote_pct": 49.75,
+          "seats": 64
+        },
+        {
+          "id": "strong",
+          "votes": 340006,
+          "vote_pct": 23.27,
+          "seats": 29
+        },
+        {
+          "id": "armenia-alliance",
+          "votes": 144983,
+          "vote_pct": 9.92,
+          "seats": 12
+        },
+        {
+          "id": "prosperous",
+          "votes": 58287,
+          "vote_pct": 3.99,
+          "seats": 0
+        }
+      ],
+      "links": [
+        {
+          "from": "pashinyan",
+          "to": "civil",
+          "relation_en": "Party affiliation",
+          "relation_hy": "Կուսակցական պատկանելություն",
+          "source": "https://pace.coe.int/en/files/36276/html"
+        },
+        {
+          "from": "kocharyan",
+          "to": "armenia-alliance",
+          "relation_en": "Alliance affiliation",
+          "relation_hy": "Դաշինքի պատկանելություն",
+          "source": "https://pace.coe.int/en/files/36276/html"
+        }
+      ]
+    }
+  ]
+}

@@ -45,19 +45,23 @@ def matched_snapshot(rows,db):
 def build(destination=None,stream_db=None):
     out=Path(destination) if destination else ROOT/'dist'
     out.mkdir(parents=True,exist_ok=True)
-    for name in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','armenian-research.html','armenian-research.js','validation.html','validation.js','validation.css','research-v16.html','research-v16.js','research-v16.css','observatory.html','observatory.js','observatory.css','atlas.html','atlas.js','atlas.css','discourse.html','discourse.js','discourse.css','accountability.html','accountability.js','accountability.css'):
+    for name in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','armenian-research.html','armenian-research.js','validation.html','validation.js','validation.css','research-v16.html','research-v16.js','research-v16.css','observatory.html','observatory.js','observatory.css','atlas.html','atlas.js','atlas.css','discourse.html','discourse.js','discourse.css','accountability.html','accountability.js','accountability.css','political-map.html','political-map.js','political-map.css'):
         shutil.copyfile(ROOT/'site'/name,out/name)
-    version=os.environ.get('GITHUB_SHA') or hashlib.sha256(b''.join((ROOT/'site'/n).read_bytes() for n in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','armenian-research.html','armenian-research.js','validation.html','validation.js','validation.css','research-v16.html','research-v16.js','research-v16.css','observatory.html','observatory.js','observatory.css','atlas.html','atlas.js','atlas.css','discourse.html','discourse.js','discourse.css','accountability.html','accountability.js','accountability.css','translations.json'))).hexdigest()[:12]
+    version=os.environ.get('GITHUB_SHA') or hashlib.sha256(b''.join((ROOT/'site'/n).read_bytes() for n in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','armenian-research.html','armenian-research.js','validation.html','validation.js','validation.css','research-v16.html','research-v16.js','research-v16.css','observatory.html','observatory.js','observatory.css','atlas.html','atlas.js','atlas.css','discourse.html','discourse.js','discourse.css','accountability.html','accountability.js','accountability.css','political-map.html','political-map.js','political-map.css','translations.json'))).hexdigest()[:12]
     (out/'index.html').write_text((out/'index.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'review.html').write_text((out/'review.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'evidence.html').write_text((out/'evidence.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'nlp.html').write_text((out/'nlp.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'audit.html').write_text((out/'audit.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'speech.html').write_text((out/'speech.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
-    for page in ('statements.html','statement-review.html','armenian-research.html','validation.html','research-v16.html','observatory.html','atlas.html','discourse.html','accountability.html'):
+    for page in ('statements.html','statement-review.html','armenian-research.html','validation.html','research-v16.html','observatory.html','atlas.html','discourse.html','accountability.html','political-map.html'):
         (out/page).write_text((out/page).read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'data').mkdir(exist_ok=True)
     compile_discourse(ROOT/'data',out/'data')
+    if (ROOT/'data'/'semantic_results.json').exists():
+        from semantic_retrieval import verify_report as verify_semantic
+        verify_semantic(json.loads((ROOT/'data'/'semantic_packet.json').read_text(encoding='utf-8')),json.loads((ROOT/'data'/'semantic_results.json').read_text(encoding='utf-8')))
+        shutil.copyfile(ROOT/'data'/'semantic_results.json',out/'data'/'semantic.json')
     packet=json.loads((ROOT/'data'/'speech_inventory_packet.json').read_text(encoding='utf-8'))
     pool=json.loads((ROOT/'data'/'pair_review_pool.json').read_text(encoding='utf-8'))
     provenance=json.loads((ROOT/'data'/'speech_extraction_provenance.json').read_text(encoding='utf-8'))

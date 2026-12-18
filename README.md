@@ -1,3 +1,7 @@
+## V21 · Political Atlas
+
+[Interactive political atlas](https://hhak1.github.io/policy-event-tracker/political-map.html?lang=en) · [Research protocol](V21_RESEARCH.md). Electoral-register graph for four parliamentary elections; 45 entity/party rules, resliceable source-linked co-mentions, stance matrix, evidence replay, and matched-candidate full-text retrieval experiment.
+
 ## V20 · Political profiles and documentary accountability
 
 [Explore the live V20 research](https://hhak1.github.io/policy-event-tracker/accountability.html?lang=en) · [Methods and measured results](V20_RESEARCH.md). 23 actor profiles, 22 documentary cases, a retrospective evidence-availability replay, bilingual name-match diagnostics on the full frozen archive, and a 49-query-per-language known-family retrieval experiment. No personal performance or honesty score.

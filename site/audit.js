@@ -18,7 +18,7 @@ const hy = {
   collect:'Հավաքել ավելի շատ տարբեր սկզբնաղբյուրներ յուրաքանչյուր ժամանակաշրջանից՝ ներառելով տարբեր դերակատարների և հաստատությունների։ Զույգերի ընտրությունից առաջ խմբավորել թարգմանություններն ու մոտ կրկնությունները։',
   review:'Անկախ դասակարգել փորձնական զույգերը ըստ խոսողի, հայտարարության տեսակի, դիրքորոշման, համադրելիության և կապի։ Նոր փաստաթղթեր առանձնացնել ապագա թեստի համար։',
   eval:'Լուծել տարաձայնությունները, ամրագրել ժամանակային թեստային բաժանումը առանց աղբյուրների խմբերի համընկնման և համեմատել բազային, բառային ու բազմալեզու մոդելները։ Հրապարակել ընդգրկումն ու անորոշության դեպքերը, ոչ թե անձնական ազնվության միավորներ։',
-  workspace:'Անկախ գնահատման աշխատանքային հարթակ',json:'Աուդիտի JSON',methods:'Վերարտադրելի մեթոդաբանություն',
+  workspace:'Անկախ գնահատման աշխատանքային հարթակ',speech:'Ընդլայնված սկզբնաղբյուրների շտեմարան',json:'Աուդիտի JSON',methods:'Վերարտադրելի մեթոդաբանություն',
 };
 const labels = {
   pairs:['Candidate pairs','Թեկնածու զույգեր'],
@@ -29,7 +29,7 @@ const labels = {
 };
 const msg=(en,arm)=>lang==='en'?en:arm;
 if(lang==='hy') for(const node of document.querySelectorAll('[data-t]')) node.textContent=hy[node.dataset.t];
-for (const id of ['home','review']) document.getElementById(id).href += '?lang='+lang;
+for (const id of ['home','review','speech']) document.getElementById(id).href += '?lang='+lang;
 const version=new URL(document.currentScript.src).searchParams.get('v')||'dev';
 function element(tag,text){const n=document.createElement(tag);n.textContent=text;return n;}
 function metric(key,value){const a=document.createElement('article');a.append(element('span',labels[key][lang==='en'?0:1]),element('strong',value));return a;}

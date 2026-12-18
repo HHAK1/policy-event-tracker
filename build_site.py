@@ -1,5 +1,6 @@
 """Build the static site; optionally export only exact curated/database matches."""
 import argparse
+import csv
 import os
 import hashlib
 from datetime import datetime, timezone
@@ -11,6 +12,7 @@ from storage import FIELDS
 from evidence_register import compile_register
 from controlled_nlp import verify_report
 from corpus_audit import audit
+from speech_snapshot import compile_snapshot
 
 ROOT=Path(__file__).resolve().parent
 DATASETS=('historical_comparison.json','research_events.json')
@@ -32,15 +34,31 @@ def matched_snapshot(rows,db):
 def build(destination=None,stream_db=None):
     out=Path(destination) if destination else ROOT/'dist'
     out.mkdir(parents=True,exist_ok=True)
-    for name in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js'):
+    for name in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js'):
         shutil.copyfile(ROOT/'site'/name,out/name)
-    version=os.environ.get('GITHUB_SHA') or hashlib.sha256(b''.join((ROOT/'site'/n).read_bytes() for n in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','translations.json'))).hexdigest()[:12]
+    version=os.environ.get('GITHUB_SHA') or hashlib.sha256(b''.join((ROOT/'site'/n).read_bytes() for n in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','translations.json'))).hexdigest()[:12]
     (out/'index.html').write_text((out/'index.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'review.html').write_text((out/'review.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'evidence.html').write_text((out/'evidence.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'nlp.html').write_text((out/'nlp.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'audit.html').write_text((out/'audit.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
+    (out/'speech.html').write_text((out/'speech.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'data').mkdir(exist_ok=True)
+    packet=json.loads((ROOT/'data'/'speech_inventory_packet.json').read_text(encoding='utf-8'))
+    pool=json.loads((ROOT/'data'/'pair_review_pool.json').read_text(encoding='utf-8'))
+    provenance=json.loads((ROOT/'data'/'speech_extraction_provenance.json').read_text(encoding='utf-8'))
+    paths=[ROOT/'data'/('speech_extraction_'+office+'.json') for office in ('pm','president')]
+    reports=[json.loads(path.read_text(encoding='utf-8')) for path in paths if path.is_file()]
+    inventory=compile_snapshot(packet,reports,pool,provenance)
+    (out/'data'/'speech_inventory.json').write_text(json.dumps(inventory,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    shutil.copyfile(ROOT/'data'/'speech_inventory_packet.json',out/'data'/'speech_inventory_packet.json')
+    fields=['packet_id','sample_partition','source','family','publication_date','language','office','section','period','selector','paragraph_count','text_sha256','reviewer_id','source_status','speaker','speech_date','passage_locator','target','proposition','stance','speech_act','conditions','deadline','review_notes']
+    for partition,filename in (('development','speech_annotation_template.csv'),('reserve','speech_annotation_reserve.csv')):
+        with (out/'data'/filename).open('w',encoding='utf-8-sig',newline='') as f:
+            writer=csv.DictWriter(f,fieldnames=fields,extrasaction='ignore')
+            writer.writeheader()
+            writer.writerows(dict(r,packet_id=packet['packet_id'],sample_partition=partition) for r in inventory['rows'] if ('development' if r['publication_date']<'2024-01-01' else 'reserve')==partition)
+
     report=audit(json.loads((ROOT/'data'/'pair_review_pool.json').read_text(encoding='utf-8')))
     (out/'data'/'corpus_audit.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
     nlp_data=json.loads((ROOT/'data'/'nlp_challenge.json').read_text(encoding='utf-8'))

@@ -1,4 +1,4 @@
-# Policy Event Tracker V11
+# Policy Event Tracker V12
 
 PSL M2 Data Streaming prototype: distinguish political statements, institutional actions and legal milestones.
 
@@ -17,3 +17,5 @@ Run `python -m unittest discover -s tests -v` after installing the UI requiremen
 - [Controlled multilingual NLP experiment](CONTROLLED_NLP.md): two tasks, hypothetical bilingual data, scenario-held-out evaluation and [interactive results](https://hhak1.github.io/policy-event-tracker/nlp.html).
 
 - [Corpus dependence audit](CORPUS_AUDIT.md): 60 pairs share 20 URLs in 18 heuristic source families, all connected; [temporal split diagnostics](https://hhak1.github.io/policy-event-tracker/audit.html).
+
+- [Expanded speech corpus](SPEECH_INVENTORY.md): 216 retained from 240 selected document families, 3,380 paragraph locators, source extraction metadata and independent coding sheets; [corpus explorer](https://hhak1.github.io/policy-event-tracker/speech.html).

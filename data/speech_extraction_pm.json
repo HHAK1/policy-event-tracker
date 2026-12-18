@@ -1,0 +1,902 @@
+{
+  "packet_id": "25f6d9af470ef30e2ed56831eaa487167d9eb38a7b715242da9a84bf16380f1c",
+  "office": "pm",
+  "results": [
+    {
+      "status": "extracted",
+      "paragraph_count": 84,
+      "text_sha256": "2c1d95af0a93506b8167dd61c1ef6ea8ca0c7b59d919577e4c73b74e3f223e32",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:00.507635+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/12/19/Nikol-Pashinyan-Interview-Petros-Ghazaryan/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 25,
+      "text_sha256": "9fedcd63ee45aa9817c28d74934c5fd5058b3c3ac9dc46fd09e63360badfbac5",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:03.300190+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2023/11/18/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 7,
+      "text_sha256": "d0f52416a08b66c5d97dc99383c2f8283930195837149c828e0f8574d8ad8744",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:06.032453+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/09/19/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 46,
+      "text_sha256": "7b0bb20bdd72753a8f9612de7e6e3aeb4e8499a879478c24dc803944eaed30b3",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:08.339528+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/08/01/Nikol-Pashinyan-interview-Euronews/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 14,
+      "text_sha256": "97505c2ce1f92a7bd6bb58433138106ed771031061879e958ea00531cb529a19",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:10.666355+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2020/12/04/Nikol-Pashinyan-EAEU-speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 18,
+      "text_sha256": "a29d7593141979d808f57a593075b48c34967688394a77ed159e65de9a55fe43",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:13.365950+00:00",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/07/25/Nikol-Pashinyan-Press-Conference/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 8,
+      "text_sha256": "71891a8977f77433c2763b4cf762054d3844d0734987b4348c8698e995752d46",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:15.688454+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/04/06/Cabinet-meeting-Speech/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2018/04/19/Prime-Minister-Serzh-Sargsyans-interview-to-Shant/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 16,
+      "text_sha256": "65136b74f558932dac8562d7586b505e2d9cf334995bc65eea1ebb969da8c2e7",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:20.266387+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2018/04/17/Prime-Minister-Serzh-Sargsyans-final-speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 5,
+      "text_sha256": "000972a49ad5601f244a3a9d15bdfa2a04b49f6cc9574a3deef35114403ad03a",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:22.557149+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2018/04/24/Acting-Prime-Ministers-address-on-the-Commemoration-Day-for-the-victims-of-the-Armenian-Genocide/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 6,
+      "text_sha256": "e3b2e2639959873c758d39f35af6fef818a6c670a40896f7eb994ba719a483c0",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:24.841547+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/06/13/Nikol-Pashinyan-briefing/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 8,
+      "text_sha256": "a16f67a4a2ff00695e2d833ae34a069f28322b862cb7c0ddde72dc231044926c",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:27.161578+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2019/06/06/Nikol-Pashinyan-Armenian-community/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 105,
+      "text_sha256": "663ed19ff599a911b5420654bb60c8417e7a091c28be87a37e8ed4d8f6c180ce",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:29.920768+00:00",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2019/05/08/Nikol-Pashinyan-Press-Conference/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 8,
+      "text_sha256": "cf7120daa9b34a8e7e96d49bcc7ab209ffdef5269a6c370cd23964aff7107672",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:32.211840+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2020/07/01/Nikol-Pashinyan-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 22,
+      "text_sha256": "54fb5b150187caa7a6ee970e469ec7fbc8342b5e1ecf84475e4c4a55b5c1b9ec",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:34.538036+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2026/10/17/Nikol-Pashinyan-President-of-Kyrgyzstan-Annuansment/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 10,
+      "text_sha256": "9f9e0191b992ede97a67b2928f20cffb8d167b71380b524e222a8d252f716a2b",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:36.853784+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2024/04/27/Nikol-Pashinyan-Congratulations/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2025/11/27/Nikol-Pashinyan-briefing/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 5,
+      "text_sha256": "c28199232e2bbbb3d8e334b45ecd50642a389a810bc7871383b167ed6ae6b762",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:41.479821+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2024/11/13/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 17,
+      "text_sha256": "c3acf9614506aa293a791df2651d52bfd5fbf64934b9b88d9c1510703458ed5a",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:43.754396+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/10/02/Nikol-Pashinyan-interview-Le-Figaro/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 12,
+      "text_sha256": "a1717b17bd1499895ea7de7c09bc328ed53a0dc1e67b4b9d279c4197b9376ff7",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:46.086644+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2020/10/03/Nikol-Pashinyan-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 28,
+      "text_sha256": "7dc01b61b00b9865b85def8c7c31b296a83aad5007fdc91c935a1c178ae58f48",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:48.422249+00:00",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/10/23/Nikol-Pashinyan-interview-EFE/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 6,
+      "text_sha256": "f583f8b6fa82fca72c4c77753ff5f635ae0b79080fb0f8581c1e4081e29e3ade",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:50.721476+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2020/09/27/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 13,
+      "text_sha256": "7047389e29d56d6bf39199aff1b75746258272f35b7896bf522c01a82582599a",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:53.035914+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2023/10/13/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 10,
+      "text_sha256": "0d6624f9e1e00fdd5f90d0a4c83c6bd72b11f808bae580e85277583e9217f10f",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:55.321841+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/09/21/Nikol-Pashinyan-Speech-21-09/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 99,
+      "text_sha256": "e09d8d7f5e2fc6bb042cab0e4d3ef25a451bf650bc9b0822dcfb70a51047cc1c",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:57.794908+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/09/11/Nikol-Pashinyan-Interview-Petros-Ghazaryan/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 13,
+      "text_sha256": "d9d8c2672d0761b699c2e931e062d9cae88ed855be91f436d908b5d06f5d416a",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:00.125209+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2021/01/28/Nikol-Pashinyan-visit-to-Ministry-of-Defense/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 13,
+      "text_sha256": "c02557f85096b891116e970d72d255dda940d8a672bce1c4d8a2c01398e9fd8a",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:02.444024+00:00",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2021/04/06/Nikol-Pashinyan-interview-Interfax/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 11,
+      "text_sha256": "efcabfef5e058126817b165c82d3b818ad05d588dc6ab47a2ef286db65097435",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:04.767717+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/08/11/Cabinet-meeting-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 17,
+      "text_sha256": "b11f0fe1a1d89b2a072fee4231b5f4411cf6ddd94f99c2c092af25a664a3dd02",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:07.077180+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2018/04/17/serzh-sargsyan-final-speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 28,
+      "text_sha256": "7ac6c89c577224af702370a73d71cbb0260ad6a88e0d80bba4dae2e825664630",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:09.389701+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2018/04/17/parliament-speech/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2018/09/08/Nikol-Pashinyan-interview-Zinuj/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 16,
+      "text_sha256": "c067e6df90e34a20516fa0bbd678c4410940370c515d9fbce710d1fe9a218e9b",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:13.968754+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2018/09/24/Nikol-Pashinyan-speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 7,
+      "text_sha256": "6e65fabfbcc9deec6270cad6f5dd5c6fed02f0d3fcf6ac618d3478fea623356e",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:16.283611+00:00",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/08/05/Nikol-Pashinyan-briefing/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 12,
+      "text_sha256": "9a7d7af5e2eaf5ee02e492e1d5b9133c0d72f3f710f0c342c3d45c524c7077dd",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:18.599906+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2020/01/31/Nikol-Pashinyan-meeting-of-the-Eurasian-Intergovernmental-Council/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 17,
+      "text_sha256": "c05aa8959c8d1a6139f4f7b0725bafeda01060178c57a462966766427b1e5334",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:20.924026+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2026/03/04/Nikol-Pashinyan-Irakli-Kobakhidze-Joint-Statement/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 8,
+      "text_sha256": "1177d7122617ec017bb1c7722c67a90390c244246ce2cf59c7d6cb8bad11e8d1",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:23.228990+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2024/08/23/Nikol-Pashinyan-Announcement/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 36,
+      "text_sha256": "b2e7a7b8239b256767a9a432929dd079e78596fb008f6054dc99dd11a593de8d",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:25.766659+00:00",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2026/05/05/Nikol-Pashinyan-joint-statement/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 25,
+      "text_sha256": "c913bebb254ef6978984b3f737d8c3355815cba6d02d9b3f1bbcebf8375af078",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:28.320402+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2026/12/10/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 21,
+      "text_sha256": "81777d501082bb9b72336ae732c6c3bb3cd7587a84fd0adff1fd3cd7a5c72efc",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:30.641262+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/10/07/Nikol-Pashinyan-interview/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 16,
+      "text_sha256": "e4009bff9b6feb8e9cbe8635b179a4cb88aead9f2186bba588156238b3b379c2",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:32.957056+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2020/10/21/Nikol-Pashinyan/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 31,
+      "text_sha256": "6eaca586188316d0041c553eeef4f07a29cef72c5c299b72fddc45164b4b3ee9",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:35.285361+00:00",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/10/31/Nikol-Pashinyan-Interview-Al-Arabiya/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 42,
+      "text_sha256": "64b228ff0499574318298d0db65e6086aff59aacd9a4b57b128e941b3b5b346c",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:37.580903+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2020/10/14/Nikol-Pashinyan-message-to-the-nation/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 58,
+      "text_sha256": "97d03b7060c4372d15a758d0220c3f8b94f87a77727c43a91b5d736410bfbbe3",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:40.111231+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2023/10/17/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 27,
+      "text_sha256": "2f0d682930189cacf6af071bddd78454d93787f69926408875663376d69d249e",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:42.422423+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/12/06/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 33,
+      "text_sha256": "9320e15e771c8616a8260bb70b7c3b8b47c54c5b4bf3f3621aaa8559ef1599ba",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:44.736852+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2021/01/04/Nikol-Pashinyan-04-01/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 8,
+      "text_sha256": "f3cada5928df8cabe3480a43335adba43fb4e7ecd780a598564e6fd8d7a459ce",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:47.039120+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2021/05/09/Nikol-Pashinyan-Message/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2022/09/30/Nikol-Pashinyan-Interview-Puclic-Television/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 8,
+      "text_sha256": "5da28e34cb669a22e8e9cdbb8a6451b111643af7550635f3ae44ab8763daf131",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:51.680021+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2021/05/10/Nikol-Pashinyan-Speech./"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 10,
+      "text_sha256": "303855c0e4ee6dcc6deb9b5ed881f3e6418c10b006a8baffcf458266080c2bbf",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:53.985601+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/06/22/Nikol-Pashinyan-briefing/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 20,
+      "text_sha256": "b38438ca8cefbebe92c271b0792fb442ef82963983d6169068657cb1282e8716",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:56.273696+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2018/10/21/Nikol-Pashinyan-Holy-Liturgy/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/02/20/Nikol-Pashinyan-Interview/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 13,
+      "text_sha256": "4b28445545e8e7c3c5acecdccf6e198f5eb2132d598c07771b34762ef222cc12",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:00.910542+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2019/08/28/Nikol-Pashinyan-meeting/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2026/08/27/Nikol-Pashinyan-briefing/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 8,
+      "text_sha256": "fa51dbc0d0fd75bc2dabbc0755a95ceea7ce7fbff051cd266660a9c3eb5497f6",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:05.526162+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2024/07/05/Nikol-Pashinyan-message-Constitution-Day/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2026/06/18/Nikol-Pashinyan-briefing/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 8,
+      "text_sha256": "ec900e888af924fd00f722300d2f3bbd24f8ceaacfafeec51f60c9d76a7325ea",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:10.140091+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2024/09/23/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 38,
+      "text_sha256": "547de702502ef5973bf4e01ca89fdf038dd4ec170bf2376c3b598d30499a363f",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:12.392571+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/09/29/Nikol-Pashinyan-interview-The-Spectator/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 24,
+      "text_sha256": "f4da10e00998c2a9dd0fc8f4a3ccb9414bb34fa8d5e68ba1daad91dcd4fdd3bc",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:14.712030+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2020/10/27/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 14,
+      "text_sha256": "b3ddbb0fb70adbebba250d63f8ed9703e8e30240dad1515d77a29ef41d00a39a",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:17.026585+00:00",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/10/07/Nikol-Pashinyan-interview-BBC/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 5,
+      "text_sha256": "af8226ef37a28321f1f68ab93c5df6412c761012132aeed0c4618015de1466ad",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:19.353905+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2020/09/27/Nikol-Pashinyan-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 26,
+      "text_sha256": "cab90caf47c3e5e6a260e754d0133917874cfc710fc604f119d290db74ee72f0",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:21.642814+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2023/09/21/Nikol-Pashinyan-21-09-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 39,
+      "text_sha256": "fad7f2b3bbff58184a4a2d3da301e9c41375ab88c2fb7ed997e31a9432b0984f",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:24.228455+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/09/28/Cabinet-meeting-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 78,
+      "text_sha256": "833a34d68d1216d9f46404ca2a71e275edacf427192bb0e72479f408079a047a",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:26.728232+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/11/13/Nikol-Pashinyan-Interview/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 13,
+      "text_sha256": "f8e136f59c5fffb678fb7b02e8022b732c193fea02fc36bf2dfb620d9273166b",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:29.066334+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2023/04/13/Cabinet-meeting-Speech/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2022/01/24/Nikol-Pashinyan-Press-Conference/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 69,
+      "text_sha256": "ad96f32c2cafcd7e61b8036f036f492dc5718bce18cacb966c20a04c69ec0d80",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:33.909405+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2021/05/10/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 6,
+      "text_sha256": "3be985526ca4337c332c8522eaddddb8cbeabd5244daf8793ffcf9022e9e93be",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:36.186578+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2019/10/24/Nikol-Pashinyan-Interview/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 9,
+      "text_sha256": "b9f5cc57bae38391b5683c8820f06bcb07b54f0d6c12e92fa91aa81f2d22a9c8",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:38.485753+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2018/07/13/Nikol-Pashinyan-Armenian-Church-in-Brussels/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/03/18/Nikol-Pashinyan-Interview/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 11,
+      "text_sha256": "fdb1ce714cb86cda67a6e4558588001f9d416438e24c6a6a4dbb83bda369d0d1",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:43.090493+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2019/05/07/Nikol-Pashinyan-visit-to-Arm-Radio/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2026/10/08/Nikol-Pashinyan-briefing/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 49,
+      "text_sha256": "a23d357f9e009b9b5e0cb25a50c70f0b380da3dcd7f66474f96271d6b45e359f",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:47.933333+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2024/10/28/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2026/09/11/Nikol-Pashinyan-briefing/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 16,
+      "text_sha256": "a1fd695119cf9aca445ae12bdb4a57820e9d5de989092921936e544d4a4381bb",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:52.562823+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2025/04/26/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 48,
+      "text_sha256": "125eaa29eaf2e9234f5d5f16dbe0f0a25e13740d2d9ef3ffdd3279109c19a37e",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:54.890093+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/11/01/Nikol-Pashinyan-interview-Al-Jazeera/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 9,
+      "text_sha256": "1e055d6757bee4fa2821d883628017c1f313ef919bfef5d8c86482023d8c5b7b",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:57.178768+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2020/09/27/Cabinet-meeting-Speech-27-09/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 32,
+      "text_sha256": "d5c0cdb85fdb57bcffd07e6e8eba4062ef58821bafede98462f3fcf60094cfa0",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:59.499070+00:00",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/10/25/Nikol-Pashinyan-interview-WION/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 8,
+      "text_sha256": "2933c11df7835a882fb1b36e18075ae6ce34e32d1dd2bb00ee494e62cd13514c",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:01.773220+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2023/09/20/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 10,
+      "text_sha256": "ae7fc01de16205ee30845f41d5af60924d9647835a16b138f7d65a9cc8161bea",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:04.325683+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/10/30/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2022/06/27/Nikol-Pashinyan-Press-Conference/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 85,
+      "text_sha256": "286615e1cbc44eec80e38a4730641b3d87b8405ead66ebb67bd2480aa42abaff",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:09.148181+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2021/08/24/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 43,
+      "text_sha256": "3b352a36a1ffd5aec27884fdb6cd7bd59409b0de8b5124a57ae3165578fcdd02",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:11.687760+00:00",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/09/13/Nikol-Pashinyan-Interview-POLITICO-Europe/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 11,
+      "text_sha256": "ed39765a43905685065373432f89510eb16ad761691ef666c054bb78ecccc51c",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:14.014270+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2021/11/11/Cabinet-meeting-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 55,
+      "text_sha256": "65f0146016e31b387ee607b44ded417fc5e52bfd279d8a3b2276f8f27f4cdc3b",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:16.355187+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2018/05/09/Prime-Minister-Nikol-Pashinyans-press-conferance/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 17,
+      "text_sha256": "60c9881c62e3f213f31b30a77885151fd88fa0605fb3c499c4b4c60ff36cb4b9",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:18.672449+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2020/04/14/Nikol-Pashinyan-meeting-EAEU/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "c88b288c6f11ee50fd2ab9d7b57e86ffa3f750a5fe122dc4329fb9e103f209b4",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:20.980005+00:00",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/06/16/Nikol-Pashinyan-briefing/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2018/09/22/K8uOX6PcFIo/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2026/03/26/Nikol-Pashinyan-briefing/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 30,
+      "text_sha256": "2dbccf4513ac9c43f3ff28a714b639846cd2fb822d04610240b617f844a2bbd1",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:27.867871+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2025/12/09/Nikol-Pashinyan-German-Society-for-Foreign-Affairs/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 28,
+      "text_sha256": "dee3e4086326f9a50a1b17779651d18d3df06b63b81fcae0b18ebabbe34ca69b",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:30.414824+00:00",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2024/04/22/Nikol-Pashinyan-interview/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 10,
+      "text_sha256": "3f394a777739fe835f89ed958e556c5f184f7b2332fbf4d0453ec817ae297f94",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:32.736290+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2024/05/28/Nikol-Pashinyan-Congratulation-May-28/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 9,
+      "text_sha256": "d176b5d43b145826d3aa08e045bb9371f8fd1dbddf3a13690e3f7e54fc3cd09e",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:35.016272+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/10/10/Nikol-Pashinyan-interview/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 20,
+      "text_sha256": "8ab17fe0ae5484b903e677fd6a67d8ebb99b883b1d84a61dea6eca8e3734fad2",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:37.333419+00:00",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/10/15/Nikol-Pashinyan-interview-RT/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 11,
+      "text_sha256": "6b5ef4e4e8be31637fcb0813b4aa47bab532ef26b2cac89bf07594a0a369168d",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:39.644830+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2023/09/24/Nikol-Pashinyan-messages/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 15,
+      "text_sha256": "f9a6179054735f9944bed183207d1afcdb542a832204ae962e1ef7c36ae27992",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:41.934002+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/09/22/Cabinet-meeting-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "69884cc3e388b026a950eab34fa461596412f502dab8b4f683337f8df50ed6fb",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:44.490396+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/09/02/Nikol-Pashinyan-interview-La-Republica/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 27,
+      "text_sha256": "c736fc986030f8e42ea414e75b24e9f97bcc825a933a171d3ff930bff9f8ade8",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:46.807011+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2021/02/25/Nikol-Pashinyan-Speech./"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 13,
+      "text_sha256": "ee811ac80e1b212e57f3c0098833605e62c70516893a909ba782e603fa040389",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:49.123644+00:00",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/07/24/Nikol-Pashinyan/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 12,
+      "text_sha256": "4a02f7d81111e9bb0fd06bbfe3ef170aea71848f97447fd474c0671ecc58999d",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:51.456827+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2021/02/25/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 109,
+      "text_sha256": "9243ccd4de686a079a52292ff7161513fc81fb8940fa0a1c9ef4e8bfbc3e3261",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:53.953240+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/05/16/Nikol-Pashinyan-Press-Conference/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 11,
+      "text_sha256": "a636dd182b464f2236b1527e49ce5e0df6d030d4ae7ca7dc30a9fc90947e7153",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:56.272065+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2019/08/25/Nikol-Pashinyan-Gyumri/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2018/06/21/Nikol-Pashinyan-interview-MIR/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "69e8ca322b99281452fef22ba1c58da58e7eafa6f0fd74b1fab2fc05d901cf38",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:00.854918+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2018/05/23/Prime-Minister-Nikol-Pashinyan-participated-in-UITE-event/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 21,
+      "text_sha256": "d6ddfdcb1140d8d3675fece19d087816177cf7f517fc63097eab05c21d41a827",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:03.177504+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2025/02/10/Nikol-Pashinyan-article/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 68,
+      "text_sha256": "ec5d0f67c74b43cc8c3f2b6da97edcece639528a4bb40857058a895a3d8a7b26",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:05.717498+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2026/04/15/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 49,
+      "text_sha256": "6cdde36d96e1ac12780cc93413f2540e0915cfa14c1337b4d807f3ca63e6c9b7",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:08.278638+00:00",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2026/02/10/Nikol-Pashinyan-interview/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 13,
+      "text_sha256": "fafd55a7d84183ee7ff2846f443560af36a84aaf002593a4adad9aef5b2b6936",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:10.569552+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2024/10/24/Nikol-Pashinyan-Speech-BRICS/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 22,
+      "text_sha256": "b7ac7e720cfbc01f69679adaeba8d66dc471011e8f0765d755093b1679886456",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:12.883278+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2020/10/09/Nikol-Pashinyan-interview-La-Republica/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "562522ca912385ad19abd98028f3abb98987ef0ca243f1a486087c81938991a8",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:15.196746+00:00",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/09/28/Nikol-Pashinyan-interview-H1/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 37,
+      "text_sha256": "206d4f031befe0642ed79fb584a55031e06ec5e9c3dd3f46e8835339d1cd054f",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:17.522236+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2023/11/16/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 27,
+      "text_sha256": "2fad4d711a27c00d3ce3f0be3cfd97cebf3ce71f8709cae43a9dd2d649aad207",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:19.831414+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/10/26/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 36,
+      "text_sha256": "841e72d379b3f0a5e2c8222a906c9f4b58cd6cae4b6bb47621d0b47c1c41ec4d",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:22.141553+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2021/10/04/Nikol-Pashinyan-Press-Conference/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 56,
+      "text_sha256": "41de80186ebcf1788c4486628024aae70cbd955c7c4d0a061c4093c96ef69987",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:24.441803+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2022/11/23/Nikol-Pashinyan-CSTO-meeting/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 68,
+      "text_sha256": "cf2bbdfc9d675a7243a2016b920cecb5bfc636848ff72eb50f30b35a66de8891",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:26.997951+00:00",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/12/27/Nikol-Pashinyan-Interview-Petros-Ghazaryan/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 11,
+      "text_sha256": "62cd9a83e3687b48521025ce72e6c377fb52657a5180e48b7b9066923c2be761",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:29.255339+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2022/09/19/Nikol-Pashinyan-Speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 2,
+      "text_sha256": "56ca00a78f835f74989d45f58a271c68f0d46176280748e3d4cab5f72940073c",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:31.571187+00:00",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2018/11/20/Nikol-Pashinyan-Conference/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 13,
+      "text_sha256": "ff4497acb0e994c1fce3e8ef02d0445fc7a076a4dca2868ccaa1ef86e8483927",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:33.871758+00:00",
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2018/10/07/Nikol-Pashinyan-visit-to-Ejmiatsin/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 11,
+      "text_sha256": "485484141e5cf9924f4246e0640d2dd168762cc3e3ce478a68e3a52b7f797a84",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:36.189056+00:00",
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2020/06/05/Nikol-Pashinyan-briefing/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 17,
+      "text_sha256": "13a39d19a7dd778792169b71d6829ef14de78697933624d426a846419c2b9290",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:38.516936+00:00",
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2019/11/20/Nikol-Pashinyan-Armenian-Church-of-Milan-Armenian-Community/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2026/10/22/Nikol-Pashinyan-briefing/"
+    }
+  ]
+}

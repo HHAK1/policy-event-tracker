@@ -1,0 +1,934 @@
+{
+  "packet_id": "25f6d9af470ef30e2ed56831eaa487167d9eb38a7b715242da9a84bf16380f1c",
+  "office": "president",
+  "results": [
+    {
+      "status": "extracted",
+      "paragraph_count": 6,
+      "text_sha256": "e3dc7192c036a19cecb1120e6d9da7675da5d6b5e6ccf5dcea02704ee8fac1b3",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:58:58.051450+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2023/01/28/President-Vahagn-Khachaturyans-message-message-on-the-Army-Day/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "f90a82d201196e4b3b12ad4425bd2e16d9008f80ca396eba2d53037eafd4a271",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:01.452906+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2022/09/13/Announcement/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 11,
+      "text_sha256": "a5351202d2eca29d803d2a1fdd16ec80ccd2a5d6a3d380ae656a7ba511911cc6",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:06.667184+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2013/05/28/Address-by-President-Serzh-Sargsyan-on-occasion-of-the-Republic-day/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 6,
+      "text_sha256": "80061a7bb5cd9df9ed5b2b881cf903e5bbe009490462834093946d0c0385832c",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:10.150661+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2013/10/11/President-Serzh-Sargsyan-speech-to-conference-Armenology-participants/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 7,
+      "text_sha256": "6588b303f674458d1688598f11c535b3166ba27fcb69b46bd26c654c101b90dc",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:13.483958+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2016/09/16/President-Serzh-Sargsyan-speech-Kyrgyzstan/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "cc727f978f888cc0a8b3a9dda6ce280813d1aa17ec44ab78a2535afa4e466377",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:17.888954+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/07/13/President-Serzh-Sargsyan-speech-at-final-of-discussions-of-Ditaket-Esem-Pativunem/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 2,
+      "text_sha256": "df0fc7555c37c18368ac05e86b847de59a6d254cb14b88e3331931c54928c37b",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:21.193484+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2018/09/02/President-Armen-Sarkissian-sent-a-congratulatory-message-on-the-occasion-of-Artsakh-Day/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 6,
+      "text_sha256": "c6d1e1ee41c29b43881ad97e1033d4e3f962b129fc648fe290f868078a2884f9",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:29.781452+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2020/02/20/President-Armen-Sarkissians-message--/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 4,
+      "text_sha256": "ea2362b5fa2ea36c0abac90f1feca114d8a8e82f799ad224e3243e4b0ce969fd",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:32.987093+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2024/05/01/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "7ee3c6f4cabecacd2a371987182e2fc822b9a3bb075541aaf5f4c0c489f105f4",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:36.031077+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2026/10/27/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 18,
+      "text_sha256": "55394976655aa838e7998b169e8583418b680f800c9a951598db3b547c2b8f1c",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:41.305496+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2020/11/06/President-Armen-Sarkissians-message-/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 6,
+      "text_sha256": "83c0e07246a8286af0794af55cd985b1b72cdb9d8e72aed74f0ce31fca91dab9",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:44.696738+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2023/02/27/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 12,
+      "text_sha256": "dcf99f639f4d2d85d968e2b78298db93c0002b52dcfb2e39b5464e59e7449e1a",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T10:59:55.304047+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2021/09/01/President-Armen-Sarkissians-congratulatory-message-on-the-occasion-of-Knowledge-and-Schooling-Day-/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.president.am/en/statements-and-messages/item/2011/03/11/news-88/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 6,
+      "text_sha256": "89e5f44dd9361b72476fb596c050227ef901c64f1a18791746771d66aac19cd4",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:07.133832+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2012/09/19/President-Serzh-Sargsyan-Komitas-museum-speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 22,
+      "text_sha256": "f2a19cff3ea399560c2f3f0c6e1a4a7331cad1932a79cf96a76f4dc0bb422524",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:10.436676+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2017/04/20/President-Serzh-Sargsyan-speech-at-the-Nation-Army-2017-congress/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "9fc80c2dbff5acb1b272dae204a865190e61f2504a5f522d760501a038abfe70",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:18.972450+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/04/07/President-Serzh-Sargsyan-sent-congratulatory-message-on-the-occasion-of-Motherhood-and-Beauty-Day/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 8,
+      "text_sha256": "8e9dff6cc66b07b1e8e2ac160e9a42dbd4fb95be99909012af13f98fa7fd9edd",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:22.296870+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2020/04/11/President-Armen-Sarkissians-message--/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 14,
+      "text_sha256": "5eca5a536667ce540e8878dc4a10f72bb17536e84570e37de2cc049ecc98eafd",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:30.874593+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2020/09/21/President-Armen-Sarkissian/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 5,
+      "text_sha256": "f003ed1a949ecba7f534d97a2473562812c6ad3ae9c69d3da6689518a514d270",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:34.093277+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2026/05/01/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "9d69c833c28594b85d3f0046a1846a6442e462d95276ebc7b9a8faefa89c8fcd",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:42.736755+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2024/01/28/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 18,
+      "text_sha256": "14b499371ba58e0712042d2211f8f3127133c83e88456094173f62dce217f2d3",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:46.032353+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2021/11/02/President-Armen-Sarkissians-speech-in-COP26-/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "850e313702f1fe853d065822092e3e899d61cccd816f7824f8830725f412b3c8",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:49.399752+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2023/07/05/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.president.am/en/statements-and-messages/item/2010/06/19/news-65/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 11,
+      "text_sha256": "31015e5436da7612011b1ceb7ebf14a78cd07f2c535e0a09a531c8afa482bb35",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:00:57.825084+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2012/06/07/news-129/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 11,
+      "text_sha256": "2898a01fd1f7f3ad76eae843846754c69fa467e2699b1953928db9e84930ab93",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:01.200415+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2018/01/16/President-Serzh-Sargsyan-speech-on-awarding-Homeland-Medal-to-Hovhannes-Chekijyan/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 12,
+      "text_sha256": "02132339ebd99cd78d988cdcb09e4ab7a4fa09e3fca87172b7b8402cf2723c82",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:06.729896+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/11/15/President-Serzh-Sargsyan-speech-delivered-at-the-opening-of-the-Days-of-Armenian-Culture-in-Russia/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 3,
+      "text_sha256": "fa2133605a5f452ba631f52b60ec7f22a4c7b2b7dd2d5f44da35681981103bf8",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:09.905480+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2018/05/21/President-Armen-Sarkissians-address/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 2,
+      "text_sha256": "a51aac362013b65d37de8bf15c6a5fed5a3d914338bcd34f071a02d1866ea7c7",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:13.301273+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2018/12/31/President-Armen-Sarkissian-message-on-the-occasion-of-New-Year/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 6,
+      "text_sha256": "a4ced780d987634e08d60bf3a5b993f77da8779e3cbf2f152e57dc82aa20a4bf",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:18.825579+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2025/05/01/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 10,
+      "text_sha256": "31c31efae43a3af9cb91551a09cbe59283fcb3d7c1c706c2600d2efed3f92640",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:21.870790+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2026/07/05/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 5,
+      "text_sha256": "9bfe941e33b7b165106f0c81a1881c598d135369d760555097cf0635e8916ebb",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:25.093160+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2023/09/02/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 8,
+      "text_sha256": "a0ea9cb225a35a8dff1ffcb5b31da85389387e41105b86c9ba07988029cdd1b6",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:30.475067+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2022/01/28/President-Armen-Sarkissians-message-on-the-Army-Day-/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.president.am/en/statements-and-messages/item/2010/06/22/news-66/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 8,
+      "text_sha256": "bb7ed610f4ad24b9ce9e8ca8073f0a9e52ea6f567c58f4635bb45282564df6dc",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:36.899641+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2013/06/05/President-Serzh-Sargsyan-invited-a-meeting-of-the-National-Security-Council-speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 8,
+      "text_sha256": "26cd5d2c8377dde217b6d4c600a64709afeeb1b457462f87f5d1ac18e3759d29",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:42.293987+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2016/10/26/President-Serzh-Sargsyan-visit-CIBJO-conference-speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 38,
+      "text_sha256": "a9308acf49933e20f2a9216371df5ade4810e057ac8ba3754b00b0d9e6d84386",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:45.643076+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/02/28/President-Serzh-Sargsyan-remarks-at-the-Carnegie-Center/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 19,
+      "text_sha256": "f6a453a77affe6649b8b980ea83786bc10bfe19336b0c76323e9b3bb4d6a753a",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:49.155425+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2020/04/23/President-Armen-Sarkissian-message--/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 2,
+      "text_sha256": "a8aa813b04762f9c475b09c3e0873259572047f3577c4701c141b88171144b8c",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:53.337450+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2018/09/21/President-Armen-Sarkissian-message-on-the-occasion-of-the-National-Day/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 5,
+      "text_sha256": "6af7c3847dccbb3cafca60a6c5c9b5b100668df69a827a95bde188600b2974fc",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:01:57.667102+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2025/12/31/President-Vahagn-Khachaturyans-New-Year-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "80d08869dfb5dfef567ed513955c9588ea15216fff5a74a755cbad480aff8989",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:05.084067+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2026/05/08/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "d406b4b5096cb85cbcf480f5c069db8d75decd4b153f185734b4da533c0ace22",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:09.446382+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2022/05/01/President-Vahagn-Khachaturyans-message-on-the-occasion-of-Labor-Day/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 2,
+      "text_sha256": "5b5a77d483bbb8cc87b38f590b30b91d393bd91fbfd3ee87ab28e2d0225f3c5a",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:16.997454+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2022/09/24/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.president.am/en/statements-and-messages/item/2008/12/31/news-27/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 5,
+      "text_sha256": "230ffb90802348e0230d8f0671453860ab67190dca7bb901ecbc4f77a2553139",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:28.943753+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2015/11/10/President-Serzh-Sargsyan-congratulation-to-Dinamo-NGO-90-anniversary/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 4,
+      "text_sha256": "2a19527688a3134db0f33ee68d79064102d179ce011e256ce5ce669516093ab6",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:33.353414+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2016/04/23/Presdident-Serzh-Sargsyans-statement-at-genocide-forum/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "efd40081332c08d4e4800f56e270e23ce8e3f41a632de849878b79d8bc81a729",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:36.871010+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/05/09/President-Serzh-Sargsyan-address-on-on-the-occasion-of-Victory-and-Peace-Day/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 7,
+      "text_sha256": "d57b2281acfde412116edd58e4fd8d401eaf413c93303ab518031a71c8534e4d",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:40.145555+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2020/05/01/President-Armen-Sarkissians-message-/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 5,
+      "text_sha256": "9910f274aa6eca416102c8644b3ed417a98f7c70dedde591ad569f81ea32c627",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:44.498661+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2018/10/01/President-Armen-Sarkissian-message-on-the-occasion-of-the-elections/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 3,
+      "text_sha256": "83c81d6d2d7b5f0a37995112852aeaa3809ff60094d22d7e3ee66c9bb65f7f02",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:51.746519+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2026/04/07/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 4,
+      "text_sha256": "e7dd9478e646a0656064fc9b838a8b9f18ccba00e950d3b0bfc19f653ef3c8ab",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:02:55.962093+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2025/04/19/President-Vahagn-Khachaturyan----/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 31,
+      "text_sha256": "7e52e5d239cd034a74421ec14544ad26418a113a72f8e1e341c3f9dace57b1e8",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:03.527495+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2020/11/16/President-Armen-Sarkissians-message--/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 19,
+      "text_sha256": "44369449a0722a3d26186a8c1b41ab942ad324f71997e4612e9699b8ab3986ea",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:07.748352+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2020/12/31/President-Armen-Sarkissians-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 11,
+      "text_sha256": "6795bba4941b57b4cdc692e7469c67f1ecf85518d7db99a35cf30d9e90b659d2",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:15.296291+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2013/09/21/President-Serzh-Sargsyan-speech-on-the-occasion-of-Independence-Day/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 7,
+      "text_sha256": "1214e1929af3b3f645c597f4a45cd2455e0659c4b7e4e1946c6c48840913a0ce",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:19.624403+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2013/07/05/President-Serzh-Sargsyan-speech-panarmenian-conferance/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 12,
+      "text_sha256": "9a667297304ad704156988d9cc78aba6b3f0ca547eef2646e3962d3925e06392",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:27.006807+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2017/10/11/President-Serzh-Sargsyan-speech-at-CIS-council-meeting-in-Sochi/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 14,
+      "text_sha256": "059d8f2909298c297900274ee32410c6809816b1e00d951f70ee8ee21744c25c",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:31.337726+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2016/11/05/President-Serzh-Sargsyan-speech-RPA-women-forum/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 9,
+      "text_sha256": "7067ef1838d1ec0fd94ece45e74f7267b0c5b9b206cbece8c2182222c5497417",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:38.808941+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2020/08/23/President-Armen-Sarkissian-Address-on-the-30th-anniversary-of-Declaration-of-Independence/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 8,
+      "text_sha256": "f01b573b27c7df64c779c73710b14a03a24e0d4153bfcdfcea7aa11462895d49",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:43.121619+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2018/05/09/President-Armen-Sarkissians-address/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 6,
+      "text_sha256": "e8efc0498d811610901f3db23ad881d3080479c65eeda3cabd59bb8856ca4be8",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:50.565734+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2025/05/28/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "2d4c9467229975575c8b71bad667bd102d5bc9eb7ad4369f0b95f58f0a406606",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:03:54.775952+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2025/01/05/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 6,
+      "text_sha256": "27c413734a3a4912208bfe53dc960679b61d80b540d609225d45f48af6178fa0",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:04:02.206616+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2021/09/02/President-Armen-Sarkissians-congratulatory-message-of-the-occasion-of-Artsakh-Independence-Day-/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 7,
+      "text_sha256": "ba11aa9006d821cfc95ba5ddea744314d90413400d6e3ffe46d6926040fb226b",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:04:06.557006+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2022/09/01/President-Vahagn-Khachaturyans-congratulatory-message-on-the-occasion-of-Knowledge-and-Schooling-Day/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "afa9a98457c489c6268d56fd8b6d6220a57557be1b8bfdb10d8729c6406582fc",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:04:14.107452+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2012/02/18/news-122/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2010/02/10/news-57/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 4,
+      "text_sha256": "6e82e3886ed4bf9a8d810ffe57625ca07f9a1a91fb36931592147c28f5322fc0",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:04:29.143736+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2018/03/05/President-Serzh-Sargsyans-congratulatory-message-to-the-the-new-members-of-the-Young-Homeland-Defenders/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 5,
+      "text_sha256": "ebae04839c2ac97552e703090a8b2f78be83369414d40f70b482115892b75532",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:04:32.329844+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/12/21/President-Serzh-Sargsyans-speech-at-businessman-hosting-ceremony/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 11,
+      "text_sha256": "773955a3c348b5df716866213a4f43c73a4a69292643333735b07be6a0883b3b",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:04:35.753114+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2019/09/20/President-Armen-Sarkissian-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 6,
+      "text_sha256": "74f650060b6aab2c69abe3750e3bf58743823c4308affd8a748536fa14ee7508",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:04:41.114581+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2018/11/16/President-Armen-Sarkissian-statement-for-participants-of-the-summit-in-Los-Angeles/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 6,
+      "text_sha256": "93d32d699edfa89b36beb0b1c23a4494ce94e739dffd7bf9853e67f6713760c3",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:04:44.161368+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2025/08/09/President-Vahagn-Khachaturyan/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "4f5e5de98ff4d83d764ed51d51400dfd07c97ffe994c3fa25cbb4efe96216d20",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:04:47.559258+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2026/06/08/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 4,
+      "text_sha256": "2486c8b7b1580684aa21018117eba6182261dc1eee490bd0248abaeb539abd06",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:04:53.016028+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2023/08/23/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 16,
+      "text_sha256": "758858af07ab2f92f9ee9045c0252b3096e214fac650d20950f54f4b4a6c4554",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:04:56.064791+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2021/05/28/President-Armen-Sarkissians-message-on-the-occasion-of-the-Republic-Day-/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 6,
+      "text_sha256": "98d434f8b730400cf9d74e7e138d0818a53c370a4a9eb52ec6d5f91728aa8f6d",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:04:59.634448+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2013/10/16/President-Serzh-Sargsyan-Address-session-of-the-Council-of-the-Heads-of-the-security-agencies-and-special-services/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 15,
+      "text_sha256": "20a80d7610caa4cc833dd4840e576413830a8ca8ce04c06352b6873c0f3b68cb",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:05:05.124298+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2014/05/08/President-Serzh-Sargsyan-visit-Moscow-speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 11,
+      "text_sha256": "07ab30245f4c43047a124e65dbd02c66ad67e1065f39c13d1dbd90a83618f972",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:05:08.201867+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2017/12/31/President-Serzh-Sargsyans-address-on-the-occasion-of-New-Year-and-Christmas/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 25,
+      "text_sha256": "d9880e3fcd1c1d8d7ed95d141fd6862c1cf628b3ce0a4f4dcf9ecaf18a28f4cd",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:05:11.741111+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/11/28/President-Serzh-Sargsyans-speech-at-special-meeting-in-Special-Investigation-Service/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 18,
+      "text_sha256": "37006c5b5a4dcd38d5aeaed4ab1f592477055c50463cb40411dda93c5f2bd823",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:05:17.232950+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2019/01/28/President-Armen-Sarkissian-statement-Award-Ceremony-January-28/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 9,
+      "text_sha256": "a9b257b02f8117412c23c529b4a38f4a099ca1c4d6ce4ff5b1e676f5c583c859",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:05:20.544586+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2020/04/01/President-Armen-Sarkissians-message--/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 7,
+      "text_sha256": "9db59e7377397f5e28d6a78e280e11d5c57796e2cb401a78a18bb4af6b0ee4cf",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:05:23.788014+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2026/03/08/President-Vahagn-Khachaturyans-message-on-International-Womens-Day/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "7f0e067a7e98c9056224f6e1299811b5591d82d94ae50ff4c9774a00473438bc",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:05:29.188131+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2026/05/09/President-Vahagn-Khachaturyans-Message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 2,
+      "text_sha256": "2142bcdf03260c2f79f0dbefa6f82253b77411fb0ce3409ee9069173f6a0e9bc",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:05:32.398404+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2021/09/21/President-Armen-Sarkissians-congratulatory-message-on-the-occasion-of-Armenias-Independence-Day-/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 14,
+      "text_sha256": "3ac29d90b5849a1d4da082d75fce19b297b59fa79a03932492cee7d428ed1e06",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:05:35.629887+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2021/05/09/President-Armen-Sarkissians-congratulatory-message-on-the-occasion-of-Victory-and-Peace-/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.president.am/en/statements-and-messages/item/2010/10/16/news-71/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 17,
+      "text_sha256": "a79f0f56572c5caf462e07902514e9b84456b4096df27dacd0ee1c5323d7bccd",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:05:44.045734+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2013/09/24/President-Serzh-Sargsyan-participated-at-Assembly-at-the-Holy-See-of-Saint-Etchmiadzin-speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 2,
+      "text_sha256": "291699d9a3f0150b2bfe83b298f3bfb84560d1019d1d01e2dd7ea8f9d857344b",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:05:47.370962+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2016/07/09/President-Serzh-Sargsyan-speech-at-NATO-summit-in-Poland/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 6,
+      "text_sha256": "3f4e24328788fb8767ed9ac552868340b841f5178ea9f07e23311adc65985cbf",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:05:52.719844+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/05/28/President-Serzh-Sargsyan-statement-at-the-Sardarapat/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 7,
+      "text_sha256": "9959c1ae7eab3e7d4dbe0c1680feda19217c2961135daca6ccf0d203b783e340",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:05:55.922415+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2020/04/07/President-Armen-Sarkissians-message--/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 6,
+      "text_sha256": "1ef26ce527a8f27cae1d6680ac9858d92cf3008c44060506ef13eef1d5f91e40",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:05:59.138755+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2020/02/28/President-Armen-Sarkissians-message--/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 7,
+      "text_sha256": "8a873a132ad33f37ca4de53a49403c8f9042cb9233870bdd26a89a60178bfd4b",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:06:04.507649+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2025/10/05/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "2fe26a1b81b712aefa0bc58ab0b8df2d6057121220cfc9c2903349d874d0e4a8",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:06:07.816355+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2026/04/04/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "bccf891b5c88cc8793c7a5197ced61457506e52127e769df9a043217d6e18bdf",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:06:11.140004+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2022/12/31/President-Vahagn-Khachaturyans-New-Year-Congratulatory-Message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "9b5160169f7bfad8fd94f164dce5e48277a54a07fcdedb6985fd103287e7d404",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:06:15.552567+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2022/07/05/President-Vahagn-Khachaturyans-message-on-the-occasion-of-the-Constitution-Day/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.president.am/en/statements-and-messages/item/2008/09/24/news-18/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 10,
+      "text_sha256": "af4885010745cc766b6163ad5fec4392c0840c3cee81af919986f9bc64934c5c",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:06:23.092521+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2013/08/27/President-Serzh-Sargsyan-speech-at-the-meeting-with-medal-winners/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "a12826f2069c09a8ba41831dd2e09568e14eaf218f89d62061da7bf3f71c56ec",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:06:27.131822+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2018/04/19/President-Armen-Sarkissian-made-a-statement/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "95b99ca727f60cf86fd4a866d6a0e7239a1fa6ce31420437363d77d39348db1a",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:06:30.520577+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/04/24/President-Serzh-Sargsyan-address-on-the-Commemoration-Day-for-the-victims-of-the-Armenian-Genocide/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 29,
+      "text_sha256": "bb69a151e16fe768e107556bf175c907b0e5de3d45e9aa206a0c08ad9a8cca67",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:06:35.119782+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2019/03/06/President-Armen-Sarkissian-attended-concert/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 11,
+      "text_sha256": "24db8098448d8d214b4079ebe218c611496f90aa95871cb88e73492bd49ee27d",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:06:38.387569+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2019/05/17/President-Armen-Sarkissian-announcement/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 4,
+      "text_sha256": "e58b9f49bd4548470b297233bd4d7f1c783d9383460683762134b35b12788030",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:06:42.463533+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2024/03/29/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 2,
+      "text_sha256": "62cb1f79e9272fb1d4edd49c19121f34a8e176e3dfe0a2582b3dfb4f5af1ab4a",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:06:49.885873+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2025/09/21/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 3,
+      "text_sha256": "9aacb1422ef3433e67c2d307e5502aafd35959f9d24efb7c2471e582e64b2ab0",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:06:54.225996+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2023/05/25/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 11,
+      "text_sha256": "de7e2457c08c5ab232db011395d54b8723549660683638d37772a9f0b91dcbf6",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:07:01.769643+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2021/01/28/President-Armen-Sarkissians-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 8,
+      "text_sha256": "431784ec3492d941380b5cf20e179bd35ef17593f405d78091204acf7a8fe2df",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:07:06.025146+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2012/11/30/President-Serzh-Sargsyan-speech-at-EPP-summit-Yerevan/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 4,
+      "text_sha256": "3932646d669a32fcadd2bd383ddd19deb25b80f6ddd496e161a167908460abaa",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:07:13.401702+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2014/03/29/President-Serzh-Sargsyan-statement-29-March/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 15,
+      "text_sha256": "3a2c6a077e3a410f8fd1c9b12e150c69a57ee1da80b15f8444da8e10cf85abe5",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:07:17.702595+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2016/11/26/President_Serzh-Sargsyan-RPA-16th-Convention-November-26-speech/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "35f14edfadb74602480d20c4564a4bc5d8ce1ccc3d83b842e4de440bdecb75ef",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:07:25.528603+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/06/29/President-Serzh-Sargsyan-statement-at-the-Government-Session/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "775ff22b97f75873b01bdafdbd23927bc388df61e4f1826a3876eb68cc7262ad",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:07:28.786660+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2018/10/23/President-Armen-Sarkissian-announcement/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 4,
+      "text_sha256": "f078e2a47fd97b37180fdd1d25f85e20f6b93289b5dd7b8f74f804d3c5bce55f",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:07:37.366062+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2020/01/29/President-Armen-Sarkissians-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 7,
+      "text_sha256": "af2ed64233b71a681e44339ad50fb7f404904bd4726a50552a594c7f173310e8",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:07:40.674976+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2025/03/08/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "d53542a096ae8f68baee161128c1aff64d86d6f396b2d01932b90dfd702903f5",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:07:43.986331+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2024/05/09/President-Vahagn-Khachaturyans-message/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 9,
+      "text_sha256": "6b6d740fec12317db7a0686597dca11bf5b9756f7f68a543b724c2391fcf5df0",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:07:49.343883+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2021/06/19/President-Armen-Sarkissians-message-/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "0081984e6597fbaba5f203d203cc144902bafc6ead7c19ab28c28c1243abdee5",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:07:52.551100+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2022/04/07/President-Vahagn-Khachaturyans-congratulatory-message-on-the-occasion-of-Motherhood-and-Beauty-Day/"
+    },
+    {
+      "status": "no_article_container",
+      "source": "https://www.president.am/en/statements-and-messages/item/2010/04/12/news-59/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 5,
+      "text_sha256": "2c7ca40afb5b57d94ab643d136e5689f3859f6d14818b466fbfbfd21949139ec",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:08:01.421183+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2012/09/07/President-Serzh-Sargsyan-speech-meeting-OSCE-ambassadors/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 5,
+      "text_sha256": "2eb3e45c1c58f852219691b713f8894259c9ed221832bc3ee6b8dc05e6fdaa4e",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:08:04.585248+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2017/09/02/President-Serzh-Sargsyan-statement-on-Artsakh-independence-day/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 7,
+      "text_sha256": "5f802906d9721161436dd6e340386218ad75f4f1b3ec26ba0185682c16e3fb0b",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:08:07.870322+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2018/01/19/President-made-a-speech-at-the-state-awards-ceremony/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 1,
+      "text_sha256": "de83842d4fe3743f5b6b7256826726761ba10b0802f2d71323c9dc1ab43bd46f",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:08:13.330866+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2018/10/05/President-Armen-Sarkissian-sent-a-congratulation-message-on-the-occasion-of-the-Techers-Day/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 9,
+      "text_sha256": "8620ceda7a7bbe54ce021ac94f4e473404f521be22c0954682be2b20c9c8ab4a",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:08:16.546206+00:00",
+      "source": "https://www.president.am/hy/statements-and-messages/item/2020/07/05/President-Armen-Sarkissians-address-on-the-occasion-of-the-Constitution-Day-/"
+    },
+    {
+      "status": "extracted",
+      "paragraph_count": 8,
+      "text_sha256": "f8a4c9bcd0c972ce0f4f1278974dc3fb38fff680d39ff5e2286c2d8dcd2268c4",
+      "selector": ".news-text",
+      "retrieved_at": "2026-12-18T11:08:20.062727+00:00",
+      "source": "https://www.president.am/en/statements-and-messages/item/2026/05/28/President-Vahagn-Khachaturyans-message/"
+    }
+  ]
+}

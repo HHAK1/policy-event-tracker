@@ -44,16 +44,16 @@ def matched_snapshot(rows,db):
 def build(destination=None,stream_db=None):
     out=Path(destination) if destination else ROOT/'dist'
     out.mkdir(parents=True,exist_ok=True)
-    for name in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','armenian-research.html','armenian-research.js','validation.html','validation.js','validation.css','research-v16.html','research-v16.js','research-v16.css','observatory.html','observatory.js','observatory.css'):
+    for name in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','armenian-research.html','armenian-research.js','validation.html','validation.js','validation.css','research-v16.html','research-v16.js','research-v16.css','observatory.html','observatory.js','observatory.css','atlas.html','atlas.js','atlas.css'):
         shutil.copyfile(ROOT/'site'/name,out/name)
-    version=os.environ.get('GITHUB_SHA') or hashlib.sha256(b''.join((ROOT/'site'/n).read_bytes() for n in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','armenian-research.html','armenian-research.js','validation.html','validation.js','validation.css','research-v16.html','research-v16.js','research-v16.css','observatory.html','observatory.js','observatory.css','translations.json'))).hexdigest()[:12]
+    version=os.environ.get('GITHUB_SHA') or hashlib.sha256(b''.join((ROOT/'site'/n).read_bytes() for n in ('index.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','armenian-research.html','armenian-research.js','validation.html','validation.js','validation.css','research-v16.html','research-v16.js','research-v16.css','observatory.html','observatory.js','observatory.css','atlas.html','atlas.js','atlas.css','translations.json'))).hexdigest()[:12]
     (out/'index.html').write_text((out/'index.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'review.html').write_text((out/'review.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'evidence.html').write_text((out/'evidence.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'nlp.html').write_text((out/'nlp.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'audit.html').write_text((out/'audit.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'speech.html').write_text((out/'speech.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
-    for page in ('statements.html','statement-review.html','armenian-research.html','validation.html','research-v16.html','observatory.html'):
+    for page in ('statements.html','statement-review.html','armenian-research.html','validation.html','research-v16.html','observatory.html','atlas.html'):
         (out/page).write_text((out/page).read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'data').mkdir(exist_ok=True)
     packet=json.loads((ROOT/'data'/'speech_inventory_packet.json').read_text(encoding='utf-8'))

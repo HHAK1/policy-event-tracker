@@ -29,6 +29,10 @@ on:
       - 'fiscal_audit.py'
       - 'fiscal_replay.py'
       - 'observatory.py'
+      - 'corpus_atlas.py'
+      - 'prepare_corpus.py'
+      - 'tests/test_website_atlas.py'
+      - 'requirements-atlas.txt'
       - 'data/election_turnout_2021.json'
       - 'data/cross_context_*.json'
       - 'data/fiscal_revenue_vintages.json'
@@ -41,7 +45,6 @@ on:
       - 'evidence_register.py'
       - 'build_site.py'
       - 'storage.py'
-      - 'prepare_corpus.py'
       - '.github/workflows/pages.yml'
 permissions:
   contents: read
@@ -67,9 +70,14 @@ jobs:
           run-id: 49716329485
           pattern: shard-*
           path: corpus-shards
-      - run: pip install vaderSentiment==3.3.2
+      - run: pip install vaderSentiment==3.3.2 -r requirements-atlas.txt
       - run: python prepare_corpus.py corpus-shards dist/data --sentiment
-      - run: node --check dist/app.js && node --check dist/compare.js && node --check dist/review.js && node --check dist/evidence.js && node --check dist/nlp.js && node --check dist/audit.js && node --check dist/speech.js && node --check dist/statements.js && node --check dist/statement-review.js && node --check dist/armenian-research.js && node --check dist/observatory.js && node --check dist/research-v16.js && node --check dist/validation.js && node --check dist/i18n.js && node --check dist/corpus.js && node --check dist/figures.js
+      - run: python corpus_atlas.py dist/data/publications.json dist/data/corpus-atlas.json
+        env:
+          OPENBLAS_NUM_THREADS: '2'
+          OMP_NUM_THREADS: '2'
+      - run: python corpus_atlas.py dist/data/publications.json dist/data/corpus-atlas.json --verify
+      - run: node --check dist/app.js && node --check dist/compare.js && node --check dist/review.js && node --check dist/evidence.js && node --check dist/nlp.js && node --check dist/audit.js && node --check dist/speech.js && node --check dist/statements.js && node --check dist/statement-review.js && node --check dist/armenian-research.js && node --check dist/atlas.js && node --check dist/observatory.js && node --check dist/research-v16.js && node --check dist/validation.js && node --check dist/i18n.js && node --check dist/corpus.js && node --check dist/figures.js
       - run: python -m unittest discover -s tests -p 'test_website*.py' -v
       - run: python -m unittest discover -s tests -p test_corpus_publication.py -v
       - uses: actions/upload-pages-artifact@v3

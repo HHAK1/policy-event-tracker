@@ -19,6 +19,10 @@ on:
       - 'fiscal_audit.py'
       - 'fiscal_replay.py'
       - 'observatory.py'
+      - 'corpus_atlas.py'
+      - 'prepare_corpus.py'
+      - 'tests/test_website_atlas.py'
+      - 'requirements-atlas.txt'
       - 'data/election_turnout_2021.json'
       - 'data/cross_context_*.json'
       - 'data/fiscal_revenue_vintages.json'
@@ -33,6 +37,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   preview:
     runs-on: ubuntu-latest
@@ -42,7 +47,20 @@ jobs:
         with:
           python-version: '3.11'
       - run: python build_site.py
-      - run: node --check dist/app.js && node --check dist/compare.js && node --check dist/review.js && node --check dist/evidence.js && node --check dist/nlp.js && node --check dist/audit.js && node --check dist/speech.js && node --check dist/statements.js && node --check dist/statement-review.js && node --check dist/armenian-research.js && node --check dist/observatory.js && node --check dist/research-v16.js && node --check dist/validation.js && node --check dist/i18n.js
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49716329485
+          pattern: shard-*
+          path: corpus-shards
+      - run: pip install -r requirements-atlas.txt
+      - run: python prepare_corpus.py corpus-shards dist/data
+      - run: python corpus_atlas.py dist/data/publications.json dist/data/corpus-atlas.json
+        env:
+          OPENBLAS_NUM_THREADS: '2'
+          OMP_NUM_THREADS: '2'
+      - run: python corpus_atlas.py dist/data/publications.json dist/data/corpus-atlas.json --verify
+      - run: node --check dist/app.js && node --check dist/compare.js && node --check dist/review.js && node --check dist/evidence.js && node --check dist/nlp.js && node --check dist/audit.js && node --check dist/speech.js && node --check dist/statements.js && node --check dist/statement-review.js && node --check dist/armenian-research.js && node --check dist/atlas.js && node --check dist/observatory.js && node --check dist/research-v16.js && node --check dist/validation.js && node --check dist/i18n.js
       - run: python -m unittest discover -s tests -p 'test_website*.py' -v
       - uses: actions/upload-artifact@v4
         with:

@@ -9,6 +9,11 @@ const translationsReady=fetch(dataURL('translations.json')).then(r=>{if(!r.ok)th
 function localizedDescription(r,translations){return language==='hy'?(translations.descriptions[r.id||r.event_id]||r.description||r.title):(r.description||r.title)}
 function localizedActor(r,translations){const a=r.actor||r.publisher||'Unknown';return language==='hy'?(translations.actors[a]||tr(a)):a}
 const armenian={
+ "V18 · Corpus Atlas":"V18 · Հրապարակումների ատլաս",
+ "V18 · CORPUS ATLAS":"V18 · ՀՐԱՊԱՐԱԿՈՒՄՆԵՐԻ ԱՏԼԱՍ",
+ "Explore the political corpus":"Ուսումնասիրել քաղաքական հրապարակումները",
+ "Open V18":"Բացել V18-ը",
+ "Interactive networks, normalized mention trends, policy-topic comparisons, original source records and bilingual unsupervised topic discovery across the historical publication archive. Co-mentions are not inferred political relationships.":"Ինտերակտիվ ցանցեր, հիշատակումների դինամիկա, թեմաների համեմատություն, բնօրինակ աղբյուրներ և երկլեզու թեմաների չվերահսկվող բացահայտում պատմական արխիվում։ Համատեղ հիշատակումները քաղաքական կապերի ապացույց չեն։",
  "V17 · Evidence Observatory":"V17 · Ապացույցների դիտարան",
  "V17 · EVIDENCE OBSERVATORY":"V17 · ԱՊԱՑՈՒՅՑՆԵՐԻ ԴԻՏԱՐԱՆ",
  "Explore the documented research":"Ուսումնասիրել փաստագրված հետազոտությունը",

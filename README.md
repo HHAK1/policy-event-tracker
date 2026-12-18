@@ -1,4 +1,4 @@
-# Armenia Policy Watch · Policy Event Tracker V17
+# Armenia Policy Watch · Policy Event Tracker V18
 
 PSL M2 Data Streaming prototype: distinguish political statements, institutional actions and legal milestones.
 
@@ -35,3 +35,6 @@ The development-only pilot separates draft propositions, stance, speech acts, co
 
 ## V17 evidence observatory
 [Live Evidence Observatory](https://hhak1.github.io/policy-event-tracker/observatory.html?lang=en) · [Research notes and protocol](V17_RESEARCH.md). 18 narrow source-backed cases, 53 distinct source URLs across cases, 36 actual documentary retrieval records, source-date cutoff histories, legal wage values, reconciled official 2021 election turnout and an actual-case metadata retrieval experiment. The constructed language diagnostics are separated from documentary conclusions. All previous research workspaces remain available.
+
+## V18 corpus atlas
+[Explore the live Atlas](https://hhak1.github.io/policy-event-tracker/atlas.html?lang=en) · [Methodology and measured results](V18_RESEARCH.md). 10,937 actual archive editions, 6,190 language-neutral URL families, 20 bilingual lexical entity rules, 10 topic rules, interactive co-mention networks, longitudinal counts and denominator-aware rates, source drill-down and two language-specific unsupervised TF-IDF + NMF experiments. No full-text or causal relationship inference; all documentary case research remains available.

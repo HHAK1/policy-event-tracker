@@ -1,0 +1,38 @@
+name: Expanded policy passage retrieval
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'data/semantic_expanded_packet.json'
+      - '.github/workflows/policy-retrieval.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      TOKENIZERS_PARALLELISM: 'false'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49716329485
+          pattern: shard-*
+          path: corpus-shards
+      - run: python prepare_corpus.py corpus-shards archive
+      - run: pip install 'beautifulsoup4==4.13.4' 'scikit-learn==1.6.1' 'sentence-transformers==3.4.1'
+      - run: python semantic_retrieval.py run data/semantic_expanded_packet.json archive/publications.json results/semantic.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: expanded-policy-retrieval
+          path: results/semantic.json

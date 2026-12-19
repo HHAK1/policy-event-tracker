@@ -4,7 +4,6 @@ on:
   push:
     branches: [main]
     paths:
-      - 'semantic_retrieval.py'
       - 'data/semantic_packet.json'
       - '.github/workflows/semantic-v21.yml'
 permissions:

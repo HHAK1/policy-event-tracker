@@ -35,8 +35,8 @@ def select(archive,packet,drafts,prior):
     value=dict(schema='apw-semantic-v21',seed=SEED,archive_sha256=corpus_fingerprint(archive),input_packet=packet['packet_id'],excluded_distractor_families=sorted(excluded),pairs=pairs,rows=rows,queries=queries)
     return dict(value,packet_id=digest(value))
 def validate_packet(p):
-    if p['schema']!='apw-semantic-v21' or p['packet_id']!=digest({k:v for k,v in p.items() if k!='packet_id'}):raise ValueError('Packet hash mismatch')
-    if len(p['rows'])>100 or len({r['source'] for r in p['rows']})!=len(p['rows']):raise ValueError('Request budget or duplication')
+    if p['schema'] not in ('apw-semantic-v21','apw-semantic-expanded-v1') or p['packet_id']!=digest({k:v for k,v in p.items() if k!='packet_id'}):raise ValueError('Packet hash mismatch')
+    if len(p['rows'])>(180 if p['schema']=='apw-semantic-expanded-v1' else 100) or len({r['source'] for r in p['rows']})!=len(p['rows']):raise ValueError('Request budget or duplication')
     known={q['family'] for q in p['queries']}
     if len({q['id'] for q in p['queries']})!=len(p['queries']):raise ValueError('Duplicate query')
     for r in p['rows']:

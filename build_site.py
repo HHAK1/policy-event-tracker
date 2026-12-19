@@ -60,6 +60,14 @@ def build(destination=None,stream_db=None):
     shutil.copyfile(ROOT/'data'/'national_indicators.json',out/'data'/'national-indicators.json')
     shutil.copyfile(ROOT/'data'/'policy_record.json',out/'data'/'policy-record.json')
     compile_discourse(ROOT/'data',out/'data')
+    if (ROOT/'data'/'semantic_expanded_results.json.gz').exists():
+        import gzip
+        from semantic_retrieval import verify_report as verify_expanded
+        expanded_packet=json.loads((ROOT/'data'/'semantic_expanded_packet.json').read_text(encoding='utf-8'))
+        with gzip.open(ROOT/'data'/'semantic_expanded_results.json.gz','rb') as f:
+            expanded_bytes=f.read()
+        verify_expanded(expanded_packet,json.loads(expanded_bytes))
+        (out/'data'/'semantic-expanded.json').write_bytes(expanded_bytes)
     if (ROOT/'data'/'semantic_results.json').exists():
         from semantic_retrieval import verify_report as verify_semantic
         semantic_packet=json.loads((ROOT/'data'/'semantic_packet.json').read_text(encoding='utf-8'))

@@ -37,6 +37,7 @@ on:
       - 'political_graph.py'
       - 'data/election_results.json'
       - 'data/semantic_results.json'
+      - 'data/semantic_expanded_results.json.gz'
       - 'data/policy_record.json'
       - 'tests/test_website_leadership.py'
       - 'tests/test_website_political_graph.py'

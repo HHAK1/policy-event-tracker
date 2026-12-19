@@ -1,6 +1,8 @@
 name: Comparative macroeconomic data
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "7 3 2 * *"
   push:
     branches: [main]
     paths:

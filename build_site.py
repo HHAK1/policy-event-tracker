@@ -45,9 +45,9 @@ def matched_snapshot(rows,db):
 def build(destination=None,stream_db=None):
     out=Path(destination) if destination else ROOT/'dist'
     out.mkdir(parents=True,exist_ok=True)
-    for name in ('index.html','archive.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','armenian-research.html','armenian-research.js','validation.html','validation.js','validation.css','research-v16.html','fiscal-research.html','research-v16.js','research-v16.css','observatory.html','observatory.js','observatory.css','atlas.html','atlas.js','atlas.css','discourse.html','discourse.js','discourse.css','accountability.html','accountability.js','accountability.css','political-map.html','accountability-core.js','political-map.js','political-map.css','leadership-core.js','leadership-ui.js'):
+    for name in ('index.html','archive.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','armenian-research.html','armenian-research.js','validation.html','validation.js','validation.css','research-v16.html','fiscal-research.html','research-v16.js','research-v16.css','observatory.html','observatory.js','observatory.css','atlas.html','atlas.js','atlas.css','discourse.html','discourse.js','discourse.css','accountability.html','accountability.js','accountability.css','political-map.html','accountability-core.js','political-map.js','political-map.css','leadership-core.js','leadership-ui.js','macro-comparison.js','macro-ui.js'):
         shutil.copyfile(ROOT/'site'/name,out/name)
-    version=os.environ.get('GITHUB_SHA') or hashlib.sha256(b''.join((ROOT/'site'/n).read_bytes() for n in ('index.html','archive.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','armenian-research.html','armenian-research.js','validation.html','validation.js','validation.css','research-v16.html','fiscal-research.html','research-v16.js','research-v16.css','observatory.html','observatory.js','observatory.css','atlas.html','atlas.js','atlas.css','discourse.html','discourse.js','discourse.css','accountability.html','accountability.js','accountability.css','political-map.html','accountability-core.js','political-map.js','political-map.css','leadership-core.js','leadership-ui.js','translations.json'))).hexdigest()[:12]
+    version=os.environ.get('GITHUB_SHA') or hashlib.sha256(b''.join((ROOT/'site'/n).read_bytes() for n in ('index.html','archive.html','style.css','app.js','compare.js','i18n.js','corpus.js','figures.js','review.html','review.js','evidence.html','evidence.js','nlp.html','nlp.js','audit.html','audit.js','speech.html','speech.js','statements.html','statements.js','statement-review.html','statement-review.js','armenian-research.html','armenian-research.js','validation.html','validation.js','validation.css','research-v16.html','fiscal-research.html','research-v16.js','research-v16.css','observatory.html','observatory.js','observatory.css','atlas.html','atlas.js','atlas.css','discourse.html','discourse.js','discourse.css','accountability.html','accountability.js','accountability.css','political-map.html','accountability-core.js','political-map.js','political-map.css','leadership-core.js','leadership-ui.js','macro-comparison.js','macro-ui.js','translations.json'))).hexdigest()[:12]
     (out/'index.html').write_text((out/'index.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'review.html').write_text((out/'review.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
     (out/'evidence.html').write_text((out/'evidence.html').read_text(encoding='utf-8').replace('__VERSION__',version),encoding='utf-8')
@@ -59,6 +59,13 @@ def build(destination=None,stream_db=None):
     (out/'data').mkdir(exist_ok=True)
     shutil.copyfile(ROOT/'data'/'national_indicators.json',out/'data'/'national-indicators.json')
     shutil.copyfile(ROOT/'data'/'policy_record.json',out/'data'/'policy-record.json')
+    if (ROOT/'data'/'macro_panel.json.gz').exists():
+        import gzip
+        from macro_panel import verify as verify_macro
+        with gzip.open(ROOT/'data'/'macro_panel.json.gz','rb') as f:
+            macro_bytes=f.read()
+        verify_macro(json.loads(macro_bytes))
+        (out/'data'/'macro-panel.json').write_bytes(macro_bytes)
     compile_discourse(ROOT/'data',out/'data')
     if (ROOT/'data'/'semantic_expanded_results.json.gz').exists():
         import gzip

@@ -186,8 +186,8 @@ function shiftPeriod(n){const [a,b]=range(),width=b-a,low=years[0],high=years.at
 function stopPlay(){if(playing)clearInterval(playing);playing=null;$('play-period').textContent=T('▶ Play','▶ Նվագարկել')}
 window.addEventListener('hashchange',route);
 route();
-Promise.all([get('live-political-map.json').catch(()=>get('political-map.json')),get('accountability.json'),get('observatory.json'),get('known-source.json'),get('fiscal_audit.json'),get('semantic.json').catch(()=>null),get('national-indicators.json'),get('refresh-status.json').catch(()=>null),get('media.json').catch(()=>null),get('policy-record.json').catch(()=>null),get('semantic-expanded.json').catch(()=>null)]).then(([g,a,o,r,f,s,w,l,m,p,x])=>{
- G=g;A=a;O=o;R=r;F=f;S=s;W=w;live=l;M=m;P=p;X=x;if(P&&window.APWLeadership){const v=window.APWLeadership.merged(P,W);W={...W,series:W.series.map(x=>({...x,values:{...x.values,...v[x.id]}}))}};
+Promise.all([get('live-political-map.json').catch(()=>get('political-map.json')),get('accountability.json'),get('observatory.json'),get('known-source.json'),get('fiscal_audit.json'),get('semantic.json').catch(()=>null),get('national-indicators.json'),get('refresh-status.json').catch(()=>null),get('media.json').catch(()=>null),get('policy-record.json').catch(()=>null),get('semantic-expanded.json').catch(()=>null),get('macro-panel.json').catch(()=>null)]).then(([g,a,o,r,f,s,w,l,m,p,x,z])=>{
+ G=g;A=a;O=o;R=r;F=f;S=s;W={...w,macroPanel:z};live=l;M=m;P=p;X=x;if(P&&window.APWLeadership){const v=window.APWLeadership.merged(P,W);W={...W,series:W.series.map(x=>({...x,values:z?.data?.ARM?.[x.id]||{...x.values,...v[x.id]}}))}};
  const newest=Math.max(2026,...G.families.map(x=>+x.date.slice(0,4)),...W.series.flatMap(s=>Object.keys(s.values).map(Number)));const earliest=$("leadership-comparison")?1999:2008;years=Array.from({length:newest-earliest+1},(_,i)=>earliest+i);
  for(const id of ['year-from','year-to'])$(id).max=newest;$('year-to').value=newest;
  for(const x of G.nodes)by[x.id]=x;for(const x of A.entities)bySpeaker[x.en]=x;

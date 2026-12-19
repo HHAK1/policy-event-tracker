@@ -4,7 +4,7 @@ on:
   schedule:
     - cron: "19 4 * * *"
   workflow_run:
-    workflows: ['Bulk historical archive', 'Expanded policy passage retrieval']
+    workflows: ['Bulk historical archive', 'Expanded policy passage retrieval', 'Comparative macroeconomic data']
     types: [completed]
   push:
     branches: [main]
@@ -39,6 +39,8 @@ on:
       - 'data/semantic_results.json'
       - 'data/semantic_expanded_results.json.gz'
       - 'data/policy_record.json'
+      - 'data/macro_panel.json.gz'
+      - 'macro_panel.py'
       - 'tests/test_website_leadership.py'
       - 'tests/test_website_political_graph.py'
       - 'accountability.py'
@@ -167,7 +169,38 @@ jobs:
         run: |
           python semantic_retrieval.py verify data/semantic_expanded_packet.json expanded-retrieval/semantic.json
           cp expanded-retrieval/semantic.json dist/data/semantic-expanded.json
-      - run: node --check dist/leadership-core.js && node --check dist/leadership-ui.js
+      - name: Find verified macro panel
+        id: macro
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const runs = await github.rest.actions.listWorkflowRuns({
+              owner: context.repo.owner, repo: context.repo.repo, workflow_id: "macro-panel.yml",
+              branch: "main", status: "success", per_page: 10
+            });
+            for (const run of runs.data.workflow_runs) {
+              const artifacts = await github.rest.actions.listWorkflowRunArtifacts({
+                owner: context.repo.owner, repo: context.repo.repo, run_id: run.id
+              });
+              if (artifacts.data.artifacts.some(a => a.name === "comparative-macro-panel" && !a.expired)) {
+                core.setOutput("run", run.id);
+                break;
+              }
+            }
+      - name: Restore macro panel
+        if: steps.macro.outputs.run != ''
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.macro.outputs.run }}
+          name: comparative-macro-panel
+          path: macro-refresh
+      - name: Verify macro panel
+        if: steps.macro.outputs.run != ''
+        run: |
+          python macro_panel.py verify macro-refresh/macro-panel.json
+          cp macro-refresh/macro-panel.json dist/data/macro-panel.json
+      - run: node --check dist/leadership-core.js && node --check dist/leadership-ui.js && node --check dist/macro-comparison.js && node --check dist/macro-ui.js
       - run: node --check dist/accountability-core.js && node tests/test_observatory_core.cjs
       - uses: actions/upload-artifact@v4
         with:

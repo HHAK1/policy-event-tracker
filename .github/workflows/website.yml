@@ -27,6 +27,10 @@ on:
       - 'political_graph.py'
       - 'graph_research.py'
       - 'un_vote_research.py'
+      - 'trade_network.py'
+      - 'geopolitical_attention.py'
+      - 'data/trade_network.json.gz'
+      - 'data/geopolitical_milestones.json'
       - 'data/un_votes.json.gz'
       - 'tests/test_website_un_votes.py'
       - 'tests/test_un_votes.cjs'
@@ -103,6 +107,9 @@ jobs:
       - run: node --check dist/graph-research-core.js && node --check dist/graph-research-ui.js
       - run: python un_vote_research.py data/un_votes.json.gz --verify
       - run: node --check dist/un-votes-core.js && node --check dist/un-votes-ui.js
+      - run: python trade_network.py data/trade_network.json.gz --verify
+      - run: node --check dist/geopolitical-core.js && node --check dist/geopolitical-ui.js
+      - run: node tests/test_geopolitical.cjs
       - run: node --check dist/accountability-core.js && node tests/test_observatory_core.cjs
       - uses: actions/upload-artifact@v4
         with:

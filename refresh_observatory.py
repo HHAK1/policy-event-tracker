@@ -16,6 +16,7 @@ from urllib.error import HTTPError
 from bulk_collect import HOSTS, SECTIONS, AGENT, discover_bulk, robots_policy, read_url
 from corpus_audit import url_family
 from political_graph import compile_graph
+from geopolitical_attention import write_attention
 from historical import period_of
 from media_refresh import refresh as refresh_media
 
@@ -103,6 +104,7 @@ def run(base_path,out,checkpoint,state,offline=False):
     macro,wdi_ok=(previous,0) if offline else refresh_wdi(seed,previous,today)
     # Research and benchmark inputs remain byte-identical.
     save(out/'live-political-map.json',graph)
+    write_attention(base+extra,out/'geopolitical-attention.json')
     save(out/'national-indicators.json',macro)
     save(state/'extra.json',extra)
     save(state/'national-indicators.json',macro)

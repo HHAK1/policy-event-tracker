@@ -35,6 +35,8 @@ on:
       - 'discourse_validation.py'
       - 'genre_benchmark.py'
       - 'political_graph.py'
+      - 'graph_research.py'
+      - 'tests/test_website_graph_research.py'
       - 'data/election_results.json'
       - 'data/semantic_results.json'
       - 'data/semantic_expanded_results.json.gz'
@@ -140,6 +142,9 @@ jobs:
           name: observatory-refresh-state
           path: previous-refresh
       - run: python refresh_observatory.py dist/data/publications.json dist/data
+      - run: python graph_research.py dist/data/live-political-map.json dist/data/graph-research.json
+      - run: python graph_research.py dist/data/live-political-map.json dist/data/graph-research.json --verify
+      - run: node --check dist/graph-research-core.js && node --check dist/graph-research-ui.js
       - name: Find verified expanded retrieval run
         id: expanded
         uses: actions/github-script@v7

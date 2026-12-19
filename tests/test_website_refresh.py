@@ -35,3 +35,17 @@ class TestRefresh(unittest.TestCase):
         self.assertEqual(len(x['series']),11)
         self.assertTrue(all(s['source'].startswith('https://data.worldbank.org/') for s in x['series']))
         self.assertEqual(x['series'][0]['values']['2020'],-7.2)
+class TestMedia(unittest.TestCase):
+    def test_exact_news_mentions_and_dedup(self):
+        from media_refresh import parse,FEEDS,merge
+        feed=FEEDS[1]
+        xml='<rss><channel><item><title>Nikol Pashinyan and Civil Contract</title><link>https://www.azatutyun.am/a/123.html?utm_source=rss</link><pubDate>Sat, 19 Dec 2026 10:00:00 +0000</pubDate></item><item><title>unrelated host</title><link>https://example.com/a</link><pubDate>Sat, 19 Dec 2026 10:00:00 +0000</pubDate></item></channel></rss>'
+        rows=parse(xml,feed,'2026-12-19')
+        self.assertEqual(len(rows),1)
+        self.assertIn('pashinyan',rows[0]['tags'])
+        self.assertIn('civil',rows[0]['tags'])
+        self.assertEqual(len(merge(rows,rows)),1)
+        self.assertEqual(rows[0]['source'],'https://www.azatutyun.am/a/123.html')
+    def test_no_article_date_no_record(self):
+        from media_refresh import parse,FEEDS
+        self.assertEqual(parse('<rss><channel><item><title>Headline</title><link>https://www.azatutyun.am/a/1.html</link></item></channel></rss>',FEEDS[1],'2026-12-19'),[])

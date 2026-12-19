@@ -57,6 +57,7 @@ on:
       - 'pair_review.py'
       - 'evidence_register.py'
       - 'data/national_indicators.json'
+      - 'media_refresh.py'
       - 'refresh_observatory.py'
       - 'build_site.py'
       - 'storage.py'

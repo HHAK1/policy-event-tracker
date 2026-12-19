@@ -17,6 +17,7 @@ from bulk_collect import HOSTS, SECTIONS, AGENT, discover_bulk, robots_policy, r
 from corpus_audit import url_family
 from political_graph import compile_graph
 from historical import period_of
+from media_refresh import refresh as refresh_media
 
 def load(p): return json.loads(Path(p).read_text(encoding='utf-8'))
 def save(p,x):
@@ -105,9 +106,14 @@ def run(base_path,out,checkpoint,state,offline=False):
     save(out/'national-indicators.json',macro)
     save(state/'extra.json',extra)
     save(state/'national-indicators.json',macro)
+    prior_media=load(checkpoint/'media.json')['records'] if (checkpoint/'media.json').exists() else []
+    media=refresh_media(prior_media,today,offline)
+    save(state/'media.json',media)
+    save(out/'media.json',media)
+
     report=dict(attempted=now,added=len(extra),new_this_run=len(extra)-len(merge(base,prior,[])),baseline=len(base),total=len(base)+len(extra),
                 latest=max(r['publication_date'] for r in base+extra),successful_listings=sum(c['status']=='ok' for c in checks),total_listings=12,
-                wdi_series_updated=wdi_ok,wdi_series_total=len(macro['series']),checks=checks,
+                wdi_series_updated=wdi_ok,wdi_series_total=len(macro['series']),checks=checks,media_articles=len(media['records']),media_added=media['added'],
                 latest_sources=[{k:r[k] for k in ('source','headline','publication_date','office','language')} for r in extra[:15]],
                 scope='Official listing metadata. Outcomes and coded statement reviews remain a frozen evidence sample. Not a real-time Kafka service.')
     save(out/'refresh-status.json',report)

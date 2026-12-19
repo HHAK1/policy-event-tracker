@@ -16,7 +16,7 @@ const partyColors={rpa:'#657a9c','tsarukyan-bloc':'#c49354',yelk:'#37a5a1',arf:'
 const stances={support:[T('Support','Աջակցություն'),'#277e83'],oppose:[T('Oppose','Մերժում'),'#b65d58'],conditional:[T('Conditional','Պայմանական'),'#b68b49'],no_stance:[T('No stance','Առանց դիրքորոշման'),'#8797a0']};
 const statuses={completion_documented:[T('Completion documented','Կատարումը փաստագրված'),'#267f77'],supported:[T('Supported','Հաստատված'),'#557b9b'],reported_departure:[T('Departure reported','Շեղում է արձանագրվել'),'#b85c58'],progress_documented:[T('Progress documented','Առաջընթացը փաստագրված'),'#c29b55'],mixed_outcome_reported:[T('Mixed outcome reported','Խառը արդյունք'),'#8e7699'],insufficient_evidence:[T('Insufficient evidence','Անբավարար ապացույցներ'),'#86939b'],contradicted:[T('Contradicted','Հակասող ապացույց'),'#a44747'],conflicting_evidence:[T('Conflicting evidence','Հակասական ապացույցներ'),'#8e7699'],outstanding_reported:[T('Outstanding reported','Չկատարված է արձանագրվել'),'#a5784a']};
 const status=k=>statuses[k]||[k,'#82928d'];
-let G,A,O,R,F,S=null,W,live,by={},bySpeaker={},selection=[],electionYear=2026,selectedNode='pashinyan',active='overview',playing=null;
+let G,A,O,R,F,S=null,W,live,M,by={},bySpeaker={},selection=[],electionYear=2026,selectedNode='pashinyan',active='overview',playing=null;
 const C=window.APWCore;
 let years=Array.from({length:19},(_,i)=>2008+i);const range=()=>[+$('year-from').value,+$('year-to').value],dateOk=d=>{const [a,b]=range(),y=+d.slice(0,4);return y>=a&&y<=b};
 const name=id=>by[id]?.[lang]??G?.elections.people[id]?.[lang==='en'?0:1]??id;
@@ -145,7 +145,8 @@ function renderActorCard(id){
  if(m.comparable.length){let statements=Object.fromEntries(m.statements.map(x=>[x.statement_id,x]));content+='<details><summary>'+m.comparable.length+' '+T('scope-matched comparisons','համադրելի զույգեր')+'</summary><ul>'+m.comparable.map(p=>'<li>'+link(statements[p.a].source,statements[p.a].publication_date)+' → '+link(statements[p.b].source,statements[p.b].publication_date)+' · '+E(p.note[lang])+'</li>').join('')+'</ul></details>';}
  }
  content+=scoreLine(T('Official-discourse visibility','Պաշտոնական խոսույթի տեսանելիություն'),fs.length?(100*named.length/fs.length).toFixed(1)+'%':'—',N(named.length)+' / '+N(fs.length)+' '+T('publication families; not independent media tone','հրապարակում՝ ոչ անկախ մամուլի կարծիք'));
- return content+'<p class="score-caption">'+T('Independent media stance: not yet measured.','Անկախ լրատվամիջոցների դիրքորոշումը դեռ չի չափվել։')+'</p>'+(a.kind!=='party'?'<footer><a href="accountability.html?actor='+encodeURIComponent(id)+'&lang='+lang+'">'+T('Open full profile →','Բացել ամբողջ էջը →')+'</a></footer>':'')+'</article>';
+ if(M?.records?.length){const selected=M.records.filter(r=>dateOk(r.day));const n=selected.filter(r=>r.tags.includes(id)).length;content+=scoreLine(T('News coverage','Լրատվական լուսաբանում'),selected.length?String(n):'—',n+' / '+selected.length+' '+T('collected RSS headlines; outlet tone not coded','հավաքագրված վերնագիր'));}
+ return content+'<p class="score-caption">'+T('Media stance: pending target-specific coding.','Լրատվական դիրքորոշումը դեռ չի կոդավորվել։')+'</p>'+(a.kind!=='party'?'<footer><a href="accountability.html?actor='+encodeURIComponent(id)+'&lang='+lang+'">'+T('Open full profile →','Բացել ամբողջ էջը →')+'</a></footer>':'')+'</article>';
 }
 function renderScores(){$('actor-scorecards').innerHTML=[$('compare-a').value,$('compare-b').value].map(renderActorCard).join('')}
 function nationalValue(v,unit){if(v==null)return '—';return unit==='people'?N(Math.round(v)):Number(v).toLocaleString('en-US',{maximumFractionDigits:1})+(unit==='%'?'%':unit==='years'?' '+T('yr','տ.'):'')}
@@ -163,21 +164,29 @@ function nationalCard(series,compact=false){
  return '<article class="national-card"><h3>'+E(series[lang])+'</h3><strong>'+E(nationalValue(v,series.unit))+'</strong><small>'+E(last?String(last.y):T('No observations','Դիտարկումներ չկան'))+(delta?' · <span class="national-delta">'+E(delta)+'</span>':'')+'</small>'+chart+'<small>'+observed.length+' / '+data.length+' '+T('years observed','դիտարկված տարի')+'</small>'+(!compact?'<a href="'+url(series.source)+'" target="_blank" rel="noopener">World Bank · '+E(series.id)+' ↗</a>':'')+'</article>';
 }
 function renderNational(){if(!W)return; $('national-summary').innerHTML=W.series.filter(s=>['NY.GDP.MKTP.KD.ZG','SL.UEM.TOTL.ZS','SI.POV.NAHC','SM.POP.NETM'].includes(s.id)).map(s=>nationalCard(s,true)).join('');$('national-charts').innerHTML=W.series.map(s=>nationalCard(s)).join('')}
+function renderMedia(){
+ if(!M){$('media-coverage').innerHTML=empty(T('News collection has not published a snapshot yet.','Լրատվական հավաքագրումը դեռ չի հրապարակվել։'));return;}
+ const focus=$('media-focus').value,records=M.records.filter(r=>dateOk(r.day)),rows=records.filter(r=>r.tags.includes(focus)),outlets=[...new Set(M.feeds.map(f=>f.outlet))];
+ $('media-status').innerHTML=M.feeds.map(f=>{let ch=M.checks.find(c=>c.id===f.id);return '<p>'+link(f.directory,f.outlet+' · '+f.lang)+' · '+E(ch?.status||T('not checked','չստուգված'))+(ch?' · '+ch.records+' '+T('records','գրառում'):'')+'</p>'}).join('');
+ $('media-coverage').innerHTML=records.length?outlets.map(o=>{const d=records.filter(r=>r.outlet===o).length,n=rows.filter(r=>r.outlet===o).length;return '<div class="bar-block"><div class="bar-label"><b>'+E(o)+'</b><b>'+n+' / '+d+(d?' · '+(100*n/d).toFixed(1)+'%':'')+'</b></div>'+bar(d?100*n/d:0,'#277e83')+'</div>'}).join(''):empty(T('No collected news records in this time window.','Այս ժամանակահատվածում լրատվական գրառում չկա։'));
+ $('media-evidence').innerHTML=rows.length?'<h4>'+E(name(focus))+' · '+rows.length+' '+T('matched headlines','համընկնող վերնագիր')+'</h4>'+rows.slice(0,12).map(r=>'<div class="statement-item"><small>'+E(r.day+' · '+r.outlet+' · '+r.language)+'</small><p>'+link(r.source,r.headline)+'</p></div>').join(''):'';
+}
 const panels=['overview','elections','network','positions','outcomes','economy','models','research','method'];
 function route(){let h=location.hash.slice(1);active=panels.includes(h)?h:'overview';for(const id of panels)$(id).hidden=id!==active; $('global-period').hidden=['models','research','method'].includes(active);document.querySelectorAll('.navlinks a[href^="#"]').forEach(a=>{if(a.hash==='#'+active||(active==='models'&&a.hash==='#research'))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});if(G)renderAll();window.scrollTo({top:0,behavior:'instant'})}
-function renderAll(){renderTimeline();switch(active){case 'overview':renderScores();renderNational();break;case 'elections':renderElection();break;case 'network':renderNetwork();renderTrend();break;case 'positions':renderPositions();break;case 'outcomes':renderCases();break;case 'economy':renderNational();renderWage();renderFiscal();break;case 'models':renderModels();break;}}
+function renderAll(){renderTimeline();switch(active){case 'overview':renderScores();renderNational();break;case 'elections':renderElection();break;case 'network':renderNetwork();renderTrend();renderMedia();break;case 'positions':renderPositions();break;case 'outcomes':renderCases();break;case 'economy':renderNational();renderWage();renderFiscal();break;case 'models':renderModels();break;}}
 function setPeriod(a,b){const low=years[0],high=years.at(-1);$('year-from').value=Math.max(low,Math.min(high,a));$('year-to').value=Math.max(low,Math.min(high,b));renderAll()}
 function shiftPeriod(n){const [a,b]=range(),width=b-a,low=years[0],high=years.at(-1);let start=Math.max(low,Math.min(high-width,a+n));setPeriod(start,start+width)}
 function stopPlay(){if(playing)clearInterval(playing);playing=null;$('play-period').textContent=T('▶ Play','▶ Նվագարկել')}
 window.addEventListener('hashchange',route);
 route();
-Promise.all([get('live-political-map.json').catch(()=>get('political-map.json')),get('accountability.json'),get('observatory.json'),get('known-source.json'),get('fiscal_audit.json'),get('semantic.json').catch(()=>null),get('national-indicators.json'),get('refresh-status.json').catch(()=>null)]).then(([g,a,o,r,f,s,w,l])=>{
- G=g;A=a;O=o;R=r;F=f;S=s;W=w;live=l;
+Promise.all([get('live-political-map.json').catch(()=>get('political-map.json')),get('accountability.json'),get('observatory.json'),get('known-source.json'),get('fiscal_audit.json'),get('semantic.json').catch(()=>null),get('national-indicators.json'),get('refresh-status.json').catch(()=>null),get('media.json').catch(()=>null)]).then(([g,a,o,r,f,s,w,l,m])=>{
+ G=g;A=a;O=o;R=r;F=f;S=s;W=w;live=l;M=m;
  const newest=Math.max(2026,...G.families.map(x=>+x.date.slice(0,4)),...W.series.flatMap(s=>Object.keys(s.values).map(Number)));years=Array.from({length:newest-2008+1},(_,i)=>2008+i);
  for(const id of ['year-from','year-to'])$(id).max=newest;$('year-to').value=newest;
  for(const x of G.nodes)by[x.id]=x;for(const x of A.entities)bySpeaker[x.en]=x;
  const rows=[...G.nodes].sort((a,b)=>name(a.id).localeCompare(name(b.id))),choices=[...new Map([...rows.filter(x=>['person','party'].includes(x.kind)),...A.actors].map(x=>[x.id,x])).values()];
  opt('focus',[['all',T('All nodes','Բոլոր հանգույցները')],...rows.map(x=>[x.id,name(x.id)])],'pashinyan');[1,2,3].forEach((n,i)=>opt('trend'+n,rows.map(x=>[x.id,name(x.id)]),['pashinyan','eu','russia'][i]));opt('position-target',[['all',T('All targets','Բոլոր թեմաները')],...new Map(A.statements.map(s=>[s.target_id,s['target_'+lang]]))],'all');
+ opt('media-focus',rows.filter(x=>['party','person'].includes(x.kind)).map(x=>[x.id,name(x.id)]),'pashinyan');$('media-focus').onchange=renderMedia;
  for(const [id,value] of [['compare-a','pashinyan'],['compare-b','sargsyan']]){opt(id,choices.map(x=>[x.id,x[lang]]),value);$(id).onchange=renderScores;}
  $('year-from').oninput=()=>{stopPlay();if(+$('year-from').value>+$('year-to').value)$('year-to').value=$('year-from').value;renderAll()};
  $('year-to').oninput=()=>{stopPlay();if(+$('year-to').value<+$('year-from').value)$('year-from').value=$('year-to').value;renderAll()};

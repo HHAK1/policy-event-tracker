@@ -4,6 +4,7 @@ on:
     paths:
       - 'site/**'
       - 'data/**'
+      - 'media_refresh.py'
       - 'refresh_observatory.py'
       - 'build_site.py'
       - 'evidence_register.py'

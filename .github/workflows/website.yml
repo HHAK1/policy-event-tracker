@@ -29,6 +29,9 @@ on:
       - 'un_vote_research.py'
       - 'trade_network.py'
       - 'geopolitical_attention.py'
+      - 'geopolitical_regimes.py'
+      - 'data/geopolitical_regimes.json.gz'
+      - 'tests/test_website_geopolitical_regimes.py'
       - 'data/trade_network.json.gz'
       - 'data/geopolitical_milestones.json'
       - 'data/un_votes.json.gz'
@@ -110,6 +113,10 @@ jobs:
       - run: python trade_network.py data/trade_network.json.gz --verify
       - run: node --check dist/geopolitical-core.js && node --check dist/geopolitical-ui.js
       - run: node tests/test_geopolitical.cjs
+      - run: python geopolitical_regimes.py --verify
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+      - run: node --check dist/geopolitical-regimes-ui.js
       - run: node --check dist/accountability-core.js && node tests/test_observatory_core.cjs
       - uses: actions/upload-artifact@v4
         with:

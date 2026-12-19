@@ -223,3 +223,42 @@
 /* Geopolitical multiplex: responsive analytical layout, separate units. */
 #gp-network-svg{border:1px solid #dce6e4;border-radius:8px;background:radial-gradient(ellipse at center,#f0f6f4,#fff);max-width:780px;margin:auto}#gp-network-svg svg,#gp-scatter svg,.gp-trends svg{display:block;width:100%;height:auto}.gp-node{cursor:pointer;outline:none}.gp-node:hover circle,.gp-node:focus circle{stroke:#b37c3e!important;stroke-width:3}.gp-node text{pointer-events:none}.gp-controls .apw-year-label{margin:8px 0}.gp-correlation>div small:first-child{min-height:31px}.gp-correlation>div small:last-child{margin-top:5px}.gp-table{overflow:auto;max-width:100%;margin:12px 0}.gp-table table{width:100%;border-collapse:collapse;font-size:13px}.gp-table th,.gp-table td{border-bottom:1px solid #dce6e4;padding:9px 6px;vertical-align:middle;text-align:right;font-variant-numeric:tabular-nums}.gp-table th:first-child,.gp-table td:first-child{text-align:left}.gp-table td small{display:block;color:#63757b;font-size:11px;white-space:nowrap;margin-top:3px}.gp-country-link{border:0!important;background:transparent!important;color:#17656d!important;padding:0!important;white-space:normal!important;text-align:left!important;font-weight:650;text-decoration:underline;text-underline-offset:2px;cursor:pointer}.gp-trends{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px;margin:12px 0}.gp-trends>div{border:1px solid #dce6e4;border-radius:7px;padding:8px;min-width:0}.gp-trends h5{margin:5px 0}.gp-trends text,#gp-scatter text{font-size:10px;fill:#53676e}.gp-evidence-columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0}.gp-evidence-columns>div{background:#f4f7f6;border:1px solid #dce6e4;padding:12px;border-radius:7px;min-width:0;overflow-wrap:anywhere}.gp-evidence-columns h4{margin:0 0 8px;font-size:14px}.gp-source-row{border-top:1px solid #dce6e4;padding:8px 0;font-size:12px}.gp-source-row small{display:block;color:#62757d;font-size:11px;margin:3px 0}.gp-event{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;border-top:1px solid #dce6e4;padding:12px 0}.gp-event small{display:block;color:#62757d;font-size:11px;margin-bottom:4px}.gp-event b{display:block;line-height:1.4}.gp-event p{font-size:13px;margin:5px 0;color:#52666e}.gp-stage{font-size:11px;font-weight:650;border:1px solid #c8d6d8;border-radius:5px;background:#f1f6f5;padding:4px 7px;white-space:nowrap}.gp-event a{font-size:12px}@media(max-width:620px){.gp-table table{min-width:470px}.gp-trends{grid-template-columns:1fr}.gp-event{flex-direction:column;gap:5px}.gp-correlation>div small:first-child{min-height:0}.gp-evidence-columns{grid-template-columns:1fr}}
 @media(max-width:620px){.gp-trends text,#gp-scatter text{font-size:13px}#gp-network-svg{margin-left:-7px;margin-right:-7px}}
+
+/* Regime lab: the grouping itself is visual evidence, not a decorative graph. */
+#geopolitical-regimes-workspace{display:grid;gap:16px}
+#geopolitical-regimes-workspace .gr-card{scroll-margin-top:100px;min-width:0}
+#geopolitical-regimes-workspace svg{display:block;width:100%;height:auto;overflow:visible}
+#geopolitical-regimes-workspace svg text{font:11px system-ui,sans-serif;fill:#52696d}
+.rg-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}
+.rg-controls label{display:flex;flex-direction:column;gap:6px;color:#425d63;font-weight:650;font-size:13px}
+.rg-controls input,.rg-controls select{width:100%;min-width:0;box-sizing:border-box}
+.rg-controls input[type=range]{accent-color:#26798a;min-height:34px}
+.rg-chart-grid,.rg-stability{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}
+.rg-chart-grid>div,.rg-stability>div,.rg-peer-card{border:1px solid #dce5e4;border-radius:10px;padding:12px;min-width:0}
+.rg-chart-grid h4,.rg-stability h4,.rg-peer-card h4{margin:0 0 8px}
+.rg-stability p{margin:8px 0;color:#435e64;font-size:14px}
+.rg-stability b{font-variant-numeric:tabular-nums;color:#183b49;font-size:18px}
+.rg-driver-table{max-height:420px;overflow:auto}
+.rg-driver-table th{position:sticky;top:0;background:#f4f8f7}
+.rg-driver-table .negative{color:#a84247}.rg-driver-table .positive{color:#17695f}
+.rg-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+.rg-group{border:1px solid #dce5e4;border-left:4px solid var(--group-color);border-radius:8px;padding:12px;color:#435e64;font-size:13px;min-width:0}
+.rg-nodes{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}
+button.rg-node{font:700 12px system-ui,sans-serif;color:var(--group-color);border:1px solid var(--group-color);border-radius:5px;background:white;padding:6px 7px;min-width:42px}
+button.rg-node.rg-selected{background:var(--group-color);color:white;outline:2px solid #203944;outline-offset:1px}
+button.rg-node.rg-arm{background:#203944;color:white;border-color:#203944;opacity:1}
+.rg-peer-card{margin:14px 0}
+.rg-heat-scroll{overflow:auto;max-width:100%}
+.rg-heat{border-collapse:separate;border-spacing:3px;width:100%;min-width:650px;font-size:11px;color:#435e64}
+.rg-heat th,.rg-heat td{padding:0;text-align:center;border:0}
+.rg-heat th:first-child{position:sticky;left:0;background:white;z-index:1;text-align:left;padding-right:4px}
+.rg-heat th button{border:0;background:transparent;padding:4px;color:#435e64;font:600 11px system-ui,sans-serif}
+.rg-heat th button[aria-current=true]{background:#203944;color:white;border-radius:4px}
+.rg-heat-cell{display:block;border-radius:3px;padding:4px;border:1px solid #c9d6d4;color:#758b8a;background:white}
+.rg-heat-cell.same{background:#26798a;border-color:#26798a;color:#fff}.rg-heat-cell.excluded{background:#e8edec;color:#6c7979}
+@media(max-width:720px){.rg-controls,.rg-chart-grid,.rg-stability,.rg-groups{grid-template-columns:1fr}#geopolitical-regimes-workspace .gr-card{padding:14px}}
+.rg-chart-scroll{overflow:auto;max-width:100%}
+#geopolitical-regimes-workspace .rg-chart-scroll svg{min-width:540px}
+#geopolitical-regimes-workspace .gr-status{display:grid;gap:4px;padding:12px 14px;border:1px solid #dce5e4;border-radius:8px;align-self:start;white-space:nowrap;color:#315660;font-size:13px}
+#geopolitical-regimes-workspace .gr-status b{font-size:20px}
+@media(max-width:720px){#geopolitical-regimes-workspace .gr-status{white-space:normal;margin-top:8px}}

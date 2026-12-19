@@ -40,6 +40,8 @@ on:
       - 'data/semantic_expanded_results.json.gz'
       - 'data/policy_record.json'
       - 'data/macro_panel.json.gz'
+      - 'data/public_outcomes.json.gz'
+      - 'tests/test_website_assessment.py'
       - 'macro_panel.py'
       - 'tests/test_website_leadership.py'
       - 'tests/test_website_political_graph.py'

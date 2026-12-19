@@ -1,0 +1,25 @@
+name: Comparative macroeconomic data
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'macro_panel.py'
+      - '.github/workflows/macro-panel.yml'
+permissions:
+  contents: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python macro_panel.py results/macro-panel.json
+      - run: python macro_panel.py verify results/macro-panel.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: comparative-macro-panel
+          path: results/macro-panel.json

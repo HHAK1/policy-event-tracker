@@ -36,6 +36,10 @@ on:
       - 'genre_benchmark.py'
       - 'political_graph.py'
       - 'graph_research.py'
+      - 'un_vote_research.py'
+      - 'data/un_votes.json.gz'
+      - 'tests/test_website_un_votes.py'
+      - 'tests/test_un_votes.cjs'
       - 'tests/test_website_graph_research.py'
       - 'data/election_results.json'
       - 'data/semantic_results.json'
@@ -145,6 +149,8 @@ jobs:
       - run: python graph_research.py dist/data/live-political-map.json dist/data/graph-research.json
       - run: python graph_research.py dist/data/live-political-map.json dist/data/graph-research.json --verify
       - run: node --check dist/graph-research-core.js && node --check dist/graph-research-ui.js
+      - run: python un_vote_research.py data/un_votes.json.gz --verify
+      - run: node --check dist/un-votes-core.js && node --check dist/un-votes-ui.js
       - name: Find verified expanded retrieval run
         id: expanded
         uses: actions/github-script@v7

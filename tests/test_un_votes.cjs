@@ -1,0 +1,17 @@
+const assert=require('node:assert/strict'), C=require('../site/un-votes-core.js');
+const row=(v,y='2022',tags=[])=>[y+'-03-01','A/RES/0','1','test',tags,v,[]];
+const rows=['YY','NN','AA','YN','XA','YA','XY','-N'].map(v=>row(v));
+let s=C.pair(rows,0,1);
+assert.equal(s.n,5);assert.equal(s.same,3);assert.equal(s.opposed,1);assert.equal(s.abstentionDiff,1);
+assert.equal(s.agreement,.6);assert.equal(s.aNonvote,2);assert.equal(s.bCast,8);
+assert.equal(C.pair([row('YY'),row('YY')],0,1).kappa,null);
+assert.equal(C.pair([row('YX')],0,1).agreement,null);
+assert.equal(C.pair([row('YN'),row('NY')],0,1).kappa,-1);
+assert.equal(C.pair([row('YY'),row('NN')],0,1).kappa,1);
+assert.equal(C.select({ballots:[row('YY','2022',['rights']),row('NN','2021',['rights']),row('AA','2022',['security'])]},2022,2022,'rights').length,1);
+const g=C.graph([row('YYN'),row('NNY')],['A','B','C'],['A','B','C'],.1,2);
+assert.equal(g.positive,1);assert.equal(g.negative,2);assert.equal(g.balanced,1);assert.equal(g.unbalanced,0);
+const p=C.distribution(rows,0);assert.deepEqual(p,{Y:3,N:1,A:1,X:2,'-':1});
+assert.equal(C.graph([row('YYN'),row('NNY')],['A','B','C'],['A','B','C'],.1,3).edges.length,0);
+assert.deepEqual(C.relative([row('YYY'),row('YYN'),row('YNY'),row('YNN'),row('XYN')],0,1,2),{n:4,both:1,onlyA:1,onlyB:1,neither:1,gap:0});
+console.log('UN voting core tests passed');

@@ -318,7 +318,7 @@
     {
       "id": "hy-2bfdd1266c411878",
       "topic": "accountable",
-      "actor": "armen-sarkissian",
+      "actor": "sarkissian",
       "date": "2020-12-31",
       "direction": "position",
       "note": {
@@ -360,7 +360,7 @@
     {
       "id": "hy-73c56c74a20252ba",
       "topic": "constitution",
-      "actor": "armen-sarkissian",
+      "actor": "sarkissian",
       "date": "2020-07-05",
       "direction": "rights",
       "note": {
@@ -416,7 +416,7 @@
     {
       "id": "hy-1f892903fb7e4884",
       "topic": "education",
-      "actor": "armen-sarkissian",
+      "actor": "sarkissian",
       "date": "2021-09-01",
       "direction": "position",
       "note": {
@@ -444,7 +444,7 @@
     {
       "id": "hy-2e0b370968e550c2",
       "topic": "elections",
-      "actor": "armen-sarkissian",
+      "actor": "sarkissian",
       "date": "2018-10-01",
       "direction": "position",
       "note": {
@@ -823,7 +823,7 @@
       "color": "#247f80"
     },
     {
-      "id": "armen-sarkissian",
+      "id": "sarkissian",
       "label": {
         "en": "Armen Sarkissian",
         "hy": "Արմեն Սարգսյան"

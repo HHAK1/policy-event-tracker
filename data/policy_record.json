@@ -1,0 +1,514 @@
+{
+  "schema": "apw-policy-record-v1",
+  "reviewed": "2026-12-19",
+  "eras": [
+    {
+      "id": "kocharyan",
+      "label": {
+        "en": "Robert Kocharyan",
+        "hy": "Ռոբերտ Քոչարյան"
+      },
+      "role": {
+        "en": "Presidency",
+        "hy": "Նախագահություն"
+      },
+      "start": 1999,
+      "end": 2007,
+      "color": "#7965a2",
+      "source": "https://www.president.am/en/robert-kocharyan/"
+    },
+    {
+      "id": "sargsyan",
+      "label": {
+        "en": "Serzh Sargsyan",
+        "hy": "Սերժ Սարգսյան"
+      },
+      "role": {
+        "en": "Presidency",
+        "hy": "Նախագահություն"
+      },
+      "start": 2009,
+      "end": 2017,
+      "color": "#b37c3e",
+      "source": "https://president.am/en/serzhsargsyan"
+    },
+    {
+      "id": "pashinyan",
+      "label": {
+        "en": "Nikol Pashinyan",
+        "hy": "Նիկոլ Փաշինյան"
+      },
+      "role": {
+        "en": "Prime minister",
+        "hy": "Վարչապետ"
+      },
+      "start": 2019,
+      "end": 2026,
+      "color": "#247f80",
+      "source": "https://www.primeminister.am/en/pm-pashinyan"
+    }
+  ],
+  "historical": [
+    {
+      "id": "NY.GDP.MKTP.KD.ZG",
+      "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AM",
+      "snapshot_source": "https://statisticstimes.com/m/economy/country/armenia-gdp-growth.php",
+      "values": {
+        "1999": 3.3,
+        "2000": 5.9,
+        "2001": 9.6,
+        "2002": 13.2,
+        "2003": 14,
+        "2004": 10.5,
+        "2005": 13.9,
+        "2006": 13.2,
+        "2007": 13.7,
+        "2008": 6.9,
+        "2009": -14.1,
+        "2010": 2.2,
+        "2011": 4.7,
+        "2012": 7.2,
+        "2013": 3.3,
+        "2014": 3.6,
+        "2015": 3.2
+      }
+    },
+    {
+      "id": "SL.UEM.TOTL.ZS",
+      "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=AM",
+      "snapshot_source": "https://www.visualizedata.org/places/am/jobs/",
+      "values": {
+        "1999": 11.2,
+        "2000": 11.1,
+        "2001": 11,
+        "2002": 10.9,
+        "2003": 10.8,
+        "2004": 10.7,
+        "2005": 10.6,
+        "2006": 10.5,
+        "2007": 10.4
+      }
+    },
+    {
+      "id": "SP.DYN.LE00.IN",
+      "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=AM",
+      "snapshot_source": "https://fred.stlouisfed.org/data/SPDYNLE00INARM",
+      "values": {
+        "1999": 70.2,
+        "2000": 72.9,
+        "2001": 73.0,
+        "2002": 72.8,
+        "2003": 72.8,
+        "2004": 73.0,
+        "2005": 73.1,
+        "2006": 72.8,
+        "2007": 72.9,
+        "2008": 73.1,
+        "2009": 73.1,
+        "2010": 73.2,
+        "2011": 73.8,
+        "2012": 74.1,
+        "2013": 74.6,
+        "2014": 74.9,
+        "2015": 74.9
+      }
+    }
+  ],
+  "topics": [
+    {
+      "id": "territory",
+      "label": {
+        "en": "Karabakh status & sovereignty",
+        "hy": "Ղարաբաղի կարգավիճակ և ինքնիշխանություն"
+      },
+      "directions": {
+        "selfdetermination": {
+          "en": "Negotiated self-determination",
+          "hy": "Բանակցված ինքնորոշում"
+        },
+        "union": {
+          "en": "Artsakh as Armenia",
+          "hy": "Արցախը՝ Հայաստան"
+        },
+        "recognition": {
+          "en": "Recognizes Azerbaijan’s territorial integrity including Karabakh",
+          "hy": "Ճանաչում է Ադրբեջանի տարածքային ամբողջականությունը՝ ներառյալ Ղարաբաղը"
+        }
+      }
+    },
+    {
+      "id": "security",
+      "label": {
+        "en": "Collective security / CSTO",
+        "hy": "Հավաքական անվտանգություն / ՀԱՊԿ"
+      },
+      "directions": {
+        "engagement": {
+          "en": "Active CSTO cooperation",
+          "hy": "Ակտիվ համագործակցություն ՀԱՊԿ-ում"
+        },
+        "freeze": {
+          "en": "Participation frozen",
+          "hy": "Մասնակցությունը սառեցված է"
+        }
+      }
+    },
+    {
+      "id": "transit",
+      "label": {
+        "en": "Regional transport & sovereignty",
+        "hy": "Տարածաշրջանային հաղորդակցություն և ինքնիշխանություն"
+      },
+      "directions": {
+        "sovereign": {
+          "en": "Open routes under national jurisdiction",
+          "hy": "Բաց ճանապարհներ՝ ազգային իրավազորությամբ"
+        }
+      }
+    },
+    {
+      "id": "constitution",
+      "label": {
+        "en": "Constitutional rights & governance",
+        "hy": "Սահմանադրական իրավունքներ և կառավարում"
+      },
+      "directions": {
+        "rights": {
+          "en": "Protect constitutional rights",
+          "hy": "Սահմանադրական իրավունքների պաշտպանություն"
+        }
+      }
+    },
+    {
+      "id": "retribution",
+      "label": {
+        "en": "Political reprisals",
+        "hy": "Քաղաքական վրեժխնդրություն"
+      },
+      "directions": {
+        "reject": {
+          "en": "Reject political reprisals",
+          "hy": "Քաղաքական վրեժխնդրության մերժում"
+        }
+      }
+    },
+    {
+      "id": "eu",
+      "label": {
+        "en": "European cooperation",
+        "hy": "Եվրոպական համագործակցություն"
+      },
+      "directions": {
+        "cooperation": {
+          "en": "Deeper EU cooperation",
+          "hy": "ԵՄ-ի հետ խոր համագործակցություն"
+        },
+        "accession": {
+          "en": "Launch EU accession process",
+          "hy": "ԵՄ անդամակցության գործընթացի մեկնարկ"
+        }
+      }
+    }
+  ],
+  "observations": [
+    {
+      "id": "hy-42aaa2cbad0bd923",
+      "topic": "constitution",
+      "actor": "sargsyan",
+      "date": "2017-11-28",
+      "direction": "rights",
+      "note": {
+        "en": "Argued that officials wrongly accused should have recourse to an objective investigation.",
+        "hy": "Անարդար մեղադրանքի դեպքում պաշտոնյան նույնպես պետք է ունենա իր համբավը վերականգնելու հնարավորություն։"
+      },
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/11/28/President-Serzh-Sargsyans-speech-at-special-meeting-in-Special-Investigation-Service/",
+      "kind": "normative_position",
+      "compare": true
+    },
+    {
+      "id": "eu-serzh-2017",
+      "topic": "eu",
+      "actor": "sargsyan",
+      "date": "2017-11-24",
+      "direction": "cooperation",
+      "note": {
+        "en": "Signed the comprehensive partnership agreement and called for deeper EU ties.",
+        "hy": "Ստորագրեց համապարփակ գործընկերության համաձայնագիրը և ընդգծեց ԵՄ կապերի խորացումը։"
+      },
+      "source": "https://www.president.am/en/press-release/item/2017/11/24/President-Serzh-Sargsyans-speech-at-EaP-Summit/",
+      "kind": "statement",
+      "compare": true
+    },
+    {
+      "id": "hy-5199bf6704bf017b",
+      "topic": "retribution",
+      "actor": "pashinyan",
+      "date": "2021-05-10",
+      "direction": "reject",
+      "note": {
+        "en": "Recalled the undertaking not to conduct mass personnel purges.",
+        "hy": "Հիշեցնում է համատարած կադրային զտումներ չիրականացնելու խոստումը։"
+      },
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2021/05/10/Nikol-Pashinyan-Speech./",
+      "kind": "commitment",
+      "compare": true
+    },
+    {
+      "id": "hy-19d91f2fb902faba",
+      "topic": "retribution",
+      "actor": "pashinyan",
+      "date": "2023-12-06",
+      "direction": "reject",
+      "note": {
+        "en": "Rejected noninstitutional retribution as justice.",
+        "hy": "Արդարադատությունը սահմանափակում է օրենքով գործող իրավասու ինստիտուտներով։"
+      },
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/12/06/Nikol-Pashinyan-Speech/",
+      "kind": "normative_position",
+      "compare": true
+    },
+    {
+      "id": "hy-9b07db88cc2d1609",
+      "topic": "security",
+      "actor": "sargsyan",
+      "date": "2014-05-08",
+      "direction": "engagement",
+      "note": {
+        "en": "Advocated better coordination among CSTO member states on security matters.",
+        "hy": "Անվտանգության ոլորտում առաջարկում է ավելի սերտորեն համադրել ՀԱՊԿ երկրների գործողությունները։"
+      },
+      "source": "https://www.president.am/hy/statements-and-messages/item/2014/05/08/President-Serzh-Sargsyan-visit-Moscow-speech/",
+      "kind": "normative_position",
+      "compare": true
+    },
+    {
+      "id": "security-nikol-2021",
+      "topic": "security",
+      "actor": "pashinyan",
+      "date": "2021-08-18",
+      "direction": "engagement",
+      "note": {
+        "en": "Government programme planned active participation in collective security mechanisms.",
+        "hy": "Կառավարության ծրագիրը նախատեսում էր ակտիվ մասնակցություն հավաքական անվտանգության մեխանիզմներին։"
+      },
+      "source": "https://www.gov.am/files/docs/4737.pdf#page=6",
+      "kind": "government programme",
+      "compare": true
+    },
+    {
+      "id": "security-nikol-2024",
+      "topic": "security",
+      "actor": "pashinyan",
+      "date": "2024-02-23",
+      "direction": "freeze",
+      "note": {
+        "en": "Described CSTO participation as effectively frozen after perceived failures of security obligations.",
+        "hy": "ՀԱՊԿ մասնակցությունը բնութագրեց որպես փաստացի սառեցված՝ անվտանգության պարտավորությունների չկատարման գնահատականից հետո։"
+      },
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2024/02/23/Nikol-Pashinyan-Interview-France-24/",
+      "kind": "statement",
+      "compare": true
+    },
+    {
+      "id": "hy-3c3da60db096468e",
+      "topic": "territory",
+      "actor": "sargsyan",
+      "date": "2017-02-28",
+      "direction": "selfdetermination",
+      "note": {
+        "en": "Presented recognition of self-determination as the way to change the status quo.",
+        "hy": "Ստատուս քվոյի փոփոխման համար առաջարկում է ճանաչել Ղարաբաղի ժողովրդի ինքնորոշումը։"
+      },
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/02/28/President-Serzh-Sargsyan-remarks-at-the-Carnegie-Center/",
+      "kind": "normative_position",
+      "compare": true
+    },
+    {
+      "id": "status-serzh-2017",
+      "topic": "territory",
+      "actor": "sargsyan",
+      "date": "2017-11-24",
+      "direction": "selfdetermination",
+      "note": {
+        "en": "Described exercise of self-determination as indispensable to settlement.",
+        "hy": "Ինքնորոշման իրավունքի իրականացումը ներկայացրեց որպես կարգավորման անհրաժեշտ պայման։"
+      },
+      "source": "https://www.president.am/en/press-release/item/2017/11/24/President-Serzh-Sargsyans-speech-at-EaP-Summit/",
+      "kind": "statement",
+      "compare": true
+    },
+    {
+      "id": "status-nikol-2019",
+      "topic": "territory",
+      "actor": "pashinyan",
+      "date": "2019-08-05",
+      "direction": "union",
+      "note": {
+        "en": "At the Stepanakert rally, identified Artsakh with Armenia.",
+        "hy": "Ստեփանակերտի հանրահավաքում Արցախը նույնացրեց Հայաստանի հետ։"
+      },
+      "source": "https://www.primeminister.am/en/statements-and-messages/item/2019/08/05/Rally/",
+      "kind": "statement",
+      "compare": true
+    },
+    {
+      "id": "status-nikol-2023",
+      "topic": "territory",
+      "actor": "pashinyan",
+      "date": "2023-09-11",
+      "direction": "recognition",
+      "note": {
+        "en": "Explicitly confirmed the recognized area of Azerbaijan includes Nagorno-Karabakh; explained the reciprocal territorial-recognition framework.",
+        "hy": "Հաստատեց, որ Ադրբեջանի ճանաչված տարածքը ներառում է Լեռնային Ղարաբաղը՝ փոխադարձ տարածքային ճանաչման շրջանակում։"
+      },
+      "source": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2023/09/11/Nikol-Pashinyan-Interview-Petros-Ghazaryan/",
+      "kind": "statement",
+      "compare": true
+    },
+    {
+      "id": "hy-3c79b1f758a1e2af",
+      "topic": "transit",
+      "actor": "pashinyan",
+      "date": "2021-11-11",
+      "direction": "sovereign",
+      "note": {
+        "en": "Supported regional reopening on sovereign, controlled terms.",
+        "hy": "Հաղորդակցությունների վերաբացումը պայմանավորում է առանց արտատարածքային կարգավիճակի և պետական հսկողությամբ։"
+      },
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2021/11/11/Cabinet-meeting-Speech/",
+      "kind": "normative_position",
+      "compare": true
+    },
+    {
+      "id": "hy-3d81b2434bcfdf28",
+      "topic": "transit",
+      "actor": "pashinyan",
+      "date": "2023-10-26",
+      "direction": "sovereign",
+      "note": {
+        "en": "Required infrastructure to remain under the sovereignty and jurisdiction of territory states.",
+        "hy": "Ճանապարհային ենթակառուցվածքների օգտագործումը ենթադրում է տվյալ երկրի պետական իրավազորություն։"
+      },
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/10/26/Nikol-Pashinyan-Speech/",
+      "kind": "normative_position",
+      "compare": true
+    },
+    {
+      "id": "eu-process-law",
+      "topic": "eu",
+      "actor": "pashinyan",
+      "date": "2025-04-17",
+      "direction": "accession",
+      "note": {
+        "en": "Domestic law launching the accession process entered into force; not EU membership.",
+        "hy": "Անդամակցության գործընթացի մեկնարկի մասին օրենքն ուժի մեջ մտավ․ սա ԵՄ անդամակցություն չէ։"
+      },
+      "source": "https://www.arlis.am/hy/acts/205203/latest",
+      "kind": "law",
+      "compare": false
+    }
+  ],
+  "humanitarian": [
+    {
+      "start": 2020,
+      "end": 2023,
+      "date": "2023",
+      "value": 131640,
+      "label": {
+        "en": "Refugees from Karabakh received by Armenia, 2020–23",
+        "hy": "2020–23 թթ. Ղարաբաղից Հայաստան ժամանած փախստականներ"
+      },
+      "note": {
+        "en": "Government and UNHCR joint review, citing the Migration and Citizenship Service. Includes the 2023 mass displacement; do not add another 2023 count.",
+        "hy": "Կառավարության և ՄԱԿ ՓԳՀ համատեղ զեկույց՝ ըստ Միգրացիայի և քաղաքացիության ծառայության։ Ներառում է 2023 թ. զանգվածային տեղահանումը։"
+      },
+      "source": "https://www.unhcr.org/am/sites/am/files/2026-03/2025-09-01_LLR_Armenia_FinalDraft.docx.Govt_.final_.pdf#page=7"
+    }
+  ],
+  "trade": {
+    "source": "https://www.armstat.am/file/doc/99573098.pdf#page=32",
+    "unit": "thousand USD",
+    "label": {
+      "en": "Merchandise exports by destination",
+      "hy": "Ապրանքների արտահանում ըստ շուկաների"
+    },
+    "rows": [
+      {
+        "year": 2023,
+        "total": 8552015.1,
+        "russia": 3540192.1,
+        "eu": 709514.7
+      },
+      {
+        "year": 2024,
+        "total": 13136420.6,
+        "russia": 3182763.1,
+        "eu": 611571.6
+      },
+      {
+        "year": 2025,
+        "total": 8311416.8,
+        "russia": 2916413.8,
+        "eu": 666806.2
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "ajapnyak-metro",
+      "actor": "Tigran Avinyan",
+      "actor_hy": "Տիգրան Ավինյան",
+      "label": {
+        "en": "Ajapnyak metro · construction start",
+        "hy": "Աջափնյակ մետրո · շինարարության մեկնարկ"
+      },
+      "announced": "2023-11-27",
+      "deadline": "2024-12-31",
+      "anchor": "https://www.yerevan.am/en/news/hajord-tarvanits-nakhatesvowm-e-meknarkel-metropoliteni-ajap-nyak-kayarani-shinararowt-yowne/",
+      "milestones": [
+        {
+          "date": "2023-11-27",
+          "label": {
+            "en": "Target: begin construction in 2024",
+            "hy": "Թիրախ՝ շինարարության սկիզբ 2024 թ."
+          },
+          "source": "https://www.yerevan.am/en/news/hajord-tarvanits-nakhatesvowm-e-meknarkel-metropoliteni-ajap-nyak-kayarani-shinararowt-yowne/"
+        },
+        {
+          "date": "2025-06-09",
+          "label": {
+            "en": "Design expertise approved; financing and preparation of construction tender still next steps",
+            "hy": "Նախագծի փորձաքննությունը հաստատվել է․ ֆինանսավորումն ու մրցույթի նախապատրաստումը դեռ հաջորդ փուլերն են"
+          },
+          "source": "https://www.yerevan.am/en/news/metroyi-ajap-nyak-kayarani-karhowts-man-tsragri-irakanats-owmn-ants-nowm-e-hajord-p-owl/"
+        }
+      ]
+    }
+  ],
+  "security_events": [
+    {
+      "year": 2020,
+      "label": {
+        "en": "2020 war and territorial changes",
+        "hy": "2020 թ. պատերազմ և տարածքային փոփոխություններ"
+      },
+      "note": {
+        "en": "The trilateral ceasefire statement provided for the transfer of several districts to Azerbaijan. Agreement signed by Armenia, Azerbaijan and Russia.",
+        "hy": "Եռակողմ հրադադարի հայտարարությունը նախատեսում էր մի քանի շրջանների փոխանցում Ադրբեջանին։ Համաձայնությունը ստորագրել են Հայաստանը, Ադրբեջանը և Ռուսաստանը։"
+      },
+      "source": "https://www.primeminister.am/en/press-release/item/2020/11/10/Announcement/"
+    },
+    {
+      "year": 2023,
+      "label": {
+        "en": "Loss of de facto Armenian administration in Karabakh",
+        "hy": "Ղարաբաղում փաստացի հայկական կառավարման կորուստ"
+      },
+      "note": {
+        "en": "A UN report records the local authorities’ announced dissolution and large-scale flight of the Armenian population after the 2023 escalation.",
+        "hy": "ՄԱԿ զեկույցում արձանագրված են տեղական իշխանությունների լուծարման հայտարարությունն ու 2023 թ. սրումից հետո հայկական բնակչության զանգվածային տեղահանումը։"
+      },
+      "source": "https://digitallibrary.un.org/record/4027722/files/S_2023_826-EN.pdf#page=4"
+    }
+  ]
+}

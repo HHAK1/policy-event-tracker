@@ -30,6 +30,34 @@
   for(const r of rows){const x=r[5][a],y=r[5][b],z=r[5][c];if([x,y,z].some(v=>index[v]===undefined))continue;const m=x===y,n=x===z;if(m&&n)both++;else if(m)onlyA++;else if(n)onlyB++;else neither++}
   const n=both+onlyA+onlyB+neither;return {n,both,onlyA,onlyB,neither,gap:n?(onlyA-onlyB)/n:null};
  }
+ // Exact-title recurring-resolution analysis. The same three cast-vote
+ // denominator is used throughout. No fuzzy text or ideological labels.
+ function familyKey(title){return title.normalize('NFKC').trim().replace(/\s+/gu,' ').toLowerCase()}
+ function agendaChange(before,after,anchor,a,b){
+  const valid=r=>[anchor,a,b].every(i=>index[r[5][i]]!==undefined);
+  const gap=r=>Number(r[5][anchor]===r[5][a])-Number(r[5][anchor]===r[5][b]);
+  const group=rs=>{const m=new Map();for(const r of rs.filter(valid)){
+   const key=familyKey(r[3]);if(!m.has(key))m.set(key,[]);m.get(key).push(r);
+  }return m};
+  const avg=rs=>rs.length?rs.reduce((sum,r)=>sum+gap(r),0)/rs.length:null;
+  const x=group(before),y=group(after),all0=[...x.values()].flat(),all1=[...y.values()].flat();
+  const common=[...x.keys()].filter(k=>y.has(k)).sort(),n0=common.reduce((n,k)=>n+x.get(k).length,0),n1=common.reduce((n,k)=>n+y.get(k).length,0);
+  const raw0=avg(all0),raw1=avg(all1),rawDelta=raw0===null||raw1===null?null:raw1-raw0;
+  const result={total0:before.length,total1:after.length,n0:all0.length,n1:all1.length,matched0:n0,matched1:n1,familyCount:common.length,families0:x.size,families1:y.size,raw0,raw1,rawDelta,within:null,mix:null,residual:null,matchedGap0:null,matchedGap1:null,equalFamilyChange:null,families:[]};
+  if(!common.length)return result;
+  result.families=common.map(key=>{
+   const r0=x.get(key),r1=y.get(key),g0=avg(r0),g1=avg(r1),w0=r0.length/n0,w1=r1.length/n1;
+   return {key,title:r1[0][3],n0:r0.length,n1:r1.length,g0,g1,w0,w1,within:(w0+w1)/2*(g1-g0),mix:(g0+g1)/2*(w1-w0),rows0:r0,rows1:r1};
+  });
+  const sum=f=>result.families.reduce((n,r)=>n+f(r),0);
+  result.within=sum(r=>r.within);
+  result.mix=sum(r=>r.mix);
+  result.matchedGap0=sum(r=>r.w0*r.g0);
+  result.matchedGap1=sum(r=>r.w1*r.g1);
+  result.equalFamilyChange=sum(r=>r.g1-r.g0)/common.length;
+  result.residual=rawDelta-(result.matchedGap1-result.matchedGap0);
+  return result;
+ }
  function distribution(rows,i){const c={Y:0,N:0,A:0,X:0,'-':0};for(const r of rows)c[r[5][i]]++;return c}
- return {select,pair,ranking,graph,profiles,relative,distribution};
+ return {select,pair,ranking,graph,profiles,relative,distribution,familyKey,agendaChange};
 });

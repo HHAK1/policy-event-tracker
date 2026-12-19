@@ -1,6 +1,8 @@
 name: Publish website to GitHub Pages
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "19 4 * * *"
   workflow_run:
     workflows: ['Bulk historical archive']
     types: [completed]
@@ -54,6 +56,8 @@ on:
       - 'data/statement_drafts.json'
       - 'pair_review.py'
       - 'evidence_register.py'
+      - 'data/national_indicators.json'
+      - 'refresh_observatory.py'
       - 'build_site.py'
       - 'storage.py'
       - '.github/workflows/pages.yml'
@@ -107,6 +111,32 @@ jobs:
       - run: node --check dist/political-map.js && node --check dist/accountability.js && node --check dist/app.js && node --check dist/compare.js && node --check dist/review.js && node --check dist/evidence.js && node --check dist/nlp.js && node --check dist/audit.js && node --check dist/speech.js && node --check dist/statements.js && node --check dist/statement-review.js && node --check dist/armenian-research.js && node --check dist/discourse.js && node --check dist/atlas.js && node --check dist/observatory.js && node --check dist/research-v16.js && node --check dist/validation.js && node --check dist/i18n.js && node --check dist/corpus.js && node --check dist/figures.js
       - run: python -m unittest discover -s tests -p 'test_website*.py' -v
       - run: python -m unittest discover -s tests -p test_corpus_publication.py -v
+      - name: Find prior incremental checkpoint
+        id: previous
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const items = await github.paginate(github.rest.actions.listArtifactsForRepo, {
+              owner: context.repo.owner, repo: context.repo.repo, name: "observatory-refresh-state", per_page: 100
+            });
+            const previous = items.filter(a => a.name === "observatory-refresh-state" && !a.expired && a.workflow_run?.id !== context.runId)
+              .sort((a,b) => b.created_at.localeCompare(a.created_at))[0];
+            core.setOutput("run", previous?.workflow_run?.id || "");
+      - name: Restore prior incremental checkpoint
+        if: steps.previous.outputs.run != ''
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.previous.outputs.run }}
+          name: observatory-refresh-state
+          path: previous-refresh
+      - run: python refresh_observatory.py dist/data/publications.json dist/data
+      - run: node --check dist/accountability-core.js && node tests/test_observatory_core.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: observatory-refresh-state
+          path: refresh-state/
+          retention-days: 90
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/

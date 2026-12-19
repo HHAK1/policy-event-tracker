@@ -1,0 +1,246 @@
+{
+  "schema": "apw-wdi-v1",
+  "country": "ARM",
+  "retrieved": "2026-12-19",
+  "series": [
+    {
+      "id": "NY.GDP.MKTP.KD.ZG",
+      "en": "Real GDP growth",
+      "hy": "ՀՆԱ իրական աճ",
+      "unit": "%",
+      "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=AM",
+      "snapshot_source": "https://databank.worldbank.org/reports.aspx?country=ARM&source=2",
+      "values": {
+        "2016": 0.2,
+        "2017": 7.5,
+        "2018": 5.2,
+        "2019": 7.6,
+        "2020": -7.2,
+        "2021": 5.8,
+        "2022": 12.6,
+        "2023": 8.3,
+        "2024": 5.9,
+        "2025": 7.2
+      },
+      "origin": "WDI published table (rounded)"
+    },
+    {
+      "id": "SL.UEM.TOTL.ZS",
+      "en": "Unemployment (ILO estimate)",
+      "hy": "Գործազրկություն (ԱՄԿ)",
+      "unit": "%",
+      "source": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=AM",
+      "snapshot_source": "https://www.visualizedata.org/places/am/jobs/",
+      "values": {
+        "2008": 17.1,
+        "2009": 19.3,
+        "2010": 19.5,
+        "2011": 18.9,
+        "2012": 17.5,
+        "2013": 16.6,
+        "2014": 17.5,
+        "2015": 18.3,
+        "2016": 17.6,
+        "2017": 17.7,
+        "2018": 19,
+        "2019": 18.3,
+        "2020": 18.2,
+        "2021": 15.5,
+        "2022": 13.5,
+        "2023": 12.4,
+        "2024": 12.4,
+        "2025": 12.9
+      },
+      "origin": "WDI published table (rounded)"
+    },
+    {
+      "id": "SI.POV.NAHC",
+      "en": "National poverty rate",
+      "hy": "Աղքատության ազգային մակարդակ",
+      "unit": "%",
+      "source": "https://data.worldbank.org/indicator/SI.POV.NAHC?locations=AM",
+      "snapshot_source": "https://databank.worldbank.org/reports.aspx?country=ARM&source=2",
+      "values": {
+        "2016": 29.4,
+        "2017": 25.7,
+        "2018": 23.5,
+        "2019": 26.4,
+        "2020": 27,
+        "2021": 26.5,
+        "2022": null,
+        "2023": null,
+        "2024": 21.7,
+        "2025": null
+      },
+      "origin": "WDI published table (rounded)"
+    },
+    {
+      "id": "SP.DYN.LE00.IN",
+      "en": "Life expectancy",
+      "hy": "Կյանքի սպասվող տևողություն",
+      "unit": "years",
+      "source": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=AM",
+      "snapshot_source": "https://databank.worldbank.org/reports.aspx?country=ARM&source=2",
+      "values": {
+        "2016": 74.9,
+        "2017": 75.2,
+        "2018": 75.6,
+        "2019": 76.2,
+        "2020": 73.4,
+        "2021": 72.3,
+        "2022": 74.8,
+        "2023": 77.5,
+        "2024": 78.3,
+        "2025": null
+      },
+      "origin": "WDI published table (rounded)"
+    },
+    {
+      "id": "SP.POP.TOTL",
+      "en": "Population",
+      "hy": "Բնակչություն",
+      "unit": "people",
+      "source": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=AM",
+      "snapshot_source": "https://databank.worldbank.org/reports.aspx?country=ARM&source=2",
+      "values": {
+        "2016": 2992300,
+        "2017": 2979400,
+        "2018": 2969000,
+        "2019": 2962500,
+        "2020": 2961500,
+        "2021": 2962300,
+        "2022": 2969200,
+        "2023": 2964300,
+        "2024": 3033500,
+        "2025": 3086700
+      },
+      "origin": "WDI published table (rounded)"
+    },
+    {
+      "id": "SM.POP.NETM",
+      "en": "Net migration",
+      "hy": "Զուտ միգրացիա",
+      "unit": "people",
+      "source": "https://data.worldbank.org/indicator/SM.POP.NETM?locations=AM",
+      "snapshot_source": "https://databank.worldbank.org/reports.aspx?country=ARM&source=2",
+      "values": {
+        "2016": -14697,
+        "2017": -14180,
+        "2018": -13129,
+        "2019": -14330,
+        "2020": -13046,
+        "2021": -19457,
+        "2022": 38001,
+        "2023": 75000,
+        "2024": -29966,
+        "2025": -29013
+      },
+      "origin": "WDI published table (rounded)"
+    },
+    {
+      "id": "NY.GDP.DEFL.KD.ZG",
+      "en": "GDP deflator inflation",
+      "hy": "ՀՆԱ դեֆլյատորի գնաճ",
+      "unit": "%",
+      "source": "https://data.worldbank.org/indicator/NY.GDP.DEFL.KD.ZG?locations=AM",
+      "snapshot_source": "https://databank.worldbank.org/reports.aspx?country=ARM&source=2",
+      "values": {
+        "2016": 0.3,
+        "2017": 2.2,
+        "2018": 2.8,
+        "2019": 1.1,
+        "2020": 1.8,
+        "2021": 6.9,
+        "2022": 8,
+        "2023": 3.1,
+        "2024": 1.4,
+        "2025": 3.6
+      },
+      "origin": "WDI published table (rounded)"
+    },
+    {
+      "id": "GC.TAX.TOTL.GD.ZS",
+      "en": "Tax revenue / GDP",
+      "hy": "Հարկային եկամուտներ / ՀՆԱ",
+      "unit": "%",
+      "source": "https://data.worldbank.org/indicator/GC.TAX.TOTL.GD.ZS?locations=AM",
+      "snapshot_source": "https://databank.worldbank.org/reports.aspx?country=ARM&source=2",
+      "values": {
+        "2016": 21.3,
+        "2017": 20.8,
+        "2018": 20.9,
+        "2019": 22.3,
+        "2020": 21.9,
+        "2021": 22,
+        "2022": 21.8,
+        "2023": 22.4,
+        "2024": 22.4,
+        "2025": null
+      },
+      "origin": "WDI published table (rounded)"
+    },
+    {
+      "id": "MS.MIL.XPND.GD.ZS",
+      "en": "Military spending / GDP",
+      "hy": "Ռազմական ծախսեր / ՀՆԱ",
+      "unit": "%",
+      "source": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=AM",
+      "snapshot_source": "https://databank.worldbank.org/reports.aspx?country=ARM&source=2",
+      "values": {
+        "2016": 4.1,
+        "2017": 3.8,
+        "2018": 4.1,
+        "2019": 4.8,
+        "2020": 5,
+        "2021": 4.5,
+        "2022": 4.1,
+        "2023": 5.5,
+        "2024": 5.5,
+        "2025": null
+      },
+      "origin": "WDI published table (rounded)"
+    },
+    {
+      "id": "NE.EXP.GNFS.ZS",
+      "en": "Exports / GDP",
+      "hy": "Արտահանում / ՀՆԱ",
+      "unit": "%",
+      "source": "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS?locations=AM",
+      "snapshot_source": "https://databank.worldbank.org/reports.aspx?country=ARM&source=2",
+      "values": {
+        "2016": 33.7,
+        "2017": 38.2,
+        "2018": 39.4,
+        "2019": 42.3,
+        "2020": 30.1,
+        "2021": 35.7,
+        "2022": 51.6,
+        "2023": 61,
+        "2024": 73.6,
+        "2025": 48.1
+      },
+      "origin": "WDI published table (rounded)"
+    },
+    {
+      "id": "FP.CPI.TOTL.ZG",
+      "en": "Consumer price inflation",
+      "hy": "Սպառողական գների գնաճ",
+      "unit": "%",
+      "source": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=AM",
+      "snapshot_source": "https://data.worldbank.org/country/armenia",
+      "values": {
+        "2016": null,
+        "2017": null,
+        "2018": null,
+        "2019": null,
+        "2020": null,
+        "2021": null,
+        "2022": null,
+        "2023": null,
+        "2024": null,
+        "2025": 3.3
+      },
+      "origin": "WDI published table (rounded)"
+    }
+  ]
+}

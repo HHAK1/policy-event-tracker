@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict'), C=require('../site/accountability-core.js');
+const claim={id:'c',date:'2020-06-01',anchor:{document_date:'2020-06-01'},actors:['A'],kind:'commitment',history:[{as_of:'2020-06-01',assessment:{status:'insufficient_evidence'}},{as_of:'2022-05-01',assessment:{status:'completion_documented'}}]};
+const fact={...claim,id:'f',kind:'factual_claim',history:[{as_of:'2020-06-01',assessment:{status:'supported'}}]};
+const data={cases:[claim,fact],statements:[{statement_id:'a',speaker:'A',publication_date:'2020-01-01',stance:'support'},{statement_id:'b',speaker:'A',publication_date:'2021-01-01',stance:'oppose'},{statement_id:'x',speaker:'B',publication_date:'2021-01-01',stance:'support'}],pairs:[{a:'a',b:'b',relation:'candidate_reversal'},{a:'a',b:'x',relation:'candidate_reversal'}]};
+assert.equal(C.actorEvidence(data,'A',2018,2020).completed,0);
+assert.equal(C.actorEvidence(data,'A',2018,2020).commitments.length,1);
+assert.equal(C.actorEvidence(data,'A',2018,2022).completed,1);
+assert.equal(C.actorEvidence(data,'A',2018,2022).supported,1);
+assert.equal(C.actorEvidence(data,'A',2018,2022).reversals,1);
+assert.equal(C.actorEvidence(data,'A',2018,2020).comparable.length,0);
+assert.equal(C.actorEvidence(data,'B',2018,2022).cases.length,0);
+assert.equal(C.visibleCases([claim],2021,2022).length,0);
+assert.equal(C.visibleCases([claim],2018,2020)[0].history.length,1);
+assert.equal(C.electionAt([{year:2017,date:'2017-04-02'},{year:2021,date:'2021-06-20'}],2020).year,2017);
+assert.equal(C.electionAt([{year:2017,date:'2017-04-02'}],2016),null);
+console.log('11 observatory calculation checks passed');

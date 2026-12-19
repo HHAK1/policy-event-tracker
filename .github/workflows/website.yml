@@ -4,6 +4,7 @@ on:
     paths:
       - 'site/**'
       - 'data/**'
+      - 'refresh_observatory.py'
       - 'build_site.py'
       - 'evidence_register.py'
       - 'controlled_nlp.py'
@@ -89,6 +90,8 @@ jobs:
       - run: python political_graph.py dist/data/publications.json dist/data --verify
       - run: node --check dist/political-map.js && node --check dist/accountability.js && node --check dist/app.js && node --check dist/compare.js && node --check dist/review.js && node --check dist/evidence.js && node --check dist/nlp.js && node --check dist/audit.js && node --check dist/speech.js && node --check dist/statements.js && node --check dist/statement-review.js && node --check dist/armenian-research.js && node --check dist/discourse.js && node --check dist/atlas.js && node --check dist/observatory.js && node --check dist/research-v16.js && node --check dist/validation.js && node --check dist/i18n.js
       - run: python -m unittest discover -s tests -p 'test_website*.py' -v
+      - run: python refresh_observatory.py dist/data/publications.json dist/data --offline
+      - run: node --check dist/accountability-core.js && node tests/test_observatory_core.cjs
       - uses: actions/upload-artifact@v4
         with:
           name: website-preview

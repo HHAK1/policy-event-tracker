@@ -18,11 +18,24 @@ def val(x):
 def bulk(url):
     raw=read(url,100)
     z=zipfile.ZipFile(io.BytesIO(raw))
-    ns=[n for n in z.namelist() if n.lower().endswith('wdidata.csv')]
-    if len(ns)!=1:raise ValueError('WDI data file not found')
+    ns=[]
+    print('bulk archive members',z.namelist()[:20],flush=True)
+    for n in z.namelist():
+        if not n.lower().endswith('.csv'):continue
+        with z.open(n) as f:
+            # DataBank varies member names and sometimes precedes headers with metadata rows.
+            for line in range(8):
+                rawline=f.readline()
+                if not rawline:break
+                cols=next(csv.reader([rawline.decode('utf-8-sig',errors='replace')]))
+                if {'Country Code','Indicator Code','1998','2024'}<=set(cols):
+                    ns.append((n,line));break
+    if len(ns)!=1:raise ValueError('WDI data file not found: '+str(ns))
     d=blank();seen=set()
-    with z.open(ns[0]) as f:
-        for r in csv.DictReader(io.TextIOWrapper(f,encoding='utf-8-sig')):
+    with z.open(ns[0][0]) as f:
+        txt=io.TextIOWrapper(f,encoding='utf-8-sig')
+        for _ in range(ns[0][1]):next(txt)
+        for r in csv.DictReader(txt):
             c=r['Country Code'];i=r['Indicator Code']
             if c in CODES and i in INDICATORS:
                 if (c,i) in seen:raise ValueError('duplicate country indicator')

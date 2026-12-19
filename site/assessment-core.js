@@ -24,7 +24,12 @@ function annual(M,record,national,d){
    let gv={}, detail={};for(const k of Object.keys(dimensions)){const r=d.governance[k]?.[y];gv[k]=r&&finite(r.peer)?transform(r.score-r.peer):null;detail[k]=r||null}
    const ks=['va','ge','rq','rl','cc'], ins=ks.every(k=>finite(gv[k]))?mean(ks.map(k=>gv[k])):null;
    const intensity=d.conflictIntensity[y];
-   out[y]={economy:es,institutions:ins,stability:gv.pv,conflict:finite(intensity)?100-50*intensity:null,humanitarian:null,delivery:null,claims:null,consistency:null,governance:detail,intensity};
+   const deaths=['Armenia','Azerbaijan'].map(k=>d.annualViolence[k]?.[y]?.total);
+   const populations=['ARM','AZE'].map(k=>panel?.data?.[k]?.['SP.POP.TOTL']?.[y]);
+   const rate=deaths.every(finite)&&populations.every(v=>finite(v)&&v>0)?1e5*(deaths[0]+deaths[1])/(populations[0]+populations[1]):null;
+   const violence=finite(rate)?100*Math.pow(.5,rate/10):null;
+   const conflict=finite(intensity)&&finite(violence)?((100-50*intensity)+violence)/2:null;
+   out[y]={economy:es,institutions:ins,stability:gv.pv,conflict,humanitarian:null,delivery:null,claims:null,consistency:null,governance:detail,intensity,violenceRate:rate,violenceScore:violence};
  }
  return out;
 }

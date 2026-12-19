@@ -208,9 +208,141 @@
           "hy": "ԵՄ անդամակցության գործընթացի մեկնարկ"
         }
       }
+    },
+    {
+      "id": "eaeu",
+      "label": {
+        "en": "EAEU economic cooperation",
+        "hy": "ԵԱՏՄ տնտեսական համագործակցություն"
+      },
+      "directions": {
+        "position": {
+          "en": "Common markets on equal terms",
+          "hy": "Հավասար պայմաններով ընդհանուր շուկաներ"
+        }
+      }
+    },
+    {
+      "id": "education",
+      "label": {
+        "en": "Education and human capital",
+        "hy": "Կրթություն և մարդկային կապիտալ"
+      },
+      "directions": {
+        "position": {
+          "en": "Prioritize modern education",
+          "hy": "Առաջնահերթություն տալ ժամանակակից կրթությանը"
+        }
+      }
+    },
+    {
+      "id": "accountable",
+      "label": {
+        "en": "Government responsibility",
+        "hy": "Կառավարության պատասխանատվություն"
+      },
+      "directions": {
+        "position": {
+          "en": "Require accountability for government performance",
+          "hy": "Պահանջել կառավարության հաշվետվողականություն"
+        }
+      }
+    },
+    {
+      "id": "elections",
+      "label": {
+        "en": "Election integrity",
+        "hy": "Ընտրությունների արդարություն"
+      },
+      "directions": {
+        "position": {
+          "en": "Free and credible elections",
+          "hy": "Ազատ և վստահելի ընտրություններ"
+        }
+      }
+    },
+    {
+      "id": "civilian",
+      "label": {
+        "en": "Civilian control of government",
+        "hy": "Կառավարման քաղաքացիական վերահսկողություն"
+      },
+      "directions": {
+        "position": {
+          "en": "Military should not enter politics",
+          "hy": "Բանակը չպետք է ներգրավվի քաղաքականության մեջ"
+        }
+      }
+    },
+    {
+      "id": "peace",
+      "label": {
+        "en": "Peace treaty and regional peace",
+        "hy": "Խաղաղության պայմանագիր և տարածաշրջանային խաղաղություն"
+      },
+      "directions": {
+        "position": {
+          "en": "Pursue peace agreement",
+          "hy": "Շարունակել խաղաղության համաձայնագրի գործընթացը"
+        }
+      }
+    },
+    {
+      "id": "industry",
+      "label": {
+        "en": "Economic diversification",
+        "hy": "Տնտեսության դիվերսիֆիկացում"
+      },
+      "directions": {
+        "position": {
+          "en": "Diversify and modernize the economy",
+          "hy": "Դիվերսիֆիկացնել և արդիականացնել տնտեսությունը"
+        }
+      }
+    },
+    {
+      "id": "rights-dialogue",
+      "label": {
+        "en": "Karabakh rights and security",
+        "hy": "Ղարաբաղի իրավունքներ և անվտանգություն"
+      },
+      "directions": {
+        "position": {
+          "en": "Substantive dialogue on rights and security",
+          "hy": "Բովանդակային երկխոսություն իրավունքների և անվտանգության մասին"
+        }
+      }
     }
   ],
   "observations": [
+    {
+      "id": "hy-2bfdd1266c411878",
+      "topic": "accountable",
+      "actor": "armen-sarkissian",
+      "date": "2020-12-31",
+      "direction": "position",
+      "note": {
+        "en": "Criticized failures of organization and responsibility in governance.",
+        "hy": "Պատերազմի հետևանքները կապում է կառավարման կազմակերպվածության և պատասխանատվության խնդիրների հետ։"
+      },
+      "source": "https://www.president.am/hy/statements-and-messages/item/2020/12/31/President-Armen-Sarkissians-message/",
+      "kind": "normative_position",
+      "compare": true
+    },
+    {
+      "id": "hy-3fc1d3cb755d2cdc",
+      "topic": "civilian",
+      "actor": "pashinyan",
+      "date": "2021-02-25",
+      "direction": "position",
+      "note": {
+        "en": "Prioritized preserving civilian authority in response to military political involvement.",
+        "hy": "Առաջնահերթ է համարում քաղաքացիական իշխանության պահպանումը՝ բանակի քաղաքական միջամտության համատեքստում։"
+      },
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2021/02/25/Nikol-Pashinyan-Speech/",
+      "kind": "normative_position",
+      "compare": true
+    },
     {
       "id": "hy-42aaa2cbad0bd923",
       "topic": "constitution",
@@ -226,6 +358,104 @@
       "compare": true
     },
     {
+      "id": "hy-73c56c74a20252ba",
+      "topic": "constitution",
+      "actor": "armen-sarkissian",
+      "date": "2020-07-05",
+      "direction": "rights",
+      "note": {
+        "en": "Placed the individual at the center of constitutional values.",
+        "hy": "Մարդու առաջնայնությունը դիտարկում է սահմանադրական արժեքների համակարգում։"
+      },
+      "source": "https://www.president.am/hy/statements-and-messages/item/2020/07/05/President-Armen-Sarkissians-address-on-the-occasion-of-the-Constitution-Day-/",
+      "kind": "normative_position",
+      "compare": true
+    },
+    {
+      "id": "hy-6c61014ab9b281be",
+      "topic": "constitution",
+      "actor": "khachaturyan",
+      "date": "2022-07-05",
+      "direction": "rights",
+      "note": {
+        "en": "Presented the constitution as a guarantee of liberties and independence.",
+        "hy": "Սահմանադրությունը դիտարկում է ազատությունների ու պետական անկախության հիմնական երաշխիք։"
+      },
+      "source": "https://www.president.am/hy/statements-and-messages/item/2022/07/05/President-Vahagn-Khachaturyans-message-on-the-occasion-of-the-Constitution-Day/",
+      "kind": "normative_position",
+      "compare": true
+    },
+    {
+      "id": "hy-4493eea12392364b",
+      "topic": "constitution",
+      "actor": "khachaturyan",
+      "date": "2023-07-05",
+      "direction": "rights",
+      "note": {
+        "en": "Affirmed constitutional rights protection alongside individual responsibilities.",
+        "hy": "Կարևորում է մարդու իրավունքների սահմանադրական պաշտպանությունն ու պատասխանատվությունը։"
+      },
+      "source": "https://www.president.am/hy/statements-and-messages/item/2023/07/05/President-Vahagn-Khachaturyans-message/",
+      "kind": "normative_position",
+      "compare": true
+    },
+    {
+      "id": "hy-1d14366e1666a190",
+      "topic": "eaeu",
+      "actor": "pashinyan",
+      "date": "2020-01-31",
+      "direction": "position",
+      "note": {
+        "en": "Expressed willingness to host an intergovernmental council session in 2020.",
+        "hy": "Հայտնում է 2020-ին Եվրասիական միջկառավարական խորհրդի նիստ հյուրընկալելու պատրաստակամություն։"
+      },
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2020/01/31/Nikol-Pashinyan-meeting-of-the-Eurasian-Intergovernmental-Council/",
+      "kind": "commitment",
+      "compare": true
+    },
+    {
+      "id": "hy-1f892903fb7e4884",
+      "topic": "education",
+      "actor": "armen-sarkissian",
+      "date": "2021-09-01",
+      "direction": "position",
+      "note": {
+        "en": "Emphasized modern education as essential for Armenia’s future.",
+        "hy": "Ընդգծում է ժամանակակից պահանջներին համապատասխան կրթության կարևորությունը Հայաստանի զարգացման համար։"
+      },
+      "source": "https://www.president.am/hy/statements-and-messages/item/2021/09/01/President-Armen-Sarkissians-congratulatory-message-on-the-occasion-of-Knowledge-and-Schooling-Day-/",
+      "kind": "normative_position",
+      "compare": true
+    },
+    {
+      "id": "hy-9c904636793d130b",
+      "topic": "elections",
+      "actor": "sargsyan",
+      "date": "2017-02-28",
+      "direction": "position",
+      "note": {
+        "en": "Set the stated goal of free, fair and transparent parliamentary elections.",
+        "hy": "Նախագահը հայտարարում է ազատ և թափանցիկ խորհրդարանական ընտրություններ անցկացնելու նպատակադրումը։"
+      },
+      "source": "https://www.president.am/hy/statements-and-messages/item/2017/02/28/President-Serzh-Sargsyan-remarks-at-the-Carnegie-Center/",
+      "kind": "commitment",
+      "compare": true
+    },
+    {
+      "id": "hy-2e0b370968e550c2",
+      "topic": "elections",
+      "actor": "armen-sarkissian",
+      "date": "2018-10-01",
+      "direction": "position",
+      "note": {
+        "en": "Framed the Yerevan election as an initial step toward improving electoral public trust.",
+        "hy": "Երևանի ընտրությունները գնահատում է որպես ընտրական վստահության ամրապնդման առաջին քայլ։"
+      },
+      "source": "https://www.president.am/hy/statements-and-messages/item/2018/10/01/President-Armen-Sarkissian-message-on-the-occasion-of-the-elections/",
+      "kind": "normative_position",
+      "compare": true
+    },
+    {
       "id": "eu-serzh-2017",
       "topic": "eu",
       "actor": "sargsyan",
@@ -237,6 +467,62 @@
       },
       "source": "https://www.president.am/en/press-release/item/2017/11/24/President-Serzh-Sargsyans-speech-at-EaP-Summit/",
       "kind": "statement",
+      "compare": true
+    },
+    {
+      "id": "eu-process-law",
+      "topic": "eu",
+      "actor": "pashinyan",
+      "date": "2025-04-17",
+      "direction": "accession",
+      "note": {
+        "en": "Domestic law launching the accession process entered into force; not EU membership.",
+        "hy": "Անդամակցության գործընթացի մեկնարկի մասին օրենքն ուժի մեջ մտավ․ սա ԵՄ անդամակցություն չէ։"
+      },
+      "source": "https://www.arlis.am/hy/acts/205203/latest",
+      "kind": "law",
+      "compare": false
+    },
+    {
+      "id": "hy-7e95c4173e9a57cc",
+      "topic": "industry",
+      "actor": "sargsyan",
+      "date": "2013-06-05",
+      "direction": "position",
+      "note": {
+        "en": "Advocated continued diversification and modernization of the economy.",
+        "hy": "Նախագահը առաջարկում է շարունակել տնտեսության բազմազանեցումն ու արդիականացումը։"
+      },
+      "source": "https://www.president.am/hy/statements-and-messages/item/2013/06/05/President-Serzh-Sargsyan-invited-a-meeting-of-the-National-Security-Council-speech/",
+      "kind": "normative_position",
+      "compare": true
+    },
+    {
+      "id": "hy-d207e1a2aee0a510",
+      "topic": "peace",
+      "actor": "pashinyan",
+      "date": "2023-04-06",
+      "direction": "position",
+      "note": {
+        "en": "Reaffirmed the government’s peace agenda.",
+        "hy": "Կառավարությունը կրկին հայտարարում է խաղաղության օրակարգին հավատարիմ մնալու մասին։"
+      },
+      "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/04/06/Cabinet-meeting-Speech/",
+      "kind": "normative_position",
+      "compare": true
+    },
+    {
+      "id": "hy-7297f26560999e37",
+      "topic": "peace",
+      "actor": "pashinyan",
+      "date": "2023-07-25",
+      "direction": "position",
+      "note": {
+        "en": "Presented a peace treaty with Azerbaijan as necessary for regional cooperation.",
+        "hy": "Ադրբեջանի հետ խաղաղության պայմանագիրը համարում է տարածաշրջանային համագործակցության անհրաժեշտություն։"
+      },
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/07/25/Nikol-Pashinyan-Press-Conference/",
+      "kind": "normative_position",
       "compare": true
     },
     {
@@ -264,6 +550,20 @@
         "hy": "Արդարադատությունը սահմանափակում է օրենքով գործող իրավասու ինստիտուտներով։"
       },
       "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/12/06/Nikol-Pashinyan-Speech/",
+      "kind": "normative_position",
+      "compare": true
+    },
+    {
+      "id": "hy-80fa88f5cc1b7111",
+      "topic": "rights-dialogue",
+      "actor": "pashinyan",
+      "date": "2023-09-13",
+      "direction": "position",
+      "note": {
+        "en": "Supported substantive dialogue addressing rights and security.",
+        "hy": "Կարևորում է Բաքու-Ստեփանակերտ երկխոսությունը Ղարաբաղի հայերի իրավունքների և անվտանգության մասին։"
+      },
+      "source": "https://www.primeminister.am/hy/interviews-and-press-conferences/item/2023/09/13/Nikol-Pashinyan-Interview-POLITICO-Europe/",
       "kind": "normative_position",
       "compare": true
     },
@@ -392,20 +692,6 @@
       "source": "https://www.primeminister.am/hy/statements-and-messages/item/2023/10/26/Nikol-Pashinyan-Speech/",
       "kind": "normative_position",
       "compare": true
-    },
-    {
-      "id": "eu-process-law",
-      "topic": "eu",
-      "actor": "pashinyan",
-      "date": "2025-04-17",
-      "direction": "accession",
-      "note": {
-        "en": "Domestic law launching the accession process entered into force; not EU membership.",
-        "hy": "Անդամակցության գործընթացի մեկնարկի մասին օրենքն ուժի մեջ մտավ․ սա ԵՄ անդամակցություն չէ։"
-      },
-      "source": "https://www.arlis.am/hy/acts/205203/latest",
-      "kind": "law",
-      "compare": false
     }
   ],
   "humanitarian": [
@@ -509,6 +795,48 @@
         "hy": "ՄԱԿ զեկույցում արձանագրված են տեղական իշխանությունների լուծարման հայտարարությունն ու 2023 թ. սրումից հետո հայկական բնակչության զանգվածային տեղահանումը։"
       },
       "source": "https://digitallibrary.un.org/record/4027722/files/S_2023_826-EN.pdf#page=4"
+    }
+  ],
+  "actors": [
+    {
+      "id": "kocharyan",
+      "label": {
+        "en": "Robert Kocharyan",
+        "hy": "Ռոբերտ Քոչարյան"
+      },
+      "color": "#7965a2"
+    },
+    {
+      "id": "sargsyan",
+      "label": {
+        "en": "Serzh Sargsyan",
+        "hy": "Սերժ Սարգսյան"
+      },
+      "color": "#b37c3e"
+    },
+    {
+      "id": "pashinyan",
+      "label": {
+        "en": "Nikol Pashinyan",
+        "hy": "Նիկոլ Փաշինյան"
+      },
+      "color": "#247f80"
+    },
+    {
+      "id": "armen-sarkissian",
+      "label": {
+        "en": "Armen Sarkissian",
+        "hy": "Արմեն Սարգսյան"
+      },
+      "color": "#6b8c5a"
+    },
+    {
+      "id": "khachaturyan",
+      "label": {
+        "en": "Vahagn Khachaturyan",
+        "hy": "Վահագն Խաչատուրյան"
+      },
+      "color": "#ae627e"
     }
   ]
 }

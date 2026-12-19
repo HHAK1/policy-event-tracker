@@ -45,7 +45,7 @@ function trajectory(record,start,end){
  const rows=record.observations.filter(o=>+o.date.slice(0,4)>=start&&+o.date.slice(0,4)<=end).sort((a,b)=>a.date.localeCompare(b.date)||a.id.localeCompare(b.id));
  const groups={};for(const r of rows.filter(x=>x.compare)){const k=r.actor+'|'+r.topic;(groups[k]??=[]).push(r)}
  const pairs=[];for(const rs of Object.values(groups))for(let i=1;i<rs.length;i++){const a=rs[i-1],b=rs[i];if(a.date!==b.date)pairs.push({a,b,changed:a.direction!==b.direction})}
- const actors={};for(const e of record.eras){const ps=pairs.filter(p=>p.a.actor===e.id);actors[e.id]={n:ps.length,changed:ps.filter(p=>p.changed).length,consistency:ps.length?100*ps.filter(p=>!p.changed).length/ps.length:null}}
+ const actors={};for(const e of (record.actors||record.eras)){const ps=pairs.filter(p=>p.a.actor===e.id);actors[e.id]={n:ps.length,changed:ps.filter(p=>p.changed).length,consistency:ps.length?100*ps.filter(p=>!p.changed).length/ps.length:null}}
  return {rows,pairs,actors};
 }
 function trade(record,start,end){return record.trade.rows.filter(r=>r.year>=start&&r.year<=end).map(r=>({...r,russiaShare:100*r.russia/r.total,euShare:100*r.eu/r.total}))}

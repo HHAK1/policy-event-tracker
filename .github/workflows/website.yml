@@ -34,6 +34,8 @@ on:
       - 'geopolitical_latent.py'
       - 'political_economy.py'
       - 'sector_trade.py'
+      - 'tests/test_autonomy.cjs'
+      - 'tests/test_autonomy_ui.cjs'
       - 'tests/test_sector_trade.cjs'
       - 'tests/test_sector_trade_ui.cjs'
       - 'tests/test_geopolitical_forecast_ui.cjs'
@@ -128,6 +130,7 @@ jobs:
       - run: python geopolitical_forecast.py --verify && python geopolitical_latent.py --verify && python political_economy.py --verify
       - run: node --check dist/geopolitical-forecast-ui.js && node --check dist/political-economy-ui.js
       - run: node tests/test_geopolitical_forecast_ui.cjs && node tests/test_political_economy_ui.cjs
+      - run: node --check dist/autonomy-core.js && node --check dist/autonomy-ui.js && node tests/test_autonomy.cjs && node tests/test_autonomy_ui.cjs
       - run: python sector_trade.py --verify
       - run: node --check dist/sector-trade-core.js && node --check dist/sector-trade-ui.js && node tests/test_sector_trade.cjs && node tests/test_sector_trade_ui.cjs
       - run: node --check dist/accountability-core.js && node tests/test_observatory_core.cjs

@@ -40,6 +40,11 @@ on:
       - 'trade_network.py'
       - 'geopolitical_attention.py'
       - 'geopolitical_regimes.py'
+      - 'geopolitical_forecast.py'
+      - 'geopolitical_latent.py'
+      - 'political_economy.py'
+      - 'tests/test_geopolitical_forecast_ui.cjs'
+      - 'tests/test_political_economy_ui.cjs'
       - 'data/geopolitical_regimes.json.gz'
       - 'tests/test_website_geopolitical_regimes.py'
       - 'data/trade_network.json.gz'
@@ -165,6 +170,9 @@ jobs:
         env:
           OPENBLAS_NUM_THREADS: "1"
       - run: node --check dist/geopolitical-regimes-ui.js
+      - run: python geopolitical_forecast.py --verify && python geopolitical_latent.py --verify && python political_economy.py --verify
+      - run: node --check dist/geopolitical-forecast-ui.js && node --check dist/political-economy-ui.js
+      - run: node tests/test_geopolitical_forecast_ui.cjs && node tests/test_political_economy_ui.cjs
       - name: Find verified expanded retrieval run
         id: expanded
         uses: actions/github-script@v7

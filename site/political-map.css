@@ -262,3 +262,47 @@ button.rg-node.rg-arm{background:#203944;color:white;border-color:#203944;opacit
 #geopolitical-regimes-workspace .gr-status{display:grid;gap:4px;padding:12px 14px;border:1px solid #dce5e4;border-radius:8px;align-self:start;white-space:nowrap;color:#315660;font-size:13px}
 #geopolitical-regimes-workspace .gr-status b{font-size:20px}
 @media(max-width:720px){#geopolitical-regimes-workspace .gr-status{white-space:normal;margin-top:8px}}
+
+/* Mechanism Lab */
+#geopolitical-forecast-workspace{display:grid;gap:16px}
+#geopolitical-forecast-workspace .gr-card{min-width:0;scroll-margin-top:100px}
+#geopolitical-forecast-workspace svg{display:block;width:100%;height:auto}
+#geopolitical-forecast-workspace svg text{font:11px system-ui,sans-serif;fill:#52696d}
+#geopolitical-forecast-workspace h4{margin:18px 0 8px}#geopolitical-forecast-workspace h5{font-size:14px;margin:12px 0 6px}
+.mf-flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:15px 0}
+.mf-flow>div{flex:1;min-width:130px;padding:12px;border:1px solid #d5e4e1;background:#f1f7f6;border-radius:8px}
+.mf-flow small,.mf-split small{display:block;font-size:12px;color:#52696d;margin-top:3px}
+.mf-flow>span{font-size:20px;color:#26798a}
+.mf-split{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:10px 0}
+.mf-split>div{padding:10px;border-radius:6px;border:1px solid #dce5e4;background:#f2f6f5}
+.mf-split>div:last-child{background:#e5f1ee;border-color:#94b6ae}
+.mf-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:12px 0}
+.mf-two>div{min-width:0}
+.mf-bars{display:grid;gap:7px;margin:12px 0}
+.mf-bar{display:grid;grid-template-columns:minmax(105px,180px) minmax(50px,1fr) 48px;align-items:center;gap:7px;font-size:12px}
+.mf-bar>div{height:12px;background:#edf2f1;border-radius:4px;overflow:hidden}
+.mf-bar i{display:block;height:100%;border-radius:4px}
+.mf-bar b{font-variant-numeric:tabular-nums;text-align:right}
+.mf-svg-scroll{overflow:auto;max-width:100%;border:1px solid #e2e9e7;border-radius:8px;padding:8px}
+.mf-svg-scroll svg{min-width:520px}
+.mf-detail{border:1px solid #d9e6e3;border-radius:10px;padding:14px;margin:12px 0;overflow-wrap:anywhere}
+#mf-ballot-picker label{display:grid;gap:6px;font-weight:650;font-size:13px}
+#mf-ballot-picker select{width:100%;max-width:100%}
+.mf-causal{display:grid;gap:8px;text-align:center;max-width:630px;margin:12px auto;color:#435e64}
+.mf-causal>div:first-child,.mf-causal-row>b{border:1px solid #dce5e4;background:#f3f7f6;border-radius:8px;padding:12px}
+.mf-causal>div small{display:block;font-size:12px;margin:4px}
+.mf-causal-row{display:grid;grid-template-columns:1fr 30px 1fr;align-items:center;gap:6px}
+@media(max-width:850px){.mf-two{grid-template-columns:1fr}}
+@media(max-width:600px){.mf-flow{display:grid;grid-template-columns:1fr;text-align:center}.mf-flow>span{transform:rotate(90deg)}.mf-split{grid-template-columns:1fr}.mf-bar{grid-template-columns:minmax(100px,125px) minmax(50px,1fr) 42px}#geopolitical-forecast-workspace .gr-card{padding:14px}}
+
+/* Theory-led political economy */
+.pe-headline,.pe-theory,.pe-studies{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pe-headline article,.pe-theory article,.pe-studies article,.pe-model{border:1px solid #d5e0e5;border-radius:12px;background:#f8fbfc;padding:16px;min-width:0}
+.pe-headline article>b{display:block;font-size:clamp(25px,3vw,34px);color:#205d65;letter-spacing:-.03em;margin:8px 0}
+.pe-headline p,.pe-theory p,.pe-studies p{margin:8px 0;font-size:14px;line-height:1.55}.pe-headline small,.pe-theory small{color:#5f727d}
+.pe-theory h4,.pe-studies h4,.pe-chart h4{margin:8px 0 10px;font-size:16px;font-weight:650;color:#234957}
+.pe-model{margin-top:16px}.pe-equation{font-family:Georgia,serif;font-size:clamp(17px,2.4vw,25px);padding:10px;overflow-wrap:anywhere}
+.pe-dag{text-align:center;display:grid;gap:8px;max-width:780px;margin:16px auto;font-size:13px;font-weight:550}.pe-dag>div{background:#e2eef0;border:1px solid #c5dadc;border-radius:8px;padding:12px}.pe-dag-row{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.pe-chart svg{width:100%;height:auto;max-height:350px;overflow:visible}.pe-chart svg text{font-size:12px;fill:#536d7a;font-family:inherit}.pe-legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:#465c68;margin:0 10px 10px}.pe-legend span{display:inline-flex;align-items:center;gap:5px}.pe-legend i{width:14px;height:7px;border-radius:2px;display:inline-block}
+.pe-contrib{display:grid;gap:12px;margin:18px 0}.pe-contrib-row{display:grid;grid-template-columns:minmax(110px,1fr) minmax(100px,3fr) 80px;gap:10px;align-items:center;font-size:13px}.pe-contrib-row strong{text-align:right;font-variant-numeric:tabular-nums}.pe-bipolar{position:relative;background:#edf3f5;height:19px;border-radius:4px;overflow:hidden}.pe-bipolar:after{content:'';position:absolute;left:50%;height:100%;border-left:1px solid #aebac2}.pe-bipolar i{position:absolute;height:100%;top:0;min-width:0}
+@media(max-width:620px){.pe-headline,.pe-theory,.pe-studies{grid-template-columns:1fr}.pe-contrib-row{grid-template-columns:100px minmax(60px,1fr) 70px;gap:6px}.pe-chart svg text{font-size:16px}.pe-model{padding:10px}.pe-dag-row{gap:7px}}

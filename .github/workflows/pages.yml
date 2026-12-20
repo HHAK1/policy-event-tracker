@@ -43,6 +43,9 @@ on:
       - 'geopolitical_forecast.py'
       - 'geopolitical_latent.py'
       - 'political_economy.py'
+      - 'sector_trade.py'
+      - 'tests/test_sector_trade.cjs'
+      - 'tests/test_sector_trade_ui.cjs'
       - 'tests/test_geopolitical_forecast_ui.cjs'
       - 'tests/test_political_economy_ui.cjs'
       - 'data/geopolitical_regimes.json.gz'
@@ -173,6 +176,8 @@ jobs:
       - run: python geopolitical_forecast.py --verify && python geopolitical_latent.py --verify && python political_economy.py --verify
       - run: node --check dist/geopolitical-forecast-ui.js && node --check dist/political-economy-ui.js
       - run: node tests/test_geopolitical_forecast_ui.cjs && node tests/test_political_economy_ui.cjs
+      - run: python sector_trade.py --verify
+      - run: node --check dist/sector-trade-core.js && node --check dist/sector-trade-ui.js && node tests/test_sector_trade.cjs && node tests/test_sector_trade_ui.cjs
       - name: Find verified expanded retrieval run
         id: expanded
         uses: actions/github-script@v7

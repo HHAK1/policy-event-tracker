@@ -97,3 +97,5 @@ The [UN votes workspace](https://hhak1.github.io/policy-event-tracker/?lang=en#u
 - [Political economy protocol](POLITICAL_ECONOMY.md): Hirschman-inspired exposure, fixed-agenda discordance, exact composition/vote decomposition, synthetic comparison diagnostics and causal design register.
 - [Mechanism Lab protocol](GEOPOLITICAL_FORECAST.md): held-out ballot and edge forecasts, graph-null comparisons, latent preference model and directional panel screen.
 - [Live Political Economy Lab](https://hhak1.github.io/policy-event-tracker/?lang=en#political-economy) · [Mechanism Lab](https://hhak1.github.io/policy-event-tracker/?lang=en#forecast).
+
+- [Product-level trade dependence protocol](SECTOR_TRADE.md) · [Trade Dependence Lab](https://hhak1.github.io/policy-event-tracker/?lang=en#sector-trade): HS commodity composition decomposition, product–partner network and explicitly conditional replacement scenarios.

@@ -1,0 +1,12 @@
+'use strict';
+const assert=require('node:assert/strict'), C=require('../site/sector-trade-core.js');
+const a={status:'retained',world:100,coverage:.9,rows:[['RUS','Russia',60,.6],['USA','USA',30,.3]]};
+const b={status:'retained',world:100,coverage:.8,rows:[['RUS','Russia',30,.3],['CHN','China',50,.5]]};
+const x=C.stress(a,'RUS',.5,.5);
+assert.equal(x.exposed,30);assert.equal(x.replacement,15);assert.equal(x.remaining,15);assert.equal(x.required,1);
+assert.equal(C.stress(a,'GBR',1,1),null);
+const z=C.overlap(a,b);assert.ok(Math.abs(z.low-.3)<1e-10);assert.ok(Math.abs(z.high-.6)<1e-10);
+const data={detail:Object.fromEntries(C.chapters.map(c=>[c,{years:{2024:{M:a}}}]))};const d=C.basket(data,2024,'M','RUS',.5,.5);
+assert.equal(d.n,8);assert.equal(d.exposed,240);assert.equal(d.remaining,120);
+assert.equal(C.matrix(data,2024,'M').rows.length,8);
+console.log('Trade dependence core: accounting, missingness, basket and overlap passed');

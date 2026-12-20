@@ -306,3 +306,10 @@ button.rg-node.rg-arm{background:#203944;color:white;border-color:#203944;opacit
 .pe-chart svg{width:100%;height:auto;max-height:350px;overflow:visible}.pe-chart svg text{font-size:12px;fill:#536d7a;font-family:inherit}.pe-legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:#465c68;margin:0 10px 10px}.pe-legend span{display:inline-flex;align-items:center;gap:5px}.pe-legend i{width:14px;height:7px;border-radius:2px;display:inline-block}
 .pe-contrib{display:grid;gap:12px;margin:18px 0}.pe-contrib-row{display:grid;grid-template-columns:minmax(110px,1fr) minmax(100px,3fr) 80px;gap:10px;align-items:center;font-size:13px}.pe-contrib-row strong{text-align:right;font-variant-numeric:tabular-nums}.pe-bipolar{position:relative;background:#edf3f5;height:19px;border-radius:4px;overflow:hidden}.pe-bipolar:after{content:'';position:absolute;left:50%;height:100%;border-left:1px solid #aebac2}.pe-bipolar i{position:absolute;height:100%;top:0;min-width:0}
 @media(max-width:620px){.pe-headline,.pe-theory,.pe-studies{grid-template-columns:1fr}.pe-contrib-row{grid-template-columns:100px minmax(60px,1fr) 70px;gap:6px}.pe-chart svg text{font-size:16px}.pe-model{padding:10px}.pe-dag-row{gap:7px}}
+
+/* Product-level dependence: table-based accessible weighted bipartite graph. */
+.st-cell{display:block;min-width:50px;padding:5px 6px;border-radius:4px;background:linear-gradient(to right,#c0dddb var(--pct),#f5f8f8 var(--pct));color:#153e47;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.st-missing{display:block;text-align:center;color:#71838a;background:#f4f6f7;padding:4px;border-radius:4px}
+#st-matrix .gp-table table,#st-overlap .gp-table table{min-width:880px}
+#st-matrix td:first-child,#st-overlap td:first-child{min-width:150px;white-space:normal}
+#st-composition h4,#st-detail-trend h4,#st-basket h4{margin-top:16px}

@@ -104,7 +104,7 @@ def aggregate_panel(raw,trade):
                  'rest_world':None,'rest_russia':None,'rest_russia_share':None,'chapter_coverage_world':None,
                  'chapter_coverage_russia':None,'top_russia_chapters':[]}
             if w and r and rows:
-                wc=sum(x[5] for x in rows if x[1]==0 and x[4]==f);rc=sum(x[5] for x in rows if x[1]==643 and x[4]==f)
+                wc=math.fsum(x[5] for x in rows if x[1]==0 and x[4]==f);rc=math.fsum(x[5] for x in rows if x[1]==643 and x[4]==f)
                 out['chapter_coverage_world']=wc/w;out['chapter_coverage_russia']=rc/r
                 out['top_russia_chapters']=[[x[0],x[5],ratio(x[5],r)] for x in sorted([x for x in rows if x[1]==643 and x[4]==f],key=lambda x:-x[5])[:15]]
             if (all(x is not None for x in (w,r,gw,gr)) and 0<gw<w and 0<=gr<=r and gr<=gw and r-gr<=w-gw
@@ -133,12 +133,12 @@ def detail_panel(raw,known):
                 partners=sorted([r for r in rs if r[2] in known and r[1]!=0 and r[2]!='ARM'],key=lambda x:(-x[5],x[1]))
                 status=chunk['status'] if world is not None else 'world denominator missing'
                 if world is None or world<=0: detail[product]['years'][str(y)][f]={'status':status,'world':world,'rows':[]};continue
-                total=sum(x[5] for x in partners)
+                total=math.fsum(x[5] for x in partners)
                 # Reconciliation can fail for anomalous trade records. Retain but do not
                 # present an HHI interval/partner shares if reported country flows exceed world.
                 if total>world*(1+1e-7):detail[product]['years'][str(y)][f]={'status':'country total exceeds world','world':world,'rows':[]};continue
                 shares=[(r[2],r[3],r[5],min(1,r[5]/world)) for r in partners]
-                hhi=sum(r[3]**2 for r in shares);coverage=min(1,total/world);resid=max(0,1-coverage)
+                hhi=math.fsum(r[3]**2 for r in shares);coverage=min(1,total/world);resid=max(0,1-coverage)
                 detail[product]['years'][str(y)][f]={'status':'retained','world':world,'coverage':coverage,
                     'hhi_low':hhi,'hhi_high':hhi+resid**2,'rows':[list(x) for x in shares],
                     'classification':rs[0][6],'russia_share':next((r[3] for r in shares if r[0]=='RUS'),None)}

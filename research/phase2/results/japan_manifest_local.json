@@ -1,0 +1,832 @@
+{
+  "schema": "apw-phase2-japan-v1",
+  "source": "UN Comtrade public preview API",
+  "retrieved_utc": "2026-12-20T12:12:09.910288+00:00",
+  "countries": {
+    "ARM": 51,
+    "AZE": 31,
+    "BLR": 112,
+    "EST": 233,
+    "GEO": 268,
+    "KAZ": 398,
+    "KGZ": 417,
+    "LVA": 428,
+    "LTU": 440,
+    "MDA": 498,
+    "TJK": 762,
+    "TKM": 795,
+    "UKR": 804,
+    "UZB": 860,
+    "ALB": 8,
+    "SRB": 688,
+    "MNE": 499
+  },
+  "products": [
+    "8703",
+    "8704",
+    "8708",
+    "8407",
+    "8418",
+    "8450",
+    "8471",
+    "8504"
+  ],
+  "years": [
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015
+  ],
+  "queries": [
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2003&reporterCode=392&cmdCode=8418,8450,8471,8504&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "6977a20520263d89bc1ed4c5cabac67dedf1a827747803ba047b4a61a25a649f"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2003&reporterCode=392&cmdCode=8703,8704,8708,8407&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "848ff1de3f9119ad85c7928cbca4f2f9a8cbf0e5164ba371a728e2787161a6f2"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2003&reporterCode=398,417,428,440,498&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 34,
+      "sha256": "d8b41a798bdb0b0fd2e7447de64fa2df75dcd168434ecbfda6b1e077170df55c"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2003&reporterCode=398,417,428,440,498&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 39,
+      "sha256": "47c1b39f0817912c49fb70bddba60f998a15969ff5901148ee2a9bafaf44eebb"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2003&reporterCode=51,31,112,233,268&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 33,
+      "sha256": "3edde4da6bc94b9a4ed2617b540bdfb12e46312e5a554d2693f1e6ae25d80993"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2003&reporterCode=51,31,112,233,268&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 36,
+      "sha256": "5fbb9e25309bc4dd6dbb1e1d3ccdd86d62b971bdf25d8d96b1b05f888004f262"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2003&reporterCode=688,499&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "no records",
+      "count": 0,
+      "sha256": "f3680a1dd8407c30d82902892c8744a6b5c616f6f817fbcff9545710ea68f763"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2003&reporterCode=688,499&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "no records",
+      "count": 0,
+      "sha256": "74fb9e013d2918f975bfabd9d7de6ec6c766547ddfcbaed48bfea66fe1eb2e96"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2003&reporterCode=762,795,804,860,8&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 15,
+      "sha256": "80d4893f4194dadc2978450122dc8dca2429896b066734192be4670889e46312"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2003&reporterCode=762,795,804,860,8&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "fb4d2abbf10df9ef54d5de3e80fe7261b51f7cf7971cf9dbe08b76e716d071f5"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2004&reporterCode=392&cmdCode=8418,8450,8471,8504&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "ebba4228d9b2d012bcb397eeef2bbb4808b998e1dc7b57222e2611fe3fd2257f"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2004&reporterCode=392&cmdCode=8703,8704,8708,8407&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "0386cefcbf6f4b4785f60adc6b8e6c663832dc981aa9c33c739238f194d139c8"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2004&reporterCode=398,417,428,440,498&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 36,
+      "sha256": "1232e0e642515dac45874a459f9c0c87091ef4f928dcc199ad95da62ece3bbed"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2004&reporterCode=398,417,428,440,498&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 38,
+      "sha256": "cdf62ecdb7de727bb36594dd96fad747d70eb64802b2721f42d6d81e7997beac"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2004&reporterCode=51,31,112,233,268&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 32,
+      "sha256": "466d584c8ec1faba5d02fffbc69c8f6838bde160a30dc6ee28be48285560d6b5"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2004&reporterCode=51,31,112,233,268&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 38,
+      "sha256": "47471f87f8b873d59d31411e3f6a4811b68575fa17a380c5a8597b2db370cff9"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2004&reporterCode=688,499&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "no records",
+      "count": 0,
+      "sha256": "74fb9e013d2918f975bfabd9d7de6ec6c766547ddfcbaed48bfea66fe1eb2e96"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2004&reporterCode=688,499&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "no records",
+      "count": 0,
+      "sha256": "29436ff532ed5d391eb2c942ecf170d387a8e21878c0be47c8735fad6d6a2cf6"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2004&reporterCode=762,795,804,860,8&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "82b756bcc91d5ed2db6388e10b535b70f6a40f1d6b7eaa9e4182d93d6708279d"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2004&reporterCode=762,795,804,860,8&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "2b763ec73d8addd89b884cefe8c38241914def34d6e65fffb49c613879b778cf"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2005&reporterCode=392&cmdCode=8418,8450,8471,8504&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "57122595dbc4aaa9f2f39c34247b8509c2f211bc329cdbf9d87dc5fe753c1416"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2005&reporterCode=392&cmdCode=8703,8704,8708,8407&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "f9c48d251b9a2cdefec328950d81f0914943594660901767d224dd8cfb1546e4"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2005&reporterCode=398,417,428,440,498&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 36,
+      "sha256": "8ee9158bfef2b85bfee65e977fd7e8a7e382d97765365a65058930c80cfc4bf3"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2005&reporterCode=398,417,428,440,498&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 39,
+      "sha256": "2c8bf47bc3fe627e9adf7d44194f41dd99abaefa9090b8c6776c8fa9b62d1cb4"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2005&reporterCode=51,31,112,233,268&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 36,
+      "sha256": "60383ce3275c501b10c2939a06adb412a9e4feb57543082489afcda3a59d9aaa"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2005&reporterCode=51,31,112,233,268&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 40,
+      "sha256": "4495d0f09b639552b536dad6a0025590f87b1b9242bfa79a1a3cf59ef38782d1"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2005&reporterCode=688,499&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "no records",
+      "count": 0,
+      "sha256": "d5b6bec2ca12c01d3de898153073fea5196e40f417bf4617352282e5478ee1bd"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2005&reporterCode=688,499&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "no records",
+      "count": 0,
+      "sha256": "74fb9e013d2918f975bfabd9d7de6ec6c766547ddfcbaed48bfea66fe1eb2e96"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2005&reporterCode=762,795,804,860,8&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 15,
+      "sha256": "3fdea36032689ff2e68b8575cae60eb0a94373fa6efed3dc8c117e17c80d631e"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2005&reporterCode=762,795,804,860,8&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "d1eedf17052e46b1780ae4cb9df0dd30f08c8060798a42ac5ce2fda9d624543c"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2006&reporterCode=392&cmdCode=8418,8450,8471,8504&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "52b11052d1e4abacba0d3c0c30a8fade28bbe57bfe060d74addc213c3666db58"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2006&reporterCode=392&cmdCode=8703,8704,8708,8407&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "b76190d21adf50f942008bb2f865d64942d138defdd520eb4a9c3e305c44ccc2"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2006&reporterCode=398,417,428,440,498&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 33,
+      "sha256": "aefd225b982de71f8d9413013b4be33cd33d17aa3597a88af414ebb6863b1193"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2006&reporterCode=398,417,428,440,498&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 40,
+      "sha256": "d7dc70e2ff594825e5fd6f6e8bce7178a5baa0fd7f2d9fe24a0ffa3c002ab5ad"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2006&reporterCode=51,31,112,233,268&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 36,
+      "sha256": "3116034e8732d68fb4e6fd5669d203d9b21aeecfb6208828eb81f25af1bc22e5"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2006&reporterCode=51,31,112,233,268&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 40,
+      "sha256": "45c633967c1ffff62eaba826cd12d793d988b37105cda8b8894481e3fd83ff0b"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2006&reporterCode=688,499&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 15,
+      "sha256": "8d9cbd7086424abdb08e004f50d253da3883aab238f94400117c11a7fe5d87aa"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2006&reporterCode=688,499&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "ce2abbe6078673170c67dd961bceb0f773297a75136aceb39db7b8caa09f44b2"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2006&reporterCode=762,795,804,860,8&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 15,
+      "sha256": "34a5da31ae4e8253485da299c1441954c2c36968005a7232c6ed16be1c0d6b28"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2006&reporterCode=762,795,804,860,8&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "984138fe8ec3b7f75b74055ecaa87730756bdf2f9f17e13dd2254a669518eff3"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=392&cmdCode=8418,8450,8471,8504&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "c7ded48d2789438b0b292e06752444efea037b1187eda8b6a6545ddfea22cb49"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=392&cmdCode=8703,8704,8708,8407&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "65a083e5cce3bae34343277dc6b6b89c917ff31097169829b5082b970230dc0d"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=398,417,428,440,498&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 36,
+      "sha256": "5d44c248dab6cb222008054857fe8f3f864d8ed96e6ba9770d1d53f8273d1688"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=398,417,428,440,498&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 39,
+      "sha256": "deb04fda6174d9dfef6cc15a208caaf529b91bd2078d2dddd9be114c35b8b41f"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=51,31,112,233,268&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 36,
+      "sha256": "ed1fc30931b85bbe41396d8809ee7c2b2b66285fe4ba5220cda3c64d71966ab6"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=51,31,112,233,268&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 40,
+      "sha256": "5ed34d3b4dfaa64bf39af67efc46f2b36d621102d0bae4dd43ab5c48d0118c8a"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=688,499&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 15,
+      "sha256": "01fe05e321c357d86d137c733a0f4cc64614a074684d822eab37e6b5ee64c185"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=688,499&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "e4f8440002a2b952cf711dad374f7c9799feef2c0b092cadfa0dd2af58f3703a"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=762,795,804,860,8&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 15,
+      "sha256": "324238b2c1426ba480d0fd8b61c0fc0eae14ab4493ad0d64d8a81771e4c5ab67"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2007&reporterCode=762,795,804,860,8&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "ec0216c96ec86279cb46de64b9d419921629d0d322238a49ea5d681cab8249b1"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2008&reporterCode=392&cmdCode=8418,8450,8471,8504&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "21049aba8b227a873fc46f4cd65ea771efa27655fd20339160c2a95e427e44e1"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2008&reporterCode=392&cmdCode=8703,8704,8708,8407&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "40b828d550e43977ac7f302b53c9f9a294a1f8e513a361bcfea9ac062c12e4f7"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2008&reporterCode=398,417,428,440,498&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 35,
+      "sha256": "331496f06b5bd961eb6f48b318628116e778549a8215d7b95bb39da1c68f2d9b"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2008&reporterCode=398,417,428,440,498&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 39,
+      "sha256": "f11de36e606841040ba1d5cc37c06a63f28ffb4808825a1dc09510763bc2b07c"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2008&reporterCode=51,31,112,233,268&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 35,
+      "sha256": "7edeb53fb9a71f08718b60854f02a6df1926e997b0e80a0cd29185a4701cdf67"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2008&reporterCode=51,31,112,233,268&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 40,
+      "sha256": "f9c1ebb26a82f75e624237265991c234ed7a51f55246e42e7e579466c074e05c"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2008&reporterCode=688,499&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 14,
+      "sha256": "c1c88d3a1cc2ea11a6543462cb70c525203d6c32ea06dd6c7fd31b0d175a7b32"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2008&reporterCode=688,499&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "b63084fc4459be0fd73a6e7a58174922e159375e352e58364f5822432af795b5"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2008&reporterCode=762,795,804,860,8&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 15,
+      "sha256": "37f7500d9f6377ed2a0bed3c39ca8d0236e631c2e5b27ebc88077c9a57157cf7"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2008&reporterCode=762,795,804,860,8&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "e46c92b2b9d105a6ddfee5d09a3f10db1de3bda815b072a8df90f494ec81c719"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2009&reporterCode=392&cmdCode=8418,8450,8471,8504&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "2a8b5c6774f8b38b25c65ba3a2ccfed8a612747aa363c65a70d58ff1846b1dcc"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2009&reporterCode=392&cmdCode=8703,8704,8708,8407&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "783f16d85ef3c4dc95bbc00050e836017603c653d17e8d573edaa55e52cbfbe0"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2009&reporterCode=398,417,428,440,498&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 34,
+      "sha256": "4cd8bca8e5e47b8ba344f7a5c80f546670358cec24a61e99659a97b7112b6621"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2009&reporterCode=398,417,428,440,498&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 40,
+      "sha256": "76f304e8eb7ec3b8904f456f40335e4123b6ffbad251895657701218eca86a23"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2009&reporterCode=51,31,112,233,268&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 36,
+      "sha256": "b27471cbd5758a91d3852c92f1a378660c56a805f2c9d28ae217549115638a02"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2009&reporterCode=51,31,112,233,268&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 40,
+      "sha256": "b994f3b145c8fc07e8b9da33cd166ee9ccf46f32a3c3d09ab7e25f98deb178fd"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2009&reporterCode=688,499&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 14,
+      "sha256": "58c70b532c4aa6071a9ba4b64ce8b5d307ae9572772d2e82bd8cd2bb1fd278fc"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2009&reporterCode=688,499&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "f8bf2ac95e9f2c569642e39dfc8f74da3199d86cfc9a5fcb8fd87af7fd5ed695"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2009&reporterCode=762,795,804,860,8&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 15,
+      "sha256": "271d819833334f377e9213c7675358e9ac03e91dce763511fefe39bed0cbe43b"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2009&reporterCode=762,795,804,860,8&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "8eb7fc575b331da38b19e5aaa0346a954677bba048697d62fa50ce3f264c7caf"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2010&reporterCode=392&cmdCode=8418,8450,8471,8504&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "ece0889ee2f5064e015b690c7c2fd37c726d7832c309b93bae23e9d5432c5968"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2010&reporterCode=392&cmdCode=8703,8704,8708,8407&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "a20468d98a71292ced2d4073482ed40bf88cab86308f47ad5813202dc040d3f9"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2010&reporterCode=398,417,428,440,498&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 37,
+      "sha256": "fe25e1cf12f737a4e8e350751f28ae52fdb8218e6daa4b4a53a992db865e4612"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2010&reporterCode=398,417,428,440,498&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 39,
+      "sha256": "12e1f2de95beccf2f12c7d13020ee1a3f842f16507450e8822a7887d08528f59"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2010&reporterCode=51,31,112,233,268&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 38,
+      "sha256": "8f3cad51eb059aecd6d9efdd01556663589a4e28c5976296ae57bca67dfb2117"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2010&reporterCode=51,31,112,233,268&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 40,
+      "sha256": "a7f6864af6106ed213b330b19eb431b2402d07bad2100d3fe0cd7066dfc7a718"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2010&reporterCode=688,499&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 14,
+      "sha256": "46726e8e7076cb2bb331b43bf1aa77d81f8973d400b4765884d04f854e2d1aeb"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2010&reporterCode=688,499&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "6ff0944140a1c2eb1890ca669ec08ef83bd324480675b035136bd995ba2c5348"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2010&reporterCode=762,795,804,860,8&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 15,
+      "sha256": "91b5428e1703028892aff0dd09dfba8e79c1918b0cb302c98a027f4fadc06a4d"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2010&reporterCode=762,795,804,860,8&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "e72c2b1373f7ebaa00a521afabdffe32092376cdd2547d4203d9002266eb8a7e"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2011&reporterCode=392&cmdCode=8418,8450,8471,8504&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "dba556c74daf8a9270ac7b1466beef2b55268d0b3ec493df31e17611cc9bf60e"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2011&reporterCode=392&cmdCode=8703,8704,8708,8407&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "d481456fba24ada987f3def3efe68b5960301d2ddc9de92043927e3ff65b4b92"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2011&reporterCode=398,417,428,440,498&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 35,
+      "sha256": "d6cf24acfb525821bc4baf1e809d6ec2400fe2dc763e628bdb3b9a1bf658181c"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2011&reporterCode=398,417,428,440,498&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 39,
+      "sha256": "4a92dbc605ad2305e1cd88b676a1b3cc69b75277c1c54d82ef9c44f0b55aac6d"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2011&reporterCode=51,31,112,233,268&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 38,
+      "sha256": "bc9d21f81cea92e15239f9a84fc8eda344f45e56ee51fab50b40c43c556dc90d"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2011&reporterCode=51,31,112,233,268&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 40,
+      "sha256": "213e15aa1e54196ecd0dab7279acb77cab984378de5793851ae89ea11bb8fc95"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2011&reporterCode=688,499&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 15,
+      "sha256": "109f46168a65b6a1ea6485414d8935772ebfc4492c780e77c357a0f2b5c425a3"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2011&reporterCode=688,499&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "b7d08c2667dee8b7caa53009a874621d0b863a1ec11ef522b06841a742e2074a"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2011&reporterCode=762,795,804,860,8&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 15,
+      "sha256": "1d4766143f0fd75dc966577a4ca2a5c18e5a95ee28904fa97b49b3042b797ae1"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2011&reporterCode=762,795,804,860,8&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "78081b19db25789f97a26c113250db799005af26a08caee48f2f994b1d273bc8"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2012&reporterCode=392&cmdCode=8418,8450,8471,8504&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "323101b91bec712bafbed8fade6ad90e3ff79b2619c574139c02e924cc26261a"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2012&reporterCode=392&cmdCode=8703,8704,8708,8407&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "d7d28245800525c6199c1875bf79614001b769be9b038e8ba0c23680d8a296e6"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2012&reporterCode=398,417,428,440,498&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 33,
+      "sha256": "0e3545cad6ca891af466e6ce01642527f73207ab60f9529422c98d0c0f4a1e09"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2012&reporterCode=398,417,428,440,498&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 38,
+      "sha256": "1e8c9bb1410d49d0c83f1ab27a5713d53b91471ec156804dce78c3dace250829"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2012&reporterCode=51,31,112,233,268&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 35,
+      "sha256": "84a82fc55dd60b7eef64fbb1c3517962b07edb817c6b0205a81c7ab65094111a"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2012&reporterCode=51,31,112,233,268&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 40,
+      "sha256": "18f0d2d0aa2d5524b7a87a521ce5858a436f0c17fbb5e844fcb959d9aa135222"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2012&reporterCode=688,499&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "b017ca00584b96fe9cf448a06527f20bdfcabe3512acf8f9e3b43277b9b3a5e0"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2012&reporterCode=688,499&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "d551c048f2c2a83c894b613ef834b9105bfbf0b3f9dd342dc66aa752c2955d7a"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2012&reporterCode=762,795,804,860,8&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 14,
+      "sha256": "76724383389892cbfd5eddc750e8ab5448a661f78344b1487c705aa0c3e3fbe7"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2012&reporterCode=762,795,804,860,8&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "005498ccbebfbfee241b724221fcf62955d36ce723b5b571e1ccc6d6dbd7e122"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2013&reporterCode=392&cmdCode=8418,8450,8471,8504&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "8949583b667992de1172bdfe97137124a9607c93dae4b53348c925074b78489c"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2013&reporterCode=392&cmdCode=8703,8704,8708,8407&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "232bbfb380cfee37a5e972b54453b0675f3015d019aa1c28172b5e52523d9b9d"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2013&reporterCode=398,417,428,440,498&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 35,
+      "sha256": "78275efdcbab2ea26db01134fddbf634b8d92275c8452246cdcdb3d7f07fd0d9"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2013&reporterCode=398,417,428,440,498&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 40,
+      "sha256": "8c3bd34eed5e626567702f84fd36ee235226bf93779b427f6d3de10d4aec47d0"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2013&reporterCode=51,31,112,233,268&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 37,
+      "sha256": "2ce2c3e7c2b02dc74d8b976d9e7bfe48744ecd193f90ddfe146022e572cc44b3"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2013&reporterCode=51,31,112,233,268&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 40,
+      "sha256": "62b498dd91732da7af26f5a305a70e15ae23f53ce7985869f093a253b6d4c67f"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2013&reporterCode=688,499&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 15,
+      "sha256": "894455e2654c6fba770efc4dd2e72ea5978d4a13169673519584fc6ab8d6e7c9"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2013&reporterCode=688,499&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "db6eaa197e8d2a17871ca325c8aca25ba3a4d783921b18df075c3aa0472ca09b"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2013&reporterCode=762,795,804,860,8&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 14,
+      "sha256": "6bafb28f9491ef87d0be90b2871865b5466c4b896a17a1984c2bcb24a0837e63"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2013&reporterCode=762,795,804,860,8&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "750acde4f26a1f30d6eaf7f931c73bde9ea291e5feebdab53919e327af6f8e07"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2014&reporterCode=392&cmdCode=8418,8450,8471,8504&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "5a0032e51f7655a311899a5e3ce941948e884ed95f903c6a7d2d0b5557c50d65"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2014&reporterCode=392&cmdCode=8703,8704,8708,8407&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "d6a6440deb79c265cc8cfd69693d15aaf426485b563f5429189ce0bd66fa9488"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2014&reporterCode=398,417,428,440,498&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 33,
+      "sha256": "8a57b03ce4c96c414b20d44b4f5f98d60ca5f40a5328f2aea20f0fde06b6a5b7"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2014&reporterCode=398,417,428,440,498&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 39,
+      "sha256": "402e58cc02dc9c5d8dfa299c4e8c91ad43748a79287fffef8e6dba7c1a700dd6"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2014&reporterCode=51,31,112,233,268&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 32,
+      "sha256": "d97abc6894a3b4e05b241c5cf82ca95ae1e99c1979597f21f29595d9035c39ac"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2014&reporterCode=51,31,112,233,268&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 39,
+      "sha256": "7c0c1eab87ab6f9cafe7602c9af4ee253c033f6b03ac714516aed231704feb8f"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2014&reporterCode=688,499&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 14,
+      "sha256": "9c108835aff46e4b103b5c89a0634f3f7f8080fd77d977c13a9ce5c1ea4273a7"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2014&reporterCode=688,499&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "e5bf72e913990e6540c5a419a2081d99af8cd0970b2f6ad0035e8ce704625b05"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2014&reporterCode=762,795,804,860,8&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 19,
+      "sha256": "7d1ddb591f8d4e8034c24f2ebe3c4af489ef4d6444f3c13cd20b52a7e2c0aaf6"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2014&reporterCode=762,795,804,860,8&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 24,
+      "sha256": "8811a92b8178c77824b948c65dcb7d96528134729d4c7cf31fa76fc9679df056"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2015&reporterCode=392&cmdCode=8418,8450,8471,8504&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "dced6c7081e634caf77bd2c7130e2ac390d2f269e523f2291ac9e5a1ec265b2e"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2015&reporterCode=392&cmdCode=8703,8704,8708,8407&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 4,
+      "sha256": "d52d82fc79ac1b1b320093e43347bb2b1617ea50e38a8220ab51ba389d9d1fce"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2015&reporterCode=398,417,428,440,498&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 38,
+      "sha256": "db5189a8a266a20b182af1553bf8bfd0d91a256cf13c31716d4a2b27b4573d80"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2015&reporterCode=398,417,428,440,498&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 39,
+      "sha256": "caecd9c03bb8a369d36d0c69a848791cfb1fc3cb3668fbb90cc4a8f45a01379e"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2015&reporterCode=51,31,112,233,268&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 35,
+      "sha256": "7e4b4a705746132296e3663372e874647c87ddde0decf47c90365d246504066a"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2015&reporterCode=51,31,112,233,268&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 40,
+      "sha256": "82d696fecfa69989f731d5a87f92a4fd49f6aefcf55bf7735581de8923181299"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2015&reporterCode=688,499&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 14,
+      "sha256": "190cf78b4383189b6a50adf279bd6675abe00fc18d97619c1ec5196b523659d8"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2015&reporterCode=688,499&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 16,
+      "sha256": "c28fe37e76fa422e50301b16ea7e275b9d47f234b2fad9d625e8e2030be65dc2"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2015&reporterCode=762,795,804,860,8&cmdCode=8418,8450,8471,8504&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 21,
+      "sha256": "5967b5df213d0276099d5cf3bf3591684ba66655ea3e014292b0c3430c7a857f"
+    },
+    {
+      "source": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2015&reporterCode=762,795,804,860,8&cmdCode=8703,8704,8708,8407&flowCode=M&partnerCode=0,392&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "status": "retained",
+      "count": 24,
+      "sha256": "884e8fe90423e58c8623d17a4663a6bba8f934abde529c0b8e856ad1883a0d7a"
+    }
+  ],
+  "snapshot_sha256": "54907fe660fd459d520504355a51966e9370d07e3f5a5e97c3c914d794f71846"
+}

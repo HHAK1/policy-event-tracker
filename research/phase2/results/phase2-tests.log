@@ -1,0 +1,10 @@
+test_fe_known_coefficient (__main__.TestPhase2.test_fe_known_coefficient) ... ok
+test_holdout (__main__.TestPhase2.test_holdout) ... ok
+test_lp_monotonic (__main__.TestPhase2.test_lp_monotonic) ... ok
+test_missing_partner_not_zero (__main__.TestPhase2.test_missing_partner_not_zero) ... ok
+test_stop (__main__.TestPhase2.test_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.182s
+
+OK

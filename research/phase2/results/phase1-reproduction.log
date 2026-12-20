@@ -1,0 +1,14 @@
+industry baseline 0.37989110050773345 neutral 0.18862048039737644 RUS-only max RUS share 0.0
+industry prior-only wedge 0 neutral gap 0.18862048039737644
+industry prior-only wedge 1 neutral gap 0.18862048039737644
+industry prior-only wedge 4 neutral gap 0.18862065922283075
+industry prior-only wedge 9 neutral gap 0.188620802589397
+essentials baseline 0.9995196958425047 neutral 0.9267105993885708 RUS-only max RUS share 0.9413684795108567
+essentials prior-only wedge 0 neutral gap 0.9267105993885708
+essentials prior-only wedge 1 neutral gap 0.9267105993885708
+essentials prior-only wedge 4 neutral gap 0.9267105993885708
+essentials prior-only wedge 9 neutral gap 0.9267105993885708
+M 2023-24 delta/mix/within 0.19889286156011954 0.14544089763467752 0.053451963925442075
+X 2023-24 delta/mix/within -0.17206412773157428 -0.11696172177719948 -0.05510240595437489
+votes [{'start': 2008, 'end': 2017, 'n': 731, 'russia': np.float64(0.7291381668946648), 'france': np.float64(0.5403556771545828), 'gap': np.float64(0.18878248974008205)}, {'start': 2018, 'end': 2021, 'n': 372, 'russia': np.float64(0.6908602150537635), 'france': np.float64(0.5510752688172043), 'gap': np.float64(0.13978494623655924)}, {'start': 2022, 'end': 2025, 'n': 436, 'russia': np.float64(0.6330275229357798), 'france': np.float64(0.6215596330275229), 'gap': np.float64(0.011467889908256867)}]
+Frontier evaluations: 96 (84 LPs, 12 analytic zero-budget checks); extra LPs for targeted and wedge scenarios.

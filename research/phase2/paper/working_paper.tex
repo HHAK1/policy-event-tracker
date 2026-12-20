@@ -1,0 +1,373 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,array,longtable}
+\usepackage{url}
+\usepackage{setspace}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue,pdftitle={Strategic Autonomy under Asymmetric Interdependence},pdfauthor={Harutyun Hakobyan}}
+\renewcommand{\labelitemi}{$\bullet$}
+\newtheorem{proposition}{Proposition}
+\setstretch{1.15}
+\setlength{\emergencystretch}{3em}
+\urlstyle{same}
+\setlength{\parskip}{3pt}
+\title{\textbf{Strategic Autonomy under Asymmetric Interdependence}\\[4pt]
+\large Institutional constraints, feasible policy choices and evidence from Armenian economic networks}
+\author{Harutyun Hakobyan\\Universit\'e PSL, Master IA et Soci\'et\'e\\Political Economy of Regulation, Governance, and Institutions}
+\date{20 December 2026\\Phase II working paper --- for discussion and verification}
+\begin{document}
+\maketitle
+\begin{abstract}
+We distinguish a state's political preferences, its economic exposure, the cost of changing economic relationships, and the exercise of external coercion. In a constrained network model, effective strategic autonomy is the set of actions whose worst-case economic losses remain below a publicly specified tolerance. Rather than assign a country an arbitrary geopolitical score, we characterize the relaxation of binding constraints and investigate the empirical content of their assumed values. Replication of Armenian merchandise data confirms that a 19.89 percentage-point increase in Russia's import share during 2023--24 is largely an accounting composition effect: 14.54 points arise from the changing weight of precious metals and stones (HS71). In 2024, a conditional one-supplier interruption model identifies different bottlenecks in industry and essentials. A one-point increase in the feasible reallocation budget reduces the industrial modeled worst gap by 1.54 points but does not reduce the essentials gap; relaxing each historical non-Russian wheat lane's cap by one point reduces the latter gap by 6.25 points. These are assumption-dependent comparative statics, not welfare effects. A time-ordered prediction exercise finds that persistence of the largest named-supplier share beats a ridge model in both 2024 and 2025 holdouts. UN voting comparisons exhibit agenda sensitivity: the relative Russia--France agreement gap falls from 18.88 to 1.15 points across all matched ballots, but rises from 36.41 to 37.21 points in a fixed recurring-title subset. A new 17-country World Bank panel and an external supply-disruption event study extend the empirical scope. Despite initial support, the Japanese earthquake estimate ($-0.069$ log points per ten points of prior import exposure) is imprecise, with a similarly sized earlier placebo; we reject a causal headline. No causal effect of institutional reform, financial resilience, or economic vulnerability on political alignment is inferred; evidence-grade labels accompany all results. 
+\end{abstract}
+\noindent\textbf{Keywords:} institutional economics; geoeconomics; trade networks; robust optimization; causal inference; small states; Armenia.\\
+\textbf{JEL (indicative):} F14, F51, D85, D02, C61, C23.
+\setcounter{tocdepth}{1}
+\tableofcontents
+\clearpage
+\section{Introduction and research question}
+A sovereign government may possess legal authority to choose a policy without possessing the economic means to sustain it. A state's freedom of action is therefore distinct from its observed decisions. Dependence on a partner can lower adjustment costs in cooperation and increase costs when that relationship becomes unavailable. The same economic network can be productive in ordinary times and limiting under disruption. Conversely, observing concentrated trade does not establish that a state is coerced. A government's preferences may independently favor the relationship.
+
+The overarching question is how asymmetric economic interdependence constrains effective policy autonomy in small states and under which institutional conditions those constraints can be reduced. We operationalize this as seven questions: vulnerability and political behavior; external shocks and reform timing; diversification and shock losses; institutions and substitutability; network propagation; financial mediation; and feasible policy alternatives as measurement. Armenia is the substantive case, while the comparative panel is chosen before observing the experimental outcome. No state is placed on an ideological scale of autonomy.
+
+The paper's contribution is principally a measurement and decision-theoretic framework. A legal action is feasible only if it can be implemented technically, financed, and sustained under the specified set of external conditions. These constraints are heterogeneous across sectors. Institutional change may shift a budget limit, permit a new lane, change a certification requirement, or shorten implementation lags. This gives policy evaluation a concrete object: the marginal change in feasible alternatives under a change in a documented constraint. We cannot yet identify the cost of obtaining those relaxations. The political behavior analysis, the optimization model and the economic shock exercise therefore answer distinct questions.
+
+The empirical findings are deliberately bounded. An accounting decomposition establishes that the import share is not a sufficient statistic. Holdout errors demonstrate that complexity is not automatically predictive. Agreement with two reference states changes with the voting agenda. A set of shadow-price experiments illustrates why the location of a binding restriction matters. The research then evaluates causal identification with an external event. The latter is not a claim that natural disasters induce foreign-policy concessions; it is an approach to a narrower transmission mechanism.
+
+This is a research-development paper for the PSL course of Professor Eric Brousseau, not a confirmed final submission. The course's authenticated assignment requirements, deadline and AI-assistance rules remain unverified. The broader political economy platform is preserved in a dedicated development branch. No preliminary claims are published to the public dashboard.
+
+\section{Theoretical foundations and competing mechanisms}
+\subsection{Asymmetry, dependence and power}
+Hirschman's analysis of international trade links the benefit of commerce and the potential loss from interrupting commerce to asymmetric influence \cite{hirschman}. What matters is not simply how large a flow is, but how difficult it is for one side to replace the relationship relative to the other. The opportunity cost of interruption depends on the network of alternatives. For a small importing economy, a modest flow may be critical if it supplies an irreplaceable input; a much larger valuable flow can be replaced without comparable loss if suppliers compete.
+
+Farrell and Newman \cite{farrell} extend the power argument to global network topology. Central nodes and legal jurisdiction can enable denial of access or information collection. That insight distinguishes high degree from the ability to impose or credibly threaten a restriction. A country may be a major supplier yet lack the capacity to coordinate coercion, or a formally peripheral financial intermediary may provide a strategically important channel. A directed merchandise ego network is neither the global network of jurisdiction nor a payment-system topology.
+
+Clayton, Maggiori and Schreger \cite{clayton} formalize the ability of a hegemon to coordinate threats across trade and financial relationships, with equilibrium feedback. Their coercion and fragmentation work \cite{fragment} emphasizes the tension between economic integration and security. This implies that reducing all ties is not a defensible autonomy objective: specialization generates welfare and can make exit costly. Our target differs. We evaluate a small state's conditional feasibility set across specified disruptions; we do not estimate the hegemon's game or the general-equilibrium welfare effects of fragmentation.
+
+A distinction matters empirically: preferences determine which policy a government would choose without a constraint, while vulnerability determines the potential cost of choosing an alternative. Coercion requires evidence of the imposition or threatened imposition of a cost to induce a decision. A vote, a commercial flow or a legal act by itself is insufficient evidence of this mechanism. We do not rank geopolitical partners by benevolence.
+
+\subsection{Institutional economics and regulation}
+North \cite{north} views institutions as constraints and incentive structures that shape economic exchange across time. Predictable enforcement and reliable rules can reduce transaction costs; institutional change is path-dependent rather than an instantaneous alteration of a scalar index. Williamson \cite{williamson} emphasizes governance of contractual relations, including adaptation and relationship-specific investment. In a trade network, product certification, procurement procedures, infrastructure contracts and firm-specific expertise may bind independently.
+
+Brousseau and Raynaud \cite{brousseau} offer a hierarchical account of institutional evolution. Participants can organize local governance to meet particular needs while remaining constrained by more general institutional orders; shifting across those layers is itself costly and takes time. We translate that insight into distinct rule layers rather than a single institutional-quality coefficient. A treaty may create a formal right to exchange, but operational use may still depend on domestic legislation, recognition of testing certificates, payment access and customs or transport infrastructure. The government can influence some of these constraints more readily than others. Legal adoption is thus not equivalent to actual feasible access.
+
+This theory generates a falsifiable implication: when a particular binding lane cap is relaxed without altering other constraints, the modeled feasible set expands or remains unchanged. If a separate aggregate budget binds instead, expanding this cap may have no marginal effect. Empirical claims require observing the actual institutional change, measuring the associated cost change and verifying subsequent economic adjustment relative to a defensible counterfactual. The optimization result alone does not establish that an administrative policy caused the relaxation.
+
+Stigler's theory of regulation \cite{stigler} motivates examining the political demand for regulation, but does not license calling any particular institution captured. A pattern of bank holdings, industrial concentration or slow implementation cannot establish capture without evidence of incentives, access, decisions and causal influence. A separate financial research design is discussed below.
+
+\subsection{Network structure, resilience and trade costs}
+Acemoglu and coauthors \cite{acemoglu} show theoretically that heterogeneous production-network linkages can generate aggregate volatility through higher-order dependencies. Carvalho and coauthors \cite{carvalho} exploit the 2011 Japan earthquake and firm and geographic linkages to trace propagation. Our proposed country-product exposure design is inspired by the origin of the shock, not a replication of their firm-level identification. Without complete directed product flows, input-output coefficients, substitution elasticities and locations, we cannot estimate indirect propagation.
+
+Gravity models provide a disciplined alternative to purely historical lane caps. Anderson and van Wincoop \cite{gravity} explain how bilateral trade depends on relative barriers, including multilateral resistance. To assess whether the observed supplier value is a meaningful limit, a future model needs global trade edges, production capacities, distance, tariff implementation, comparable quantities and price units. Distance is a proxy for cost, not a direct capacity ceiling. A gravity prediction is a trade value under model assumptions, not a forecast of physically available supply under a security shock.
+
+\subsection{Empirical design and originality}
+Bailey, Strezhnev and Voeten \cite{bailey} address changing UN agendas with dynamic vote preference estimates. We ask a more limited audit question: how much does a bilateral relative agreement observation depend on the resolution set and vote availability? This is a useful safeguard before estimating a political response. We do not infer a latent ideal point or coercion from our statistic.
+
+The causal literature distinguishes exogenous shocks from exogenous exposure shares. Goldsmith-Pinkham et al. \cite{gpss} discuss identification via shares, while Borusyak, Hull and Jaravel \cite{bhj} formalize conditions under which shock-level variation is identifying even when shares may be endogenous. Ad\~ao and coauthors \cite{akm} show that residual dependence among similarly exposed locations can invalidate standard errors. A natural event is therefore not sufficient, and one earthquake is not many independent shocks. A staggered institutional reform study requires cohort-specific estimands and timing assumptions \cite{callaway,sun}. Synthetic comparison requires credible donors and adequate pretreatment fit \cite{abadie}. Network effects under interference require explicit exposure mappings and assignment assumptions \cite{aronow}.
+
+Potential contributions are separated: (i) theoretical, an action feasibility object conditioned on institutional constraints; (ii) measurement, an auditable distinction between legal stages and economic effects; (iii) applied, the documented trade and vote composition diagnostics; (iv) methodological, time-ordered validation of assumed lane bounds and their sensitivity. None is claimed unique merely because the application is Armenian. The full literature matrix contains the verified references, questions, assumptions and distinctions. The project is not yet a causal empirical paper suitable for final journal submission.
+
+\section{A formal model of effective strategic autonomy}
+\subsection{Policy preferences and constraints}
+Let $a\in\mathcal A$ denote a policy action, $U(a;\theta)$ its unconstrained objective for political preferences $\theta$, and $\omega\in\Omega(a)$ a scenario of economic disruption. The government chooses an implementation plan $z$ and network allocations $x$ with constraint vector $r$, institution vector $I$, and financial resources $F$. For realized disruption, define economic loss $L(a,z,x,\omega)$ in a declared welfare, output or value-gap unit. We do not observe the government's objective; it is a theoretical object, not a machine-learned inferred preference.
+
+For fixed tolerance $\tau$ define
+\begin{equation}
+ \mathcal A_\tau(I,F)=\{a\in\mathcal A:\exists z\in\mathcal Z(a,I,F),\ 
+     \sup_{\omega\in\Omega(a)}\min_{x\in\mathcal X(z,\omega,I,F)}
+     L(a,z,x,\omega)\leq \tau\}.
+ \label{eq:aut}
+\end{equation}
+This set distinguishes planning from recourse. The loss is worst-case across an explicitly stated scenario set; infeasible recourse has infinite loss. A government could then choose $\arg\max_{a\in\mathcal A_\tau}U(a;\theta)$. An observed choice is a point, not the set, and changing preferences can alter the chosen action without changing autonomy.
+
+The equation is a robust feasibility criterion, not a universal metric. If there are probabilistic scenarios with credible probabilities, a two-stage expected-loss or chance-constrained program may replace the supremum. If no probability evidence exists, worst-case analysis is transparent but potentially conservative. Different policymakers may choose different risk tolerances; publish the frontier $\tau\mapsto\mathcal A_\tau$ rather than choose an opaque weight.
+
+\begin{proposition}[Monotonicity under a pure constraint relaxation]
+Suppose $I'$ changes only feasible choices so that $\mathcal Z(a,I,F)\subseteq\mathcal Z(a,I',F)$ and, for all old plans and scenarios, $\mathcal X(z,\omega,I,F)\subseteq\mathcal X(z,\omega,I',F)$. Hold $\Omega(a),L,\tau$ fixed. Then $\mathcal A_\tau(I,F)\subseteq\mathcal A_\tau(I',F)$.
+\end{proposition}
+\begin{proof}
+For any feasible old action, take an old witness plan $z$. This plan remains feasible. In each scenario its minimized recourse loss cannot increase because minimization is over a superset. Its supremum cannot increase, so the loss stays below $\tau$. The action remains in the new feasible set.
+\end{proof}
+The premise is strong: a reform may actually introduce an obligation, new costs or unwanted exposure. Set inclusion does not establish that real reform is unambiguously beneficial. If the scenario changes with the reform (a partner responds), the proposition cannot be applied without modeling that response.
+
+\subsection{Multilayer network and a tractable frontier}
+Let $s$ index suppliers and $p$ index products. In monetary units $T_p$ denotes the named-supplier basket's total observed imports; baseline normalized shares $b_{ps}$ sum to one per product. Candidate lanes are previously observed. An institutional admissions constraint $a_{ps}(I)\in\{0,1\}$ can remove a lane; bounds $u_{ps}$ may depend on capacity, certification and payment access. For the present empirical exercise $u_{ps}=\min(1,m h_{ps}/T_p)$, where $h_{ps}$ is historical peak monetary value through reference date, $m$ is an assumed multiple, and all named historical lanes are allowed. This is only an envelope.
+
+Choose normalized shares $x_{ps}$ satisfying
+\begin{align}
+ &\sum_s x_{ps}=1,\quad 0\leq x_{ps}\leq a_{ps}(I)u_{ps},\\
+ &z_{ps}\geq x_{ps}-b_{ps},\quad z_{ps}\geq0,\\
+ & \sum_{p,s} w_p c_{ps} z_{ps}\leq B,\quad w_p=T_p/\sum_qT_q.
+\end{align}
+Budget $B$ measures permitted reallocation of monetary share (not public expenditure or GDP), with $c=1$ in the baseline. A financial constraint could restrict working capital or FX exposure, e.g. $\sum_{p,s}k_{ps}T_pz_{ps}\leq F$, if unit-specific working-capital coefficients $k_{ps}$ were measured. A customs rule may limit admissibility, while financing can affect a budget. These mechanisms should not be collapsed into one arbitrary governance score.
+
+For one complete supplier interruption at a time, conditional recourse replaces up to $\kappa(1-x_{ps})$ of the loss through remaining supply. With common $\kappa$, the worst proportional product gap over suppliers and products is
+\begin{equation}
+ G(x)=\max_{p,s}[q x_{ps}-\kappa(1-x_{ps})]_+
+      =[(q+\kappa)\max_{p,s}x_{ps}-\kappa]_+.
+\end{equation}
+Here $q=1,\kappa=.25$ are explicit scenario choices, not estimates. The expression assumes supply recourse proportional to other shares; real recourse may depend on contemporaneous capacity and correlation of disrupted suppliers. Optimizing $t\geq x_{ps}$ yields a linear program $v(B,u)=\min t$. Its frontier transforms monotonically to $G^*=[1.25v-.25]_+$. Current reference year 2024 allows history through 2024 for a contemporary simulation. Forecast construction instead cuts off the history before the target year.
+
+\begin{proposition}[Budget sensitivity]
+Where the feasible LP has a finite value, increasing $B$ or a nonnegative admissible lane bound cannot increase $v$. As a function of its right-hand-side resource vector, $v$ is convex and nonincreasing in relaxed upper-bound resources; an optimal dual multiplier gives a local supporting slope.
+\end{proposition}
+\begin{proof}
+Monotonicity follows by inclusion. The dual expresses the primal value as a supremum of affine functions of the RHS under a fixed dual feasible set. A supremum of affine functions is convex. An optimal dual solution supplies a supporting affine function; where the optimal basis remains unchanged it gives the local slope. Multiplying by $q+\kappa$ gives the gap slope when its positive part is active.
+\end{proof}
+The result is a marginal improvement in a model output, not a benefit-cost calculation. A budget relaxation by one percentage point may require costly legal, logistical, or financial investments. An institution that relaxes a non-binding constraint has no modeled marginal value at the current optimum, but could matter under other scenarios or after other constraints change. Dual degeneracy means active constraints alone do not prove positive marginal value.
+
+\subsection{Dynamics, strategic interaction and future calibration}
+A dynamic version has state $(x_t,I_t,F_t)$, switching investment $z_t$, and adjustment lead time $\ell_{ps}$. Feasible future allocations depend on previous contracts and actual implementation time, e.g. $x_{ps,t+1}\leq x_{ps,t}+r_{ps}(I_t,z_{t-\ell_{ps}})$. A discounted welfare model would choose a sequence minimizing expected adjustment and interruption losses subject to financing and state transition constraints. We do not estimate the functions $r$ or depreciation. A scenario in which a foreign supplier chooses a restriction in response to $a$ would require a strategic game or incentive constraint; there is no observed payoff or threat model here.
+
+Graph theory helps organize the information: a directed product layer has directed edges weighted by comparable quantities or values. A second financial layer could connect funding and settlement partners, a third institutional compatibility. A path through an intermediate exporter is not necessarily a route through physical production. Multilayer centrality can describe bottlenecks only when those layers actually exist. Correlated interruptions and substitute capacities must enter the scenario set before any robustness conclusion about multiple suppliers. The current model is a transparent one-step ego network with fixed totals, not a fitted general equilibrium.
+
+\section{Data and evidence architecture}
+\subsection{Immutable source snapshots}
+The principal evidence is from UN Comtrade annual merchandise snapshots, the UN Digital Library's recorded roll-call votes and World Bank indicators. The existing repository contains explicit source URLs and hashes, preserving missingness and the distinction between historical data and current retrieval. We use 2019--25 annual two-digit chapter data for composition, thirteen selected two/four-digit product lanes from 2021--25 for forecast and simulation, aggregate Armenia bilateral trade from 2008--25 for context, and 2,838 ballots through September 2026 (196 country codes; 541,273 vote rows). This does not constitute a complete cross-country trade matrix. Results based on official administrative sources remain conditional on revisions, reporting thresholds and provider definitions.
+
+Observed trade uses current USD. It is not physical capacity, value added, fiscal revenue, stock, price or quantity. The named supplier denominator is distinct from the world total. Residual country/area flows are not assigned to a partner. Products at the four-digit level are nested in some two-digit chapters, prohibiting addition across levels. For country-specific forecast errors we use product cells without interpreting them as independent observations; for aggregate envelope coverage we restrict to eight separate two-digit chapters.
+
+\subsection{Comparative panel acquisition}
+We preselect the existing non-Russian former Soviet country sample, plus Albania, Serbia and Montenegro, before outcome analysis: Armenia, Azerbaijan, Belarus, Estonia, Georgia, Kazakhstan, Kyrgyzstan, Latvia, Lithuania, Moldova, Tajikistan, Turkmenistan, Ukraine, Uzbekistan, Albania, Serbia, Montenegro. They are a theory-led regional comparison, not a representative sample of all small states nor exactly matched by size. Excluding Russia is a scope decision. The 2000--25 country-year panel contains 442 potential observations and 32 requested series. We retrieve 9,521 non-null values of 14,144 potential cells (67.31\%). Six historical WGI estimate codes returned unavailable through the World Bank API; their metadata indicates legacy archive series. No zeros or fabricated institutional scores are inserted. The existing Armenia-specific WGI snapshot is distinct and cannot fill the comparative panel.
+
+\begin{table}[htbp]\centering
+\caption{Selected comparative World Bank coverage (442 country-years each)}
+\begin{tabular}{lrr}\toprule
+Indicator & Non-null & Countries\\\midrule
+Real GDP growth & 442 &17\\
+Manufacturing growth &374&15\\
+CPI inflation &398&16\\
+Trade/GDP &441&17\\
+Fuel share of merchandise imports &353&17\\
+Remittances/GDP &395&16\\
+External debt/GNI &358&14\\
+Private credit by banks/GDP &369&16\\
+Bank capital/assets &246&15\\
+Bank nonperforming loans &244&15\\
+Customs logistics rating &109&17\\
+Applied weighted tariff &278&17\\
+Six WGI estimate codes &0&0\\\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[htbp]\centering\includegraphics[width=.94\linewidth]{figures/wdi_coverage.pdf}
+\caption{Actual series coverage. Blank values remain missing; governance and customs availability constrain institutional moderation.}\end{figure}
+A comparative panel is not a causal research design merely by its size. We cannot impute missing governance estimates or compare different WGI units without a calibrated crosswalk. A country-year correlation matrix in the supplement includes pairwise sample counts; correlations pool different countries and periods and are not estimates of transmission. WDI access is reproducible with the supplied collector and full series metadata. For trade we retain acquisition manifests and source request hashes; reproduction must respect UN Comtrade conditions. Data access licenses are not waivers to redistribute raw content.
+
+\subsection{Institutional event ontology}
+The event tracker distinguishes announcement from legal effect. It currently has 44 curated research events, 39 cited as official statements, four legal texts and one news report. Our conservative adapter maps legacy stages into the research ontology: political statements (11), government decision or position (4), proposals/commitments (2), and one each of legislative adoption, entry into force, administrative implementation, agreement signature, legal publication and policy agreement. Twenty-one require manual review, including meetings whose legal significance is uncertain. This is a stage crosswalk, not independent human labeling. We keep the original classification and source.
+
+Future categories include budget allocation, regulatory enforcement, institutional reversal and external economic pressure; no matching legacy rows are manufactured. For a reform we require the exact rule, authorized entity, affected partners and product coverage, effective date, implementation evidence and source locator. Publication date is distinct from the actual event date. The pipeline should capture such field values at intake, but unknown values must remain null until independently documented. Source type, verification status and uncertainty are mandatory. The event clock and processing clock both matter because late-arriving historical documents can revise the timeline but cannot change the event's actual date.
+
+Consider the Armenian legislation concerning the EU accession process in 2025. Cabinet position, prime ministerial speech, parliamentary adoption and entry into force are different stages; commencing a domestic process does not mean EU accession. Only a source-supported eligible implementation event would define treatment for a particular economic outcome. A signed agreement does not prove subsequent compliance; a lack of a later record does not prove nonimplementation. The supplement carries an annotated pilot with traceable original record identifiers; independent two-coder stratified review with agreement and adjudication is a priority, not a claimed result.
+
+\section{Empirical results I: trade composition and constraints}
+\subsection{Trade dependence and commodity composition}
+Let $w_{gt}$ denote the share of total imports for group $g$ (HS71 versus rest) at time $t$ and $d_{gt}$ the group Russia share. The overall Russia share $D_t=\sum_gw_{gt}d_{gt}$. For two years define midpoint weights $\bar w_g,\bar d_g$. The exact identity
+\begin{equation}
+ D_1-D_0=\underbrace{\sum_g(w_{g1}-w_{g0})\bar d_g}_{\text{composition}}+
+ \underbrace{\sum_g\bar w_g(d_{g1}-d_{g0})}_{\text{within-group change}}
+\end{equation}
+follows from expanding the two products. It is a symmetric accounting decomposition, not an attribution of a policy effect.
+
+\begin{table}[htbp]\centering
+\caption{Replicated accounting decomposition, 2023--24 (percentage points)}
+\begin{tabular}{lrrr}\toprule
+Flow & Total change & Composition & Within-group\\\midrule
+Imports &19.889&14.544&5.345\\
+Exports &-17.206&-11.696&-5.510\\\bottomrule
+\end{tabular}
+\end{table}
+Russian import share increased from 35.10\% to 54.99\%. The composition term accounts for about 73\% of its increase, conditional on the HS71/rest split. The result is not proof of trade evasion or a certain dominant causal mechanism. Gross values can reflect gold-related activity, re-exports, relative prices and shifts in the balance of other products. It is important to present the exclusion sensitivity rather than treat gross share as a direct indicator of autonomy.
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/trade.pdf}
+\caption{Reproduced aggregate Russia trade shares, all merchandise and excluding HS71, 2019--25. Current USD flows.}\end{figure}
+
+\subsection{Numerical validation and binding constraints}
+The original browser minimax frontier is reproduced by an independent SciPy LP: 96 evaluation points covering two baskets, multiple budgets, multipliers and historical-lane variants, including 12 analytic zero-budget checks. Industry (HS84, 85, 87) baseline worst-case gap is 37.99\%; the essentials basket (1001, 2711, 31, 3004) baseline worst-case gap is 99.95\%. At $B=.10$, $m=3$, $q=1$, $\kappa=.25$, the respective gaps are 18.86\% and 92.67\%. These are maximum gaps under the exercise's assumptions, not country-wide GDP losses. Fixing $m=3$ is not an empirically estimated production constraint.
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/frontier.pdf}
+\caption{Sensitivity to assumed historical lane envelope and switching budget. One-supplier interruption and recourse of 25\% of remaining share; separate product baskets.}\end{figure}
+A new numerical analysis perturbs the budget from 10\% to 11\% and each historical non-Russian lane for one product by one percentage point of that product's named-supplier total. It does not impose a new supplier, a transport route, or a money cost on the policy intervention. In industry, the dual on the minimax objective is approximately $-1.234$ share units per unit budget. The modeled worst gap therefore drops by 1.542 percentage points per one-point budget increment locally (while positive). In essentials the budget dual is zero. Increasing the cap for every historical non-Russian wheat lane reduces the modeled gap by 6.25 points. Relaxing the gas, fertilizer or medicine alternative bounds at these parameters produces approximately zero change. These changes apply simultaneously across the chosen product's historical alternative lanes, not a single lane or equally costly investments.
+
+\begin{table}[htbp]\centering
+\caption{Marginal constraint experiments, 2024 (model results, percentage points)}
+\begin{tabular}{lrrr}\toprule
+Scenario & Industry gap & Essentials gap & Gap reduction\\\midrule
+Baseline &18.862&92.671&--\\
+Budget +1 pp &17.320&92.671&1.542 / 0.000\\
+Wheat alt. caps +1 pp &--&86.421&6.250\\
+Gas alt. caps +1 pp &--&92.671&0.000\\
+Fertilizer alt. caps +1 pp &--&92.671&0.000\\
+Medicine alt. caps +1 pp &--&92.671&0.000\\\bottomrule
+\end{tabular}
+\end{table}
+This is the most policy-relevant theoretical finding: a resource budget and a specific availability constraint are not interchangeable. The zero result on several caps does not imply these goods are safe. The max objective focuses on the currently worst product; a different loss aggregator, simultaneous shocks, an equity objective or a new disruption could change the ordering. The value of relaxing wheat access has not been monetized; its policy cost, delivery timing, quality and price must be observed before prioritizing it in a real advisory engagement.
+
+\section{Empirical results II: validating assumptions temporally}
+\subsection{Forecast design}
+A model parameter cannot be justified by good in-sample fit. We define a predictive target $y_{p,t+1}=\max_s V_{ps,t+1}/\sum_s V_{ps,t+1}$, the largest named supplier share one year ahead. For each of 13 products, the baseline predicts $y_{p,t}$. A second uses the historical mean available by $t$. A fixed ridge regression uses current largest share, HHI and log named volume, standardizes in training only, fits penalty 10, and clips to $[0,1]$. It is a deliberately small model, compared fairly on the same cells. Training transitions end before the held-out prediction origin. No future rows construct predictors or the scaling. Product hierarchy overlaps; these are error diagnostics, not 13 independent draws per year. No independent significance test is claimed.
+\begin{table}[htbp]\centering
+\caption{One-year out-of-time forecast MAE (percentage points), 13 products per holdout}
+\begin{tabular}{lrr}\toprule
+Model & 2024 & 2025\\\midrule
+Persistence &4.374&4.074\\
+Mean historical largest share &7.610&5.550\\
+Ridge (share, HHI, log volume) &4.489&5.230\\\bottomrule
+\end{tabular}\end{table}
+\begin{figure}[htbp]\centering\includegraphics[width=.90\linewidth]{figures/forecast.pdf}
+\caption{Forecast accuracy on two chronological holdouts. Lower MAE is better.}\end{figure}
+The simple baseline wins in both years. An unsuccessful complexity upgrade is informative. Largest share is persistent in these data; adding correlated features and regularization with small training support adds limited stable predictive information. HHI alone is a concentration description, not a forecast of the same target without calibration. Gravity, complete network exposure, and the institution-conditioned frontier are not evaluated as predictors here because they either lack data or target an entirely different conditional object. It would be invalid to compare a modeled embargo gap directly to a realized normal-time largest share.
+
+\subsection{Historical supplier envelope}
+For supplier $s$, product $p$, year $t$, construct $h_{ps,t}=\max_{u\leq t}V_{ps,u}$. Score the monetary coverage of realized holdout values by
+\begin{equation}
+ C_{t+1}(m)=\frac{\sum_{p,s}\min(V_{ps,t+1},m h_{ps,t})}
+ {\sum_{p,s}V_{ps,t+1}}.
+\end{equation}
+Unseen historical lanes contribute zero to the numerator rather than being asserted impossible in reality. Evaluation pools only nonoverlapping HS2 chapters. The calibration uses an observed-value-weighted 90th percentile of realized lane/peak ratios from earlier transitions, excluding previously unseen lanes and retaining their lack of coverage in evaluation. It is an exploratory descriptive calibration, not a physical capacity estimate. Multipliers 1 and 3 are fixed comparators, not chosen for held-out performance.
+\begin{table}[htbp]\centering
+\caption{Normal-time historical-value envelope, held-out coverage}
+\begin{tabular}{lrrr}\toprule
+Rule & Multiplier & 2024 & 2025\\\midrule
+Historical maximum &1.000&56.27\%&93.00\%\\
+Three times peak &3.000&96.95\%&98.58\%\\
+Earlier-transition calibration &5.707&99.24\%&99.43\%\\\bottomrule
+\end{tabular}
+\end{table}
+These high coverages are partly mechanical: a larger envelope fits more realized amounts. The 2024 test includes 504 positive lanes across eight chapters; 2025 includes 511. The unseen-lane shares are 0.233\% and 0.217\% respectively. The calibration does not estimate a counterfactual under geopolitical separation, simultaneous shock, or reduced shipping capacity. Real capacity may be lower (production limits, logistics or payments) or higher (new suppliers) than historical amounts. Moreover price inflation and composition can inflate monetary peaks without increasing quantity.
+
+Rather than replace the 3x baseline with a supposedly superior 5.707x multiplier, retain explicit sensitivity and show empirical coverage as a diagnostic. In future, use observed quantities with comparable units, exporter output, utilization, capacity reservations, shipping time and prices. Validate under exogenous supply shocks specifically, not merely normal trade. Our holdout result establishes the practical worth of a simple benchmark and a better-documented assumption, not the accuracy of the policy frontier.
+
+\section{Empirical results III: political behavior and identification}
+\subsection{Agreement and agenda effects}
+For roll call $r$, country $i$, and two reference countries Russia ($R$) and France ($F$), let $v_{ir}$ take values yes, no or abstain when cast. Define
+\begin{equation}
+ d_{ir}=\mathbb 1[v_{ir}=v_{Rr}]-\mathbb 1[v_{ir}=v_{Fr}].
+\end{equation}
+Only restrict to ballots for which all three vote positions are observed and cast. This avoids an invalid treatment of absence as abstention. Compare period averages for 2008--17 and 2022--25 using all common cast ballots and 22 recurring exact-title ballot series. The latter is a subset selected by repeated agenda availability, not all foreign policy; variation within each title and unequal matched availability remain possible. A title can change substantive text. Explicit voting abstention and absence/missing proportions are recorded separately.
+
+\begin{table}[htbp]\centering
+\caption{Armenia: relative vote agreement with Russia minus France}
+\begin{tabular}{lrrrr}\toprule
+&\multicolumn{2}{c}{2008--17}&\multicolumn{2}{c}{2022--25}\\
+Cohort & $n$ & Gap (pp) & $n$ & Gap (pp)\\\midrule
+All common cast &731&18.878&436&1.147\\
+22 recurring title agenda &217&36.406&86&37.209\\
+Excluding ES-11 &731&18.878&428&1.402\\\bottomrule
+\end{tabular}
+\end{table}
+The all-ballot agreement gap declines by 17.73 points. The recurring-title gap increases by 0.80 points. Merely excluding Ukraine emergency-session resolutions does not remove the all-agenda shift. This does not identify a sole composition cause: the subsets differ, and actual preference changes can be issue-specific. The discrepancy shows the headline measure is not robust to an agenda audit. One cannot infer that the government became aligned or unaligned in general. The earlier and later windows differ in length, and the countries face distinct security and domestic events.
+
+Among common cast Armenia ballots, the abstention proportions in the all-ballot sample are 22.30\% and 22.02\%. Armenia's absence or missing rate among eligible all ballots is 3.17\% and 6.03\%. The selection rule thus changes the observed sample. A modeled voting preference may incorporate abstaining and not voting, but those are distinct phenomena. The wider peer comparison is descriptive, not a panel causal estimate.
+
+\begin{figure}[htbp]\centering\includegraphics[width=.95\linewidth]{figures/voting.pdf}
+\caption{Relative voting agreement on the recurring-title subset, selected comparative countries. Points refer to matched cast votes; no arrows infer causal shifts.}\end{figure}
+
+\subsection{Why direct geopolitical shocks are not valid instruments}
+Suppose $D_{it}$ is vulnerability, $P_{it}$ a political preference or vote, $S_t$ geopolitical shock, and $C_{it}$ security or leadership. Even if a shock shifts $D$, the paths $S\to C\to P$ and $S\to$ agenda $\to P$ invalidate exclusion if $S$ instruments economic vulnerability. Prior preferences may also drive economic sourcing, causing reverse causality. Country and resolution fixed effects cannot remove differential security changes. Conditioning on cast-only votes may select based on the shock. A valid instrument would require credible economic-only variation, exclusion, relevance and a carefully defined political outcome. We have none in this release.
+
+The empirical strategy for a future resolution panel would use common resolution fixed effects and pre-defined exposure, pre-shock country trends, consistent outcome coding, known shocks, an explicit assignment/exposure model, cluster and shock-level inference, and diagnostics for differential absence and issue subsets. Treat any association as descriptive unless identification conditions can be defended. Dynamic ideal points require shared anchors and validated dimensionality; the present statistic intentionally avoids that model assumption.
+
+\section{Causal experiment: a foreign supply disruption}
+\input{japan_section.tex}
+\section{Other causal designs and rejected interpretations}
+\subsection{Institutional timing and staggered difference-in-differences}
+A suitable treatment would be entry into force and verifiable implementation of a product-specific regulatory change with observable affected and unaffected product cohorts, or external eligibility criteria that credibly vary across importers. The estimand is a group-time average effect of actual treatment on import substitution costs or prices relative to the untreated potential outcome. Announcements create anticipation and must be captured separately. Legal dates cannot simply be substituted for operational dates when rules are not enforced. Groups may implement simultaneously with other reforms, while untreated suppliers can be affected by trade diversion.
+
+Callaway and Sant'Anna \cite{callaway} and Sun and Abraham \cite{sun} motivate using estimators designed for heterogeneous cohort treatment effects, not automatically pooling early-treated units as controls. Modern estimators do not solve endogenous timing, no-overlap, anticipation or interference. Current Armenian legal events include transition, conflict, regional security and changing economic conditions. None supplies a clean isolated treatment; no institutional ATT is claimed. Acquire product-level implementation rules, measurable adoption timing and prespecified cohorts before estimating.
+
+\subsection{Synthetic counterfactual diagnostic}
+The existing platform contains a synthetic GDP-per-capita PPP path around 2018. We independently re-fit the model from the unchanged WDI snapshot. We normalize each country to its 2000 level, fit nonnegative donor weights summing to one on the log index through 2017, and use 2015--17 as a held-out preperiod check. There are 14 possible donors in the broad specification; a second restricts neighbors and conflict/sanctions-exposed donors. Both are comparisons, not identified untreated outcomes. 
+\begin{table}[htbp]\centering
+\caption{Reproduced synthetic diagnostics (log index RMSE and 2025 percent gap)}
+\begin{tabular}{lrrr}\toprule
+Donor set & Pre RMSE & Validation RMSE & Gap 2025 (\%)\\\midrule
+Broad &0.05688&0.07829&38.70\\
+Restricted &0.15294&0.20554&57.40\\\bottomrule
+\end{tabular}
+\end{table}
+The broad weights include Azerbaijan at 0.4876, Latvia at 0.3332, Lithuania at 0.1711 and Kazakhstan at 0.0081. Omitting Azerbaijan worsens fit to 0.14781 and reduces the 2025 gap to 23.82\%; across individual leave-outs, the gap lies between 23.82\% and 39.79\%. The post/pre RMSE ratio for Armenia is 4.13; five of fifteen placebo cases (including Armenia) have a ratio at least as large. This is a descriptive rank, not a randomization p-value: donors are not randomly assigned transitions. The pandemic, regional conflict and Russian invasion of Ukraine affect outcomes and donor comparability. Even good prefit does not establish stability after shocks. We reject the interpretation of the 2018 gap as the causal effect of a political regime or institution.
+
+\subsection{Institutional moderation and financial mediation}
+An externally originating economic shock may be less damaging in countries with compatible institutions, but an interaction with pre-event institutional quality would identify heterogeneity only under the underlying shock design assumptions and adequate support. It would not estimate the independent effect of improving institutions. Contemporaneous quality may be post-treatment. The missing WGI series and sparse customs rating make an apparently precise regression unjustifiable. A better design would acquire harmonized, pre-shock rule-level measures (tariffs, certification, customs arrangements and implementation dates), separate protection and adjustment channels, and pre-specify moderation.
+
+The financial companion manuscript asks whether sovereign exposure and domestic financing capacity affect bank credit allocation. Extend the mechanism: a trade interruption induces FX funding and working capital needs; a constrained bank may reduce credit even when alternative suppliers are feasible, raising switching costs. A payment-channel interruption can act as a separate network constraint. Government debt financing may crowd out or support private intermediation depending on the shock and institutional arrangements. None of these mechanisms is equivalent to political capture.
+
+\begin{table}[htbp]\centering
+\caption{Armenian macro-financial observations from acquired WDI panel (percent, rounded)}
+\small\begin{tabular}{rrrrrr}\toprule
+Year & GDP growth & Remit./GDP & Debt/GNI & Capital/assets & NPL\\\midrule
+2019&7.60&11.22&86.07&11.86&5.51\\
+2020&-7.20&10.50&105.01&11.50&6.55\\
+2021&5.80&11.22&104.15&11.24&1.83\\
+2022&12.60&10.87&83.74&13.70&2.40\\
+2023&8.30&6.40&67.38&14.29&2.15\\
+2024&5.90&5.36&65.53&14.09&1.13\\\bottomrule
+\end{tabular}
+\end{table}
+These are descriptive financing context indicators. A falling debt/GNI ratio can mechanically reflect a rising GNI denominator, FX changes and revaluation rather than repayment. Ratios of banking aggregates cannot identify changes in borrower credit access. The earlier bank draft supplies a research plan, not linked bank-quarter balance sheets. A companion paper needs pre-shock foreign funding and sovereign/FX holdings, borrower outcomes or sector credit, maturity and solvency records, a shock plausibly exogenous to bank decisions, within-borrower-time comparisons where feasible, and appropriate bank/borrower inference. Negative bank-level evidence must not be interpreted as an accusation of capture. 
+
+\section{Evidence classification and advisory implications}
+\begin{longtable}{p{.30\linewidth}p{.24\linewidth}p{.37\linewidth}}
+\caption{Evidence registry: which inference is permitted?}\\
+\toprule Claim & Grade & What is not established\\\midrule\endfirsthead
+\toprule Claim & Grade & What is not established\\\midrule\endhead
+Gross import mix & Verified descriptive accounting & Motive, evasion, partner-specific coercion\\
+Matched ballot contrast & Verified descriptive comparison & Preference, security alignment or economic causation\\
+LP frontier and shadow-price exercise & Conditional mathematical result & Physical capacity, welfare, cost or effect of reform\\
+Forecast benchmark & Predictive temporal holdout & Future political events or causal behavior\\
+Historical value coverage & Predictive calibration diagnostic & Embargo feasibility, physical supply\\
+Synthetic 2018 path & Descriptive counterfactual sensitivity & Causal political transition effect\\
+Comparative WDI panel & Verified data acquisition and descriptives & Institutional or financial causal mediation\\
+Event crosswalk & Documentary coding pilot & Independent verification or classifier reliability\\
+Foreign earthquake study & Identification feasibility; see diagnostics & Political outcomes, coercion or welfare\\
+\bottomrule
+\end{longtable}
+A credible government advisory platform should present a choice set and its assumptions, not a score purporting to decide national interest. Indicators must have a precise unit, source, timeframe, missingness and evidence grade. An official statement can be useful evidence of what was said but not necessarily of legal status. A validated source document can be strong evidence of a formal rule without proving compliance. A prediction can help triage source documents but should not automatically produce a verified event. A causal estimate would require its treatment, estimand, assignment, sample and uncertainty to remain visible.
+
+A future advisory framework can evaluate alternative regulatory strategies through scenario thresholds, costed implementation steps, sensitivity and independent review. It should distinguish ex ante planning from ex post evaluation, with open versioned evidence, corrections, conflict-of-interest disclosure, and physical feasibility checks. Any proposed relationship with Grant Thornton Armenia would require its consent and scientific independence arrangements. The platform is not an institutional mandate, regulatory authority or endorsement.
+
+\section{Research priorities and limitations}
+For the PSL project, the strongest coherent submission is the feasibility framework with replicated trade, vote composition and shadow-price findings, tempered by the holdout tests and external-shock diagnostic. A political alignment causal paper is not yet supported; that direction needs country-product and country-resolution panels plus valid external shocks without direct political effects. A network propagation paper requires global bilateral edges or IO/firm links, and explicit interference exposure mapping. A financial paper should be separate until bank-level data and feasible identification can be obtained. A scientific event-measurement paper requires independent annotated data and verification metrics. These are potential research directions rather than a promise of multiple publications.
+
+All results rely on provider coverage, selected products and period, nominal values, assumptions about interruption and recourse, and incomplete institutional measures. The platform is an ego-network research prototype. Our inference is not generalized to all small states. Not every missing data item can be resolved immediately, and full access terms should be verified before redistributing source-level data. The real economy may respond endogenously to foreign policy; future design needs strategic interactions and financing costs. National autonomy is not represented by any single number, and no policy should be selected solely from a modeled relative vulnerability.
+
+\section{Conclusion}
+The project's central result is not a directional geopolitical conclusion. It is a discipline for interpreting economic constraints and evidence: a feasible action set conditioned on institutions, a distinction between the location and existence of a bottleneck, and transparent tests of whether data and models justify stronger claims. Observed Armenian trade composition and recurring-ballot evidence contradict oversimplified readings of aggregate metrics. Predictive validation favors a simple baseline. Model perturbations identify conditional marginal constraints but do not assign their real-world cost. The next step is measurement of the actual legal, physical and financial conditions of substitution and rigorous shock-based designs. Scientific progress includes failed identification and null results.
+
+\appendix
+\section{Reproducibility and design decisions}
+The pre-analysis protocol is saved as \texttt{DESIGN.md} before target outcome collection on an isolated research branch. The supplement includes the acquisition collectors, regression implementation, independent LP, temporal validation and tests, literature matrix, data dictionary, source hashes and output tables. The frozen streaming branch is not changed. For the repository data, use the matching code/data snapshot; all monetary tables are derived from that snapshot. In a Python environment with NumPy, pandas, SciPy and Matplotlib, run the commands below from the repository root.
+\begin{verbatim}
+python research/phase2/collect_wdi.py --dest phase2-output
+python research/phase2/collect_japan.py --dest phase2-output
+python research/phase2/estimate_japan.py \
+    phase2-output/japan_panel.json phase2-output/japan_results.json
+python research/phase2/secondary.py --data data \
+    --out phase2-output --wdi phase2-output/wdi_panel.csv
+python research/phase2/test_phase2.py -v
+\end{verbatim}
+The Comtrade collector is bounded to 130 explicit requests with two concurrent workers, retries only transient failures, rejects unexpected dimensions or capped output, and records missing or unavailable responses. It is not a permanent scraping service. Re-run only within provider access rules. The WDI collector uses a known indicator list and records provider series definitions; a revised provider may return different values. The workflow artifact supplies the query log and panel for its execution; it was rate-limited (92 retained queries, 2,154 records), and its resulting five-country, 18-cell analysis failed the pre-specified threshold. The complete local execution supports the reported estimates. Both execution logs are retained. Derivative tables, not raw redistributions of UN data, are committed.
+
+Five independent research tests validate known-coefficient recovery on simulated fixtures (not research evidence), rank/support failure, explicit missing partner behavior, LP monotonicity and temporal holdout isolation. A previous regression run for the initial development commit passed. The paper's mathematical and empirical claims are separate from synthetic software test data. Logs are retained; the original strategic autonomy and political economy results were independently reproduced, and the synthetic counterfactual re-fit matched saved values to reported precision.
+
+\section{Additional identification and inference considerations}
+For shift-share exposure, $E_{it}=\sum_{s,p}w_{i,sp,0}g_{sp,t}$, where $g$ would ideally be a shock not driven by importer $i$. Use a leave-one-out measure when shock construction aggregates outcomes that include the treated importer. The identification source may be shares, shocks or a combination; predetermination alone is insufficient. Effective independent shocks can be approximated by concentration in shock weights, but correlated sectors and common origin events reduce effective variation further. With a single disaster, nominal importer-cluster standard errors only address a part of correlation. Score sign flips require symmetric, independent cluster scores under the null, a questionable assumption with common supply exposure. Pretrend tests can be low-powered, so non-rejection is not proof. Report all pre-specified sensitivities and the difference between log points and percent changes $100(e^\beta-1)$.
+
+For an institution-conditioned shock effect, let $\beta(I_0)$ estimate heterogeneity. Even if $\beta(I_0)$ is identified under the external shock design, $\partial \beta/\partial I_0$ across observed states is not necessarily a causal policy derivative; selection into institutions, prior wealth and infrastructure may drive heterogeneity. A policy cost study additionally needs institutional assignment variation and the intervention's cost, legal feasibility and opportunity cost. No post-shock governance variable should be controlled as if predetermined.
+
+If interference exists, the potential outcome is indexed by an exposure mapping $Y_i(e_i(\mathbf D))$, not just own binary treatment. Direct and indirect effects require distinct exposure levels, known or credible assignment and positivity. Our star network lacks the topology to construct a reliable global exposure mapping. This is a design limit rather than a request for a more complicated centrality score.
+
+\section{Data sources and access}
+\begin{itemize}
+\item UN Comtrade: \url{https://comtrade.un.org/en/api-docs}
+\item UN Comtrade licensing: \url{https://comtrade.un.org/license/}
+\item UN Digital Library: \url{https://digitallibrary.un.org/record/4060887}
+\item World Bank indicators API: \url{https://api.worldbank.org/v2/}
+\item WDI source: \url{https://databank.worldbank.org/source/world-development-indicators}
+\item World Bank terms: \url{https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets}
+\end{itemize}
+Provider source and hash per series/query in manifests. Existing repository: \url{https://github.com/HHAK1/policy-event-tracker}. The research branch is separate. Official PSL course materials and final course requirements must be verified by the student through authenticated Moodle.
+
+{\small\input{references.tex}}
+\end{document}

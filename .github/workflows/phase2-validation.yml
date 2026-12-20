@@ -1,0 +1,21 @@
+name: Phase II research validation (development only)
+on:
+  push:
+    branches: ['research/causal-political-economy']
+    paths:
+      - 'research/phase2/**'
+      - '.github/workflows/phase2-validation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r research/phase2/requirements.txt
+      - run: python research/phase2/test_phase2.py -v
+      - run: python political_economy.py --verify

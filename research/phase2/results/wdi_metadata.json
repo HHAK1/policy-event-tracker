@@ -1,0 +1,539 @@
+{
+  "retrieved_utc": "2026-12-20T11:58:54.021431+00:00",
+  "source": "World Bank Indicators API: WDI and WGI",
+  "countries": {
+    "ARM": 51,
+    "AZE": 31,
+    "BLR": 112,
+    "EST": 233,
+    "GEO": 268,
+    "KAZ": 398,
+    "KGZ": 417,
+    "LVA": 428,
+    "LTU": 440,
+    "MDA": 498,
+    "TJK": 762,
+    "TKM": 795,
+    "UKR": 804,
+    "UZB": 860,
+    "ALB": 8,
+    "SRB": 688,
+    "MNE": 499
+  },
+  "years": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "metadata": {
+    "NY.GDP.MKTP.CD": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/NY.GDP.MKTP.CD?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.CD?format=json",
+      "sha256": "541ca1cfc5b34a8fb0cf89eabd8cffd37c99d787ab4b303b67d7cc7be577b296",
+      "meta_sha256": "51cec1e144a5bad8d92238630c0a305e20116e86d34ad95c7c315ed166255b28",
+      "api_total": 442,
+      "series_name": "GDP (current US$)",
+      "source_note": "Gross domestic product is the total income earned through the production of goods and services in an economic territory during an accounting period. It can be measured in three different ways: using either the expenditure approach, the income approach, or the production approach. This indicator is expressed in current prices, meaning no adjustment has been made to account for price changes over time. This indicator is expressed in United States dollars.",
+      "source_org": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "NY.GDP.MKTP.KD.ZG": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/NY.GDP.MKTP.KD.ZG?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.KD.ZG?format=json",
+      "sha256": "71bba1c2df1ef2f8b983ac473299796b3cf278ad9ec14674b80679401a80ad23",
+      "meta_sha256": "ed7703d841d4dde2d1cb858f0dd53229fe3e841f72abb17dbc8c950ad20c88ce",
+      "api_total": 442,
+      "series_name": "GDP growth (annual %)",
+      "source_note": "Gross domestic product is the total income earned through the production of goods and services in an economic territory during an accounting period. It can be measured in three different ways: using either the expenditure approach, the income approach, or the production approach. This indicator denotes the percentage change over each previous year of the constant price (base year 2015) series in United States dollars.",
+      "source_org": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "NY.GDP.PCAP.KD": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/NY.GDP.PCAP.KD?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/NY.GDP.PCAP.KD?format=json",
+      "sha256": "63780d0245b46c101f974445bde52b8ccedf770669b97bfc00fda732b2c611ac",
+      "meta_sha256": "46689488cd435920647264ede1bfb2d4b51b09800fb36f3d3b1422a0b11ea49d",
+      "api_total": 442,
+      "series_name": "GDP per capita (constant 2015 US$)",
+      "source_note": "Gross domestic product is the total income earned through the production of goods and services in an economic territory during an accounting period. It can be measured in three different ways: using either the expenditure approach, the income approach, or the production approach. The core indicator has been divided by the general population to achieve a per capita estimate.This indicator is expressed in constant prices, meaning the series has been adjusted to account for price changes over time. The reference year for this adjustment is 2015. This indicator is expressed in United States dollars.",
+      "source_org": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "FP.CPI.TOTL.ZG": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/FP.CPI.TOTL.ZG?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/FP.CPI.TOTL.ZG?format=json",
+      "sha256": "605598f03b05775ab8ff1c87e07eb3ddac988896a5d7434866152eb4991844bb",
+      "meta_sha256": "df9371a3b6c01e55a3f28991e62e1b1ebbe0cd2a7da94456be9938c7a2962233",
+      "api_total": 442,
+      "series_name": "Inflation, consumer prices (annual %)",
+      "source_note": "Inflation as measured by the consumer price index reflects the annual percentage change in the cost to the average consumer of acquiring a basket of goods and services that may be fixed or changed at specified intervals, such as yearly.",
+      "source_org": "International Financial Statistics database, International Monetary Fund (IMF)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "SP.POP.TOTL": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/SP.POP.TOTL?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/SP.POP.TOTL?format=json",
+      "sha256": "67f3fb7fe914a65de5d0db32dd185e5e94680a3dc7c9b11a5c6638e601804b95",
+      "meta_sha256": "2f8491efc00bf2c0995112ff8e87aba69e5e9d22d0880b22f7e3a4ec757ba05c",
+      "api_total": 442,
+      "series_name": "Population, total",
+      "source_note": "Total population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship. The values shown are midyear estimates.",
+      "source_org": "World Population Prospects, United Nations (UN), uri: https://population.un.org/wpp/, publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), uri: https://unstats.un.org/home/nso_sites/, publisher: National Statistical Offices;\nEurostat: Demographic Statistics, Eurostat (ESTAT), uri: https://ec.europa.eu/eurostat/data/database?node_code=earn_ses_monthly, publisher: Eurostat;\nPopulation and Vital Statistics Report (various years), United Nations (UN), uri: https://unstats.un.org, publisher: UN Statistics Division",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "NV.IND.MANF.KD.ZG": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/NV.IND.MANF.KD.ZG?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/NV.IND.MANF.KD.ZG?format=json",
+      "sha256": "d4d05eb93773aada75afc72e1cafb313445859d3c1fa214295a7dce675215ffc",
+      "meta_sha256": "8ee19963c0ba52c929919027f9ac300fc65fa0f93d1bb605a0ef92a5d70b719e",
+      "api_total": 442,
+      "series_name": "Manufacturing, value added (annual % growth)",
+      "source_note": "Manufacturing includes industries classified in ISIC (Rev. 3) major division C and is defined as the physical or chemical transformation of materials or components into new products. Value added is the contribution to the economy by a producer or an industry or an institutional sector, which is estimated by the total value of output produced and deducting the total value of intermediate consumption of goods and services used to produce that output. This indicator denotes the percentage change over each previous year of the constant price (base year 2015) series in United States dollars.",
+      "source_org": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "NE.IMP.GNFS.ZS": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/NE.IMP.GNFS.ZS?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/NE.IMP.GNFS.ZS?format=json",
+      "sha256": "00df045ea0c0542303a8972080bf2e9d8a8bde046e299ebf1f3a2e439e4cf365",
+      "meta_sha256": "7b4d9cbb46f5e6baca7dd719e96f2dc355bd8cd6959dccd11fa48e64ea1f15f3",
+      "api_total": 442,
+      "series_name": "Imports of goods and services (% of GDP)",
+      "source_note": "Imports of goods includes change in the economic ownership of goods from non-residents to\n\n\n\n\nresidents of the compiling economy, irrespective of physical movement of goods across national borders. Imports of services includes services provided by non-residents to residents. This indicator is expressed as a percentage of Gross Domestic Product (GDP) which is the total income earned through the production of goods and services in an economic territory during an accounting period.",
+      "source_org": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "NE.EXP.GNFS.ZS": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/NE.EXP.GNFS.ZS?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/NE.EXP.GNFS.ZS?format=json",
+      "sha256": "64dc13f5193b4a8725922bfb1caf60f4240321c91e06d82e5b352d000709412e",
+      "meta_sha256": "2324e64be12297b7dd655312acf3581dff838c732d6c989cdfc75653956bd542",
+      "api_total": 442,
+      "series_name": "Exports of goods and services (% of GDP)",
+      "source_note": "Exports of goods includes changes in the economic ownership of goods from residents of the compiling economy to non-residents, irrespective of physical movement of goods across national borders. Exports of services includes services provided by residents to non-residents. This indicator is expressed as a percentage of Gross Domestic Product (GDP) which is the total income earned through the production of goods and services in an economic territory during an accounting period.",
+      "source_org": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "NE.TRD.GNFS.ZS": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/NE.TRD.GNFS.ZS?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/NE.TRD.GNFS.ZS?format=json",
+      "sha256": "043fda9d19cd90f3bc81ea154d9d01b4d49e764e49d919a4a6c8b9d167b37236",
+      "meta_sha256": "9d62a99289a9f6dad8827991e27354173795ea0ae71a7952d24db22a41e4f442",
+      "api_total": 442,
+      "series_name": "Trade (% of GDP)",
+      "source_note": "Trade is the sum of exports and imports of goods and services. This indicator is expressed as a percentage of Gross Domestic Product (GDP) which is the total income earned through the production of goods and services in an economic territory during an accounting period.",
+      "source_org": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "BX.TRF.PWKR.DT.GD.ZS": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/BX.TRF.PWKR.DT.GD.ZS?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json",
+      "sha256": "94b9c1700bfb1a7b5bd37c8081d8d132538b80e4491d50e6457dc9712960ada6",
+      "meta_sha256": "6acbc3feaaf54a04593cfbeda6412fa789099bdfa10f7397d66f4457ef8fb94c",
+      "api_total": 442,
+      "series_name": "Personal remittances, received (% of GDP)",
+      "source_note": "Personal remittances comprise personal transfers and compensation of employees. Personal transfers consist of all current transfers in cash or in kind made or received by resident households to or from nonresident households. Personal transfers thus include all current transfers between resident and nonresident individuals. Compensation of employees refers to the income of border, seasonal, and other short-term workers who are employed in an economy where they are not resident and of residents employed by nonresident entities. Data are the sum of two items defined in the sixth edition of the IMF's Balance of Payments Manual: personal transfers and compensation of employees.",
+      "source_org": "Staff estimates, World Bank (WB);\nIMF balance of payments data, International Monetary Fund (IMF);\nWorld Bank GDP estimates, World Bank (WB);\nOECD GDP estimates, Organisation for Economic Co-operation and Development (OECD)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "TX.VAL.FUEL.ZS.UN": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/TX.VAL.FUEL.ZS.UN?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/TX.VAL.FUEL.ZS.UN?format=json",
+      "sha256": "3799ab0a40de618dddf14d99c24adabacb4d6396bcadec2c5395d5fe52f2032d",
+      "meta_sha256": "009ebf1d8a465d007ef3bc653d2f730f61cc4cd7238228e89ae924143c99e7e6",
+      "api_total": 442,
+      "series_name": "Fuel exports (% of merchandise exports)",
+      "source_note": "Fuels comprise the commodities in SITC (Rev. 3) section 3 (mineral fuels, lubricants and related materials). This indicator is expressed as a percentage of merchandise exports which is comprised of goods whose economic ownership is changed between a resident and a non-resident and that are not included in the following specific categories: goods under merchanting, non-monetary gold, and parts of travel, construction, and government goods and services n.i.e.",
+      "source_org": "Staff estimates, World Bank (WB);\nComtrade database, United Nations (UN), publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS), World Bank (WB)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "TM.VAL.FUEL.ZS.UN": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/TM.VAL.FUEL.ZS.UN?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/TM.VAL.FUEL.ZS.UN?format=json",
+      "sha256": "36c3463a93aa3497d8ac656ccca6a4fcbcf301074ce569120ead15248c5f951b",
+      "meta_sha256": "b9c3043535e6d3c68b38dc151a4f08efd279ad0a39b8a1515918bfee556896c9",
+      "api_total": 442,
+      "series_name": "Fuel imports (% of merchandise imports)",
+      "source_note": "Fuels comprise the commodities in SITC (Rev. 3) section 3 (mineral fuels, lubricants and related materials). This indicator is expressed as a percentage of merchandise imports which is comprised of goods whose economic ownership is changed between a non-resident and a resident and that are not included in the following specific categories: goods under merchanting, non-monetary gold, and parts of travel, construction, and government goods and services n.i.e.",
+      "source_org": "Comtrade database, United Nations (UN), publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS);\nStaff estimates, World Bank (WB)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "BX.KLT.DINV.WD.GD.ZS": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/BX.KLT.DINV.WD.GD.ZS?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/BX.KLT.DINV.WD.GD.ZS?format=json",
+      "sha256": "0078d0fa9820b2ecbd0d695c19d6636b74a2fd20f67cad357b82d5af4c7ded6a",
+      "meta_sha256": "fd15df0dd9de59dd6537c0c76dbcf5656ff19af8445370700ad6b7931f192819",
+      "api_total": 442,
+      "series_name": "Foreign direct investment, net inflows (% of GDP)",
+      "source_note": "Foreign direct investment is the net inflows of investment to acquire a lasting management interest (10 percent or more of voting stock) in an enterprise operating in an economy other than that of the investor. It is the sum of equity capital, reinvestment of earnings, other long-term capital, and short-term capital as shown in the balance of payments. This series shows net inflows (new investment inflows less disinvestment) in the reporting economy from foreign investors, and is divided by GDP.",
+      "source_org": "International Financial Statistics and Balance of Payments databases, International Monetary Fund (IMF);\nInternational Debt Statistics, World Bank (WB);\nWorld Bank GDP estimates, World Bank (WB);\nOECD GDP estimates, Organisation for Economic Co-operation and Development (OECD)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "DT.DOD.DECT.GN.ZS": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/DT.DOD.DECT.GN.ZS?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/DT.DOD.DECT.GN.ZS?format=json",
+      "sha256": "041a0db495aa33f442a16a3d7a6193a1c47b53d85aed0bc6dd66bb7f8938d7e2",
+      "meta_sha256": "6d0ad0f5cf8c5110f1099664da815ff2e9ab786e80ac3b5f2de2cd216bfe41e9",
+      "api_total": 442,
+      "series_name": "External debt stocks (% of GNI)",
+      "source_note": "Total external debt stocks to gross national income. Total external debt is debt owed to nonresidents repayable in currency, goods, or services. Total external debt is the sum of public, publicly guaranteed, and private nonguaranteed long-term debt, use of IMF credit, and short-term debt. Short-term debt includes all debt having an original maturity of one year or less and interest in arrears on long-term debt. GNI (formerly GNP) is the sum of value added by all resident producers plus any product taxes (less subsidies) not included in the valuation of output plus net receipts of primary income (compensation of employees and property income) from abroad.",
+      "source_org": "International Debt Statistics, World Bank (WB)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "DT.DOD.DSTC.ZS": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/DT.DOD.DSTC.ZS?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/DT.DOD.DSTC.ZS?format=json",
+      "sha256": "3afe05c9f54bc3f92d55297bf69ac4df4fa513813174914bd8472dcca3be7ffd",
+      "meta_sha256": "248516b62b3affc86fa30b49a50ccf28621b0738eb627ee1af271e4a1a6db4f7",
+      "api_total": 442,
+      "series_name": "Short-term debt (% of total external debt)",
+      "source_note": "Short-term debt includes all debt having an original maturity of one year or less and interest in arrears on long-term debt. Total external debt is debt owed to nonresidents repayable in currency, goods, or services. Total external debt is the sum of public, publicly guaranteed, and private nonguaranteed long-term debt, use of IMF credit, and short-term debt.",
+      "source_org": "International Debt Statistics, World Bank (WB)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "DT.TDS.DECT.EX.ZS": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/DT.TDS.DECT.EX.ZS?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/DT.TDS.DECT.EX.ZS?format=json",
+      "sha256": "38ad9ad1b5d2b2b905d1566e65c41ee6e7b432f1c94f765a80b0b0106e9a62b5",
+      "meta_sha256": "01c5c98ba6fdbd7b9b2f70b7027985cf79f086874ec13b7dfc504afb38f2ad56",
+      "api_total": 442,
+      "series_name": "Total debt service (% of exports of goods, services and primary income)",
+      "source_note": "Total debt service to exports of goods, services and primary income. Total debt service is the sum of principal repayments and interest actually paid in currency, goods, or services on long-term debt, interest paid on short-term debt, and repayments (repurchases and charges) to the IMF.",
+      "source_org": "International Debt Statistics, World Bank (WB)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "FS.AST.PRVT.GD.ZS": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/FS.AST.PRVT.GD.ZS?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/FS.AST.PRVT.GD.ZS?format=json",
+      "sha256": "903ffe552b6440232f5ceb6f83b54f8edae3975e2b6562606db4a2c5b1368929",
+      "meta_sha256": "5d3c92c214008fdce2095fd80bb6bb5636e254292e866a21fab92bccf5fcbd05",
+      "api_total": 442,
+      "series_name": "Domestic credit to private sector (% of GDP)",
+      "source_note": "Domestic credit to private sector refers to financial resources provided to the private sector by financial corporations, such as through loans, purchases of nonequity securities, and trade credits and other accounts receivable, that establish a claim for repayment. For some countries these claims include credit to public enterprises. The financial corporations include monetary authorities and deposit money banks, as well as other financial corporations where data are available (including corporations that do not accept transferable deposits but do incur such liabilities as time and savings deposits). Examples of other financial corporations are finance and leasing companies, money lenders, insurance corporations, pension funds, and foreign exchange companies. This indicator is expressed as a percentage of Gross Domestic Product (GDP) which is the total income earned through the production of goods and services in an economic territory during an accounting period.",
+      "source_org": "International Financial Statistics database, International Monetary Fund (IMF);\nWorld Development Indicators Database, World Bank (WB);\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "FD.AST.PRVT.GD.ZS": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/FD.AST.PRVT.GD.ZS?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/FD.AST.PRVT.GD.ZS?format=json",
+      "sha256": "46045b7c464c4d2dd97142858128f1de70d7d376f3e4074b40818ca94f723c5d",
+      "meta_sha256": "504474652793c8afaa0374cf613cdbca427060ed3bae4111f56d8e8c8e520145",
+      "api_total": 442,
+      "series_name": "Domestic credit to private sector by banks (% of GDP)",
+      "source_note": "Domestic credit to private sector by banks refers to financial resources provided to the private sector by other depository corporations (deposit taking corporations except central banks), such as through loans, purchases of nonequity securities, and trade credits and other accounts receivable, that establish a claim for repayment. For some countries these claims include credit to public enterprises. This indicator is expressed as a percentage of Gross Domestic Product (GDP) which is the total income earned through the production of goods and services in an economic territory during an accounting period.",
+      "source_org": "International Financial Statistics database, International Monetary Fund (IMF);\nWorld Development Indicators Database, World Bank (WB);\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "FB.AST.NPER.ZS": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/FB.AST.NPER.ZS?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/FB.AST.NPER.ZS?format=json",
+      "sha256": "200dbe09f01946dfabe0d9aa7a592a4331a1c795d34c09bc78b860944749c358",
+      "meta_sha256": "79f272e3b2675e5b9e1432261ece5a84aa6554bca0c9d6676fa9278010fbdd55",
+      "api_total": 442,
+      "series_name": "Bank nonperforming loans to total gross loans (%)",
+      "source_note": "The indicator measures the proportion of a deposit taker\u2019s loan portfolio that is impaired or at risk of default. It is calculated as the ratio of non-performing loans (NPLs) to total gross loans, where NPLs are defined as loans that are past due by 90 days or more or are otherwise considered unlikely to be repaid in full without the realization of collateral. Both non-performing loans and total gross loans should be reported at their gross book value, without deducting for loan-loss provisions or collateral. This indicator provides a key measure of asset quality and potential credit risk in the banking system.",
+      "source_org": "Financial Soundness Indicators, International Monetary Fund (IMF), uri: https://data.imf.org/en/datasets/IMF:EXTERNAL_DATASET_CARDS/IMF.STA:LFSI",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "FB.BNK.CAPA.ZS": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/FB.BNK.CAPA.ZS?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/FB.BNK.CAPA.ZS?format=json",
+      "sha256": "2dd5138280d299679e66a77a2c56c9581f302a6dbd22614b128822663ef5a97c",
+      "meta_sha256": "82a061d3080bbe920b03c27330061c2baa903bdf89868d45a3b4694226a563ee",
+      "api_total": 442,
+      "series_name": "Bank capital to assets ratio (%)",
+      "source_note": "The indicator is a measure of capital adequacy that evaluates the financial strength of deposit takers by comparing Tier 1 capital to total assets. Tier 1 capital, often referred to as core capital, includes the most stable and readily available forms of capital, such as common equity, disclosed reserves, retained earnings, and certain other instruments that meet regulatory requirements under the Basel framework. This capital is considered the highest quality because it is fully available to cover losses and does not need to be repaid.",
+      "source_org": "Financial Soundness Indicators, International Monetary Fund (IMF), uri: https://data.imf.org/en/datasets/IMF:EXTERNAL_DATASET_CARDS/IMF.STA:LFSI",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "FI.RES.TOTL.MO": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/FI.RES.TOTL.MO?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/FI.RES.TOTL.MO?format=json",
+      "sha256": "a9922b4538e3d67d3bfe2cfe7a4a23ce3e1d22ba52b65a54d5d3a63d9d6dd3af",
+      "meta_sha256": "06f5e6fc3ff50bbd405eff0728ed126c6d401ae3f674f6213bff23f58c21fbce",
+      "api_total": 442,
+      "series_name": "Total reserves in months of imports",
+      "source_note": "Reserve assets are external assets, including monetary gold, that are readily available to and controlled by monetary authorities for meeting balance of payments financing needs, for intervention in exchange markets to affect the currency exchange rate, and for other related purposes (such as maintaining confidence in the currency and the economy, and serving as a basis for foreign borrowing). Reserve assets must be denominated and settled in foreign currency. This item is expressed in terms of the number of months of imports of goods and services they could pay for [X/(Imports/12)].",
+      "source_org": "International Financial Statistics database, International Monetary Fund (IMF)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "RQ.EST": {
+      "status": "unavailable",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/RQ.EST?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/RQ.EST?format=json",
+      "reason": "unexpected API response"
+    },
+    "RL.EST": {
+      "status": "unavailable",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/RL.EST?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/RL.EST?format=json",
+      "reason": "unexpected API response"
+    },
+    "BN.CAB.XOKA.GD.ZS": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/BN.CAB.XOKA.GD.ZS?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/BN.CAB.XOKA.GD.ZS?format=json",
+      "sha256": "6e97e9f3021ca847f9b22678eb7ba5d026083e549f683bf2c901d4562ecda972",
+      "meta_sha256": "0c9f6a6e82c0fb828a7d41a14766f8810a57109b219db5d768d5bd53fdfedfb5",
+      "api_total": 442,
+      "series_name": "Current account balance (% of GDP)",
+      "source_note": "Balance of current transactions (transactions in goods and services, earned income and transfer income) between residents and non-residents. The term current account balance is used in the external accounts and is expressed from the perspective of resident units. The term current external balance is used in the national accounts and is expressed from the perspective of the non-resident units, and therefore with the opposite sign. This indicator is expressed as a percentage of Gross Domestic Product (GDP) which is the total income earned through the production of goods and services in an economic territory during an accounting period.",
+      "source_org": "Balance of Payments Statistics Yearbook and data files, International Monetary Fund (IMF);\nWorld Development Indicators Database, World Bank (WB);\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "GE.EST": {
+      "status": "unavailable",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/GE.EST?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/GE.EST?format=json",
+      "reason": "unexpected API response"
+    },
+    "CC.EST": {
+      "status": "unavailable",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/CC.EST?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/CC.EST?format=json",
+      "reason": "unexpected API response"
+    },
+    "VA.EST": {
+      "status": "unavailable",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/VA.EST?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/VA.EST?format=json",
+      "reason": "unexpected API response"
+    },
+    "PV.EST": {
+      "status": "unavailable",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/PV.EST?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/PV.EST?format=json",
+      "reason": "unexpected API response"
+    },
+    "TM.TAX.MRCH.WM.AR.ZS": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/TM.TAX.MRCH.WM.AR.ZS?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/TM.TAX.MRCH.WM.AR.ZS?format=json",
+      "sha256": "06b2434208877681ee11c1dc68c28b93c812da2a86e10f7cdafd2edf564a08f5",
+      "meta_sha256": "d9e188c308b0e163c6becfb795f2eb2f2394aab100e17eac895542187312f8e7",
+      "api_total": 442,
+      "series_name": "Tariff rate, applied, weighted mean, all products (%)",
+      "source_note": "Weighted mean applied tariff is the average of effectively applied rates weighted by the product import shares corresponding to each partner country. Data are classified using the Harmonized System of trade at the six- or eight-digit level. Tariff line data were matched to Standard International Trade Classification (SITC) revision 3 codes to define commodity groups and import weights. To the extent possible, specific rates have been converted to their ad valorem equivalent rates and have been included in the calculation of weighted mean tariffs. Import weights were calculated using the United Nations Statistics Division's Commodity Trade (Comtrade) database. Effectively applied tariff rates at the six- and eight-digit product level are averaged for products in each commodity group. When the effectively applied rate is unavailable, the most favored nation rate is used instead.",
+      "source_org": "Staff estimates;\nWorld Integrated Trade Solution system (WITS), World Bank (WB);\nTrade Analysis and Information System (TRAINS), UN Conference on Trade and Development (UNCTAD);\nIntegrated Data Base (IDB), World Trade Organization (WTO);\nConsolidated Tariff Schedules (CTS), World Trade Organization (WTO)",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "LP.LPI.CUST.XQ": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/LP.LPI.CUST.XQ?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/LP.LPI.CUST.XQ?format=json",
+      "sha256": "ed04eb61682004bd34406f6d73cf163d44cff924014b3c293aa160c80335bdb4",
+      "meta_sha256": "d7663eb21c00d21eec9f2212bacf882d36201fe10e8fd72aafa5ff1ef477d484",
+      "api_total": 442,
+      "series_name": "Logistics performance index: Efficiency of customs clearance process (1=low to 5=high)",
+      "source_note": "Data are from the Logistics Performance Index survey conducted by the World Bank in partnership with academic and international institutions and private companies and individuals engaged in international logistics. Respondents evaluate eight countries on six core dimensions on a scale from 1 (worst) to 5 (best). The eight countries are chosen based on the most important export and import markets of the respondent's country, random selection, and, for landlocked countries, neighboring countries that connect them with international markets. The 2023 LPI survey was conducted from September 6 to November 5, 2022. It provided 4,090 country assessments by 652 logistics professionals in 115 countries in all World Bank regions. Details of the survey methodology and index construction methodology are included in Appendix 5 of the 2023 LPI report available at: https://lpi.worldbank.org/report. Respondents evaluated efficiency of customs clearance processes (i.e. speed, simplicity and predictability of formalities), on a rating ranging from 1 (very low) to 5 (very high). Scores are averaged across all respondents.",
+      "source_org": "Connecting to Compete - Logistics Performance Index (LPI), World Bank (WB), uri: https://lpi.worldbank.org",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "EG.IMP.CONS.ZS": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/EG.IMP.CONS.ZS?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/EG.IMP.CONS.ZS?format=json",
+      "sha256": "68c39d7965187a27da962de5ea4a4b05295399b5c44b7eb511638613e832fc6a",
+      "meta_sha256": "33cd870824ab3c88fd93f761e4a07449c9e353f08cc652d7b15d48b544ffcedd",
+      "api_total": 442,
+      "series_name": "Energy imports, net (% of energy use)",
+      "source_note": "Net energy imports are estimated as gross imports less gross exports, both measured in tons of oil equivalents (toe). A negative value indicates that the country is a net exporter. Energy use refers to use of primary energy before transformation to other end-use fuels, which is equal to indigenous production plus imports and stock changes, minus exports and fuels supplied to ships and aircraft engaged in international transport.",
+      "source_org": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    },
+    "NY.GDP.TOTL.RT.ZS": {
+      "status": "retained",
+      "source": "https://api.worldbank.org/v2/country/ARM;AZE;BLR;EST;GEO;KAZ;KGZ;LVA;LTU;MDA;TJK;TKM;UKR;UZB;ALB;SRB;MNE/indicator/NY.GDP.TOTL.RT.ZS?date=2000:2025&format=json&per_page=20000",
+      "metadata_url": "https://api.worldbank.org/v2/indicator/NY.GDP.TOTL.RT.ZS?format=json",
+      "sha256": "a78b432d4c1c65de1811df188012fe06f6a2dff463035ff367217fddee5078dd",
+      "meta_sha256": "4cfd18b1247e68cc40e790f2bbcaff232fc00a7064a33b9f29c4d2e7637ab361",
+      "api_total": 442,
+      "series_name": "Total natural resources rents (% of GDP)",
+      "source_note": "Total natural resources rents are the sum of oil rents, natural gas rents, coal rents (hard and soft), mineral rents, and forest rents.",
+      "source_org": "The Changing Wealth of Nations, World Bank (WB), uri: https://www.worldbank.org/en/publication/changing-wealth-of-nations/data, note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations., publisher: World Bank (WB);\nStaff estimates, World Bank (WB), note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations.",
+      "source_id": {
+        "id": "2",
+        "value": "World Development Indicators"
+      },
+      "unit": ""
+    }
+  },
+  "definitions": {
+    "NY.GDP.MKTP.KD.ZG": "real GDP growth percent",
+    "NY.GDP.PCAP.KD": "real GDP per capita constant USD",
+    "NY.GDP.MKTP.CD": "GDP current USD",
+    "SP.POP.TOTL": "population",
+    "FP.CPI.TOTL.ZG": "CPI inflation percent",
+    "NV.IND.MANF.KD.ZG": "real manufacturing growth percent",
+    "NE.IMP.GNFS.ZS": "imports goods/services percent GDP",
+    "NE.EXP.GNFS.ZS": "exports goods/services percent GDP",
+    "NE.TRD.GNFS.ZS": "trade percent GDP",
+    "TM.VAL.FUEL.ZS.UN": "fuel imports percent merchandise imports",
+    "TX.VAL.FUEL.ZS.UN": "fuel exports percent merchandise exports",
+    "BX.TRF.PWKR.DT.GD.ZS": "remittance receipts percent GDP",
+    "BX.KLT.DINV.WD.GD.ZS": "FDI net inflows percent GDP",
+    "DT.DOD.DECT.GN.ZS": "external debt stocks percent GNI",
+    "DT.DOD.DSTC.ZS": "short-term debt percent total external debt",
+    "DT.TDS.DECT.EX.ZS": "total debt service percent exports",
+    "FS.AST.PRVT.GD.ZS": "domestic credit to private sector percent GDP",
+    "FD.AST.PRVT.GD.ZS": "domestic credit by banks percent GDP",
+    "FB.BNK.CAPA.ZS": "bank capital to assets percent",
+    "FB.AST.NPER.ZS": "bank nonperforming loans percent",
+    "FI.RES.TOTL.MO": "reserves months imports",
+    "BN.CAB.XOKA.GD.ZS": "current account balance percent GDP",
+    "RQ.EST": "regulatory quality estimate",
+    "RL.EST": "rule of law estimate",
+    "GE.EST": "government effectiveness estimate",
+    "CC.EST": "control of corruption estimate",
+    "PV.EST": "political stability estimate",
+    "VA.EST": "voice and accountability estimate",
+    "NY.GDP.TOTL.RT.ZS": "natural resource rents percent GDP",
+    "LP.LPI.CUST.XQ": "logistics customs rating",
+    "TM.TAX.MRCH.WM.AR.ZS": "weighted applied tariff percent",
+    "EG.IMP.CONS.ZS": "net energy imports percent energy use"
+  }
+}

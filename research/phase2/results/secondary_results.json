@@ -1,0 +1,477 @@
+{
+  "forecast": [
+    {
+      "train_end": 2022,
+      "test_year": 2024,
+      "method": "persistence",
+      "n": 13,
+      "mae": 0.04374492694331366,
+      "rmse": 0.057529208771677866
+    },
+    {
+      "train_end": 2022,
+      "test_year": 2024,
+      "method": "mean_past",
+      "n": 13,
+      "mae": 0.07610398223227045,
+      "rmse": 0.11321613267933475
+    },
+    {
+      "train_end": 2022,
+      "test_year": 2024,
+      "method": "ridge",
+      "n": 13,
+      "mae": 0.04488993988374594,
+      "rmse": 0.06229869735486924
+    },
+    {
+      "train_end": 2023,
+      "test_year": 2025,
+      "method": "persistence",
+      "n": 13,
+      "mae": 0.04074150021134822,
+      "rmse": 0.04851709255151403
+    },
+    {
+      "train_end": 2023,
+      "test_year": 2025,
+      "method": "mean_past",
+      "n": 13,
+      "mae": 0.055496674691848887,
+      "rmse": 0.0852074280752498
+    },
+    {
+      "train_end": 2023,
+      "test_year": 2025,
+      "method": "ridge",
+      "n": 13,
+      "mae": 0.05230297938208596,
+      "rmse": 0.07153293673312529
+    }
+  ],
+  "envelope": [
+    {
+      "test_year": 2024,
+      "multiplier": 1.0,
+      "method": "1x",
+      "value_coverage": 0.562710402358572,
+      "unseen_value_share": 0.002332736656269744,
+      "n_lanes": 504
+    },
+    {
+      "test_year": 2024,
+      "multiplier": 3.0,
+      "method": "3x",
+      "value_coverage": 0.9694585805458078,
+      "unseen_value_share": 0.002332736656269744,
+      "n_lanes": 504
+    },
+    {
+      "test_year": 2024,
+      "multiplier": 5.707002269931013,
+      "method": "calibrated prior 90% weighted",
+      "value_coverage": 0.9923654979653562,
+      "unseen_value_share": 0.002332736656269744,
+      "n_lanes": 504
+    },
+    {
+      "test_year": 2025,
+      "multiplier": 1.0,
+      "method": "1x",
+      "value_coverage": 0.9300489568210867,
+      "unseen_value_share": 0.00216681306389228,
+      "n_lanes": 511
+    },
+    {
+      "test_year": 2025,
+      "multiplier": 3.0,
+      "method": "3x",
+      "value_coverage": 0.9858424707366806,
+      "unseen_value_share": 0.00216681306389228,
+      "n_lanes": 511
+    },
+    {
+      "test_year": 2025,
+      "multiplier": 5.707002269931013,
+      "method": "calibrated prior 90% weighted",
+      "value_coverage": 0.99434515195074,
+      "unseen_value_share": 0.00216681306389228,
+      "n_lanes": 511
+    }
+  ],
+  "optimization": [
+    {
+      "basket": "industry",
+      "scenario": "baseline",
+      "cap": 0.3508968664663369,
+      "gap": 0.18862108308292114,
+      "budget_dual_cap": -1.2338369448359758,
+      "active_caps": 77,
+      "improvement_pp": 0.0
+    },
+    {
+      "basket": "industry",
+      "scenario": "budget +1 pp",
+      "cap": 0.3385584970179772,
+      "gap": 0.17319812127247147,
+      "budget_dual_cap": -1.2338369448359758,
+      "active_caps": 82,
+      "improvement_pp": 1.5422961810449665
+    },
+    {
+      "basket": "industry",
+      "scenario": "84 alternatives +1 pp per historical lane",
+      "cap": 0.3508968664663369,
+      "gap": 0.18862108308292114,
+      "budget_dual_cap": -1.2338369448359758,
+      "active_caps": 37,
+      "improvement_pp": 0.0
+    },
+    {
+      "basket": "industry",
+      "scenario": "85 alternatives +1 pp per historical lane",
+      "cap": 0.35089686646633694,
+      "gap": 0.1886210830829212,
+      "budget_dual_cap": -1.2338369448359758,
+      "active_caps": 62,
+      "improvement_pp": -5.551115123125783e-15
+    },
+    {
+      "basket": "industry",
+      "scenario": "87 alternatives +1 pp per historical lane",
+      "cap": 0.3508968664663369,
+      "gap": 0.18862108308292114,
+      "budget_dual_cap": -1.2338369448359758,
+      "active_caps": 77,
+      "improvement_pp": 0.0
+    },
+    {
+      "basket": "essentials",
+      "scenario": "baseline",
+      "cap": 0.9413684795108567,
+      "gap": 0.9267105993885709,
+      "budget_dual_cap": -0.0,
+      "active_caps": 18,
+      "improvement_pp": 0.0
+    },
+    {
+      "basket": "essentials",
+      "scenario": "budget +1 pp",
+      "cap": 0.9413684795108567,
+      "gap": 0.9267105993885709,
+      "budget_dual_cap": -0.0,
+      "active_caps": 18,
+      "improvement_pp": 0.0
+    },
+    {
+      "basket": "essentials",
+      "scenario": "1001 alternatives +1 pp per historical lane",
+      "cap": 0.8913684795108566,
+      "gap": 0.8642105993885707,
+      "budget_dual_cap": -0.0,
+      "active_caps": 18,
+      "improvement_pp": 6.250000000000022
+    },
+    {
+      "basket": "essentials",
+      "scenario": "2711 alternatives +1 pp per historical lane",
+      "cap": 0.9413684795108567,
+      "gap": 0.9267105993885709,
+      "budget_dual_cap": -0.0,
+      "active_caps": 18,
+      "improvement_pp": 0.0
+    },
+    {
+      "basket": "essentials",
+      "scenario": "31 alternatives +1 pp per historical lane",
+      "cap": 0.9413684795108567,
+      "gap": 0.9267105993885709,
+      "budget_dual_cap": -0.0,
+      "active_caps": 18,
+      "improvement_pp": 0.0
+    },
+    {
+      "basket": "essentials",
+      "scenario": "3004 alternatives +1 pp per historical lane",
+      "cap": 0.9413684795108567,
+      "gap": 0.9267105993885709,
+      "budget_dual_cap": -0.0,
+      "active_caps": 18,
+      "improvement_pp": 0.0
+    }
+  ],
+  "arm_votes": [
+    {
+      "country": "ARM",
+      "period": "pre",
+      "cohort": "all",
+      "eligible": 758,
+      "matched": 731,
+      "gap": 0.18878248974008208,
+      "abstain": 0.22298221614227087,
+      "absence_or_missing": 0.0316622691292876
+    },
+    {
+      "country": "ARM",
+      "period": "pre",
+      "cohort": "same recurring agenda",
+      "eligible": 220,
+      "matched": 217,
+      "gap": 0.3640552995391705,
+      "abstain": 0.25806451612903225,
+      "absence_or_missing": 0.00909090909090909
+    },
+    {
+      "country": "ARM",
+      "period": "pre",
+      "cohort": "exclude ES-11",
+      "eligible": 758,
+      "matched": 731,
+      "gap": 0.18878248974008208,
+      "abstain": 0.22298221614227087,
+      "absence_or_missing": 0.0316622691292876
+    },
+    {
+      "country": "ARM",
+      "period": "post",
+      "cohort": "all",
+      "eligible": 464,
+      "matched": 436,
+      "gap": 0.011467889908256881,
+      "abstain": 0.22018348623853212,
+      "absence_or_missing": 0.0603448275862069
+    },
+    {
+      "country": "ARM",
+      "period": "post",
+      "cohort": "same recurring agenda",
+      "eligible": 88,
+      "matched": 86,
+      "gap": 0.37209302325581395,
+      "abstain": 0.27906976744186046,
+      "absence_or_missing": 0.022727272727272728
+    },
+    {
+      "country": "ARM",
+      "period": "post",
+      "cohort": "exclude ES-11",
+      "eligible": 455,
+      "matched": 428,
+      "gap": 0.014018691588785047,
+      "abstain": 0.20794392523364486,
+      "absence_or_missing": 0.05934065934065934
+    }
+  ],
+  "event_ontology_counts": {
+    "government_decision_or_position": 4,
+    "requires_manual_review": 21,
+    "political_statement": 11,
+    "policy_proposal_or_commitment": 2,
+    "administrative_implementation": 1,
+    "legislative_adoption": 1,
+    "international_agreement_signature": 1,
+    "legal_publication": 1,
+    "entry_into_force": 1,
+    "policy_agreement": 1
+  },
+  "coverage": [
+    {
+      "code": "NY.GDP.MKTP.KD.ZG",
+      "observed": 442,
+      "possible": 442,
+      "countries": 17
+    },
+    {
+      "code": "NY.GDP.PCAP.KD",
+      "observed": 442,
+      "possible": 442,
+      "countries": 17
+    },
+    {
+      "code": "NY.GDP.MKTP.CD",
+      "observed": 442,
+      "possible": 442,
+      "countries": 17
+    },
+    {
+      "code": "SP.POP.TOTL",
+      "observed": 442,
+      "possible": 442,
+      "countries": 17
+    },
+    {
+      "code": "FP.CPI.TOTL.ZG",
+      "observed": 398,
+      "possible": 442,
+      "countries": 16
+    },
+    {
+      "code": "NV.IND.MANF.KD.ZG",
+      "observed": 374,
+      "possible": 442,
+      "countries": 15
+    },
+    {
+      "code": "NE.IMP.GNFS.ZS",
+      "observed": 441,
+      "possible": 442,
+      "countries": 17
+    },
+    {
+      "code": "NE.EXP.GNFS.ZS",
+      "observed": 441,
+      "possible": 442,
+      "countries": 17
+    },
+    {
+      "code": "NE.TRD.GNFS.ZS",
+      "observed": 441,
+      "possible": 442,
+      "countries": 17
+    },
+    {
+      "code": "TM.VAL.FUEL.ZS.UN",
+      "observed": 353,
+      "possible": 442,
+      "countries": 17
+    },
+    {
+      "code": "TX.VAL.FUEL.ZS.UN",
+      "observed": 353,
+      "possible": 442,
+      "countries": 17
+    },
+    {
+      "code": "BX.TRF.PWKR.DT.GD.ZS",
+      "observed": 395,
+      "possible": 442,
+      "countries": 16
+    },
+    {
+      "code": "BX.KLT.DINV.WD.GD.ZS",
+      "observed": 428,
+      "possible": 442,
+      "countries": 17
+    },
+    {
+      "code": "DT.DOD.DECT.GN.ZS",
+      "observed": 358,
+      "possible": 442,
+      "countries": 14
+    },
+    {
+      "code": "DT.DOD.DSTC.ZS",
+      "observed": 358,
+      "possible": 442,
+      "countries": 14
+    },
+    {
+      "code": "DT.TDS.DECT.EX.ZS",
+      "observed": 317,
+      "possible": 442,
+      "countries": 13
+    },
+    {
+      "code": "FS.AST.PRVT.GD.ZS",
+      "observed": 278,
+      "possible": 442,
+      "countries": 16
+    },
+    {
+      "code": "FD.AST.PRVT.GD.ZS",
+      "observed": 369,
+      "possible": 442,
+      "countries": 16
+    },
+    {
+      "code": "FB.BNK.CAPA.ZS",
+      "observed": 246,
+      "possible": 442,
+      "countries": 15
+    },
+    {
+      "code": "FB.AST.NPER.ZS",
+      "observed": 244,
+      "possible": 442,
+      "countries": 15
+    },
+    {
+      "code": "FI.RES.TOTL.MO",
+      "observed": 387,
+      "possible": 442,
+      "countries": 16
+    },
+    {
+      "code": "BN.CAB.XOKA.GD.ZS",
+      "observed": 395,
+      "possible": 442,
+      "countries": 16
+    },
+    {
+      "code": "RQ.EST",
+      "observed": 0,
+      "possible": 442,
+      "countries": 0
+    },
+    {
+      "code": "RL.EST",
+      "observed": 0,
+      "possible": 442,
+      "countries": 0
+    },
+    {
+      "code": "GE.EST",
+      "observed": 0,
+      "possible": 442,
+      "countries": 0
+    },
+    {
+      "code": "CC.EST",
+      "observed": 0,
+      "possible": 442,
+      "countries": 0
+    },
+    {
+      "code": "PV.EST",
+      "observed": 0,
+      "possible": 442,
+      "countries": 0
+    },
+    {
+      "code": "VA.EST",
+      "observed": 0,
+      "possible": 442,
+      "countries": 0
+    },
+    {
+      "code": "NY.GDP.TOTL.RT.ZS",
+      "observed": 372,
+      "possible": 442,
+      "countries": 17
+    },
+    {
+      "code": "LP.LPI.CUST.XQ",
+      "observed": 109,
+      "possible": 442,
+      "countries": 17
+    },
+    {
+      "code": "TM.TAX.MRCH.WM.AR.ZS",
+      "observed": 278,
+      "possible": 442,
+      "countries": 17
+    },
+    {
+      "code": "EG.IMP.CONS.ZS",
+      "observed": 418,
+      "possible": 442,
+      "countries": 17
+    }
+  ],
+  "data_sha256": {
+    "sector_trade.json.gz": "0f92751a598f3366bc626d23daa8bfd31f685b13ac79f5413b28c5145077e6b7",
+    "un_votes.json.gz": "ac84e48e132258fb394942fb89a27b659545a56aec7495b3b9c4c65bdaac61c1",
+    "political_economy.json.gz": "9b40bad116a4fbaff602f75219420fbe946fbe18d248c7bdb8169af31ff1f37c",
+    "research_events.json": "e806a611f2a9e615f70cf227042086460b49ee59314ab5b35769538762c9f656"
+  }
+}

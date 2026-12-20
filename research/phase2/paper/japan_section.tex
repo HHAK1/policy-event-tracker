@@ -1,0 +1,50 @@
+\subsection{Ex ante design and causal graph}
+The Great East Japan Earthquake in 2011 is externally originating relative to the importing countries studied here. Carvalho et al. \cite{carvalho} exploit far more granular data and location-specific disruption. Our narrower question asks whether a country-product cell with a higher pre-earthquake share of Japan imports experienced differential change in total nominal imports in 2011. The target is a reduced-form exposure interaction, not an IV or a welfare effect. We do not study political responses to the earthquake.
+
+The conceptual directed acyclic graph is shown in Figure \ref{fig:dag}. The natural disruption can shift Japanese output and bilateral supply, which affects the importer's total imports. It may also shift other producers' supply. Sourcing before the event depends on past demands, prices, transport and institutions; those same factors may affect subsequent country-product trends. This confounding cannot be solved merely by pre-dating the exposure. Timing is plausibly external, not the share assignment. 
+\begin{figure}[htbp]\centering
+\setlength{\fboxsep}{5pt}
+\begin{tabular}{ccc}
+\fbox{Earthquake} & $\longrightarrow$ & \fbox{Japanese supply}\\
+$\downarrow$ && $\downarrow$\\
+\fbox{Other suppliers} & $\longrightarrow$ & \fbox{Import outcomes}\\
+ & $\nearrow$ & $\uparrow$\\
+\fbox{Initial conditions} & $\longrightarrow$ & \fbox{Pre-event sourcing}\\
+\end{tabular}
+\caption{Conceptual identification graph. Initial conditions also directly affect subsequent imports; other suppliers can transmit spillovers. The source disruption does not randomize economic sourcing.}\label{fig:dag}
+\end{figure}
+We froze the pre-analysis protocol before acquiring target outcomes. The sample includes 17 countries selected from the existing regional WDI cohort plus three Balkan comparators, eight HS4 products chosen for automotive and related durable-capital goods (8703, 8704, 8708, 8407, 8418, 8450, 8471, 8504), 2003--15. Comparison goods are not assumed unexposed. Define
+\begin{equation}
+ e_{ip}=\frac{\sum_{t=2003}^{2005}M_{ip,J,t}}{\sum_{t=2003}^{2005}M_{ip,W,t}},
+\end{equation}
+requiring all three explicit Japan and positive world observations, no implicit zero. We require at least eight countries, 25 country-product cells and four products with a full-rank regressor matrix; otherwise do not estimate. Prespecified outcome $y_{ipt}=\log M_{ip,W,t}$ for positive world totals. The regression for 2006--15 is
+\begin{equation}
+ y_{ipt}=\alpha_{ip}+\lambda_{it}+\mu_{pt}+\sum_{k\ne2010}\beta_k (10e_{ip})\mathbb 1[t=k]+\epsilon_{ipt}.
+\end{equation}
+Country-product effects remove time-invariant cell differences, country-year effects absorb common national shocks and product-year effects common product trends. Identification needs no differential trends related to pre-exposure absent the shock, sufficient support and appropriately modeled interference; the fixed effects do not guarantee this. $\beta_{2011}$ measures log points associated with 10 percentage points greater exposure. This is a linear slope, not a treated-vs-untreated ATT. Pre-2006 exposure is fixed, reference 2010; no specification was selected for statistical significance.
+
+We obtain coefficients via QR projection of fixed effects and OLS. We calculate CR1 importer-cluster variance with residual degrees of freedom after FE and $t_{G-1}$ intervals. The primary sign-flip score sensitivity uses 999 draws of cluster score signs under the restricted null, random seed 42. A joint lead Wald test uses an approximate finite-cluster F reference; inference is imperfect because a common origin shock and similar products can generate correlated clusters. The 2008 placebo (2006--10, reference 2007) tests whether plausible unrelated differential movements predate the disaster. As the global financial crisis is a real shock, this is a demanding falsification, not a placebo with random assignment.
+
+\subsection{Acquisition and support}
+Local execution retrieved 2,773 provider records from 130 bounded queries (124 with retained observations, six with no observations, no unavailable HTTP responses). Explicit observations support 71 of 136 potential exposure cells and 12 countries: ALB, ARM, AZE, BLR, EST, GEO, KAZ, KGZ, LTU, LVA, MDA, UKR. Armenia contributes two eligible product cells. Five countries lack base support; absent Japan records cannot be assumed zero. Exposure median is 1.57\%, interquartile range 0.219--2.962\%, maximum 41.13\%. A 10-point increment is relatively large in this sample; slopes can be driven by high-exposure cells. The primary balanced cohort is 710 positive world observations, 71 cells over ten years. Japan and alternative positive-outcome samples each have 670 observations. Strict comparable unestimated car quantity is available in 137 raw world rows, but a car-only regression does not meet the four-product design threshold.
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/japan_event_study.pdf}
+\caption{Left: actual primary estimates with nominal importer-cluster 95\% intervals (12 countries). 2010 normalized to zero. Right: observed annual Japan world export value changes across products; not an instrument or measurement of the disaster's isolated output effect.}\end{figure}
+Japan's nominal world export values changed heterogeneously (2010--11): passenger cars $-3.36\%$, engines $-4.27\%$, truck-type vehicles $+9.61\%$, parts $+6.83\%$, washing machines $-9.32\%$, computers $-3.85\%$, refrigerators $+3.42\%$ and transformers $+12.32\%$. This diagnostic underlines why the annual disaster indicator is an imperfect treatment intensity. Prices, alternative plants, exchange rates and recovery can offset short-lived disruption. We do not choose products after seeing those outcomes, or instrument importer vulnerability using world export values that may themselves respond to demand.
+
+\begin{table}[htbp]\centering
+\caption{Pre-specified exposure slope per 10 pp greater base Japan import share}
+\begin{tabular}{lrrrr}
+\toprule Specification & $N$ & Coefficient & 95\% nominal CI & Sign-flip $p$\\\midrule
+Primary world 2011 &710&$-.069$&$[-.366,.227]$&.569\\
+Japan imports &670&$-.132$&$[-.629,.365]$&.461\\
+Other world imports &670&$-.055$&$[-.375,.265]$&.691\\
+Balanced &710&$-.069$&$[-.366,.227]$&.569\\
+Auto only &410&$-.127$&$[-.473,.220]$&.323\\
+2008 placebo &355&$-.075$&$[-.269,.119]$&.332\\\bottomrule
+\end{tabular}
+\end{table}
+The primary point estimate is $-0.0694$ log points, about $-6.7\%$ per ten points greater initial Japan share. The interval spans roughly $-30.7\%$ to $+25.5\%$ on the proportional scale. The lead joint p-value is .628, but wide lead intervals imply low power, not parallel-trend verification. The 2008 placebo is comparable in magnitude to the primary point estimate. Removing one importer changes the 2011 coefficient from $-0.131$ (without KGZ) to $+0.001$ (without BLR); inference is sensitive to sample support. The world-minus-Japan coefficient does not establish substitution: it includes shared demand, changes in sourcing and nominal prices. The Japan coefficient does not provide an independently identified first stage.
+
+\subsection{Decision: retain a null feasibility result}
+This analysis meets the numerical support threshold but is imprecise, exhibits a similarly sized earlier placebo, includes one common event, and does not measure direct regional exposure or quantity. The estimate is an associational event-study diagnostic motivated by an external shock, not a credibly identified causal effect. Even the sign is not robust to importer exclusion. Absence of significance is not evidence of zero effect. We abandon any causal headline and retain the design as preliminary feasibility. More defensible future analysis requires monthly or quarterly comparable quantities and price units, region/firm/source exposure, other independent production shocks, shock-level inference, better pre-event support and explicit spillover mechanisms.

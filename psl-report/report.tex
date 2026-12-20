@@ -1,0 +1,370 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,headheight=15pt]{geometry}
+\usepackage{amsmath,booktabs,array,xcolor,graphicx,url}
+\usepackage{fancyhdr}
+\definecolor{navy}{RGB}{24,56,79}
+\definecolor{teal}{RGB}{0,105,112}
+\definecolor{light}{RGB}{231,241,245}
+\definecolor{muted}{RGB}{75,91,104}
+\pagestyle{fancy}
+\fancyhf{}\fancyhead[L]{\small\color{muted}POLICY EVENT TRACKER}\fancyhead[R]{\small\color{muted}PSL DATA LAKES \& STREAMING}
+\fancyfoot[L]{\small\color{muted}Group 6 \quad December 2026}\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.35pt}\renewcommand{\footrulewidth}{0.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\newcommand{\sect}[1]{\section{\color{navy}#1}}
+\newcommand{\sub}[1]{\subsection*{\color{teal}#1}}
+\newcommand{\boxnode}[1]{\fcolorbox{navy}{light}{\parbox[c][11mm][c]{30mm}{\centering\small #1}}}
+\newcommand{\inlinecode}[1]{\texttt{#1}}
+\newcommand{\barx}[1]{\textcolor{teal}{\rule{#1mm}{3mm}}}
+\urlstyle{same}
+\renewcommand{\labelitemi}{$\bullet$}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{titlepage}
+\thispagestyle{empty}
+{\large\color{navy}\textbf{UNIVERSIT\'E PSL}}\\[4pt]
+{\large Master AI \& Society}\\
+Datalakes and Streaming\\[30mm]
+{\color{teal}\rule{\linewidth}{2pt}}\\[10pt]
+{\Huge\bfseries\color{navy} Policy Event Tracker}\\[9pt]
+{\Large A reproducible streaming architecture for policy monitoring}\\[10pt]
+{\color{teal}\rule{\linewidth}{0.6pt}}\\[16mm]
+\begin{tabular}{@{}ll}
+Group & 6\\
+Authors & Harutyun Hakobyan\\
+        & Dileep Kumar Malhi\\
+Instructor & Nour Ben Ali\\
+Report prepared & 20 December 2026\\
+\end{tabular}
+
+\vfill
+{\large\bfseries System demonstration and empirical evaluation}\par
+\textbf{Repository:} \url{https://github.com/HHAK1/policy-event-tracker}\\
+\textbf{Dashboard:} \url{https://hhak1.github.io/policy-event-tracker/streaming.html}\\
+\textbf{Evidence:} GitHub Actions run 50615322373 (20 December 2026).\\[8pt]
+\small Course registration and instructor verified. Assignment attachment requires an authenticated Moodle session; deadline and precise upload instructions require final confirmation. Prepared for group review, not submitted.
+\end{titlepage}
+
+\section*{\color{navy}Abstract}
+Public policy monitoring requires distinctions between political communication, institutional decisions and legally effective changes. A headline reporting an intention to pursue an objective is not equivalent to a legal instrument entering into force. This project implements a dual-mode pipeline: a deterministic replay of four Armenian EU-accession-related milestones and a genuine source poller for official English-language Prime Minister's Office publications. Python produces JSON records into Apache Kafka; Spark Structured Streaming reads microbatches, validates event identities, computes late-arrival indicators, applies a TF--IDF/logistic-regression classifier and persists idempotent records in SQLite. An atomic JSON export supports a locally refreshing dashboard and periodic static GitHub Pages deployment.
+
+In a clean GitHub Actions environment, the replay produced five valid messages and one deliberately invalid record. Four unique milestones were stored, one duplicate was suppressed, three arrivals were late, and the invalid record was excluded. An orderly restart with the same Spark checkpoint and one additional duplicate preserved four unique events. The live experiment collected 18 previously unseen official publication links and acknowledged all 18 in Kafka; a second successful poll discovered the same links and submitted none. The bounded live Spark run stored 18 unique publication records. An independent grouped holdout of seven labelled headlines reproduced 71.4\% accuracy and 0.60 macro-F1, but the tiny, imbalanced evaluation cannot establish robust generalisation. The system demonstrates provenance-aware streaming and recoverable storage, not causal inference, an exactly-once distributed system, or automatic legal verification.
+
+\textbf{Keywords:} event time; Kafka; Spark Structured Streaming; deduplication; provenance; official publications; policy monitoring.
+
+\sect{Introduction}
+Policy monitoring is often based on news volume or sentiment. Such indicators measure communication and attention, not necessarily institutional change. A monitoring system should instead preserve the source, date basis and nature of each item so that analysts can identify the difference. Armenia's domestic legislation launching the EU accession process illustrates this problem: a positive government opinion, an interview, adoption and legal entry into force are different stages [1--4]. The final milestone is not accession to the European Union.
+
+The relevant engineering question is whether an asynchronous architecture can retain these distinctions under duplicate delivery, out-of-order arrival, and partial failure. We treat a source record as an observation, not as causal proof of policy effects. A streaming pipeline changes the available information set over time; an audit trail makes that chronology inspectable. This matters for institutional research and for future event studies where the timing of public information must not be conflated with effective legal dates.
+
+\clearpage
+\sect{Objectives and scope}
+The course project is a self-contained implementation within the existing Armenia Policy Watch repository. The broader research platform contains political graphs, trade dependence and strategic-autonomy research. These are preserved but are not outcomes of the streaming experiment. The course objective is an operational and reproducible path from sources to a dashboard.
+
+\begin{table}[h!]
+\centering\small
+\caption{Technical objectives and evaluation evidence}
+\begin{tabular}{@{}p{0.29\linewidth}p{0.42\linewidth}p{0.22\linewidth}@{}}
+\toprule
+Objective & Implementation & Evidence\\\midrule
+Kafka transport & Separate one-partition replay and live topics; producer acknowledgements & Broker offsets in CI log\\
+Spark streaming & Kafka source, available-now and 5-second trigger, checkpoint & Real microbatches in run\\
+Data quality & Schema validation, logical and transport identity, late flag & Six-record fixture and restart\\
+Machine learning & Existing grouped headline classifier in sink callback & Holdout, model inference\\
+Continuous collection & Official source poller with persistent sent ledger & Two genuine polls\\
+Visualization & SQLite-derived atomic JSON; local HTTP and Pages & Website build and snapshot artifact\\
+Reproducibility & Versioned dependencies, instructions, evidence and source & CI success and README\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\sub{Assignment requirements and uncertainty}
+The registered project spreadsheet identifies Group 6 as Harutyun Hakobyan and Dileep Kumar Malhi. The Moodle course listing identifies Nour Ben Ali as one of its teachers. Guest access prevented opening the assignment attachment directly. Previously recovered course notes specify Kafka replay, Spark Structured Streaming, an ML component on incoming data, an automatically updated dashboard, a shared repository, README and PDF, and individual contribution branches. The prior reported deadline is 10 January 2027 at 23:59; it is not independently verified here. The exact rubric, submission mechanism and AI policy must be checked against authenticated Moodle before final submission. These implementation objectives are therefore not presented as an official rubric.
+
+\sub{Two operating modes}
+Mode A demonstrates behavior on a deterministic sequence whose expected outputs are known; no external political developments are needed. Mode B polls actual public listings and sends only previously unseen canonical URLs. It may legitimately produce zero messages if no unseen URLs are available. The website distinguishes the experiment, publication candidates, prediction metrics and restart results. Hosting limitations are described in Section 8.
+
+\clearpage
+\sect{Data sources and event schema}
+The ground-truth replay is deliberately narrow; four distinct milestones concern the same legislative episode. The source of legal status is the Armenian Legal Information System (ARLIS), not the headline classifier.
+
+\begin{figure}[h!]
+\centering
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{cccc}
+\boxnode{9 Jan\\Cabinet opinion}&\boxnode{13 Mar\\PM interview}&\boxnode{26 Mar\\Law adopted}&\boxnode{17 Apr\\Law in force}\\[-1pt]
+\multicolumn{4}{c}{\color{teal}\rule{0.87\linewidth}{1.2pt}}\\
+Position & Communication & Adoption & Effective law
+\end{tabular}
+\caption{Chronological sequence of historical milestones (2025). The law initiates a domestic process; it does not confer EU membership.}
+\end{figure}
+
+The 9 January government decision N 24-L and the PM's same-day official release establish a positive opinion on the draft [1,2]. The 13 March interview is a primary-source statement [3]. ARLIS law HO-70-N identifies 26 March adoption, 4 April signature, 7 April official publication and 17 April entry into force [4]. The original four-record data file is preserved, including its supplementary January press link. Legal interpretation uses the primary-source references.
+
+\begin{table}[h!]
+\centering\small
+\caption{Contract for JSON messages}
+\begin{tabular}{@{}p{0.25\linewidth}p{0.66\linewidth}@{}}
+\toprule
+Field & Semantics\\\midrule
+\texttt{event\_id} & Stable curated milestone ID or SHA-256 canonical publication URL (prefix pub-).\\
+\texttt{event\_date} & ISO calendar date, not a fabricated within-day time.\\
+\texttt{kind} & Replay or live; different topics and databases.\\
+\texttt{title}, \texttt{source} & Nonempty text and HTTPS provenance. Live URLs must match approved PM paths.\\
+\texttt{date\_basis} & Curated milestone or provisional URL publication date.\\
+\texttt{category} & Curated replay only; never inferred as legal fact for live publications.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Live input is restricted to three official PM-office English listings: press releases, interviews/press conferences, and statements/messages [5]. The visible anchor title provides the relevant text; publication dates are derived from canonical URL paths and not independently verified document timestamps. Full article bodies are not copied. The poller rejects malformed or unsupported URLs, deduplicates discovery within a poll, respects robots directives, uses a bounded HTTP response and introduces a delay between listing requests. Restricted or unavailable sources are recorded rather than bypassed.
+
+\clearpage
+\sect{System architecture}
+\begin{figure}[h!]
+\centering
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{c@{\quad}c@{\quad}c}
+\boxnode{Historical\\replay} & & \boxnode{Official PM\\listings}\\
+\multicolumn{1}{c}{$\downarrow$} && $\downarrow$\\
+\boxnode{Replay\\producer}&&\boxnode{Polling + sent\\ledger}\\
+& $\searrow\quad\swarrow$ &\\
+& \boxnode{Kafka\\mode-specific topic} &\\
+&$\downarrow$&\\
+&\boxnode{Spark\\microbatch}&$\longleftrightarrow$\ \boxnode{Checkpoint}\\
+&$\downarrow$&\\
+&\boxnode{Validate +\\classify}&\\
+&$\downarrow$&\\
+&\boxnode{SQLite\\transaction}&\\
+&$\downarrow$&\\
+&\boxnode{Atomic JSON\\snapshot}&\\
+&$\swarrow\quad\searrow$&\\
+\boxnode{Local HTTP\\dashboard}&&\boxnode{Actions +\\GitHub Pages}
+\end{tabular}
+\caption{End-to-end data flow. Components run locally or in an ephemeral CI runner; Pages serves only static exported artifacts.}
+\end{figure}
+
+Kafka decouples producer and consumer, provides a retained partition log and supplies message offsets [6]. The topic is explicitly created with one partition and replication factor one: this simplifies deterministic arrival order but does not provide production-grade availability. Producer acknowledgements use \texttt{acks=all}, with bounded retries and one in-flight request per connection. Spark's Kafka connector reads a consistent offset range from the topic [7]. A driver-side callback performs the bounded batch validation, inference and database commit; the 500-offset cap makes the approach reasonable for this small pilot, not a high-volume distributed implementation. SQLite provides durable relational constraints and transaction semantics [8]. Atomically replaced JSON makes presentation independent of the database and broker.
+
+\clearpage
+\sect{Streaming processing and guarantees}
+An event's semantic date $t_i$ differs from its Kafka timestamp $k_i$ and wall-clock processing time $p_i$. Kafka offsets impose a deterministic order within the single partition. For valid record $i$, define the prior high-water event date $H_{i-1}$, the late flag $L_i$, and the updated maximum:
+\[
+ L_i = \mathbf{1}\{t_i < H_{i-1}\},\qquad
+ H_i = \max(H_{i-1},t_i).
+\]
+The first observation is not late. Equal dates are not late. Invalid records do not update this high-water date. This is a diagnostic lateness definition, not an event-time watermark that discards old observations.
+
+\begin{figure}[h!]
+\centering\small
+\begin{tabular}{@{}rlcll@{}}
+\toprule
+Offset & Event date & Arrival vs order & Outcome & Late?\\\midrule
+0 & 17 Apr 2025 & 4 & insert & No\\
+1 & 13 Mar 2025 & 2 & insert & Yes\\
+2 & 26 Mar 2025 & 3 & insert & Yes\\
+3 & 9 Jan 2025 & 1 & insert & Yes\\
+4 & 17 Apr 2025 & 4 & duplicate & No\\
+5 & Missing & -- & invalid & --\\
+\bottomrule
+\end{tabular}
+\caption{Observed replay order and event-time rank in the first CI run. The first five rows form the original controlled sequence; the sixth is an additional validation probe.}
+\end{figure}
+
+The standard Spark architecture uses watermarks to bound state and tolerate expected lateness [7,9]. Here retention of historical backfill is essential, so the isolated course pipeline does not drop records using a finite watermark. A separate original experiment implements native window aggregation; the new isolated stream relies on persistent state rather than keeping all event IDs in Spark memory. One mode-specific database is used per sink, and offset transactions are bounded by microbatch size.
+
+\sub{Idempotency and recovery}
+Transport identity is $(\mathrm{epoch},\mathrm{topic},\mathrm{partition},\mathrm{offset})$; semantic identity is the event ID. The former prevents a re-executed Spark callback from double counting an already committed message, while the latter prevents distinct offsets containing the same event from creating extra rows. A differing payload for the same ID is recorded as a conflict. An SQLite transaction writes both the message outcome and the event row; if it fails, both writes roll back. JSON export follows commit and is replaced atomically. Spark checkpoints store consumed offsets; starting offsets matter on first launch, not ordinary restart.
+
+\texttt{foreachBatch} provides at-least-once write semantics unless the sink explicitly deduplicates [7]. Producer ACK followed by ledger commit has a crash window permitting duplicate sends. We provide application-level idempotency, not distributed exactly-once, and assume a single writer per database, durable broker storage and correct broker epoch. A new ephemeral broker needs a fresh checkpoint and epoch; logical event identities survive through the SQLite state.
+
+\clearpage
+\sect{Machine learning}
+The classification task is document genre: agreement, contact or statement. The existing dataset contains 28 labelled English headlines grouped by related publication family. We use the first valid GroupKFold(4) holdout with all classes represented in training (21 train, seven test, 11 versus three groups). Group isolation prevents the same labelled group appearing on both sides; it does not rule out broader thematic leakage. The model learns vocabulary and frequencies only from training headlines. It uses word unigram/bigram TF--IDF, balanced class weighting and logistic regression.
+
+\[
+ \widehat{y}(x)=\arg\max_{c}\frac{\exp(w_c^\top x+b_c)}
+ {\sum_j\exp(w_j^\top x+b_j)},\qquad
+ F_1=\frac{2PR}{P+R}.
+\]
+In streaming inference each unique event is assigned a genre and maximum predicted probability with a model-version hash. The curated legal category is separate; e.g., a law's entry into force remains curated evidence even if the classifier predicts a statement-like headline. Probabilities are not calibrated and cannot be interpreted as legal certainty.
+
+\begin{table}[h!]
+\centering\small
+\caption{Measured grouped holdout, reproduced locally (scikit-learn 1.8.0), matching the prior pilot (7 observations)}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Class & Precision & Recall & F1 & Test support\\\midrule
+Agreement & 1.00 & 1.00 & 1.00 & 1\\
+Contact & 0.00 & 0.00 & 0.00 & 1\\
+Statement & 0.80 & 0.80 & 0.80 & 5\\\midrule
+Macro average & 0.60 & 0.60 & 0.60 & 7\\
+Accuracy & \multicolumn{4}{l}{5/7 = 71.4\%}\\
+Most frequent baseline & \multicolumn{4}{l}{1/7 = 14.3\%; macro F1 = 0.083}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[h!]
+\centering
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{lccc}
+\toprule
+Actual $\backslash$ predicted & Agreement & Contact & Statement\\\midrule
+Agreement & \colorbox{light}{\strut 1} &0&0\\
+Contact &0&0&\colorbox{light}{\strut 1}\\
+Statement &0&\colorbox{light}{\strut 1}&\colorbox{light}{\strut 4}\\
+\bottomrule
+\end{tabular}
+\caption{Confusion matrix from the independently reproduced held-out evaluation. Contact has one test example and no correct prediction.}
+\end{figure}
+
+The baseline predicts contact, the majority class in training (8 of 21); statements dominate the test fold (5 of 7). The apparent improvement is therefore partly sensitive to split composition. One test error changes accuracy by 14.3 percentage points. The held-out pilot is a demonstration of integration and reproducible scoring, not validated political classification. No additional labels are invented. A future study should collect dated, independently double-annotated multilingual groups, reserve future periods as unseen evaluation data and measure per-class calibration.
+
+\clearpage
+\sect{Experimental evaluation}
+The primary experiment ran on an Ubuntu GitHub-hosted runner with Python 3.11, Java 17, Docker Compose, Kafka 3.9.0, PySpark 3.5.3, kafka-python 2.2.15 and scikit-learn 1.5.2. CI run 50615322373 completed successfully [10]. The runner starts a fresh Kafka broker, loads the exact replay, invokes Spark available-now, verifies results, appends an additional duplicate, restarts Spark against the same checkpoint and checks persisted records. Two actual source polls are followed by a bounded Spark live ingestion. Machine-readable evidence and a selected log excerpt are included in the repository.
+
+\begin{table}[h!]
+\centering\small
+\caption{Actual application-level counts from run 50615322373}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Metric & Initial replay & After restart & Live backfill\\\midrule
+Broker-acknowledged / consumed & 6 & 7 & 18\\
+Unique stored & 4 & 4 & 18\\
+Logical duplicates & 1 & 2 & 0\\
+Strictly late valid messages & 3 & 3 & 0\\
+Invalid & 1 & 1 & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[h!]
+\centering\small
+\begin{tabular}{@{}lll@{}}
+Initial replay consumed & \barx{36} & 6\\
+Initial unique & \barx{24} & 4\\
+After restart consumed & \barx{42} & 7\\
+After restart unique & \barx{24} & 4\\
+Live consumed & \barx{108} & 18\\
+Live unique & \barx{108} & 18\\
+\end{tabular}
+\caption{Observed counts; duplicate re-delivery increases consumed records but not unique stored replay events. Live backfill comes from official sources, not simulated data.}
+\end{figure}
+
+\sub{Timing and recovery}
+For five valid initial replay messages, recorded Kafka timestamp-to-processing latency ranged from 12,026.6 to 12,036.8 ms (median 12,029.1 ms). This includes startup, connector initialization, batch scheduling and sink time; it is not steady-state latency. The replay plus orderly restart took 23.34 seconds end to end. We do not extrapolate throughput from this tiny cold-start workload. A production load test would separate producer rate, Kafka lag, Spark batch duration and SQLite commit latency.
+
+The restart processed a single new Kafka offset; the logical duplicate was counted while the number of unique events remained four. Further local tests replay already committed physical offsets, exercise an alternate broker epoch and validate conflict behavior. These are not a forced-crash experiment or a high-availability proof. The project records separate initial and recovery snapshots.
+
+\clearpage
+\sect{Continuous ingestion and deployment}
+\sub{Actual source polling}
+The first genuine poll began at 10:49:13 UTC on 20 December 2026. All three official listings returned parseable records; six from each, for 18 distinct publication URLs. All 18 were acknowledged by Kafka. The second poll began at 10:49:18 UTC, discovered the same 18 URLs, and acknowledged zero additional publications. Spark persisted 18 unique publication records; the last observed processing timestamp was 10:49:28 UTC. The published snapshot showed the latest observed URL date as 18 December and predicted genres of one agreement, nine contacts and eight statements. All four replay titles were predicted as contacts, reinforcing the need to keep curated legal status separate. The first poll is a backfill of currently listed publications. The second successful poll proves suppression of repeated discovery, not the occurrence of newly published documents.
+
+\begin{table}[h!]
+\centering\small
+\caption{Real polling results from official PM-office listings}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Metric & First poll & Second poll\\\midrule
+Successful sources & 3 & 3\\
+Unique links discovered & 18 & 18\\
+Already acknowledged & 0 & 18\\
+New broker ACKs & 18 & 0\\
+Errors & 0 & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[h!]
+\centering
+\begin{tabular}{c@{\ $\to$\ }c@{\ $\to$\ }c@{\ $\to$\ }c}
+\boxnode{Poll approved\\listings}&\boxnode{Canonicalize\\and validate}&\boxnode{Check durable\\sent ledger}&\boxnode{Send + ACK;\\commit ledger}\\
+\multicolumn{4}{c}{\small New IDs only. Failed source or send remains observable and retryable.}
+\end{tabular}
+\caption{Continuous polling cycle. Local default interval is ten minutes; the CI experiment executes two bounded calls.}
+\end{figure}
+
+\sub{Hosting and refresh}
+A persistent local Spark process uses five-second microbatch triggering; a separate poller retrieves approved listings at a configurable interval (minimum 60 seconds). The dashboard fetches atomic JSON snapshots every 30 seconds. On GitHub, a scheduled workflow runs at 03:35 UTC (best effort, not a service-level guarantee), starts ephemeral Kafka and Spark, restores the prior successful SQLite live and sent-ledger artifact, and uses a new broker epoch and fresh checkpoint. The successful workflow publishes its dashboard artifact; the existing Pages workflow then installs the JSON and deploys a static site. The replay is also independently regenerated. Pages cannot run a persistent streaming backend [11]. Daily state retention is artifact-based and subject to expiry (90 days); a long outage can lead to re-backfill. A true always-on public backend would require a separately hosted broker, Spark service, persistent storage, secure network configuration and monitoring.
+
+\clearpage
+\sect{Discussion and limitations}
+\sub{Technical contribution}
+The experiment demonstrates asynchronous delivery, event-time ordering, transport and logical deduplication, and recoverable storage. Actual polling provides a real stream input. The dashboard separates the verified legal timeline from unreviewed publications and ML outputs.
+
+The data contract supports future evidence-linked policy histories comparing communications with legal changes. The replay does not identify causal effects; publication coverage is not representative, and genre classification does not establish accountability. Strategic autonomy and economic dependence research remain separate.
+
+\sub{Limitations}
+\begin{itemize}
+\setlength{\itemsep}{1pt}
+\setlength{\parsep}{0pt}
+\item \textbf{Coverage and timing.} Only three English PM-office listing pages are polled; items can disappear between polls. URL dates are provisional, and a publication may refer to a much earlier event. No full-text extraction, complete archive or multilingual coverage is claimed.
+\item \textbf{Identity.} Canonical URLs deduplicate documents, not real-world events. Different documents referring to the same event remain distinct. A changed headline at the same URL is not newly emitted by the ordinary poller; revisions and corrections require separate version-aware ingestion.
+\item \textbf{ML.} Seven test cases, class imbalance, label uncertainty, no independent multilingual validation or probability calibration. The narrow genre task is not a legal status classifier.
+\item \textbf{Infrastructure.} Single-partition, single-broker, driver-side batch processing and SQLite are suitable for a pilot, not large-scale or highly available streaming. The CI experiment exercises bounded processing and orderly restart, not an intentionally killed Spark worker. A producer crash between ACK and ledger commit can cause duplication, and broker loss before drain can lose messages.
+\item \textbf{Deployment.} Periodic CI refresh is not always-on data processing. Daily jobs and Pages publication can be delayed; artifacts can expire. Source failures are surfaced separately from successful processing.
+\item \textbf{Course verification.} Moodle assignment attachment and upload rules require authenticated confirmation; authors must verify individual contribution requirements and AI-use policy before submission.
+\end{itemize}
+
+\sect{Conclusion}
+Policy Event Tracker is a dual-mode, source-provenanced streaming prototype. A deterministic historical replay demonstrates actual Kafka delivery, Spark processing, late arrivals, invalid-record rejection, duplicate suppression, persistent ML predictions and recovery. An actual source poll demonstrates newly observed official publications and prevention of repeat ingestion. The architecture is deliberately honest about limited classification evidence and static public hosting. It provides a reproducible engineering foundation for subsequent policy research, not a causal or legally authoritative decision system.
+
+\clearpage
+\section*{\color{navy}References}
+\small
+\begin{enumerate}
+\item Government of the Republic of Armenia. Government decision N 24-L, 9 January 2025, regarding the draft law on launching accession to the European Union. ARLIS. \url{https://arlis.am/hy/acts/201889}.
+\item Office of the Prime Minister of Armenia. Prime Minister Pashinyan receives EU Special Representative Magdalena Grono, 9 January 2025. \url{https://www.primeminister.am/en/press-release/item/2025/01/09/Nikol-Pashinyan-meeting-09-01/}.
+\item Office of the Prime Minister of Armenia. Interview, 13 March 2025. \url{https://www.primeminister.am/en/interviews-and-press-conferences/item/2025/03/13/Nikol-Pashinyan-Interview/}.
+\item National Assembly of the Republic of Armenia. Law HO-70-N on the launch of the process of accession to the European Union, adopted 26 March 2025, effective 17 April 2025. ARLIS act and metadata. \url{https://www.arlis.am/hy/acts/205203} and \url{https://www.arlis.am/hy/acts/205203/print/act_changes}.
+\item Office of the Prime Minister of Armenia. Official English news listings: \url{https://www.primeminister.am/en/press-release/}; \url{https://www.primeminister.am/en/interviews-and-press-conferences/}; \url{https://www.primeminister.am/en/statements-and-messages/}.
+\item Apache Software Foundation. Apache Kafka 3.9 documentation: design and producer configuration. \url{https://kafka.apache.org/39/documentation.html}.
+\item Apache Software Foundation. Spark 3.5.3 Structured Streaming Programming Guide and Kafka Integration.\\ \url{https://spark.apache.org/docs/3.5.3/structured-streaming-programming-guide.html};\\ \url{https://spark.apache.org/docs/3.5.3/structured-streaming-kafka-integration.html}.
+\item SQLite. Transactions and conflict resolution. \url{https://www.sqlite.org/lang_transaction.html}; \url{https://www.sqlite.org/lang_conflict.html}.
+\item Akidau, T., Bradshaw, R., Chambers, C., et al. (2015). The Dataflow Model: A Practical Approach to Balancing Correctness, Latency, and Cost in Massive-Scale, Unbounded, Out-of-Order Data Processing. \textit{Proceedings of the VLDB Endowment}, 8(12), 1792--1803. \url{https://doi.org/10.14778/2824032.2824076}.
+\item Policy Event Tracker. PSL streaming verification and refresh, GitHub Actions run 50615322373, 20 December 2026. \url{https://github.com/HHAK1/policy-event-tracker/actions/runs/50615322373}.
+\item GitHub. About GitHub Pages; events that trigger workflows (schedule). \url{https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages};\\ \url{https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#schedule}.
+\item Pedregosa, F., Varoquaux, G., Gramfort, A., et al. (2011). Scikit-learn: Machine Learning in Python. \textit{Journal of Machine Learning Research}, 12, 2825--2830. \url{https://jmlr.org/papers/v12/pedregosa11a.html}.
+\end{enumerate}
+\normalsize
+Historical and deployment references consulted for the report. Source snapshots and measured pipeline evidence are retained alongside the editable report.
+
+\clearpage
+\appendix
+\sect{Reproduction and audit trail}
+Run from the root of the submission source or repository on a machine with Python 3.11, Java 17, Docker Compose, Maven access and a fresh disposable Kafka broker. Full commands, troubleshooting and local continuous mode are documented in \texttt{PSL\_STREAMING.md}.
+\begin{verbatim}
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements-psl.txt
+docker compose up -d
+python -m psl.experiment --root runtime --epoch local-broker-1 --live
+cp site/streaming.{html,css,js} runtime/dashboard/
+python -m http.server 8000 --directory runtime/dashboard
+\end{verbatim}
+Open \url{http://localhost:8000/streaming.html}. The bounded test requires a fresh replay topic. To run locally continuously, stop the bounded job and start the consumer and poller in separate shells. Use the same epoch for ordinary restarts; preserve the checkpoint, broker and SQLite files. New broker: fresh checkpoint and epoch.
+\begin{verbatim}
+python -m psl.pipeline live --db runtime/live.sqlite \
+ --checkpoint runtime/live-checkpoint --stream-id local-broker-1 \
+ --output runtime/dashboard/data/live.json
+python -m psl.poll --db runtime/sent.sqlite \
+ --output runtime/dashboard/data/poll-second.json --interval 600
+\end{verbatim}
+Use Ctrl+C to stop the service processes and \texttt{docker compose stop} to stop Kafka. Do not remove the broker volume for an ordinary restart.
+
+\sub{Evidence inventory}
+\begin{tabular}{@{}p{0.43\linewidth}p{0.46\linewidth}@{}}
+\toprule File & Contents\\\midrule
+\texttt{evidence/ci-experiment.json} & Actual replay, timing, recovery and polling measures from Actions log\\
+\texttt{evidence/ci-log-excerpt.txt} & Kafka producer offsets, Spark commits and poll status\\
+\texttt{evidence/local-model.json} & Independently executed seven-observation evaluation\\
+\texttt{evidence/source-verification.json} & Primary-source provenance and Moodle-access qualification\\
+\bottomrule
+\end{tabular}
+
+\sub{Regression verification}
+The local isolated streaming test suite passed four tests. The full local suite ran 240 tests with two errors due to missing BeautifulSoup in the local environment, not pipeline assertion failures. The clean GitHub Actions Python unit and website preview workflows, which install the dependencies, completed successfully for implementation commit \texttt{7e53f5c}. The integration workflow independently verified Kafka and Spark in a clean environment. Review the Actions logs and artifact timestamps before grading. No submission is claimed; verify Moodle requirements, group contributions and permitted AI assistance before uploading.
+\end{document}

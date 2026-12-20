@@ -1,0 +1,10 @@
+{
+  "verified_date": "2026-12-20",
+  "replay_primary_sources": [
+    {"date":"2025-01-09","finding":"Government positive opinion on draft law; not adoption","urls":["https://arlis.am/hy/acts/201889","https://www.primeminister.am/en/press-release/item/2025/01/09/Nikol-Pashinyan-meeting-09-01/"]},
+    {"date":"2025-03-13","finding":"PM interview on accession process; not legal status","urls":["https://www.primeminister.am/en/interviews-and-press-conferences/item/2025/03/13/Nikol-Pashinyan-Interview/"]},
+    {"date":"2025-03-26","finding":"National Assembly adoption of law HO-70-N","urls":["https://www.arlis.am/hy/acts/205203"]},
+    {"date":"2025-04-17","finding":"Entry into force of domestic law; not EU membership","urls":["https://www.arlis.am/hy/acts/205203/print/act_changes"]}
+  ],
+  "moodle": {"course":"Datalakes and streaming","teacher":"Nour BEN ALI","course_url":"https://moodle.psl.eu/course/view.php?id=42956","attachment_access":"guest cannot access course; login required","deadline":"2027-01-10 23:59 (prior notes, not independently verified)"}
+}

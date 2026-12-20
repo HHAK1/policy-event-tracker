@@ -1,0 +1,82 @@
+{
+  "environment": "Kafka + Spark Structured Streaming availableNow; single partition",
+  "epoch": "50615322373-1",
+  "replay_initial": {
+    "processed": 6,
+    "unique": 4,
+    "duplicates": 1,
+    "late": 3,
+    "invalid": 1,
+    "latency_current_stream": {
+      "n": 5,
+      "min_ms": 12026.615,
+      "median_ms": 12029.126,
+      "max_ms": 12036.825
+    }
+  },
+  "replay_recovery": {
+    "processed": 7,
+    "unique": 4,
+    "duplicates": 2,
+    "late": 3,
+    "invalid": 1
+  },
+  "elapsed_replay_and_restart_seconds": 23.337754327000027,
+  "recovery": "same checkpoint; additional logical duplicate; no extra unique record",
+  "poll_first": {
+    "polled_at": "2026-12-20T10:49:13.823832+00:00",
+    "sources": [
+      {
+        "url": "https://www.primeminister.am/en/press-release/",
+        "status": "ok",
+        "links": 6
+      },
+      {
+        "url": "https://www.primeminister.am/en/interviews-and-press-conferences/",
+        "status": "ok",
+        "links": 6
+      },
+      {
+        "url": "https://www.primeminister.am/en/statements-and-messages/",
+        "status": "ok",
+        "links": 6
+      }
+    ],
+    "discovered": 18,
+    "already_sent": 0,
+    "broker_acked": 18,
+    "errors": 0
+  },
+  "poll_second": {
+    "polled_at": "2026-12-20T10:49:18.602310+00:00",
+    "sources": [
+      {
+        "url": "https://www.primeminister.am/en/press-release/",
+        "status": "ok",
+        "links": 6
+      },
+      {
+        "url": "https://www.primeminister.am/en/interviews-and-press-conferences/",
+        "status": "ok",
+        "links": 6
+      },
+      {
+        "url": "https://www.primeminister.am/en/statements-and-messages/",
+        "status": "ok",
+        "links": 6
+      }
+    ],
+    "discovered": 18,
+    "already_sent": 18,
+    "broker_acked": 0,
+    "errors": 0
+  },
+  "live": {
+    "processed": 18,
+    "unique": 18,
+    "duplicates": 0,
+    "late": 0,
+    "invalid": 0,
+    "last_processed_at": "2026-12-20T10:49:28.523883+00:00"
+  }
+}

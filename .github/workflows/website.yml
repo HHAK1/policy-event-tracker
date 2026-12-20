@@ -134,6 +134,7 @@ jobs:
       - run: python sector_trade.py --verify
       - run: node --check dist/sector-trade-core.js && node --check dist/sector-trade-ui.js && node tests/test_sector_trade.cjs && node tests/test_sector_trade_ui.cjs
       - run: node --check dist/accountability-core.js && node tests/test_observatory_core.cjs
+      - run: node --check dist/streaming.js && node tests/test_streaming_ui.cjs
       - uses: actions/upload-artifact@v4
         with:
           name: website-preview

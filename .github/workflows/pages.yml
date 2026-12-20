@@ -277,6 +277,7 @@ jobs:
           for f in replay recovery live poll-first poll-second evaluation experiment; do
             python -m json.tool "streaming-snapshot/$f.json" > "dist/data/$f.json"
           done
+      - run: node --check dist/streaming.js && node tests/test_streaming_ui.cjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/

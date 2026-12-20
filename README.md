@@ -2,6 +2,10 @@
 
 [Open the main dashboard](https://hhak1.github.io/policy-event-tracker/) · [Source archive](https://hhak1.github.io/policy-event-tracker/archive.html). The atlas is the canonical homepage; the former atlas URL redirects with language and section intact. Duplicate release landing panels have been removed. Unique research workspaces are linked by function under Research, and earlier releases remain reproducible through the Git history.
 
+## PSL Data Lakes & Streaming submission
+
+[Course project README](PSL_STREAMING.md) · [Academic report](report.pdf) · [Streaming dashboard](https://hhak1.github.io/policy-event-tracker/streaming.html). The isolated Kafka/Spark course project preserves the wider research platform below.
+
 ## V21 · Political Atlas
 
 [Interactive political atlas](https://hhak1.github.io/policy-event-tracker/?lang=en) · [Research protocol](V21_RESEARCH.md). Electoral-register graph for four parliamentary elections; 45 entity/party rules, resliceable source-linked co-mentions, stance matrix, evidence replay, and matched-candidate full-text retrieval experiment.

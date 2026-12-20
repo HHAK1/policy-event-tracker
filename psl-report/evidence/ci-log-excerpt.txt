@@ -1,0 +1,24 @@
+2026-12-20T10:48:38.5410787Z Successfully installed cloudpickle-3.1.3 joblib-1.6.0 kafka-python-2.2.15 numpy-2.4.6 py4j-0.10.9.7 pyspark-3.5.3 scikit-learn-1.5.2 scipy-1.17.1 threadpoolctl-3.8.0
+2026-12-20T10:48:39.8575521Z test_poll_dedup_and_failure (test_psl_streaming.TestPSL.test_poll_dedup_and_failure) ... ok
+2026-12-20T10:48:39.8576475Z test_reject_publication_as_law (test_psl_streaming.TestPSL.test_reject_publication_as_law) ... ok
+2026-12-20T10:48:39.8681452Z test_sink_retry_restart_and_conflict (test_psl_streaming.TestPSL.test_sink_retry_restart_and_conflict) ... ok
+2026-12-20T10:48:39.8741648Z Ran 4 tests in 0.688s
+2026-12-20T10:48:40.2662124Z ##[group]Run docker compose up -d
+2026-12-20T10:48:40.2662306Z [36;1mdocker compose up -d[0m
+2026-12-20T10:48:49.8816063Z  Container policy-event-tracker-kafka-1 Started
+2026-12-20T10:48:54.1576436Z ack partition=0 offset=0 id=arm-eu-2025-04-17
+2026-12-20T10:48:54.1584565Z ack partition=0 offset=1 id=arm-eu-2025-03-13
+2026-12-20T10:48:54.1599692Z ack partition=0 offset=2 id=arm-eu-2025-03-26
+2026-12-20T10:48:54.1614841Z ack partition=0 offset=3 id=arm-eu-2025-01-09
+2026-12-20T10:48:54.1627592Z ack partition=0 offset=4 id=arm-eu-2025-04-17
+2026-12-20T10:48:54.1639223Z ack partition=0 offset=5 id=invalid
+2026-12-20T10:49:05.1523289Z 2026-12-20 10:49:05,152 INFO Spark microbatch 0
+2026-12-20T10:49:06.1896590Z 2026-12-20 10:49:06,188 INFO committed {'inserted': 4, 'late': 3, 'duplicate': 1, 'invalid': 1}
+2026-12-20T10:49:07.0352829Z ack partition=0 offset=6 id=arm-eu-2025-04-17
+2026-12-20T10:49:11.8757011Z 2026-12-20 10:49:11,875 INFO Spark microbatch 1
+2026-12-20T10:49:12.8844630Z 2026-12-20 10:49:12,884 INFO committed {'duplicate': 1, 'late': 0}
+2026-12-20T10:49:18.5186112Z {"polled_at": "2026-12-20T10:49:13.823832+00:00", "sources": [{"url": "https://www.primeminister.am/en/press-release/", "status": "ok", "links": 6}, {"url": "https://www.primeminister.am/en/interviews-and-press-conferences/", "status": "ok", "links": 6}, {"url": "https://www.primeminister.am/en/statements-and-messages/", "status": "ok", "links": 6}], "discovered": 18, "already_sent": 0, "broker_acked": 18, "errors": 0}
+2026-12-20T10:49:22.5282059Z {"polled_at": "2026-12-20T10:49:18.602310+00:00", "sources": [{"url": "https://www.primeminister.am/en/press-release/", "status": "ok", "links": 6}, {"url": "https://www.primeminister.am/en/interviews-and-press-conferences/", "status": "ok", "links": 6}, {"url": "https://www.primeminister.am/en/statements-and-messages/", "status": "ok", "links": 6}], "discovered": 18, "already_sent": 18, "broker_acked": 0, "errors": 0}
+2026-12-20T10:49:27.4064580Z 2026-12-20 10:49:27,406 INFO Spark microbatch 0
+2026-12-20T10:49:28.5254948Z 2026-12-20 10:49:28,525 INFO committed {'inserted': 18, 'late': 0}
+2026-12-20T10:49:29.1603789Z PSL_RESULTS {"environment":"Kafka + Spark Structured Streaming availableNow; single partition","epoch":"50615322373-1","replay_initial":{"processed":6,"unique":4,"duplicates":1,"late":3,"invalid":1,"latency_current_stream":{"n":5,"min_ms":12026.615,"median_ms":12029.126,"max_ms":12036.825}},"replay_recovery":{"processed":7,"unique":4,"duplicates":2,"late":3,"invalid":1},"elapsed_replay_and_restart_seconds":23.337754327000027,"recovery":"same checkpoint; additional logical duplicate; no extra unique record","poll_first":{"polled_at":"2026-12-20T10:49:13.823832+00:00","sources":[{"url":"https://www.primeminister.am/en/press-release/","status":"ok","links":6},{"url":"https://www.primeminister.am/en/interviews-and-press-conferences/","status":"ok","links":6},{"url":"https://www.primeminister.am/en/statements-and-messages/","status":"ok","links":6}],"discovered":18,"already_sent":0,"broker_acked":18,"errors":0},"poll_second":{"polled_at":"2026-12-20T10:49:18.602310+00:00","sources":[{"url":"https://www.primeminister.am/en/press-release/","status":"ok","links":6},{"url":"https://www.primeminister.am/en/interviews-and-press-conferences/","status":"ok","links":6},{"url":"https://www.primeminister.am/en/statements-and-messages/","status":"ok","links":6}],"discovered":18,"already_sent":18,"broker_acked":0,"errors":0},"live":{"processed":18,"unique":18,"duplicates":0,"late":0,"invalid":0,"last_processed_at":"2026-12-20T10:49:28.523883+00:00"}}

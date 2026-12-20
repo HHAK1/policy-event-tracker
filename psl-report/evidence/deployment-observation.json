@@ -1,0 +1,10 @@
+{
+  "observed_date": "2026-12-20",
+  "website": "https://hhak1.github.io/policy-event-tracker/streaming.html",
+  "snapshot_run": 50615322373,
+  "replay": {"processed":6,"unique":4,"duplicates":1,"late":3,"invalid":1,"predicted_genres":{"contact":4}},
+  "live": {"processed":18,"unique":18,"duplicates":0,"late":0,"invalid":0,"latest_observed_url_date":"2026-12-18","predicted_genres":{"agreement":1,"contact":9,"statement":8}},
+  "model": {"scikit_learn":"1.5.2","accuracy_display":"71.4%","baseline_accuracy_display":"14.3%","confusion_matrix":[[1,0,0],[0,0,1],[0,1,4]],"note":"During browser QA the raw F1 key was mapped incorrectly; corrected to f1-score and added a regression UI test."},
+  "research_sections": {"autonomy":"loaded verified minimax benchmarks","political_economy":"loaded import/export decomposition and trade weighted measures"},
+  "regression_workflows":{"unit":50615322358,"website_preview":50615322370,"pages":50615322362}
+}

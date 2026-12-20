@@ -4,7 +4,7 @@ on:
   schedule:
     - cron: "19 4 * * *"
   workflow_run:
-    workflows: ['Bulk historical archive', 'Expanded policy passage retrieval', 'Comparative macroeconomic data']
+    workflows: ['Bulk historical archive', 'Expanded policy passage retrieval', 'Comparative macroeconomic data', 'PSL streaming verification and refresh']
     types: [completed]
   push:
     branches: [main]
@@ -250,6 +250,33 @@ jobs:
           name: observatory-refresh-state
           path: refresh-state/
           retention-days: 90
+      - name: Locate verified streaming dashboard snapshot
+        id: psl
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const runs = await github.paginate(github.rest.actions.listWorkflowRuns, {
+              owner: context.repo.owner, repo: context.repo.repo, workflow_id: 'psl-streaming.yml',
+              status: 'success', branch: 'main', per_page: 30
+            });
+            for (const run of runs) {
+              const a = await github.rest.actions.listWorkflowRunArtifacts({owner:context.repo.owner,repo:context.repo.repo,run_id:run.id});
+              if (a.data.artifacts.some(x=>x.name==='psl-streaming-dashboard'&&!x.expired)) {core.setOutput('run',run.id);return;}
+            }
+            core.setOutput('run','');
+      - uses: actions/download-artifact@v4
+        if: steps.psl.outputs.run != ''
+        with:
+          name: psl-streaming-dashboard
+          run-id: ${{ steps.psl.outputs.run }}
+          github-token: ${{ github.token }}
+          path: streaming-snapshot
+      - name: Install verified streaming JSON snapshots
+        if: steps.psl.outputs.run != ''
+        run: |
+          for f in replay recovery live poll-first poll-second evaluation experiment; do
+            python -m json.tool "streaming-snapshot/$f.json" > "dist/data/$f.json"
+          done
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/

@@ -5,3 +5,7 @@ checkpoints/
 candidates.jsonl
 
 dist/
+runtime/
+psl-evidence/
+*.sqlite
+*.sqlite-journal

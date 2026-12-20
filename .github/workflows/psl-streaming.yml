@@ -1,0 +1,86 @@
+name: PSL streaming verification and refresh
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 3 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'psl/**'
+      - 'tests/test_psl_streaming.py'
+      - 'requirements-psl.txt'
+      - '.github/workflows/psl-streaming.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: psl-streaming
+  cancel-in-progress: false
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - run: pip install -r requirements-psl.txt
+      - run: python -m unittest discover -s tests -p test_psl_streaming.py -v
+      - name: Locate previous successful state
+        id: previous
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const runs = await github.paginate(github.rest.actions.listWorkflowRuns, {
+              owner: context.repo.owner, repo: context.repo.repo, workflow_id: 'psl-streaming.yml',
+              status: 'success', branch: 'main', per_page: 30
+            });
+            for (const run of runs) {
+              if (run.id === context.runId) continue;
+              const a = await github.rest.actions.listWorkflowRunArtifacts({owner:context.repo.owner,repo:context.repo.repo,run_id:run.id});
+              if (a.data.artifacts.some(x=>x.name==='psl-live-state'&&!x.expired)) {core.setOutput('run',run.id);return;}
+            }
+            core.setOutput('run','');
+      - uses: actions/download-artifact@v4
+        if: steps.previous.outputs.run != ''
+        with:
+          name: psl-live-state
+          run-id: ${{ steps.previous.outputs.run }}
+          github-token: ${{ github.token }}
+          path: runtime
+      - run: docker compose up -d
+      - name: Run real end-to-end experiments
+        env:
+          TZ: UTC
+          SPARK_LOCAL_IP: 127.0.0.1
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          set -o pipefail
+          mkdir -p psl-evidence
+          python -m psl.experiment --root runtime --epoch "${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" --live 2>&1 | tee psl-evidence/run.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: psl-streaming-dashboard
+          path: runtime/dashboard/data/*.json
+          retention-days: 90
+      - uses: actions/upload-artifact@v4
+        with:
+          name: psl-live-state
+          path: |
+            runtime/live.sqlite
+            runtime/sent.sqlite
+          retention-days: 90
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: psl-streaming-logs
+          path: psl-evidence/
+      - if: always()
+        run: docker compose down -v

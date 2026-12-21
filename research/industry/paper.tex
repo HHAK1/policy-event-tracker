@@ -1,0 +1,407 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=.94in,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,graphicx,array,tabularx,xcolor,hyperref,fancyhdr}
+\definecolor{ink}{HTML}{153449}
+\definecolor{pine}{HTML}{006C61}
+\definecolor{rust}{HTML}{A33E20}
+\hypersetup{colorlinks=true,urlcolor=pine,linkcolor=pine,pdftitle={Recovery without diversification? Armenia's aluminium foil trade},pdfauthor={Armenia Policy Watch}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily\color{pine} ARMENIA POLICY WATCH}\fancyhead[R]{\small\itshape Industrial policy and trade networks}\fancyfoot[L]{\footnotesize Working paper \enspace / \enspace 21 December 2026}\fancyfoot[R]{\small\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.13}
+\newcommand{\secx}[2]{\clearpage{\small\sffamily\bfseries\color{pine}#1}\par\vspace{2pt}{\LARGE\bfseries\color{ink}#2}\par\vspace{5pt}}
+\newcommand{\subx}[1]{\par\medskip{\large\bfseries\color{ink}#1}\par}
+\newcommand{\capx}[1]{\par{\small\sffamily\color{pine}\bfseries #1}\par}
+\newcommand{\note}[1]{\par{\footnotesize\color{ink}#1\par}}
+\newcommand{\refx}[2]{\href{#1}{\textbf{#2}}}
+\newcommand{\figx}[1]{\par\noindent\includegraphics[width=\linewidth]{#1.pdf}\par}
+\newcommand{\usd}{\$}
+\raggedbottom\linespread{1.105}\selectfont
+\begin{document}
+\ifdefined\pdfmapfile\pdfmapfile{+lm.map}\pdfmapfile{+cm.map}\fi
+\vspace*{.22in}
+{\bfseries\sffamily\color{pine} POLITICAL ECONOMY \quad / \quad WORKING PAPER}\par\bigskip
+{\fontsize{29}{34}\selectfont\bfseries\color{ink} Recovery without\\diversification?}\par
+\vspace{7pt}
+{\Large The political economy of Armenia's aluminium foil trade, 2017--2025}\par
+\vspace{10pt}\hrule\vspace{8pt}
+\subx{Abstract}
+In 2025 Armenia's worldwide rolled foil exports grew 20.75\% in US dollars. Did the recovery leave producers with more ways to withstand a market closure? We link national input and export declarations to nine importers' records, compare suppliers selling into the same markets and reconstruct the timing of trade restrictions and public support. Armenia's destination concentration rose by 0.400 on a zero-to-one Herfindahl scale, the largest increase among 22 qualifying origins. Removing Germany reduces that increase to 0.002. Russian-origin metal accounted for 99.85\% of Armenia's recorded unwrought aluminium imports by value. These are separate national exposures. A direct link between the two requires plant records.
+
+An Armenian support programme explicitly covers qualifying foil. European imports from Armenia fell by weight over the amended programme window, but the relative decline began earlier. The evidence supports a finding of geographic concentration. It cannot determine whether public support prevented larger losses. We propose measuring the additional, durable commercial relationships created per unit of public expenditure.
+\vspace{6pt}
+\capx{Three numbers that describe different risks}
+\begin{tabularx}{\linewidth}{@{}p{1.05in}X@{}}
+\toprule
+\textbf{+20.75\%} & Growth in Armenia's declared worldwide rolled foil export value.\\
+\textbf{2.94 to 1.35} & Effective number of equally sized destinations in the fixed nine-market panel, 2024 to 2025.\\
+\textbf{99.85\%} & Russia's share of a broader input category in 2025. The denominator is all Armenian unwrought aluminium imports.\\
+\bottomrule
+\end{tabularx}
+\vfill
+\note{Independent research draft for review. Unrefereed. AI assisted source retrieval, programming, analysis, translation and drafting. The paper reports historical rules and trade statistics through 2025. It does not provide legal guidance or a company valuation. Linked sources and replication details appear at the end.}
+\secx{01 \quad RESEARCH QUESTION}{When can a recovery reduce options?}
+Suppose an Armenian producer can fill a rolling mill with a single large contract or devote some of its capacity to smaller orders from buyers that require different specifications. The large contract can preserve employment and reduce unit costs. But if it expires, the firm may have to repeat testing, arrange new credit and rebuild customer relationships before an alternative buyer accepts a shipment. The lost option can be valuable even in a year of rising revenue.
+
+This paper asks whether Armenia's foil recovery coincided with a narrowing of recorded markets, how unusual that narrowing was among suppliers, and which constraints a public intervention could plausibly relax. The unit of observation changes with the question. National trade data describe exposure. A contract determines whether there is an alternative. A customs claim determines eligibility for reimbursement. We cannot substitute one for another.
+
+\subx{A model of entry and repeated sales}
+Let $e$ denote drams per dollar, $q_j$ physical sales in market $j$, $p_j$ the dollar price per unit, $m$ the dollar cost of metal per unit and $c_j$ other variable costs in drams. Let $F_j$ cover qualification and customer acquisition, $K_j$ denote working capital, $r$ its annual financing rate and $d_j$ the days it must be financed. A simplified first-order cash contribution is
+\[
+ C_j=q_j[e(p_j-m)-c_j]-F_j-rK_j d_j/365+S_j.
+\]
+Here $S_j$ is realized assistance in drams. Duties borne by the exporter are included in the net price. A lender, an importer and a producer may divide the benefit differently. An exporter enters if the expected discounted contribution, including the value of future orders, exceeds the opportunity cost of using its capacity elsewhere.
+
+Das, Roberts and Tybout (2001) motivate treating entry as a sunk investment. Manova (2008) links financing constraints to firms' export choices. Amiti, Itskhoki and Konings (2014) show why imported inputs can dampen exchange-rate pass-through. Their mechanisms imply three distinct tests.
+\begin{enumerate}\setlength{\itemsep}{2pt}
+\item A broad demand contraction should show up in the importing markets' total spending, after allowing for the unit of account.
+\item A common production constraint should leave traces in physical output. Changes in product mix can obscure those traces.
+\item A market-specific change in profitability can increase concentration even when aggregate sales recover. Testing its cause requires exposure measured before the change.
+\end{enumerate}
+\note{The equation organizes the evidence. No firm-level cost, entry or bargaining parameter is estimated.}
+\secx{02 \quad DATA AND DESIGN}{Whose trade record are we measuring?}
+The core product is unbacked aluminium foil, rolled but not further worked, no thicker than 0.2 mm (HS 760711). Product codes group different widths, gauges, grades and applications. Armenia's industrial series covers a broader foil category. Unwrought aluminium (HS 7601) includes alloys and material used outside foil manufacturing.
+
+\capx{Table 1. Evidence by observation unit}
+{\small\begin{tabularx}{\linewidth}{@{}p{1.38in}p{1.09in}X@{}}
+\toprule
+Record & Window & Use and principal limitation\\\midrule
+UN Comtrade, Armenia & 2017--25 & Export destinations and national input sources. No mill-level bill of materials.\\
+UN Comtrade, nine importers & 2021--25 & 45 annual reporter files. Comparable destinations for all origins. No final customer identity.\\
+Eurostat Comext & 2017--25 & Monthly EU27 mass and euros. Different partner conventions and timing.\\
+Armstat & 2020--25 & Annual foil production. Overlapping releases differ in 2024.\\
+World Bank WDI & 2017--25 & 14 indicators, 18 economies plus EU and world aggregates. Some observations unavailable.\\
+IMF commodity prices & 2017--25 & World aluminium price. Actual metal invoices can differ.\\
+Legal and financial records & Dated events & Eligibility, scope, financing channels and competing events. No payment ledger.\\
+\bottomrule
+\end{tabularx}}
+\subx{Why the two ledgers must remain separate}
+We hold fixed the eight largest destinations in Armenian declarations in 2021 and add Belgium because earlier work found material disagreement about its role. This is a purposive panel. Germany and Belgium recorded \$77.71 million from Armenia in 2025. Armenia declared \$55.14 million to those markets. We do not add, average or silently reconcile these observations.
+
+The discrepancy is also physical. In 2025 UN Comtrade import records attribute 17.66 million kg to Germany and 0.60 million to Belgium. Comext gives approximately 4.26 million and 11.83 million respectively. Eurostat documents differences between national and Community concepts, including customs clearance followed by dispatch to another member state. We cannot identify the cause for these shipments. Pooling both markets tests dependence on the split.
+
+\subx{Measurement discipline}
+World totals are reconciled to components within ten cents. An absent origin contributes zero recorded value. It need not indicate physical absence. We exclude self-imports from competing origin rankings. Historical revisions, re-exports, overlapping border records and exchange-rate conventions limit precision. The panel was selected after examining Armenian data. Ranks describe this sample and are not randomization probabilities.
+\secx{03 \quad INPUTS, OWNERSHIP AND ROUTES}{Dependence at both ends of production}
+In 2025 Armenia reported \$55.49 million in unwrought aluminium imports. Russia accounted for \$55.41 million. The only other reported source, Türkiye, accounted for about \$84,717. Russia's annual share never fell below 98.72\% in the nine observations. Even the combined value of existing alternative sources provides little information on the cost of qualifying an entirely new one.
+\capx{Figure 1. Recorded origins of inputs and destinations of finished foil}
+\figx{chainplot}
+\note{UN Comtrade, Armenia as reporter. Shares are measured in current dollars within each flow. Zero US entries denote no recorded value in that series. Lines have different denominators.}
+\subx{A plausible link that the data cannot trace}
+RUSAL's 2025 consolidated statements list CJSC RUSAL ARMENAL as a wholly owned Armenian foil subsidiary. In 2009 the company described investment exceeding \$70 million in modernisation and the introduction of seven-micron foil for packaging. This history matters because capital equipment and buyer qualification can be specific to a grade. The old investment figure measures neither current capital expenditure nor a government subsidy.
+
+At national level, neither the origin share nor the ownership record identifies the metal used in a German order. The value of unwrought imports cannot be subtracted from foil exports to obtain domestic value added. Timing, inventories, other uses, customs procedures, transfer prices and processing yields intervene. A plant-level tracing exercise would require batch certificates, metal purchase invoices, inventory movements and shipment identifiers.
+
+\subx{Physical connections}
+The World Bank's 2024 trade diagnostic describes the historical constraints of a landlocked economy relying on routes through Georgia and Iran. A buyer in a new country may still depend on the same transit route. Customs destination counts cannot measure resilience to a shared border or port disruption. A useful extension would attach route, transit time and insured freight cost to each shipment.
+\secx{04 \quad THE MACROECONOMIC SETTING}{Fast growth, slower manufacturing}
+Armenia's real GDP grew 7.1\% in 2025, compared with 2.95\% worldwide. Real manufacturing value added grew only 1.3\%. An exporter competing for labour and credit faces the domestic cost environment even if the sector supplying its orders is weak. National expansion alone tells us little about the health of that exporter.
+\capx{Table 2. Armenia's economic and financing conditions}
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Annual measure & 2021&2022&2023&2024&2025\\\midrule
+Real GDP growth, \%&5.8&12.6&8.3&5.9&7.1\\
+Real manufacturing growth, \%&2.6&12.5&$-$2.5&1.9&1.3\\
+Consumer inflation, \%&7.2&8.6&2.0&0.3&3.3\\
+Manufacturing share of GDP, \%&11.0&11.5&10.2&9.5&10.4\\
+Fixed capital formation / GDP, \%&21.2&21.1&20.6&21.4&21.4\\
+Net FDI inflows / GDP, \%&2.64&5.00&2.40&0.42&2.42\\
+Private credit / GDP, \%&61.7&52.6&55.4&64.0&70.4\\
+Lending rate, \%&11.8&11.7&12.4&13.1&13.8\\
+Current account / GDP, \%&$-$3.4&$-$0.4&$-$3.5&$-$6.2&$-$8.7\\
+Remittances received / GDP, \%&11.2&10.9&6.4&5.4&5.4\\
+AMD per US dollar&504&436&392&393&387\\
+Real effective rate, index&91.3&108.0&116.9&129.6&132.7\\
+\bottomrule
+\end{tabular}
+\end{center}
+\note{World Development Indicators, December 2026 vintage. Credit measures domestic credit to the private sector. The lending rate is an economy-wide series. Annual exchange rates are period averages.}
+\subx{Investment and financial depth}
+The rebound in net foreign direct investment from 0.42\% to 2.42\% of GDP is sizable. Gross fixed capital formation stayed near 21.4\%. These are different accounts. FDI may include retained earnings, related-party financing or ownership changes. Its increase cannot be assigned to new foil equipment. The same caution applies to credit. A larger balance sheet can coexist with more expensive marginal working capital or tighter collateral requirements for a particular sector.
+
+\subx{Why 2022 is a difficult break date}
+The IMF's 2025 Article IV report links Armenia's recent expansion to inflows of people, firms and foreign exchange from Russia. These developments coincided with preference withdrawal, changes in global metal prices and the effects of the invasion of Ukraine. A regression with one Armenian post-2022 indicator would load all these changes onto the same coefficient. The annual macro panel is used here to examine competing mechanisms, without fitting a nine-year regression with fourteen covariates.
+\secx{05 \quad CURRENCY AND COMMODITIES}{One recovery, three units of account}
+Let $X_t$ denote gross foil exports in dollars, $e_t$ annual average AMD per dollar and $P_t$ the IMF dollar price per tonne of aluminium. The series $e_t X_t$ gives an approximate dram translation and $X_t/P_t$ gives purchasing power in tonnes of benchmark aluminium. Only customs net weight measures shipped mass.
+\capx{Figure 2. Exchange rates change the magnitude and sometimes the sign}
+\figx{currency}
+\note{All indices equal 100 in 2021. Author calculations from UN Comtrade, Eurostat, World Bank WDI and IMF prices via FRED. The real effective rate rises with appreciation. Metal-adjusted sales are not tonnes of foil.}
+\subx{The sign changed in 2022}
+Between 2021 and 2022 dollar export value rose 7.28\%. The number of drams per dollar fell 13.52\%, leaving translated dram receipts down 7.23\%. Benchmark aluminium prices rose 9.46\%, so metal-equivalent purchasing power fell 2.00\%. These differences follow directly from the identity
+\[
+ 1+g_{eX}=(1+g_e)(1+g_X),\qquad
+ 1+g_{X/P}=(1+g_X)/(1+g_P).
+\]
+In 2025 the rebound survives both adjustments. Dollar exports rose 20.75\%, translated dram receipts 19.00\% and metal-adjusted sales 11.13\%. Yet nominal dram receipts remained 46.43\% below 2021. The real effective exchange rate index rose 45.22\% over those four years. This economy-wide index does not measure a specific plant's costs.
+
+\subx{Physical output tells a different story}
+Armstat's 2025 yearbook puts output at 33,488 tonnes in 2021 and 19,741 in 2024. The December release uses 19,719.7 for 2024 and 20,629.9 for 2025. Using either baseline implies growth of about 4.5--4.6\%. EU-recorded imports of Armenian rolled foil declined 13.90\% in weight in 2025. A broad collapse in 2025 production is a poor explanation for that decline. Changing grades, inventories and destination mix remain possible.
+\secx{06 \quad DEMAND AND DESTINATION CHOICE}{Was the buyer economy the constraint?}
+Let $M_{jt}$ be importer $j$'s foil expenditure and $s_{jt}$ Armenia's share. The difference between current purchases from Armenia and purchases at last year's share is $D_{jt}=M_{jt}(s_{jt}-s_{j,t-1})$. This removes arithmetic market growth while leaving prices, specifications, trade rules and buyer selection unresolved.
+\capx{Table 3. Destination conditions and Armenian share changes, 2024--25}
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Market & GDP & Mfg. & Foil, USD & Foil, local & Armenia, pp\\\midrule
+Germany&0.23&$-$1.84&17.48&12.54&+5.743\\
+Belgium&0.98&0.22&33.86&28.22&+1.733\\
+Poland&3.83&3.82&6.07&0.20&$-$4.372\\
+Italy&0.62&0.08&32.64&27.06&$-$2.241\\
+Spain&2.59&1.21&31.99&26.43&$-$3.214\\
+France&0.80&$-$5.36&19.40&14.37&$-$0.289\\
+Netherlands&1.56&$-$1.28&3.58&$-$0.78&$-$0.144\\
+United Kingdom&1.31&3.28&8.43&5.25&$-$0.401\\
+United States&2.16&---&17.29&17.29&$-$0.014\\
+\bottomrule
+\end{tabular}
+\end{center}
+\note{WDI real GDP and manufacturing growth in percent. Foil columns show nominal growth in all-origin imports, with annual average exchange rates for local translation. Dash denotes missing data. US Armenian sales have no separate 2025 entry.}
+\subx{A currency check changes one conclusion}
+All nine countries spent more on imported foil in dollars. In local currency the Netherlands instead shows a slight fall, and Poland is close to flat. Deflating by consumer prices would still leave the specific price of foil unresolved. Share changes within an importer are invariant to a common currency conversion for that year.
+
+Germany's manufacturing contraction coincided with the largest Armenian share gain. Poland's manufacturing expansion coincided with the largest loss. These comparisons weaken a simple story in which general manufacturing growth determines Armenian sales. They do not measure orders in individual packaging or construction segments.
+
+\subx{Competing production locations}
+In 2025 real GDP grew 3.74\% in Türkiye, 4.96\% in China and 7.82\% in India. Turkish inflation was 34.88\%. Nominal depreciation alone cannot establish a cost advantage. Input currencies, domestic inflation and contract pricing all matter. Georgia grew 8.44\% and Russia 1.00\%. The former is a potential logistics channel and the latter a dominant input source. Their GDP growth rates are not measures of route capacity or supply reliability.
+\secx{07 \quad GEOGRAPHIC ACCOUNTING}{The result pivots on Germany}
+The seven alternatives recorded \$10.26 million from Armenia in 2025. At their 2024 shares the figure would have been \$39.80 million. Germany and Belgium together were \$31.38 million above their corresponding benchmark. The nine-country net gap was therefore positive by \$1.84 million. The actual year-on-year increase was \$15.12 million.
+\capx{Figure 3. Sales above or below the 2024-share benchmark}
+\figx{gap}
+\note{US dollar millions, importer reports. The sum without Germany is negative by \$28.79 million. The alternative symmetric decomposition gives a positive share component of \$1.94 million across all nine.}
+\subx{Who won the business?}
+Türkiye gained the most foreign share in Poland, Germany in Italy and South Korea in Spain. An apparent match between two countries' movements is insufficient evidence of order switching. Within each market, value changes in shares at current expenditure sum to zero. Write $L$ for Armenia's loss, $G$ for one rival's gain and $T$ for total gains. In a complete transportation graph matching net changes, the feasible amount $z$ on that particular edge obeys
+\[
+  \max(0,L+G-T)\leq z\leq\min(L,G).
+\]
+In Poland, $L=10.72$, $G=14.65$ for Türkiye and $T=36.87$, in millions of dollars. Thus $z$ can range from zero to 10.72. Each of the 166 individual candidate links across the seven markets has a zero lower bound. These possibilities hold separately. The calculation does not allow every link to disappear at once. Actual switching would require matched buyers and product specifications.
+\secx{08 \quad COMPARATIVE NETWORK TEST}{How unusual was the concentration shift?}
+For origin $i$, let $x_{ijt}$ denote purchases reported by market $j$, and $w_{ijt}=x_{ijt}/\sum_k x_{ikt}$. Concentration $H_{it}=\sum_j w_{ijt}^2$ is the probability that two independent dollars sampled from this distribution belong to the same destination. Its reciprocal gives the number of equal-sized markets with the same concentration. It counts neither customers nor routes.
+\capx{Figure 4. Change in concentration among suppliers to the same nine markets}
+\figx{rank}
+\note{2024--25. External origins with at least \$10m across these destinations in 2024 and positive aggregate sales in 2025. All 22 included origins face the same set of importing countries. Country codes are ISO alpha-3.}
+Armenia's $H$ rose from 0.340 to 0.740. The corresponding change of 0.400 compares with a sample median of 0.008 and a 90th percentile of 0.059. The effective count fell from 2.94 to 1.35. Germany represented 85.68\% of 2025 receipts in the importer panel. Its share of Armenia's own worldwide declarations was 66.90\%, using a different source and denominator.
+
+\subx{Holding market growth fixed}
+To measure the role of spending, define $\widetilde x_{ij,25}=x_{ij,24}M_{j,25}/M_{j,24}$ and renormalize. Armenia's actual concentration exceeds this demand-scaled benchmark by 0.407. Armenia still ranks first. This comparison absorbs destination-wide expenditure growth mechanically. It cannot remove price changes specific to a supplier, changing product quality or changes in reporting.
+
+\note{The comparison is conditional on the focal Armenian panel and measured in value. The rankings are descriptive, with ties measured by strict exceedance. Positive sales refer to the network total, not a requirement for positive sales in every country.}
+\secx{09 \quad ROBUSTNESS}{What breaks the headline?}
+\capx{Table 4. Sensitivity to the markets and suppliers retained}
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Comparison & Origins & Armenia $\Delta H$ & Rank\\\midrule
+Primary, \$10m prior sales &22&0.400&1\\
+Lower threshold, \$5m&25&0.400&1\\
+Higher threshold, \$25m&15&0.400&1\\
+Higher threshold, \$50m&13&0.400&1\\
+Allow origins inside the panel, \$10m&29&0.400&1\\
+Freeze membership using 2021 sales&23&0.400&2\\
+Pool Germany with Belgium&22&0.429&1\\
+Remove Belgium&22&0.429&1\\
+Remove the US&21&0.399&1\\
+Remove Germany&22&0.002&13\\
+\bottomrule
+\end{tabular}
+\end{center}
+\note{The last four rows freeze the primary origin list and recalculate both years. Removing the US leaves one origin without positive aggregate sales in both periods. The inclusive-origin test excludes self-imports.}
+\subx{One destination matters more than the sample threshold}
+With Germany excluded, the remaining eight markets' combined purchases from Armenia fell 63.77\%. The concentration increase nearly disappears. Dropping each of the other eight individually leaves Armenia first among the retained suppliers. This is a diagnostic of leverage. It does not simulate a German closure, because producers could change prices, shift orders or cut output.
+
+The 2021 cohort offers an instructive comparison. Russia's $H$ rose by 0.403, just above Armenia's 0.400. Its sales in the panel fell 89.04\%, while Armenia's rose 20.75\%. The same concentration change can accompany loss of a market or expansion through one dominant destination. A policymaker needs both the level of revenue and its distribution.
+
+\subx{Comparing years and reporters}
+Using each previous year's \$10m threshold, Armenia also ranked first in 2022, then twelfth of 23 in 2023 and eleventh of 20 in 2024. The 2025 result is episodic. Armenia's own worldwide export $H$ also rose, from 0.170 to 0.472. The number of recorded positive destinations fell from 16 to 12. This supports the direction of the shift across sources, although neither ledger establishes end-user concentration.
+
+\note{The \$10m screen, deletion exercises and alternative cohorts were chosen for exploratory analysis. The 2021 cohort conditions on positive totals at both endpoints. These choices do not establish an exogenous comparison group.}
+\secx{10 \quad TRADE RULES}{Which restriction applies to which good?}
+A border measure can follow the finished good's origin, an earlier stage of production, a legal entity or a customs classification. Each implies a different data requirement. The chronology below separates measures that a single sanctions indicator would conflate.
+
+\capx{Table 5. Selected rules during the study period}
+{\small\begin{tabularx}{\linewidth}{@{}p{1.05in}X@{}}
+\toprule
+Date & Instrument and evidentiary limit\\\midrule
+2015 / 2021 & Armenia joined the Eurasian Economic Union on 2 January 2015. The EU--Armenia CEPA entered into force on 1 March 2021. Regulatory cooperation under CEPA did not preserve the separate GSP+ preference.\\
+2018--19 & US restrictions affected RUSAL. OFAC announced delisting on 27 January 2019. A permanent entity-level treatment variable would misdate that episode.\\
+12 Nov 2021 & The US antidumping order for certain foil listed a 29.11\% margin for specified Armenian producer/exporter combinations. Legal scope and later reviews matter. The published margin is not an observed payment on every HS 760711 shipment.\\
+1 Jan 2022 & Armenia lost EU GSP+ eligibility. The three underlying CN8 lines had 7.5\% conventional rates in both 2021 and 2022. The potential change concerns preference access for qualifying goods.\\
+10 Apr 2023 & US Proclamation 10522 specified a 200\% tariff on covered articles containing primary aluminium smelted in Russia or cast in Russia under the instrument's terms. Country of export alone cannot establish applicability.\\
+24 Feb 2025 & EU Regulation 2025/395 introduced further restrictions on Russian primary aluminium, including a 275,000-tonne transitional provision for CN 7601. This cannot by itself establish a prohibition on Armenian foil under CN 7607.\\
+4 Jun 2025 & US Proclamation 10947 generally increased covered aluminium tariffs to 50\%, with differentiated provisions. We do not add statutory rates across regimes.\\
+\bottomrule
+\end{tabularx}}
+\subx{Timing rules out one simple explanation}
+Armenian declarations to the US fell from \$10.64m in 2021 to \$1.58m in 2022. US declarations also fell, from \$17.66m to \$2.20m. The initial fall predates the 2023 smelting rule. The 2021 order is temporally plausible, but producer-level scope, prices and other shocks preclude attributing the entire fall to it.
+
+\note{Historical scope only. Current classification, exemptions, ownership, sanctions screening and applicable duties require transaction-specific legal review. EU carbon reporting under Regulation 2023/956 includes heading 7607. We do not book a hypothetical carbon payment as a 2025 expense.}
+\secx{11 \quad ARMENIAN INDUSTRIAL POLICY}{A subsidy with two start dates}
+Decision 98-N of 23 January 2025 established an export-support programme. Its annex explicitly includes qualifying Armenian-origin aluminium foil production within C 24.42.0 despite a broader exclusion for basic metals. The original decision referred to exports from 1 January 2025. Amendment 739-N of 5 June replaced January with February and applies to relations arising from 1 February. The consolidated text also includes Canada alongside the EU and UK. Eligibility, announcement, customs clearance, approval and cash receipt are five different dates.
+
+For qualifying exports the scheme links assistance to the duty actually applied, subject to a 20\% rate ceiling and the relevant customs-value comparison. Processing arrangements can require a service-value base. A zero duty does not generate equivalent support. Applying 7.5\% to all national exports would ignore both legal and accounting conditions.
+\subx{Auditing a public claim}
+In February 2026, Economy Minister Gevorg Papoyan was reported as citing approximately 31\% higher EU exports by Armenal and attributing part of the improvement to state support. The Ministry also publicly described Armenal in its programme communications. This is evidence of a reported programme connection. We have no matched claim, audited amount or proof of incremental orders.
+\capx{Table 6. Different measures of the 2025 change relative to 2024}
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Measure &2024&2025&Change\\\midrule
+Armenia, EU-bound HS 760711, \$m&64.18&77.48&+20.71\%\\
+Armenia, EU-bound HS 7607, \$m&64.18&77.55&+20.83\%\\
+Armenia, EU-bound HS 760711, million kg&19.26&18.24&$-$5.29\%\\
+Eurostat, HS 760711, EUR m&67.91&64.53&$-$4.97\%\\
+Eurostat, HS 760711, million kg&21.41&18.43&$-$13.90\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+Our public series do not reproduce 31\%. Neither do they refute a firm-specific comparison. The company may use a different perimeter, valuation, invoice currency, period or recognition date. Reconciliation requires the original numerator and denominator, whether processing fees or full goods values were booked, and how returns and related-party sales were handled.
+
+\note{The distinction is consequential. A firm might preserve payroll by expanding a high-volume relationship even as the government's diversification objective goes unmet. The two objectives require different evaluation metrics.}
+\secx{12 \quad POLICY EVALUATION}{What happened in the eligibility window?}
+We compare the same calendar months one year apart. Eurostat records when imports enter the EU statistical system. Armenian eligibility can depend on an earlier export event. The comparison is therefore an outcome screen. It does not assign individual transactions to the scheme.
+
+\capx{Table 7. EU imports of Armenian rolled foil in 2025 versus 2024}
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Window & kg change & EUR change & Peer median kg & Gap, pp\\\midrule
+January--December & $-$13.9\% & $-$5.0\% & $-$5.1\% & $-$8.8\\
+February--December & $-$15.8\% & $-$8.2\% & $-$5.8\% & $-$10.0\\
+February--June & $-$19.7\% & $-$0.1\% & +2.9\% & $-$22.6\\
+July--December & $-$11.5\% & $-$16.0\% & $-$5.9\% & $-$5.7\\
+February--December without November & $-$29.2\% & $-$20.4\% & $-$5.4\% & $-$23.9\\
+\bottomrule
+\end{tabular}
+\end{center}
+\note{Eurostat Comext. Ten comparison origins with positive monthly mass and value throughout 2017--25 are Switzerland, China, Indonesia, India, Japan, South Korea, Malaysia, Norway, Türkiye and the US. Full-window selection conditions on subsequent trading. The November deletion is an after-the-fact influence check.}
+\subx{The decline was already under way}
+For February--December, Armenia's weight growth relative to the median was $-$11.3 percentage points in 2023 and $-$14.9 in 2024. The 2025 gap of $-$10.0 points is smaller than either. Using pooled peer weight rather than the median gives a 2025 comparison of $-$15.8\% versus $-$3.2\%. The 3.80 million kg recorded in November 2025 alone accounted for 23\% of the February--December total.
+
+This pattern is compatible with several stories, including relief against a deteriorating trend, adjustment in shipment timing or a change in grades. A before-and-after loss is insufficient evidence of programme failure. A positive nominal export figure is equally insufficient evidence of success. Earlier work with the same data found that a synthetic supplier basket failed to beat a constant in a 2019 reconstruction exercise.
+
+\subx{What a defensible estimate would require}
+Obtain dated applications, rejections, realized duties, reimbursements and repeated firm--product--destination shipments. Establish whether a threshold or administrative timing rule actually changed receipt independently of firm prospects. Check manipulation and pre-trends before using such variation. In the absence of that evidence, report programme reach and observed outcomes separately.
+\secx{13 \quad FINANCIAL INTERMEDIATION}{What can a development bank change?}
+A machine lease, a customs reimbursement and a guarantee solve different problems. A mill may have orders but lack a way to finance inventory. A small packaging company may have an established lender but lack a machine that meets a buyer's tolerance. A bank may decline an otherwise profitable trade because it cannot confirm the counterparty or document the metal's origin. More credit does not cure a compliance failure.
+
+\capx{Table 8. Selected channels available in Armenia}
+{\small\begin{tabularx}{\linewidth}{@{}p{1.31in}XX@{}}
+\toprule
+Institution & Documented instrument & Evidence to request\\\midrule
+Ministry of Economy & Productivity programme for new machinery. Published loan interest subsidies of 6\% for AMD and 4\% for foreign currency, subject to programme conditions. & Loan currency, subsidy duration, amount actually drawn, eligible capital cost and measured improvement in yield.\\
+EBRD, EU and ACBA Leasing & 2024 announcement of a \$5m loan for MSME leases, with EU incentives up to 12.5\% of individual loans and advisory support. & Lease-level equipment, co-payment, productivity, energy use and first repeat export order.\\
+EIB Global and Central Bank of Armenia & October 2025 signing of a EUR 100m facility for smaller firms and mid-caps through local intermediaries with German-Armenian Fund support. & Commitment versus drawdown, borrower size, maturities and additional lending beyond normal credit policy.\\
+ADB trade-finance programme & Loans and guarantees through participating banks. & Application date, documentary compliance, fees, rejected transactions and whether a guarantee enabled settlement.\\
+\bottomrule
+\end{tabularx}}
+\note{Programme examples describe financing infrastructure. No evidence here assigns any of these four facilities to Armenal. A multinational affiliate may fall outside SME eligibility. An announcement, a loan principal and a fiscal grant cannot be added as public expenditure.}
+
+\subx{Where intervention might be additional}
+Amiti and Weinstein (2009) use matched bank and firm data to connect financing shocks with export outcomes. That relationship motivates collecting rejected applications as well as approved ones. Without them, successful borrowers may appear more productive simply because lenders chose stronger firms. A practical pilot could finance testing and certification by smaller converters selling into new markets. Disbursement should be linked to verifiable milestones, with safeguards against paying for orders already contracted.
+\secx{14 \quad STRESS TESTS}{How much protection does finance buy?}
+The following exercises use explicit assumptions to separate commercial exposure from country statistics. None is an estimate of Armenal's balance sheet.
+
+\subx{A natural currency hedge}
+Fix dollar sales and the physical metal requirement. Let $q$ now denote dollar metal cost divided by baseline dollar sales. If the AMD price of a dollar changes by $u$ and the dollar metal price by $v$, the change in dram contribution per unit of baseline dram sales, holding other costs fixed, is
+\[
+  \Delta C/(e_0 X_0)=(1+u)[1-q(1+v)]-(1-q).
+\]
+\capx{Table 9. Contribution change as a percentage of baseline sales}
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Scenario & $q=0$ & $q=25\%$ & $q=50\%$ & $q=75\%$\\\midrule
+AMD per dollar falls 10\% & $-$10.0 & $-$7.5 & $-$5.0 & $-$2.5\\
+Same FX move, metal rises 10\% & $-$10.0 & $-$9.75 & $-$9.50 & $-$9.25\\
+AMD per dollar rises 10\%, metal rises 10\% & +10.0 & +4.75 & $-$0.50 & $-$5.75\\
+\bottomrule
+\end{tabular}
+\end{center}
+Dollar input purchases offset some currency exposure. The hedge is weaker when the commodity price rises. Processing contracts, hedge positions, currency of debt, repricing clauses and payment timing can change the sign. National input and export totals cannot identify $q$.
+
+\subx{The working-capital cost of waiting}
+For a hypothetical AMD 100 million receivable financed for 90 days at the WDI 2025 annual lending rate of 13.78\%, simple carrying cost is AMD 3.40 million. Payment in 45 days would save AMD 1.70 million at the same rate. For comparison, a six-percentage-point reduction for 90 days would save AMD 1.48 million. This is illustrative arithmetic. A machinery interest subsidy need not be available on receivables.
+
+\subx{What a buyer guarantee cannot solve}
+Our earlier seven-market flow exercise required the ability to replace up to 3.05\% of each competing link's value to cover the pair's recorded imports. Excluding the US raises that threshold to 5.19\%. Existing Armenian sales in those seven would have to reach 8.57 times their recorded level. Financing may help close a timing gap. It cannot establish legal eligibility, manufacture demand or guarantee a qualified buyer.
+\secx{15 \quad RESEARCH AND POLICY}{How to evaluate the next dram of support}
+The relevant choice for the state is which constraint to pay to relax. Preserving an existing buyer can protect employment. Paying for a second qualified buyer can preserve future options. They should be scored separately. A short evaluation horizon will favour existing volume because qualification takes time.
+
+\capx{Table 10. Decision rules for a prospective evaluation}
+{\small\begin{tabularx}{\linewidth}{@{}p{1.15in}XX@{}}
+\toprule
+Objective & Outcome and comparison & What would weaken the case?\\\midrule
+Preserve capacity & Employment, hours and physical output after support. Compare initially similar applicants with different exposure. & Payments go mainly to pre-existing contracts with little change in output or retention.\\
+Broaden buyers & Count independent buyers placing a second paid order within 12 months. Compare by product and prior exposure. & New intermediaries serve the same ultimate buyer or replace existing direct sales.\\
+Reduce input risk & Test a second source for grade, delivery time, cost and verifiable origin. & A second seller uses the same smelter or critical route, leaving disruption exposure unchanged.\\
+Improve finance & Measure approval, spread, days to settlement, arrears and guarantee losses. & A subsidized loan replaces comparable commercial credit without changing the order decision.\\
+\bottomrule
+\end{tabularx}}
+\subx{Identification before estimation}
+For eligible firms facing scarce advisory capacity, randomly phase in additional certification assistance among equally eligible applicants where permitted. Preserve existing statutory benefits. Define randomization at the corporate group level to limit contamination. Compare assignment groups on repeat orders, costs, defaults and export concentration after 12 and 24 months. Report the intention-to-treat effect, attrition and spillovers. If only one firm can qualify, this design is unsuitable.
+
+For the historical policy, request the half-year reviews envisaged in Decision 98-N and secure access to customs and application microdata. Link firm, product, origin evidence, destination, declaration date, effective duty, decision date and payment. Examine pre-treatment exposure before relying on high- versus low-duty comparisons. A comparison of subsidized and unsubsidized destinations within one plant can be biased by diversion between them. Measure total firm sales alongside destination outcomes.
+
+\subx{Conclusion}
+Armenia's recovery in nominal sales was unusually concentrated. The clearest policy priority is to establish whether new commercial options survive after support ends. A geographically diverse set of invoices can still depend on a single input source, transit route or ultimate buyer.
+\secx{A \quad REPLICATION}{How to read and reproduce the evidence}
+\subx{Inputs and transformations}
+The analysis freezes a nine-market panel for 2021--25. A supplier must have positive sales in the comparison year and at least \$10 million in the prior year within those markets. We first exclude origins that belong to the importing set so domestic sales do not enter the comparison. A second specification admits those origins but still excludes self-imports. The 2021 selection test fixes the initial supplier cohort rather than screening on 2024 sales. All 23 retained origins have positive 2024 and 2025 totals.
+
+The World Bank query covers 2,520 country--year--indicator slots including missing values. We retain blanks. It spans Armenia, Azerbaijan, Belgium, China, France, Georgia, Germany, India, Italy, Kazakhstan, the Netherlands, Poland, Russia, South Korea, Spain, Türkiye, the UK, the US, the EU and the world. The last two are aggregates. WDI series codes, retrieval URLs, annual metal benchmarks and transformations are stored with the code.
+
+\subx{Reproducibility checks}
+Tests cover concentration identities, missing series, duplicate trade partners, reconciliation with world values, currency conversions, component sums, country omissions, policy windows and a stylized cost shock. Earlier modules test tariff extraction, allocation bounds and network cuts. Re-fetching public data can yield revisions. The raw-response hash also changes if the service reports different elapsed time. The replication tables provide a more useful numerical comparison.
+
+\subx{Limitations that could alter the interpretation}
+An increase in reported sales to Germany may reflect customs routing. A change in the composition of foil grades can move unit values without a comparable price change. A larger contract can be efficient and can finance investment in diversification later. Unobserved firm-specific transfer pricing and toll processing can separate trade values from operating income. No link from commercial dependence to government voting or diplomatic choice is estimated. Such a link would require independent political outcomes and credible variation in exposure.
+
+\subx{Access}
+\refx{https://github.com/HHAK1/policy-event-tracker/tree/main/research/industry}{Replication directory} \quad
+\refx{https://hhak1.github.io/policy-event-tracker/publications.html?lang=en\#industry}{Public research page}
+
+The directory contains the collection code, analysis, tests, figure source, derived CSVs and this manuscript. The preceding foil studies are retained so readers can trace the selection of products, markets and comparison windows. All computations and the writing require independent human review before journal submission.
+\secx{B \quad SOURCES}{Research and statistical references}
+\small
+\subx{Research literature}
+Amiti, M., Itskhoki, O. and Konings, J. (2014). \refx{https://doi.org/10.1257/aer.104.7.1942}{Importers, exporters, and exchange rate disconnect}. \emph{American Economic Review}, 104(7), 1942--1978.
+
+Amiti, M. and Weinstein, D. E. (2009). \refx{https://www.nber.org/papers/w15556}{Exports and financial shocks}. NBER Working Paper 15556.
+
+Das, S., Roberts, M. J. and Tybout, J. R. (2001). \refx{https://www.nber.org/papers/w8629}{Market entry costs, producer heterogeneity, and export dynamics}. NBER Working Paper 8629.
+
+Manova, K. (2008). \refx{https://www.nber.org/papers/w14531}{Credit constraints, heterogeneous firms, and international trade}. NBER Working Paper 14531.
+
+\subx{Datasets and country evidence}
+Armstat (2025). \refx{https://www.armstat.am/file/doc/99563688.pdf}{Statistical Yearbook of Armenia, Industry}, PDF p. 36. Armstat (2026). \refx{https://www.armstat.am/file/article/sv_12_25e_121.pdf}{Socio-economic situation, January--December 2025}, real sector, PDF p. 9. Both production vintages are retained.
+
+Eurostat (2026). \refx{https://ec.europa.eu/eurostat/databrowser/view/DS-045409/default/table?lang=en}{Comext DS-045409}, HS 760711, EU27, imports in euros and 100 kg converted to kilograms, 2017--25. See \refx{https://ec.europa.eu/eurostat/cache/metadata/EN/ei_et_esms.htm}{metadata, section 15.1} and the repository's \refx{https://github.com/HHAK1/policy-event-tracker/tree/main/research/eu_access}{monthly panel and validation exercise}.
+
+International Monetary Fund (2025). \refx{https://www.elibrary.imf.org/abstract/journals/002/2025/323/article-A001-en.xml}{Republic of Armenia, 2025 Article IV consultation and programme reviews}. IMF Country Report 25/323.
+
+International Monetary Fund (2026 vintage). \refx{https://fred.stlouisfed.org/data/PALUMUSDA}{Global price of Aluminum, PALUMUSDA}. Annual US dollars per metric tonne, 2017--25, distributed by FRED, Federal Reserve Bank of St. Louis.
+
+United Nations Statistics Division (2026 vintage). \refx{https://comtradeapi.un.org/}{UN Comtrade}. Annual merchandise trade, Armenia as exporter and importer, HS 760711, 7607 and 7601. Nine partner countries as import reporters for HS 760711. Source manifests in \refx{https://github.com/HHAK1/policy-event-tracker/tree/main/research/buyers/results}{buyers}, \refx{https://github.com/HHAK1/policy-event-tracker/tree/main/research/markets/results}{markets} and \refx{https://github.com/HHAK1/policy-event-tracker/tree/main/research/industry/results}{industry}.
+
+World Bank (2024). \refx{https://www.worldbank.org/en/news/factsheet/2024/11/07/armenia-trade-competitiveness-diagnostic}{Armenia Trade Competitiveness Diagnostic}. See also the \refx{https://documents1.worldbank.org/curated/en/099110524115029619/pdf/P18076418d641b0e91954b113281d9a1165.pdf}{full report}, connectivity discussion.
+
+World Bank (2026 vintage). \refx{https://databank.worldbank.org/source/world-development-indicators}{World Development Indicators}. Annual country panel 2017--25, API update 16 December 2026. Data queried for this paper on 21 December 2026.
+\secx{C \quad SOURCES}{Policy, institutional and corporate records}
+\subx{Armenian policy and corporate record}
+Republic of Armenia (2025). Export support, Decision 98-N, 23 January. \refx{https://www.arlis.am/hy/acts/202641}{Original decision}, paragraph 2 and annex paragraphs 2--3. \refx{https://www.arlis.am/hy/acts/207963}{Amendment 739-N}, 5 June, paragraphs 1--2. \refx{https://www.arlis.am/hy/acts/217541}{Consolidated text}, including December changes. Armenian originals govern.
+
+Ministry of Economy of Armenia. \refx{https://mineconomy.am/page/3652}{Export support programme} and \refx{https://mineconomy.am/en/page/2118}{Targeted Productivity Enhancement Program}. The Ministry's \refx{https://www.linkedin.com/company/ministry-of-economy-republic-of-armenia}{institutional feed}, episode 8 on Armenal, is a programme communication, not a financial disclosure.
+
+Sputnik Armenia (2026). \refx{https://am.sputniknews.ru/20260206/v-2025-godu-eksport-folgi-rusal-armenala-v-strany-es-vyros-na-31--ministr-98507432.html}{Report of the Economy Minister's press conference}, 6 February. Used only to identify the public claim being checked.
+
+RUSAL (2009). \refx{https://rusal.ru/en/press-center/press-releases/armenal_launches_full_scale_production_of_7_micron_foil/}{ARMENAL launches full-scale production of 7-micron foil}. Corporate account. UC RUSAL (2026). \refx{https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0318/2026031800130_c.pdf}{2025 consolidated results}, subsidiary schedule, PDF p. 139.
+
+\subx{Trade and regulatory record}
+WTO. \refx{https://rtais.wto.org/UI/PublicShowRTAIDCard.aspx?rtaid=910}{Armenia's EAEU accession}. European Commission. \refx{https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/armenia_en}{EU trade relations with Armenia}. EU \refx{https://eur-lex.europa.eu/eli/reg_del/2021/114/oj/eng}{Delegated Regulation 2021/114}. CN schedules \refx{https://eur-lex.europa.eu/eli/reg_impl/2020/1577/oj/eng}{2020/1577} and \refx{https://eur-lex.europa.eu/eli/reg_impl/2021/1832/oj/eng}{2021/1832}. Regulations \refx{https://eur-lex.europa.eu/eli/reg/2025/395/oj/eng}{2025/395} and \refx{https://eur-lex.europa.eu/eli/reg/2023/956/oj/eng}{2023/956}, Annex I.
+
+US Treasury (2019). \refx{https://home.treasury.gov/news/press-releases/sm592}{OFAC delisting notice}. US Department of Commerce (2021). \refx{https://www.govinfo.gov/content/pkg/FR-2021-11-12/html/2021-24859.htm}{Antidumping duty orders}, 86 FR 62790--93. US President, \refx{https://www.govinfo.gov/content/pkg/CFR-2024-title3-vol1/pdf/CFR-2024-title3-vol1-proc10522.pdf}{Proclamation 10522} (2023) and \refx{https://www.govinfo.gov/content/pkg/DCPD-202500655/html/DCPD-202500655.htm}{Proclamation 10947} (2025).
+
+\subx{Development finance}
+EBRD (2024). \refx{https://www.ebrd.com/home/news-and-events/news/2024/ebrd-eu-partner-with-acba-leasing-to-support-armenian-firms.html}{EU and ACBA LEASING partnership}. EIB (2025). \refx{https://www.eib.org/en/press/all/2025-418-eib-global-provides-eur100-million-to-support-armenian-micro-and-small-businesses}{Armenian MSME financing}, 29 October. ADB. \refx{https://www.adb.org/what-we-do/trade-supply-chain-finance-program/participating-banks}{Trade and Supply Chain Finance Program, participating banks}.
+\end{document}

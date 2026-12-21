@@ -1,0 +1,149 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=.94in,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,graphicx,array,tabularx,xcolor,hyperref,fancyhdr}
+\definecolor{ink}{HTML}{153449}
+\definecolor{pine}{HTML}{006C61}
+\definecolor{rust}{HTML}{A33E20}
+\hypersetup{colorlinks=true,urlcolor=pine,linkcolor=pine,pdftitle={Did export support preserve Armenian foil sales?},pdfauthor={Armenia Policy Watch}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily\color{pine} ARMENIA POLICY WATCH}\fancyhead[R]{\small\itshape Causal identification}\fancyfoot[L]{\footnotesize Working paper \enspace / \enspace 21 December 2026}\fancyfoot[R]{\small\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.13}
+\newcommand{\secx}[2]{\clearpage{\small\sffamily\bfseries\color{pine}#1}\par\vspace{2pt}{\LARGE\bfseries\color{ink}#2}\par\vspace{5pt}}
+\newcommand{\subx}[1]{\par\medskip{\large\bfseries\color{ink}#1}\par}
+\newcommand{\capx}[1]{\par{\small\sffamily\color{pine}\bfseries #1}\par}
+\newcommand{\note}[1]{\par{\footnotesize\color{ink}#1\par}}
+\newcommand{\refx}[2]{\href{#1}{\textbf{#2}}}
+\newcommand{\figx}[1]{\par\noindent\includegraphics[width=\linewidth]{#1.pdf}\par}
+\newcommand{\usd}{\$}
+\raggedbottom\linespread{1.105}\selectfont
+\begin{document}
+\ifdefined\pdfmapfile\pdfmapfile{+lm.map}\pdfmapfile{+cm.map}\fi
+\vspace*{.22in}
+{\small\bfseries\sffamily\color{pine} INDUSTRIAL DEPENDENCE \quad / \quad METHODS PAPER 01}\par
+{\fontsize{28}{33}\selectfont\bfseries\color{ink} Did export support preserve\\Armenian foil sales?}\par
+{\Large How much can European customs records tell us?}\par
+\vspace{8pt}\hrule\vspace{8pt}
+\subx{Abstract}
+Armenal reported AMD 1.489 billion in duty refunds in 2025. How much rolled foil would European Union importers have bought from Armenia without the programme? We examine monthly imports from 2017 through 2025. Our outcome is the combined weight entering the EU from February through December each year. It fell 15.82\% in 2025. The causal question turns on how much it would otherwise have changed.
+
+A weighted comparison that minimises the worst historical growth mismatch predicts 12.30 million kg without support. Actual shipments of 16.50 million kg exceed that benchmark by 34.14\%. But the design cannot establish even the direction of the effect. A second comparison reproduces observed shipments exactly while increasing the maximum historical mismatch by only 1.73 log points. When asked to predict 2024, before the programme, the best-fitting comparisons missed by at least 8.45 log points.
+
+\capx{What a decision maker can use}
+\begin{tabularx}{\linewidth}{@{}p{1.28in}X@{}}\toprule
+Established & The firm reported a refund and EU-recorded volumes fell. Either fact can coexist with a beneficial, harmful or negligible response.\\
+Unresolved & The estimated gap changes sign with the donor pool and calendar window. A cost per additional tonne would have an unstable denominator.\\
+Next test & Link treatment eligibility to shipment histories and separately test whether earlier access to additional export services creates repeat orders.\\\bottomrule
+\end{tabularx}
+\vfill
+\note{Exploratory working paper. The investigators had already inspected 2025 outcomes. No preregistration or peer review. AI assisted source retrieval, programming, analysis and drafting. This paper accompanies the Armenal accounts study.}
+
+\secx{01 \quad DESIGN}{Define the intervention before fitting a model}
+Decision 98-N was adopted on 23 January 2025 and took effect on 1 February. The original text covered exports from January. Amendment 739-N of 5 June moved the start of coverage to February with retrospective application [1]. A February customs entry may reflect an earlier order. A June legal amendment can change expectations even when the covered shipment window begins earlier.
+
+Our intervention is the programme as announced and administered, including its revisions. Let $Q_{25}(1)$ be EU-recorded net mass of Armenian HS 760711 shipments in February--December 2025 under this programme, and $Q_{25}(0)$ the amount in its absence with other policies in place. We target
+\[
+ \tau=100\{Q_{25}(1)/Q_{25}(0)-1\}.
+\]
+This national, product-specific outcome includes diversion from other destinations. It does not isolate a factory, profits, total production or jobs. The firm's note 8 gives evidence of participation [2]. The amount itself can increase when sales increase. Regressing exports on reimbursements would build reverse causation into the analysis.
+
+\subx{Constructing the comparison}
+Eurostat Comext reports imports into the constant EU27 geography [3]. Of 19 previously selected origins, Armenia and ten alternatives report positive mass and euro values in each of 96 months through 2024. The retained alternatives are Switzerland, China, Indonesia, India, Japan, South Korea, Malaysia, Norway, Türkiye and the United States. The rule uses no 2025 observations. A complete series does not guarantee similar commercial conditions.
+
+For each year sum the same eleven months. Define annual growth $g_{it}=\log Q_{it}-\log Q_{i,t-1}$. A comparison predicts the unobserved 2025 outcome by applying a weighted geometric mean of donor growth factors to Armenia's 2024 volume. The seven growth changes through 2024 discipline the weights.
+
+\subx{What has to be true}
+Armenian shipments in 2024 must be unaffected by anticipation. Other suppliers must be unaffected by Armenia's programme. Conditional on the chosen weights, Armenia's untreated growth must continue to track their growth. Competition for the same orders, changes in customs routing, input restrictions and product-specific shocks can all violate these conditions. Ten donors and seven growth observations also allow considerable flexibility.
+
+\secx{02 \quad PARTIAL IDENTIFICATION}{How good must the historical match be?}
+Let $a_t$ denote Armenian growth and $x_t$ the vector of donor growth. We restrict weights to sum to one, with each between zero and 0.30. This exploratory cap requires at least four donors. For a tolerance $e$, define
+\[
+ W(e)=\{w:\ \mathbf 1'w=1,\ 0\leq w_j\leq0.30,\
+ |a_t-x_t'w|\leq e\quad (2018\leq t\leq2024)\}.
+\]
+We first minimise $e$ by linear programming. At the smallest feasible tolerance, $e^*=0.015305$, all optimal weights give the same 2025 forecast to reported precision. The estimate conditional on exact continuation is $100[\exp(a_{25}-x_{25}'w)-1]$. A log point in this paper equals 0.01 log units.
+
+\figx{paths}
+\capx{Figure 1. Observed Armenian growth minus the weighted comparison}
+\note{The shaded year is the policy year. The second line deliberately uses the 2025 outcome to find the best historical match compatible with a zero gap. It is a sensitivity calculation, not an independent forecast.}
+
+\subx{Two explanations of the same observations}
+At the optimum, South Korea, China and Malaysia receive 29.8\%, 28.5\% and 25.0\% respectively. The zero-gap calculation adds $x_{25}'w=a_{25}$ and minimises historical error again. It puts 5.5\% on Malaysia and 21.2\% on Norway. Its maximum mismatch is 3.26 log points. Thus allowing another 1.73 log points makes zero feasible. Readers can inspect both weight vectors and recompute each yearly residual from the replication tables.
+
+\secx{03 \quad SENSITIVITY}{Where does the sign disappear?}
+At each tolerance, minimise and maximise $x_{25}'w$ over $W(e)$. The percentage gap decreases monotonically with the prediction, so these two linear programmes deliver the endpoints under exact continuation. Convexity ensures that every intermediate gap is attainable.
+
+\figx{frontier}
+\capx{Figure 2. Feasible 2025 gaps as the historical fit requirement loosens}
+\note{The band reflects a choice of admissible comparisons. It has no sampling confidence level. The vertical line solves the zero-gap constraint directly. Each point on the grid refits both endpoints.}
+
+\subx{Allowing the untreated path to drift}
+Suppose untreated growth in 2025 could depart from the weighted comparison by $u$ with $|u|\leq e$. Then the log effect equals $a_{25}-x_{25}'w-u$. Subtract $e$ from the lower log endpoint and add it to the upper endpoint before exponentiating. This restriction is illustrative. No probability is assigned to it.
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}\toprule
+Maximum historical error & Exact continuation & With drift\\\midrule
+1.53 log points & +34.1\% & +32.1 to +36.2\%\\
+4.03 log points & $-$9.5 to +45.4\% & $-$13.1 to +51.3\%\\
+8.45 log points & $-$20.8 to +55.8\% & $-$27.2 to +69.5\%\\\bottomrule
+\end{tabular}
+\end{center}
+\note{Table 1. The middle row adds 2.5 log points. The last uses the smallest absolute 2024 prediction miss among exact historical matches. This is a stress scale, without guaranteed future coverage.}
+
+\secx{04 \quad FALSIFICATION}{Would we have found an effect before support?}
+For each pseudo-policy year, retain the same donor universe, drop all growth observations from that year onward from training and recover the forecast range from the best historical matches. These are retrospective tests. The completeness screen still uses data through 2024. A single fitted vector chosen arbitrarily among equally good ones would conceal the ambiguity.
+\capx{Table 2. Actual volumes relative to best-fitting forecasts}
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+Year & Training changes & Lower gap & Upper gap\\\midrule
+2021&3&$-$21.46\%&+26.71\%\\
+2022&4&$-$36.59\%&+30.29\%\\
+2023&5&$-$16.43\%&+5.80\%\\
+2024&6&$-$21.37\%&$-$8.10\%\\
+2025 programme&7&+34.14\%&+34.14\%\\\bottomrule
+\end{tabular}
+\end{center}
+In 2024 every exact match through 2023 overpredicted Armenia's volume. Even the nearest forecast was 21.33 million kg against 19.60 million observed. A perfect historical fit therefore failed to prevent a false signal in the last pre-programme year. The error converted to log points is $-100\log(1-0.08105)\simeq8.45$.
+
+\subx{Which observations carry the result?}
+Malaysia's shipments fell from 3.25 million to 0.74 million kg. A comparison heavily exposed to that decline predicts a low Armenian volume. Refitting without Malaysia gives a gap of $-$4.47\%. This is the only one of ten single-origin exclusions to reverse the sign. Omitting November from every year gives $-$0.65\%. Including January gives $-$2.31\% and changes the time window being evaluated.
+
+Equal weights yield $-$5.44\% and pooled donor tonnage yields $-$13.03\%. Neither benchmark was selected for historical fit. The 57 specifications also include ten donor-as-target exercises. Their fit quality varies widely. No credible random allocation of the Armenian programme across countries exists, so we do not convert their ranks into a significance test.
+
+\subx{Decision}
+The sign depends on assumptions that fail a meaningful historical prediction check. We cannot conclude that the refund preserved exports or that it failed. No confidence interval, causal point estimate or fiscal return is claimed.
+
+\secx{05 \quad NEXT EMPIRICAL TEST}{What could change the conclusion?}
+\subx{Reconstruct the assignment rule}
+Request monthly customs declarations, including zero-trade months constructed from a pre-policy universe of active exporters and destinations. Link stable enterprise and buyer identifiers, product code, origin certification, contract date, effective duty, claim status, payment date and amount. Preserve refusals and eligible firms that never applied. Record the May input-duty measure separately. Obtain missing-data and linkage rates by eligibility.
+
+Define predicted exposure from statutory rules and duty schedules frozen before announcement, excluding any realised 2025 shipment or receipt from the definition. Look for comparable products with different pre-existing duties sold by the same firms across eligible and ineligible destinations. Estimate a panel model for kilograms with a log conditional mean,
+\[
+ E[Q_{fpdt}\mid X]=\exp(\alpha_{fpd}+\lambda_{fpt}+\mu_{dt}
+ +\beta E_{fpd}\,Post_t).
+\]
+Here $f,p,d,t$ index firm, product, destination and month. The fixed effects absorb persistent relationships, firm-product supply shocks and common destination demand. Before estimation, check that exposure has residual variation and comparable pre-trends. Test leads, omit the announcement period, inspect influence by firm, and assess policy-level clustering. A single dominant firm or one independent destination bloc can defeat inference. If orders shift between markets, this design addresses relative allocation. It cannot identify the national effect without further restrictions.
+
+\subx{Randomly phase in additional assistance}
+Where demand exceeds available advisory capacity, invite eligible corporate groups to a lottery for early access to extra certification advice, retaining statutory benefits for everyone. Before assignment, freeze the applicant list, stratify by baseline exports and sector, record the lottery seed and publish the analysis plan. Specify as primary outcome two shipments within twelve months of assignment to the same buyer absent in the preceding 24 months, measured for every group including non-users. Assign delayed access after measurement.
+
+Estimate the intention-to-treat difference within strata weighted by group counts. Use randomisation inference respecting the lottery and report attrition bounds. Calculate power from baseline repeat-order rates and the actual number of independent groups before launch. This would test the offer of advice. It cannot recover the historical refund effect. No lottery has been conducted.
+
+\secx{A \quad SOURCES AND REPLICATION}{Evidence and audit trail}
+\subx{Sources}
+[1] Government of Armenia (2025). \refx{https://www.arlis.am/hy/acts/202641}{Decision 98-N}, 23 January, operative paragraphs 2 and 4 and programme annex. \refx{https://www.arlis.am/hy/acts/207963}{Amendment 739-N}, 5 June. Armenian originals.
+
+[2] Armenal CJSC (2026). \refx{https://gorcntac.am/pages/report?id=3025}{Financial statements for 2025 and independent auditor's report}, note 8, PDF page 30. The disclosed amount is company-wide. No payment is allocated here to a particular EU shipment.
+
+[3] Eurostat, Comext. \refx{https://ec.europa.eu/eurostat/databrowser/view/ds-045409/default/table?lang=en}{DS-045409}, monthly EU27\_2020 imports, HS 760711, net mass and value, 2017--25. Provider update recorded in the extract on 16 December 2026. \refx{https://ec.europa.eu/eurostat/cache/metadata/EN/ei_et_esms.htm}{Trade metadata}. The replication bundle includes the query, raw response fingerprint and decoded monthly data.
+
+[4] Abadie, A. (2021). \refx{https://doi.org/10.1257/jel.20191450}{Using Synthetic Controls: Feasibility, Data Requirements, and Methodological Aspects}. Journal of Economic Literature 59(2), 391--425.
+
+[5] Rambachan, A. and Roth, J. (2023). \refx{https://doi.org/10.1093/restud/rdad018}{A More Credible Approach to Parallel Trends}. Review of Economic Studies 90(5), 2555--2591.
+
+\subx{Methodological scope}
+The study borrows the idea of convex comparison weights from [4] and sensitivity to violations of trend restrictions from [5]. We solve a deterministic growth-matching problem with maximum absolute error. We do not implement the sampling procedure of [5]. Donor choice, window, slack grid and cap are exploratory. This analysis reuses the data of the \refx{https://github.com/HHAK1/policy-event-tracker/tree/main/research/industry}{prior industrial policy paper}.
+
+\subx{Replication}
+The \refx{https://github.com/HHAK1/policy-event-tracker/tree/main/research/identification}{research directory} gives exact commands, weights, unrounded-input calculations and tests. The low and high labels in weights.csv correspond to the percentage gap. The zero row is an explicit feasible witness. The first figure uses annual growth residuals, while the second exponentiates only the final-year residual. Reported ranges condition on the data vintage and the model class.
+\end{document}

@@ -16,9 +16,31 @@ details{border-block:1px solid #c6d1cc;padding:16px 0;margin:20px 0}summary{curs
 th,td{padding:10px 12px;border-bottom:1px solid #c6d1cc}tbody th{text-align:left;font-weight:500}td{white-space:nowrap}thead{background:#e5efeb}table{font-size:15px}
 :is(#resilience,#buyers) label{display:block;margin:12px 0;font-size:14px}:is(#resilience,#buyers) select{display:block;width:100%;padding:7px;background:white;color:#142f38;font:inherit;border:0;border-radius:4px}:is(#resilience,#buyers) figure{min-width:0}:is(#resilience,#buyers) figure p{margin:13px 0 4px}.coverage{background:#405b66;height:10px;margin:6px 0}.coverage i{display:block;height:100%;background:#76d5c0}#rbar2{background:#ffc680}
 </style></head>
-<body><nav><a href="./" data-home>ARMENIA POLICY WATCH</a><a href="#mining" data-hy="ԶՊՄԿ">Zangezur</a><a href="#industry" data-hy="Արմենալ">Armenal</a><a href="#shift" data-hy="Շուկաների փոփոխություն">Market shifts</a><a href="#buyers" data-hy="Մրցակցություն">Competition</a><a href="#resilience" data-hy="Շուկաների կորուստ">Market losses</a><a href="#mirrors" data-hy="Առևտրային կապեր">Trade networks</a><a href="#eu-pilot" data-hy="ԵՄ ներմուծում">EU imports</a><a href="#note" data-hy="Վերլուծություն">Research note</a><a href="#agenda" data-hy="Ծրագիր">Agenda</a><a href="?lang=en" lang="en">EN</a><a href="?lang=hy" lang="hy">ՀԱՅ</a></nav>
+<body><nav><a href="./" data-home>ARMENIA POLICY WATCH</a><a href="#identification" data-hy="Ազդեցություն">Impact</a><a href="#mining" data-hy="ԶՊՄԿ">Zangezur</a><a href="#industry" data-hy="Արմենալ">Armenal</a><a href="#shift" data-hy="Շուկաների փոփոխություն">Market shifts</a><a href="#buyers" data-hy="Մրցակցություն">Competition</a><a href="#resilience" data-hy="Շուկաների կորուստ">Market losses</a><a href="#mirrors" data-hy="Առևտրային կապեր">Trade networks</a><a href="#eu-pilot" data-hy="ԵՄ ներմուծում">EU imports</a><a href="#note" data-hy="Վերլուծություն">Research note</a><a href="#agenda" data-hy="Ծրագիր">Agenda</a><a href="?lang=en" lang="en">EN</a><a href="?lang=hy" lang="hy">ՀԱՅ</a></nav>
 <main><header><h1 data-hy="Հետազոտություններ և հրապարակումներ">Research &amp; publications</h1>
 <p data-hy="Ինչպե՞ս կարող է Հայաստանը պահպանել իր տնտեսական ընտրության հնարավորությունները, երբ փոխվում են առևտրի կանոնները կամ կարևոր շուկաները դառնում են դժվար հասանելի։">How can Armenia keep its economic options open when trade rules change or a major market becomes harder to reach?</p></header>
+<article id="identification">
+<p class="meta" data-hy="Պատճառահետևանքային վերլուծություն · 21 դեկտեմբերի 2026 թ․ · Գրախոսված չէ">Causal identification · 21 December 2026 · Working paper · Not peer reviewed</p>
+<h2 data-hy="Արտահանման աջակցությունն օգնե՞ց պահպանել հայկական փայլաթիթեղի վաճառքը">Did export support preserve Armenian foil sales?</h2>
+<div class="grid"><div>
+<p data-hy="2025 թ․ փետրվարից դեկտեմբեր ԵՄ երկրները Հայաստանից ներմուծեցին 16,50 մլն կգ գլանված փայլաթիթեղ՝ 15,8%-ով պակաս, քան մեկ տարի առաջ։ Առանց աջակցության անկումն ավելի մե՞ծ կլիներ։">EU imports of Armenian rolled foil fell 15.8% to 16.50 million kg in February–December 2025. Would they have fallen further without the refund programme?</p>
+<p data-hy="Նախորդ տարիներին Հայաստանի ցուցանիշներին ամենամոտ համեմատական խմբի կանխատեսումը 12,30 մլն կգ է։ Սակայն 2024 թ․ տվյալները մոդելից թաքցնելիս ամենամոտ համընկնումներից յուրաքանչյուրն իրական ծավալից բարձր կանխատեսում տվեց։ Դեռ չենք կարող որոշել ազդեցության ուղղությունը։">The closest historical match predicts 12.30 million kg. But when we held back 2024, every best-fitting comparison overpredicted shipments that year. The available data cannot establish whether the programme raised or lowered exports.</p>
+</div><figure>
+<figcaption data-hy="Փոխեք համեմատության պայմանները">Change the comparison</figcaption>
+<label for="causalSpec" style="display:block;margin:18px 0 6px;font-size:14px" data-hy="Համեմատության տարբերակ">Benchmark</label>
+<select id="causalSpec" style="width:100%;font:inherit;font-size:15px;padding:10px;border-radius:4px;background:white;color:#153449">
+<option value="fit" data-hy="Ամենամոտ պատմական համընկնում">Closest historical fit</option>
+<option value="noMY" data-hy="Առանց Մալայզիայի">Exclude Malaysia and refit</option>
+<option value="zero" data-hy="Զրոյական շեղման ստուգում">Best fit with zero gap</option>
+<option value="relax" data-hy="Թույլատրել 2,5 լրացուցիչ լոգարիթմական կետ">Allow 2.5 extra log points</option>
+</select>
+<div aria-live="polite">
+<p data-hy="Կանխատեսվող ծավալը՝ մլն կգ">Forecast in million kg</p><strong id="causalKg" style="font-size:26px">12.30</strong>
+<p data-hy="Փաստացի ծավալի շեղումը կանխատեսումից">Observed volume relative to forecast</p><strong id="causalGap" style="font-size:26px;color:#7ce6cb">+34.14%</strong></div>
+<small data-hy="Սրանք մոդելային համեմատություններ են։ Զրոյական շեղման ստուգման համար միտումնավոր օգտագործվում է 2025 թ․ արդյունքը։ Միջակայքը ցույց է տալիս թույլատրելի մոդելների տարբերությունները։">These are model comparisons. The zero-gap check deliberately uses the 2025 result. Ranges show variation across admissible models and have no statistical confidence level.</small>
+</figure></div>
+<div class="links"><a href="https://github.com/HHAK1/policy-event-tracker/raw/refs/heads/main/research/identification/Armenia_Causal_Identification.pdf" data-hy="Աշխատանքը՝ անգլերեն (PDF)">Read the paper (PDF)</a><a href="https://github.com/HHAK1/policy-event-tracker/tree/main/research/identification" data-hy="Կոդ և կշիռներ">Code and weights</a><a href="#industry" data-hy="Արմենալի հաշվետվությունները">Armenal accounts study</a></div>
+</article>
 <article id="mining">
 <p class="meta" data-hy="Հանքարդյունաբերություն · 21 դեկտեմբերի 2026 թ․ · Գրախոսված չէ">Mining and public finance · 21 December 2026 · Working paper · Not peer reviewed</p>
 <h2 data-hy="Ինչո՞ւ ավելացան ԶՊՄԿ-ի դրամական հոսքերը">Why did operating cash rise at Zangezur?</h2>
@@ -236,4 +258,16 @@ function updateNetwork(){
 }
 for(const id of ['ny','nd','nc'])document.getElementById(id).addEventListener('change',updateNetwork);
 updateNetwork();
+
+function updateIdentification(){
+ const cases={"fit": [12.301337514000652, 12.301337514000407, 34.144518685, 34.144518685], "noMY": [17.273870862555775, 17.273870862556052, -4.47091951, -4.47091951], "zero": [16.50157, 16.50157, 0, 0], "relax": [11.352009393212574, 18.23207906541654, -9.491561874, 45.362547091]};
+ const [lo,hi,a,b]=cases[document.getElementById('causalSpec').value]||cases.fit;
+ const fmt=v=>v.toFixed(2).replace('.',lang==='hy'?',':'.');
+ const percent=v=>(v>0?'+':'')+fmt(v)+'%';
+ const range=(x,y)=>x===y?x:x+' – '+y;
+ document.getElementById('causalKg').textContent=range(fmt(lo),fmt(hi));
+ document.getElementById('causalGap').textContent=range(percent(a),percent(b));
+}
+document.getElementById('causalSpec').addEventListener('change',updateIdentification);
+updateIdentification();
 </script></body></html>

@@ -1,0 +1,172 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=.94in,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,graphicx,array,tabularx,xcolor,hyperref,fancyhdr}
+\definecolor{ink}{HTML}{153449}
+\definecolor{pine}{HTML}{006C61}
+\definecolor{rust}{HTML}{A33E20}
+\hypersetup{colorlinks=true,urlcolor=pine,linkcolor=pine,pdftitle={Was the expansion additional?},pdfauthor={Armenia Policy Watch}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily\color{pine} ARMENIA POLICY WATCH}\fancyhead[R]{\small\itshape Development finance and production}\fancyfoot[L]{\footnotesize Working paper \enspace / \enspace 22 December 2026}\fancyfoot[R]{\small\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.13}
+\newcommand{\secx}[2]{\clearpage{\small\sffamily\bfseries\color{pine}#1}\par\vspace{2pt}{\LARGE\bfseries\color{ink}#2}\par\vspace{5pt}}
+\newcommand{\subx}[1]{\par\medskip{\large\bfseries\color{ink}#1}\par}
+\newcommand{\capx}[1]{\par{\small\sffamily\color{pine}\bfseries #1}\par}
+\newcommand{\note}[1]{\par{\footnotesize\color{ink}#1\par}}
+\newcommand{\refx}[2]{\href{#1}{\textbf{#2}}}
+\newcommand{\figx}[1]{\par\noindent\includegraphics[width=\linewidth]{#1.pdf}\par}
+\newcommand{\usd}{\$}
+\raggedbottom\linespread{1.105}\selectfont
+\begin{document}
+\ifdefined\pdfmapfile\pdfmapfile{+lm.map}\pdfmapfile{+cm.map}\fi
+\vspace*{.22in}
+{\small\bfseries\sffamily\color{pine} INDUSTRIAL DEPENDENCE \quad / \quad METHODS PAPER 02}\par
+{\fontsize{28}{32}\selectfont\bfseries\color{ink} Was the expansion additional?}\par
+{\Large Evaluating development finance at Armenia's Kajaran mine}\par
+\vspace{8pt}\hrule\vspace{8pt}
+\subx{Abstract}
+On 25 June 2026 the Eurasian Development Bank (EDB) announced a USD 120 million credit line for the Zangezur Copper Molybdenum Combine (ZCMC). The company had already described an expansion plan, announced public hearings and reported assembly of new haul trucks. What changed because this lender participated?
+
+We separate two effects. The bank may accelerate investment or change its cost. Equipment can separately alter production. An engineering improvement could occur even if a different bank would have funded the same upgrade. The records examined establish a financing agreement and prior planning. They do not establish which investments depended on that agreement.
+
+Using 2023--2025 company data, we find that dry ore treated rose 1.53\% in 2025, while dry copper concentrate output rose 11.63\%. Company energy use per dry tonne of ore increased 8.65\%, compared with 0.50\% per wet tonne of concentrate. These differences affect the choice of outcome for evaluating the investment.
+
+\capx{Two decisions before estimating effects}
+\begin{tabularx}{\linewidth}{@{}p{1.4in}X@{}}\toprule
+Financing & Obtain the last plan before substantive lender discussions and trace each project package to its alternatives, drawdowns and commissioning date.\\
+Operations & Map shared production resources before selecting comparisons. The proposed paired design is feasible only if enough independent units can receive upgrades in random order.\\\bottomrule
+\end{tabularx}
+\vfill
+\note{Armenia Policy Watch. Exploratory working paper and proposed analysis plan, 22 December 2026. AI assisted source retrieval, coding, analysis and drafting. No preregistration, field experiment or peer review. Simulations describe hypothetical designs only.}
+
+\secx{01 \quad CHRONOLOGY}{The project predates the announcement}
+The relevant counterfactual is the investment path under the best financing available to ZCMC without the EDB. A comparison with no investment at all would attribute every previously planned expansion to the new lender.
+
+\capx{Table 1. Evidence available before and at the public announcement}
+\begin{tabularx}{\linewidth}{@{}p{.89in}XX@{}}\toprule
+Date & Public record & Limit on attribution\\\midrule
+End 2025 & Group capital commitments of AMD 26.40 billion for equipment, spares, services and intangibles [1, p. 37]. & The aggregate covers multiple contracts. The share overlapping the EDB project is unknown.\\
+6 Mar 2026 & Management described plans to increase processing capacity to 30 million tons and later 40 million [2]. & These are ambitions. No comparable dry-weight basis or binding date is given.\\
+13 Mar & Notice scheduled April hearings on proposed changes to production volumes and the mining area [3]. & Consultation does not establish approval or commissioning.\\
+8 Jun & ZCMC reported that assembly of new 180-ton trucks was complete [4]. & Earlier equipment activity is documented. Funding source and inclusion in the EDB package remain unknown.\\
+25 Jun & EDB announced a signed USD 120 million non-revolving credit line for increased ore processing [5]. & A facility ceiling does not measure disbursements, concessional value or additional output.\\\bottomrule
+\end{tabularx}
+
+\subx{Why the public date is insufficient}
+The first credible commitment could have affected procurement before the public announcement. Conversely a signed line might stay unused. Record first contact, credible financing assurance, execution, each drawdown and industrial acceptance separately. Do not treat an April consultation as evidence that the bank had no role, or code every month after June as operational exposure.
+
+There is one treated enterprise. Commodity prices affect internal cash, credit demand and production together. Matching other mines on copper prices alone leaves differences in ore quality, stripping, transport and capital plans. We therefore do not estimate a loan coefficient from three annual observations.
+
+\secx{02 \quad PHYSICAL BASELINE}{More concentrate or more ore?}
+\capx{Table 2. ZCMC operating records before the announced facility}
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+&2023&2024&2025\\\midrule
+Ore treated, million dry tonnes&21.434&22.333&22.674\\
+Copper concentrate, dry tonnes&184,578&166,778&186,179\\
+Molybdenum concentrate, dry tonnes&20,340&15,507&13,390\\
+Combined wet concentrate, tonnes&225,042&199,934&219,467\\
+Energy, thousand GJ&3,023&3,125&3,448\\
+Regular employees, FTE&4,666&4,654&4,828\\\bottomrule
+\end{tabular}
+\end{center}
+\note{Source [6], PDF pp. 46 and 72. We use a single reporting vintage for all three years. The 2024 ore figure agrees with [7], PDF p. 75. Concentrate production differs from sales. Dry concentrate is not pure metal.}
+
+\subx{An exact decomposition}
+Write concentrate output as $C=Qr$, with $Q$ dry ore treated and $r$ tonnes of dry concentrate per dry tonne treated. Using arithmetic means of the two periods,
+\[
+ C_1-C_0=\bar r(Q_1-Q_0)+\bar Q(r_1-r_0).
+\]
+The symmetric calculation splits the interaction equally. Of the 19,401 extra dry tonnes of copper concentrate in 2025, 2,675 correspond to higher ore throughput and 16,726 to the changed output ratio. For molybdenum the corresponding terms are $+219$ and $-2,337$ tonnes. Higher processing volume coincided with less molybdenum concentrate.
+
+\subx{Why this matters for the bank}
+Only 13.8\% of the increase in copper concentrate corresponds to processing more ore at the average ratio. Neither term identifies a causal contribution. Ore grade, concentrate specifications, stock movements and recovery could all move the ratio. Metallurgical recovery requires contained metal in the feed and in the product, measured over matched periods.
+
+The bank's stated purpose makes dry ore processed a natural physical outcome. Annual throughput also depends on operating hours. A plant can process more by working longer, even when its hourly rate falls. Record annual tonnes and tonnes per scheduled hour together.
+
+\secx{03 \quad RESOURCE USE}{A denominator can change the verdict}
+\figx{energy}
+\capx{Figure 1. Year-on-year change in 2025, percent}
+\note{Calculated from [6]. Energy is measured across the reporting boundary of the company. Neither ratio measures mill electricity efficiency in isolation.}
+
+The company used an additional 322,351 GJ in 2025. Applying the same decomposition to $E=Q(E/Q)$ attributes 49,820 GJ arithmetically to ore volume and 272,531 GJ to energy per dry tonne. Diesel alone increased by 222,218 GJ, equivalent to 68.9\% of total net energy growth. Purchased electricity increased too, while higher electricity sales reduced the net total. The company links diesel demand to heavy transport, waste rock and topsoil movements [6, PDF p. 46].
+
+Wet concentrate grew almost as quickly as energy use. On that denominator, intensity moved from 15.63 to 15.71 GJ per tonne. On dry ore, it moved from 139.94 to 152.05 MJ per tonne. The first ratio is useful for describing energy per unit of product. The second captures the company-wide burden per tonne processed. Neither establishes that the new equipment raised costs.
+
+\subx{A series we exclude}
+The water withdrawal footnote [6, PDF p. 71] records a change from actual withdrawals to permit-based calculations beginning in the second quarter of 2024. The annual 2024 observation therefore combines methods. We preserve the reported totals for audit and exclude them from growth comparisons. Request intake-level readings, missing-meter dates and a period with both measurement methods before evaluating water efficiency.
+
+\secx{04 \quad FINANCING}{What would ZCMC have built anyway?}
+Fix the evaluation horizon at 24 months from the earliest documented binding commitment. Freeze the scope of eligible assets and a common price basis before inspecting outcomes. Count installed assets once, at constant baseline prices, irrespective of how much cash has been drawn. Record advances and unfinished work separately.
+
+\subx{Reconstruct the alternative}
+Start with the last approved capital plan before substantive EDB negotiations. Preserve revision dates, conditional approvals and cancellation clauses. Link each package to procurement orders, bank statements, acceptance certificates and alternative credit offers. Check whether a substitute lender could offer the necessary currency, maturity and collateral terms. An approved budget alone does not establish that the firm could execute it.
+
+Denote the observed value of completed assets by $W_H$. Let $C_H$ be completion value under alternative financing, including internal funding and feasible deferrals. If the evidence supports $L_H\le C_H\le U_H$, additional investment satisfies
+\[
+  W_H-U_H\ \le\ \Delta_H=W_H-C_H\ \le\ W_H-L_H .
+\]
+Build the limits from jointly feasible schedules. Two packages cannot both draw the same available liquidity. Include displacement of other investments in a separate firm-wide calculation. Publish the evidence for every restriction and recompute after relaxing each disputed assumption.
+
+\subx{How to read the interval}
+Only a positive lower bound supports extra completed investment under all admitted scenarios. If zero remains feasible, report uncertainty. Without defensible restrictions leave the interval unestimated. The reviewed public information does not yet support numerical bounds.
+
+Earlier delivery can matter even when final capacity is unchanged. Compare monthly cumulative installed capacity through month 24 and again at month 48 to distinguish acceleration from a lasting scale difference. Separately compare the present cost of matched credit offers, including fees, guarantees and currency risk. Neither a drawdown nor a cheaper loan establishes incremental production.
+
+\secx{05 \quad OPERATIONS}{Can machines serve as comparisons?}
+Consider a nonessential upgrade for which engineers certify that either installation date is safe, lawful and operationally acceptable. Exclude mandatory safety and environmental changes from any delay. The following proposal requires the operator's agreement.
+
+\subx{Map interference first}
+Represent candidate units as vertices. Join units if upgrading one could change another's output through shared ore queues, dispatch, mobile crews, power constraints or downstream bottlenecks. Validate edges against shift logs and engineering diagrams. A truck freed by an upgrade can be reassigned to a comparison line, contaminating its outcome.
+
+Collapse connected components before assignment. Recheck links at that level and repeat with uncertain edges included. A single connected plant supplies no internal comparison under this rule. The actual network remains unknown. Absence of recorded links requires engineering verification.
+
+\subx{Lock the comparison}
+Match independent components on historical throughput, feed grade and planned maintenance. Within each pair independently assign one component by fair coin to early installation. Defer the other until follow-up ends. Archive the roster, assignment record and analysis plan before implementation. Use common 12-week windows immediately before and after the scheduled start. Keep commissioning downtime and delays in the assigned arm.
+
+For component $i$, let $r$ be dry tonnes processed divided by scheduled hours fixed before assignment. Define $d_i=\log(r_{i,after}/r_{i,before})$. Across $K$ pairs report
+\[
+ T=K^{-1}\sum_{k=1}^K (d_{k,early}-d_{k,late}),\qquad 100(\exp(T)-1).
+\]
+This gives equal weight to pairs and measures assignment to earlier installation. Report raw throughput too. If a rate is zero or missing, flag failure of the log endpoint, retain all rows and report observed levels and missingness. Avoid adjusting for realised uptime or feed allocation, which the intervention could change.
+
+\note{Following paired cluster design principles [8], compare $|T|$ with all $2^K$ within-pair swaps, counting ties. This tests the sharp null of no assignment effect anywhere. Ordinary managerial scheduling does not justify this test.}
+
+\secx{06 \quad DESIGN SIMULATION}{How much independent variation is enough?}
+With five independent pairs the two most extreme assignments alone occupy $2/2^5=6.25\%$ of the randomisation distribution. A two-sided 5\% test cannot reject. Adding weeks can improve measurement but leaves the number of possible assignments unchanged.
+
+\figx{power}
+\capx{Figure 2. Simulated rejection rates under a hypothetical rollout}
+For each cell we draw 5,000 sets of independent pair contrasts from a normal distribution with mean $\log(1+g)$ and standard deviation $s$. We enumerate all sign assignments for each set and reject at $p\le .05$. The grid spans $g=0,5,10,15\%$, $s=.05,.10,.20$ and 4, 5, 6, 8, 10 or 12 pairs. Seed 20261222. Maximum Monte Carlo standard error is 0.71 percentage points per cell.
+
+At $g=10\%$ and $s=.10$, estimated power rises from 32.18\% at six pairs to 84.60\% at twelve. Doubling dispersion reduces the latter to 32.46\%. Halving the gain instead reduces it to 32.86\%. The site data provide no estimate of this dispersion.
+
+\subx{A feasibility decision}
+Use historical placebo windows to estimate the distribution of paired changes before choosing a sample. Specify the smallest worthwhile gain with engineers. If plausible assumptions give low power, publish a monitoring study and seek independent sites for a future experiment. No count in this simulation describes the actual mine.
+
+\secx{07 \quad REPLICATION}{What evidence would change the conclusion?}
+\begin{tabularx}{\linewidth}{@{}p{1.18in}X@{}}\toprule
+Claim & Minimum evidence for reassessment\\\midrule
+More investment & Dated plans, feasible alternative offers, reconciled asset ledger and a positive lower bound after allowing for substitution.\\
+Faster delivery & Commissioning records ahead of the fastest credible alternative after accounting for permits and equipment lead times.\\
+Higher throughput & Independent units, valid assignment, complete scheduled hours and reconciled dry tonnes. Check for diversions between units.\\
+Public benefit & Incremental fiscal receipts, employment, safety and measured environmental costs relative to the alternative. Company output alone is insufficient.\\\bottomrule
+\end{tabularx}
+
+\subx{Sources and replication record}
+Click each source label for the underlying document. Company reports describe the operator's own measurements. The lender announcement documents the facility. Neither supplies a comparison group.
+
+\begingroup\small
+[1] \refx{https://www.zcmc.am/upload/iblock/708/il5gl2al2oaq1duv7ld5rlwqflchh4h3/ZCMC_Consolidated-FS_2025.pdf}{ZCMC. Consolidated financial statements, 2025. Capital commitments, p. 37.}\par
+[2] \refx{https://www.zcmc.am/en/news/la-times-khudoliy/}{ZCMC. Management interview on expansion plans, 6 March 2026.}\par
+[3] \refx{https://www.zcmc.am/en/news/-13-03-2026/}{ZCMC. Notice of public hearings, 13 March 2026.}\par
+[4] \refx{https://www.zcmc.am/en/news/-08-06-2026/}{ZCMC. Assembly of new haul trucks, 8 June 2026.}\par
+[5] \refx{https://eabr.org/en/press/detail/eabr-podderzhit-uvelichenie-dobychi-i-pererabotki-rudy-na-zangezurskom-medno-molibdenovyy-kombinate-/}{Eurasian Development Bank. ZCMC mining and processing credit line, 25 June 2026.}\par
+[6] \refx{https://www.zcmc.am/upload/iblock/214/athygjzyz34z22rzw28l1fjz8b07nstj/Sustainability-Report_2025.pdf}{ZCMC. Sustainability Report 2025. Energy, water and production, PDF pp. 46, 71--72.}\par
+[7] \refx{https://www.zcmc.am/upload/iblock/4fd/egp4n70vh2z522dgh1qc4zp6vpx5qga0/Sustainability_report_2024_eng.pdf}{ZCMC. Sustainability Report 2024. Production cross-check, PDF p. 75.}\par
+[8] \refx{https://doi.org/10.1214/08-STS274}{Imai, K., King, G. \& Nall, C. (2009). The essential role of pair matching in cluster-randomized experiments, with application to the Mexican Universal Health Insurance Evaluation. Statistical Science, 24(1), 29--53.}\par
+\endgroup
+\vfill
+\note{The replication directory contains transcription checks, decomposition tables, all 72 simulation cells, graph screening and randomisation code. Empty templates indicate that no operational microdata have been supplied.}
+\end{document}

@@ -1,0 +1,6 @@
+# Destination switching after a change in EU market access
+Exploratory extension, 21 December 2026. The EU outcomes for 2021–22 are known from the pilot. No preregistration or treatment effect is claimed.
+
+Use the same six HS6 products as the EU pilot. Obtain Armenian-reported gross export values (current USD) by destination and world, 2017–25. Compare 2021 with 2022 and 2025, and 2019 with 2025 to check baseline dependence. Hold EU27 membership fixed. A change in the share going to the EU may reflect other markets growing. Report absolute flows, country-level concentration, and the share of destination weights that would have to move to reproduce the later composition (half the L1 distance). Distinguish redistribution among EU members from a shift outside the EU. Quantify whether increases elsewhere coincide with falls in EU sales. Do not equate aggregate changes with firm substitution.
+
+Missing destinations and special categories: retain an explicit unassigned residual from world totals. Require the distribution to reconcile and bound uncertainty using unassigned mass. No inference of absent individual trade lanes as structural zeros. Check classification revisions, missingness and comparison with independently reported EU imports before interpreting. No inference of preferential usage from a customs value.

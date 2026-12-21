@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?freq=A&reporter=AT&reporter=BE&reporter=BG&reporter=CY&reporter=CZ&reporter=DE&reporter=DK&reporter=ES&reporter=EE&reporter=FI&reporter=FR&reporter=GR&reporter=HR&reporter=HU&reporter=IE&reporter=IT&reporter=LT&reporter=LU&reporter=LV&reporter=MT&reporter=NL&reporter=PL&reporter=PT&reporter=RO&reporter=SK&reporter=SI&reporter=SE&reporter=EU27_2020&partner=AM&product=760711&flow=1&indicators=QUANTITY_IN_100KG&sinceTimePeriod=2017&untilTimePeriod=2025",
+    "updated": "2026-12-16T11:00:00+0100",
+    "sha256": "7159df71c2ed0432bfe39c94d3c50c57160a0bcc9e3b2beffedcdc3e83e81f6c",
+    "absent_reporters": []
+  },
+  {
+    "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?freq=A&reporter=AT&reporter=BE&reporter=BG&reporter=CY&reporter=CZ&reporter=DE&reporter=DK&reporter=ES&reporter=EE&reporter=FI&reporter=FR&reporter=GR&reporter=HR&reporter=HU&reporter=IE&reporter=IT&reporter=LT&reporter=LU&reporter=LV&reporter=MT&reporter=NL&reporter=PL&reporter=PT&reporter=RO&reporter=SK&reporter=SI&reporter=SE&reporter=EU27_2020&partner=AM&product=720270&flow=1&indicators=QUANTITY_IN_100KG&sinceTimePeriod=2017&untilTimePeriod=2025",
+    "updated": "2026-12-16T11:00:00+0100",
+    "sha256": "3b76d8b38e51c959b3a42a3627da2634bd8b2aad95cfeea5bc2e9103c813e913",
+    "absent_reporters": []
+  }
+]

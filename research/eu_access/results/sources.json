@@ -1,0 +1,38 @@
+[
+  {
+    "product": "760711",
+    "source": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?freq=M&reporter=EU27_2020&partner=AM&partner=GE&partner=MD&partner=AZ&product=760711&flow=1&sinceTimePeriod=2017-01&untilTimePeriod=2025-12",
+    "updated": "2026-12-16T11:00:00+0100",
+    "sha256": "cc4d7493646d87a1544a03d36facb98f4fb038e45a97708d42c97209d3a0ed7d"
+  },
+  {
+    "product": "760719",
+    "source": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?freq=M&reporter=EU27_2020&partner=AM&partner=GE&partner=MD&partner=AZ&product=760719&flow=1&sinceTimePeriod=2017-01&untilTimePeriod=2025-12",
+    "updated": "2026-12-16T11:00:00+0100",
+    "sha256": "937f3ed91baf0847e5eae1df11fa0e0ff499c1212fa2471870608ab32aeff8e3"
+  },
+  {
+    "product": "260300",
+    "source": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?freq=M&reporter=EU27_2020&partner=AM&partner=GE&partner=MD&partner=AZ&product=260300&flow=1&sinceTimePeriod=2017-01&untilTimePeriod=2025-12",
+    "updated": "2026-12-16T11:00:00+0100",
+    "sha256": "030805f0edf2ca7cfb7f61da416ad46a43683e83d46cf110479ebdd72003070e"
+  },
+  {
+    "product": "720270",
+    "source": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?freq=M&reporter=EU27_2020&partner=AM&partner=GE&partner=MD&partner=AZ&product=720270&flow=1&sinceTimePeriod=2017-01&untilTimePeriod=2025-12",
+    "updated": "2026-12-16T11:00:00+0100",
+    "sha256": "ab025887aaf06d9cdc3455df59af3bb0bdffd6b95a3be2b0d8c1033aafdfd70f"
+  },
+  {
+    "product": "220421",
+    "source": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?freq=M&reporter=EU27_2020&partner=AM&partner=GE&partner=MD&partner=AZ&product=220421&flow=1&sinceTimePeriod=2017-01&untilTimePeriod=2025-12",
+    "updated": "2026-12-16T11:00:00+0100",
+    "sha256": "319e3331e9f04969954341302e40d46e8e733f0d2df19fbe4e41f66986134375"
+  },
+  {
+    "product": "620342",
+    "source": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?freq=M&reporter=EU27_2020&partner=AM&partner=GE&partner=MD&partner=AZ&product=620342&flow=1&sinceTimePeriod=2017-01&untilTimePeriod=2025-12",
+    "updated": "2026-12-16T11:00:00+0100",
+    "sha256": "e2bd4865fa6b942a4940d536a523b170692b4f09f7920481a7e2fb5fc1adf355"
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "source": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?freq=M&reporter=EU27_2020&partner=AM&partner=TR&partner=CH&partner=NO&partner=IS&partner=EG&partner=IN&partner=CN&partner=ZA&partner=BR&partner=US&partner=CA&partner=JP&partner=KR&partner=TH&partner=MY&partner=ID&partner=TW&partner=UA&product=760711&flow=1&sinceTimePeriod=2017-01&untilTimePeriod=2025-12",
+  "updated": "2026-12-16T11:00:00+0100",
+  "sha256": "a4ac35b1839317a28816a3d0ed25135e006d90c66af102514a61b29d64a49d6c"
+}

@@ -1,0 +1,7 @@
+# Armenia and EU market access • feasibility pilot • 21 December 2026
+
+This is exploratory. A first API probe inspected 2021–22 Armenian aluminium foil values and a second checked the dimensions of foil and copper for Armenia and Georgia. There is no preregistered treatment assignment. Freeze this scope before summarising the full pilot.
+
+Eurostat DS-045409, monthly imports, EU27_2020 constant geography, origin partner AM, GE, MD, AZ. January 2017–December 2025. Six purposively chosen HS6 headings cover rolled foil (760711), other unbacked foil (760719), copper ore (260300), ferro-molybdenum (720270), small-container wine (220421) and men's or boys' cotton trousers and related garments (620342). Check code stability before assuming comparability. These are candidate series, not a representative sample. Neighbours are coverage benchmarks only. Their own trade regimes and shocks preclude assuming they form an untreated control.
+
+Primary diagnostic: for each series count months with positive euro value AND positive reported net mass, split by calendar year. Show annual totals and euro/kg only for 12 paired months. Flag a balanced 2017–25 screen, report all failures. Use no zero filling. Compare 2021 and 2022 descriptively, separating value from mass and unit value. The latter mixes product composition, quality and prices. No regressions or causal tariff interpretation until statutory exposure, origin, utilization, unrelated shocks and comparator support are resolved.

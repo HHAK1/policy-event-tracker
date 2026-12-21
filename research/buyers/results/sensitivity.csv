@@ -1,0 +1,9 @@
+target,usd,exclude_usa,open,buyers,origins,both
+pair,77706011.22,False,305,389,305,389
+pair,77706011.22,True,519,546,519,546
+DEU,75371416.06,False,296,378,296,378
+DEU,75371416.06,True,503,530,503,530
+BEL,2334595.16,False,10,12,10,12
+BEL,2334595.16,True,16,17,16,17
+exporter_pair,55140228.72,False,217,276,217,276
+exporter_pair,55140228.72,True,368,388,368,388

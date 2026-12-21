@@ -1,0 +1,186 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=.94in,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,graphicx,array,tabularx,xcolor,hyperref,fancyhdr}
+\definecolor{ink}{HTML}{153449}
+\definecolor{pine}{HTML}{006C61}
+\definecolor{rust}{HTML}{A33E20}
+\hypersetup{colorlinks=true,urlcolor=pine,linkcolor=pine,pdftitle={Who financed the recovery? Zangezur},pdfauthor={Armenia Policy Watch}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily\color{pine} ARMENIA POLICY WATCH}\fancyhead[R]{\small\itshape Mining and public finance}\fancyfoot[L]{\footnotesize Working paper \enspace / \enspace 21 December 2026}\fancyfoot[R]{\small\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.13}
+\newcommand{\secx}[2]{\clearpage{\small\sffamily\bfseries\color{pine}#1}\par\vspace{2pt}{\LARGE\bfseries\color{ink}#2}\par\vspace{5pt}}
+\newcommand{\subx}[1]{\par\medskip{\large\bfseries\color{ink}#1}\par}
+\newcommand{\capx}[1]{\par{\small\sffamily\color{pine}\bfseries #1}\par}
+\newcommand{\note}[1]{\par{\footnotesize\color{ink}#1\par}}
+\newcommand{\refx}[2]{\href{#1}{\textbf{#2}}}
+\newcommand{\figx}[1]{\par\noindent\includegraphics[width=\linewidth]{#1.pdf}\par}
+\newcommand{\usd}{\$}
+\raggedbottom\linespread{1.105}\selectfont
+\begin{document}
+\ifdefined\pdfmapfile\pdfmapfile{+lm.map}\pdfmapfile{+cm.map}\fi
+\vspace*{.2in}
+{\small\bfseries\sffamily\color{pine} INDUSTRIAL DEPENDENCE \quad / \quad STUDY 02}\par
+{\fontsize{29}{34}\selectfont\bfseries\color{ink} Who financed the recovery?}\par
+{\Large Cash flow, royalties and customer exposure at Armenia's Zangezur Copper Molybdenum Combine, 2023--2025}\par
+\vspace{8pt}\hrule\vspace{10pt}
+\subx{Abstract}
+In 2025 the Zangezur Copper Molybdenum Combine (ZCMC) group generated AMD 39.92 billion more operating cash than a year earlier, on slightly lower dram revenue. What changed? The fall in cash paid for two royalty components accounts arithmetically for 83.4\% of the increase. The current-year charges for those components rose. We reconstruct payments from three royalty components and opening and closing fiscal balances. The calculation agrees with the company's sustainability series to one decimal place in 2024 and 2025 but fails in 2023.
+
+The group also reported lower outstanding receivables. Combining two incomplete breakdowns gives a different result for its largest debtors. If the reported percentages and geographic totals cover the same accounts, foreign balances attributable to large debtors increased by at least AMD 0.93 billion. We explain why the direction of change for foreign metal customers remains uncertain.
+
+\capx{Three questions for an investment committee}
+\begin{tabularx}{\linewidth}{@{}p{1.52in}X@{}}\toprule
+What can recur? & Cash before the two specified payment lines fell by AMD 0.55 billion. A permanent improvement needs evidence beyond one year's settlements.\\
+What must roll over? & Current loans and borrowings rose from 34.6\% to 56.1\% of the total. Management expects continued refinancing.\\
+What will count as success? & Evaluate the June 2026 development-bank facility against additional ore processed, operating costs and environmental constraints after commissioning.\\\bottomrule
+\end{tabularx}
+\vfill
+\note{Armenia Policy Watch. Independent working paper, not peer reviewed. AI assisted retrieval, analysis, coding and writing. Annual group figures underlie the accounting comparisons. The study has no access to the treasury ledger, loan covenants or customer identities. All amounts are nominal.}
+
+\secx{01 \quad PRODUCTION}{Stable sales concealed a different business mix}
+ZCMC mines and processes ore at Kajaran in Syunik. Its consolidated statements report a single operating segment. The Republic of Armenia held 21.875\% at both 2024 and 2025 year end [1, pp. 10, 13]. Public officials have reasons to care about distributable cash, royalty collection, jobs and reinvestment. Each depends on a different part of the accounts.
+
+\capx{Table 1. Revenue by source, AMD billion}
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+&2023&2024&2025&Change 2025\\\midrule
+Copper concentrate&122.34&120.91&158.06&+37.16\\
+Molybdenum concentrate and roasted product&79.68&134.62&111.57&$-$23.05\\
+Ferro-molybdenum&101.19&13.59&0&$-$13.59\\
+Freight and other&9.11&10.76&9.15&$-$1.61\\\midrule
+Total&312.31&279.88&278.78&$-$1.10\\\bottomrule
+\end{tabular}
+\end{center}
+\note{Sources [1, p. 13] and [2, p. 14]. Independently rounded. The concentration in copper sales by value partly reflects a change in the composition of molybdenum products.}
+
+\subx{How much came from physical sales?}
+For a product sold in both years write $R=pq$, where $q$ is dry metric tonnes sold and $p$ is dram revenue per dry tonne. The exact symmetric decomposition is
+\[
+\Delta R=\tfrac12(p_1+p_0)\Delta q+\tfrac12(q_1+q_0)\Delta p.
+\]
+Copper sales rose from 167,033 to 183,908 dry tonnes. Volume contributed AMD 13.36 billion of the increase and unit value contributed AMD 23.80 billion. For molybdenum, lower volume contributed $-$24.54 billion and unit value added 1.48 billion. We leave the disappearing ferro-molybdenum line unallocated because a 2025 unit value cannot be observed.
+
+Unit value incorporates grade, contract prices, exchange rates and provisional settlement. Treating its entire movement as a world price shock would require stronger assumptions. The sustainability report records 203,919 wet tonnes of copper concentrate produced and 201,074 wet tonnes sold in 2025 [4, PDF p. 7]. Neither quantity measures dry tonnes sold or tonnes of ore entering the mill.
+
+\secx{02 \quad THE CASH BRIDGE}{Why did operating cash rise by 75\%?}
+The consolidated cash statement deducts income tax and components 2 and 3 of royalties below its cash-from-operations subtotal [1, p. 8]. We hold that presentation fixed. Component 1 and changes in tax balances can already affect the subtotal. Calling it cash before every tax would obscure this distinction.
+
+\figx{bridge}
+\capx{Figure 1. Accounting contributions, 2025 less 2024}
+\note{The first three bars sum to the fourth before rounding. A reduction in a payment has a positive sign. The calculation measures how cash flows reconcile, without assigning a cause to the changes.}
+
+\subx{A repeatability test}
+The subtotal fell from AMD 117.38 billion to 116.84 billion. Income tax paid declined by 7.16 billion and royalties paid on components 2 and 3 declined by 33.31 billion. Net operating cash rose from 53.43 billion to 93.36 billion. Substituting 2024 payments into the 2025 statement gives AMD 52.89 billion of operating cash. This mechanical exercise leaves production, working capital and every other item unchanged.
+
+The FY2024 filing originally reported operating cash of AMD 54.59 billion and fixed asset payments of 38.90 billion [2, p. 9]. In the FY2025 comparative column both are lower by precisely AMD 1.156723 billion. The difference cancels in operating cash less fixed asset payments. Note 34 discusses comparative reclassifications [1, p. 41]. We use the newer comparative column throughout 2024.
+
+\subx{A second figure to reconcile}
+The liquidity discussion gives operating cash of AMD 91.12 billion [1, p. 33], roughly 2.23 billion below the cash statement. We retain the cash statement because its components reconcile. Using the narrative amount would leave the direction of the increase unchanged.
+
+\secx{03 \quad PUBLIC FINANCE}{An accrual can rise while cash payments fall}
+The current charges for royalty components 2 and 3 rose from AMD 21.76 billion to 23.30 billion. Adding component 1 and prior-year underprovisions gives the broader charge $A$. Let $B$ be the royalty payable less the royalty receivable from the State budget. If changes in this balance arise solely from charges and settlements, implied payments are
+\[
+ P_t^*= A_t + B_{t-1} - B_t.
+\]
+\capx{Table 2. Reconstructing the company's reported royalty payments}
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+&2023&2024&2025\\\midrule
+Charges including adjustments, AMD bn&53.239&33.472&35.815\\
+Opening net payable, AMD bn&$-$6.106&12.319&$-$19.855\\
+Closing net payable, AMD bn&12.319&$-$19.855&0.944\\
+Implied settlement, AMD bn&34.814&65.646&15.016\\
+Annual average AMD per USD&392.54&392.73&387.01\\\midrule
+Implied settlement, USD m&88.69&167.15&38.80\\
+Published royalties, USD m&135.6&167.2&38.8\\
+Difference, USD m&$-$46.91&$-$0.05&0.00\\\bottomrule
+\end{tabular}
+\end{center}
+\note{Sources [1, pp. 5, 15, 17, 35], [2, pp. 6, 16, 18, 36], [3, p. 5] and [4, PDF p. 10]. The superscript 6 after 38.8 is a footnote. Figures rounded only for display.}
+
+\subx{What the failed year tells us}
+A net receivable at the end of 2024 can absorb 2025 charges without a new cash payment. The reconstructed settlement falls by AMD 50.63 billion as the balance swings back. The two-year agreement with the sustainability series is useful but both publications come from the same company.
+
+In 2023 the published figure instead nearly equals charges divided by the average exchange rate. We cannot establish whether the series changed basis, included other settlements or used a different reporting perimeter. The discrepancy remains open. A credible fiscal evaluation would reconcile the opening assessment, amended returns, offsets, actual bank transfers and closing balance by royalty component. The table cannot establish a concession, subsidy or tax-rate change.
+
+\secx{04 \quad COUNTERPARTY NETWORKS}{Which debts must overlap?}
+The accounts give totals by geography and separately by customer type. Imagine a weighted network whose edges carry balances from debtors to ZCMC. Let $T$ denote total trade and other receivables, $F$ foreign balances and $G$ balances in a customer group. Every feasible cross-tabulation satisfies
+\[
+ \max(0,F+G-T)\leq X_{\mathrm{foreign},G}\leq\min(F,G).
+\]
+Any value inside this interval fills the other three cells with nonnegative balances. The interval describes accounting possibilities given the two margins. It has no statistical confidence level.
+
+\figx{ranges}
+\capx{Figure 2. Two different groups of foreign receivables}
+\note{Sources [1, pp. 31--32] and [2, p. 32]. Each interval is calculated separately. Metal customers include copper and molybdenum products. Large debtors owe more than AMD 1 billion each.}
+
+\subx{A result that survives rounding}
+Receivables fell from AMD 28.75 billion to 26.16 billion. Six customers accounted for approximately 91.7\% and 91.48\% respectively. Assuming these percentages refer to the same group balances as the geographic table, the 2025 lower bound is 22.53 billion. Even the entire 2024 foreign balance was only 21.60 billion. Allowing half a last displayed digit of rounding leaves at least 0.93 billion of growth. The conclusion fails if the 2025 share falls below about 87.91\%, holding the other margins fixed.
+
+The note uses both Company and Group terminology. A different percentage denominator would invalidate this comparison. The metal-customer intervals overlap, so a rise in that exposure remains unproven. Neither calculation identifies a customer, a trade route or an overdue invoice.
+
+\secx{05 \quad CAPITAL ALLOCATION}{What remained for investment and dividends?}
+\capx{Table 3. Selected cash flows and borrowing balances, AMD billion}
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+&2023&2024&2025\\\midrule
+Operating cash&92.46&53.43&93.36\\
+Equipment and other tangible assets&28.95&37.75&48.18\\
+Intangibles&0.50&3.02&5.07\\
+Stripping activity assets&13.91&17.42&33.40\\
+Remaining after these investments&49.10&$-$4.76&6.71\\
+Dividends paid&0&55.97&44.63\\
+Remaining after cash dividends&49.10&$-$60.73&$-$37.92\\\midrule
+Closing loans and borrowings&28.71&99.34&117.71\\
+Current portion&10.86&34.41&65.98\\
+Bank financing by maturity table&6.49&69.10&55.95\\
+Other lenders by maturity table&22.22&30.24&61.76\\\bottomrule
+\end{tabular}
+\end{center}
+\note{Sources [1, pp. 8, 26--28] and [2, pp. 9, 27--28]. The residual omits disposals, deposits, leases and other financing movements. It cannot trace loan proceeds to any specific payment.}
+
+\subx{The financing question}
+Stripping removes material to access ore. Treating equipment as the only capital outlay would leave AMD 45.17 billion in 2025, enough for that year's cash dividend. Including stripping and intangible assets leaves only 6.71 billion. Cash disbursements also differ from dividends declared. Of AMD 51 billion declared, cash payments totalled 44.625 billion. The difference equals the increase in dividend payables. The filing describes a restriction affecting one unnamed shareholder [1, pp. 24, 28].
+
+Debt due within a year grew by AMD 31.57 billion. Management cites an approximately 34-day collection cycle, rollover access and undrawn commitments. The group also reports AMD 24.27 billion in non-cash sales and the same amount set off against loan principal and accrued interest [1, pp. 8, 27, 33]. The coincidence warrants a contract-level check before assuming independent customers and lenders.
+
+For 2024 the 2025 loan terms table labels AMD 19.906 billion as euro bank borrowing, whereas the earlier filing records that amount as a dollar loan from another organisation. We use the current/non-current tables, which agree across vintages. Any historical currency split requires reconciliation.
+
+\secx{06 \quad DEVELOPMENT FINANCE}{What would count as additional capacity?}
+On 25 June 2026 the Eurasian Development Bank announced a signed USD 120 million non-revolving credit line for increased ore processing [5]. At the 2025 closing exchange rate this would equal AMD 45.76 billion, about 53\% of the three 2025 investment lines combined. This scale comparison assumes full use. The announcement establishes neither a drawdown nor a 2025 funding source.
+
+\subx{Separate a financing effect from an engineering effect}
+For the financing question, freeze the investment schedule approved before negotiations and recover competing term sheets. Measure how much spending moved forward, which investments would otherwise have been cancelled and whether the facility displaced shorter debt. Signed contracts outstanding already totalled AMD 26.40 billion at end-2025 [1, p. 37]. An existing commitment can limit how much investment a later lender can claim to have enabled.
+
+For the engineering question, record commissioning by processing line. Measure dry ore throughput per scheduled hour, recovery by grade, energy and water per tonne and unplanned downtime. If upgrades are staggered for reasons unrelated to expected line output, compare upgraded lines with eligible lines awaiting installation during the same months. Archive the rollout plan, examine pre-trends and track reallocation of high-grade ore. Shared feed, strikes or common equipment can invalidate this design. With one simultaneous plant upgrade, publish a descriptive engineering comparison unless a credible external control exists.
+
+\subx{Currency and environmental safeguards}
+A 10\% dram weakening against the dollar reduces profit by AMD 8.23 billion in the company's static instrument sensitivity. Forecast commodity sales are excluded [1, p. 35]. Before adding a new dollar loan, match actual debt service dates against dollar receipts, hedges and mandatory prepayments. Monitor tailings commitments alongside throughput. The Artsvanik restoration provision rose from AMD 3.11 to 5.11 billion as several valuation assumptions changed [1, p. 25]. That movement alone cannot measure physical damage.
+
+\subx{The comparison with Armenal}
+Armenal reported a duty refund within operating income [6]. ZCMC's cash change instead calls for reconciling payment timing against accrued royalties. The common policy question is how much productive capacity would survive a withdrawal of finance. Two purposively selected firms cannot answer it for the Armenian economy.
+
+\secx{A \quad EVIDENCE AND REPLICATION}{How to audit the findings}
+\subx{Primary sources}
+[1] ZCMC. \refx{https://www.zcmc.am/upload/iblock/708/il5gl2al2oaq1duv7ld5rlwqflchh4h3/ZCMC_Consolidated-FS_2025.pdf}{FY2025 consolidated financial statements}. Cash flows, notes 6, 11, 24 and 28, royalty charges and balances.
+
+[2] ZCMC. \refx{https://www.zcmc.am/upload/iblock/f87/x0ao2yy327wpw6y7l4ndsu3ppe7k7qit/ZCMC_Consolidated-FS_2024.pdf}{FY2024 consolidated financial statements}. Earlier vintage and 2023 comparative amounts.
+
+[3] ZCMC. \refx{https://www.zcmc.am/upload/iblock/4d4/gopnqdw31vj3cqe3j9zzxb3js31644it/ZCMC_Consolidated-FS_2023_English.pdf}{FY2023 consolidated financial statements}. PDF p. 5, opening royalty position for 2023.
+
+[4] ZCMC. \refx{https://www.zcmc.am/upload/iblock/214/athygjzyz34z22rzw28l1fjz8b07nstj/Sustainability-Report_2025.pdf}{2025 sustainability report}. PDF pp. 7 and 10, physical volumes and economic impact.
+
+[5] Eurasian Development Bank (25 June 2026). \refx{https://eabr.org/en/press/detail/eabr-podderzhit-uvelichenie-dobychi-i-pererabotki-rudy-na-zangezurskom-medno-molibdenovyy-kombinate-/}{Announcement of the Zangezur expansion credit line}.
+
+[6] Armenal CJSC. \refx{https://gorcntac.am/pages/report?id=3025}{FY2025 audited accounts}, note 8. See the \refx{https://github.com/HHAK1/policy-event-tracker/tree/main/research/industry}{first study and underlying calculations} for the distinction between the reported refund and the broader cash-flow line.
+
+\subx{Replication rules}
+The \refx{https://github.com/HHAK1/policy-event-tracker/tree/main/research/mining}{replication directory} contains the transcribed inputs, source URLs, checksums, analysis, tests and chart code. Amounts in the inputs are AMD thousands except where indicated. Use the comparative column of the following year's filing for 2023 and 2024. The fiscal calculation assumes no non-cash changes beyond the recorded adjustments. Annual exchange rates approximate actual settlement rates.
+
+The sustainability narrative attributes lower tax ranking to lower royalty accruals. The financial statements show higher combined current-year royalty charges in 2025. Verify the legal entity, assessment period and definition with a component-level statement before interpreting either description. Published values may also refer to different reporting boundaries.
+
+\subx{Minimum disclosure for a follow-up}
+Request an anonymised matrix of creditor, customer and settlement identifiers, the ageing of each receivable, offset agreements and loan maturities. Add the royalty account reconciliation and facility drawdowns by project milestone. A common identifier would show whether several apparent funding options depend on the same trading relationship. Until then, the network intervals are the appropriate level of precision.
+\end{document}

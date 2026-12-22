@@ -1,0 +1,30 @@
+\secx{01 \quad RESEARCH DESIGN}{What must a replacement preserve?}
+A procurement ministry faces two choices. It can spread newly assigned business across suppliers, or it can limit additional purchases from a country to which it is already exposed. The policies can conflict even when every feasible plan replaces the same products in the same proportions.
+
+Our earlier Armenia exercise maximised total trade reassigned after losing China [1]. A solution could cover more vehicles to compensate in dollars for less machinery. We now hold each category's recovery fraction fixed. If a buyer loses \$100 of machinery and \$40 of vehicles, a 25\% target requires exactly \$25 and \$10 of replacement orders. No other mix qualifies.
+
+\subx{A common comparison}
+We use annual UN Comtrade import values [2] for Armenia, Georgia, Moldova and Kyrgyzstan. The selection reflects our earlier agenda for small post-Soviet economies. It cannot represent small states generally. The three chapters are machinery (HS 84), electrical equipment (85) and vehicles (87). They emerged as constraints in the earlier Armenian model. This is a deliberately difficult follow-up selected after seeing those results.
+
+The wider basket adds wheat and meslin, gaseous hydrocarbons, packaged medicaments and fertilisers. Georgia's 2024 response omitted HS 2711. We do not infer zero imports. We require every relevant product-year to be present with at least 95\% of its world value allocated to recognised foreign countries. Omitted origin stays outside the replacement network. An absent lane has zero recorded weight.
+
+\subx{What a link means}
+The observations are customs values. A supplier country is a recorded partner. We cannot see its ultimate ownership, distributor margins, delivery route or ability to expand on demand. Product chapters include incompatible specifications. The proportional rule preserves a broad expenditure mix and leaves considerable substitution within chapters. We make no conversion to physical service or welfare.
+
+\secx{02 \quad MODEL}{Which suppliers become necessary?}
+Let $L_p$ be recorded imports from the removed supplier in product $p$, and $W_p$ the current world value. Multiply each remaining partner's historical product share by $W_p$. Use the largest amount in the preceding two years less the current amount, floored at zero, as lane headroom $E_{pj}$. For supplier headroom $H_j$, first sum across products within each year and then take the peak. Existing business stays in place. These historical limits are scenario assumptions.
+
+\subx{A cut for every group of products}
+The source connects to products, products to remaining countries, and countries to the sink. For a subset $S$ of products, the maximum common recovery fraction satisfies
+\[
+ q^*=\min\left(1,\min_{S:\sum_{p\in S}L_p>0}
+ \frac{\sum_j\min(H_j,\sum_{p\in S} E_{pj})}{\sum_{p\in S} L_p}\right).
+\]
+To see why, put $S$ on the source side. Place each country on its cheaper side. The resulting cut can carry every product requirement exactly when the numerator covers the requirements in $S$. Checking all subsets is sufficient by the maximum-flow minimum-cut theorem [3]. We enumerate eight subsets for three chapters and 128 for seven.
+
+\subx{Two decisions at one target}
+Set $q=0.9q^*$ and require $qL_p$ in each product. Find the smallest ceiling $C^*$ on any country's new orders by replacing $H_j$ with $\min(H_j,C)$ and searching over $C$. Under either rule, let $F_{-R}$ be maximum recoverable trade if Russia may receive no new orders. For $T=q\sum_p L_p$, minimum extra Russian orders are
+\[
+ D_R=\max(0,T-F_{-R}).
+\]
+Restoring the Russian exit arc raises the capacity of every cut crossing it one for one. Other cuts already support $T$. This proves the bound is attainable. We compare $D_R$ with and without the ceiling, keeping the target fixed. A tighter feasible set makes a negative difference impossible. The empirical questions concern magnitude, frequency and persistence under relaxation.

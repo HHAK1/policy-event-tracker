@@ -1,0 +1,107 @@
+title,peer,arm,rus,other,fixed_split,rus_delta,other_delta,difference
+assistance to palestine refugees,FRA,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+assistance to palestine refugees,USA,YYYYYY,YYYYYY,AAAAAA,1,0,0,0
+assistance to palestine refugees,CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+committee on the exercise of the inalienable rights of the palestinian people,FRA,YYYAAA,AAAAAA,AAAAAA,0,1,1,0
+committee on the exercise of the inalienable rights of the palestinian people,USA,YYYAAA,AAAAAA,NNNNNN,1,1,0,1
+committee on the exercise of the inalienable rights of the palestinian people,CHN,YYYAAA,AAAAAA,YYYYYY,1,1,-1,2
+comprehensive nuclear-test-ban treaty,FRA,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+comprehensive nuclear-test-ban treaty,USA,YYYYYY,YYYYYY,YYYYYA,0,0,-0.333333333,0.333333333
+comprehensive nuclear-test-ban treaty,CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+conclusion of effective international arrangements to assure non-nuclear-weapon states against the use or threat of use of nuclear weapons,FRA,AAAAAA,AAAAAA,AAAAAA,0,0,0,0
+conclusion of effective international arrangements to assure non-nuclear-weapon states against the use or threat of use of nuclear weapons,USA,AAAAAA,AAAAAA,AAAAAA,0,0,0,0
+convention on the prohibition of the use of nuclear weapons,FRA,AAAAAA,AAAAAA,NNNNNN,1,0,0,0
+convention on the prohibition of the use of nuclear weapons,USA,AAAAAA,AAAAAA,NNNNNN,1,0,0,0
+convention on the prohibition of the use of nuclear weapons,CHN,AAAAAA,AAAAAA,YYYYYY,1,0,0,0
+conventional arms control at the regional and subregional levels,FRA,YYYYYY,AAAAAA,YYYYYY,1,0,0,0
+conventional arms control at the regional and subregional levels,USA,YYYYYY,AAAAAA,YYYYYY,1,0,0,0
+conventional arms control at the regional and subregional levels,CHN,YYYYYY,AAAAAA,YYYYYY,1,0,0,0
+dissemination of information on decolonization,FRA,YYYYYY,YYYYYY,AAAAAA,1,0,0,0
+dissemination of information on decolonization,USA,YYYYYY,YYYYYY,NNNNNN,1,0,0,0
+dissemination of information on decolonization,CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+division for palestinian rights of the secretariat,FRA,AAAAAA,AAAAAA,AAAAAA,0,0,0,0
+division for palestinian rights of the secretariat,USA,AAAAAA,AAAAAA,NNNNNN,1,0,0,0
+division for palestinian rights of the secretariat,CHN,AAAAAA,AAAAAA,YYYYYY,1,0,0,0
+follow-up to the advisory opinion of the international court of justice on the legality of the threat or use of nuclear weapons,FRA,AAAAAA,NNNNNN,NNNNNN,0,0,0,0
+follow-up to the advisory opinion of the international court of justice on the legality of the threat or use of nuclear weapons,USA,AAAAAA,NNNNNN,NNNNNN,0,0,0,0
+follow-up to the advisory opinion of the international court of justice on the legality of the threat or use of nuclear weapons,CHN,AAAAAA,NNNNNN,YYYYYY,1,0,0,0
+globalization and its impact on the full enjoyment of all human rights,FRA,YYYYYY,YYYYYY,NNNNNN,1,0,0,0
+globalization and its impact on the full enjoyment of all human rights,USA,YYYYYY,YYYYYY,NNNNNN,1,0,0,0
+globalization and its impact on the full enjoyment of all human rights,CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+human rights and unilateral coercive measures,FRA,YYYYYY,YYYYYY,NNNNNN,1,0,0,0
+human rights and unilateral coercive measures,USA,YYYYYY,YYYYYY,NNNNNN,1,0,0,0
+human rights and unilateral coercive measures,CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+"implementation of the convention on the prohibition of the use, stockpiling, production and transfer of anti-personnel mines and on their destruction",FRA,YYYYYY,AAAAAA,YYYYYY,1,0,0,0
+"implementation of the convention on the prohibition of the use, stockpiling, production and transfer of anti-personnel mines and on their destruction",USA,YYYYYY,AAAAAA,AAAAAA,0,0,0,0
+"implementation of the convention on the prohibition of the use, stockpiling, production and transfer of anti-personnel mines and on their destruction",CHN,YYYYYY,AAAAAA,YYYYYY,1,0,0,0
+implementation of the declaration on the granting of independence to colonial countries and peoples,FRA,YYYYYY,YYYYYY,AAAAAA,1,0,0,0
+implementation of the declaration on the granting of independence to colonial countries and peoples,USA,YYYYYY,YYYYYY,NNNYNN,0,0,0.333333333,-0.333333333
+"israeli practices affecting the human rights of the palestinian people in the occupied palestinian territory, including east jerusalem",FRA,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+"israeli practices affecting the human rights of the palestinian people in the occupied palestinian territory, including east jerusalem",USA,YYYYYY,YYYYYY,NNNNNN,1,0,0,0
+"israeli practices affecting the human rights of the palestinian people in the occupied palestinian territory, including east jerusalem",CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+"israeli settlements in the occupied palestinian territory, including east jerusalem, and the occupied syrian golan",FRA,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+"israeli settlements in the occupied palestinian territory, including east jerusalem, and the occupied syrian golan",USA,YYYYYY,YYYYYY,NNNNNN,1,0,0,0
+"israeli settlements in the occupied palestinian territory, including east jerusalem, and the occupied syrian golan",CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+jerusalem,FRA,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+jerusalem,USA,YYYYYY,YYYYYY,NNNNNN,1,0,0,0
+jerusalem,CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+"necessity of ending the economic, commercial and financial embargo imposed by the united states of america against cuba",FRA,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+"necessity of ending the economic, commercial and financial embargo imposed by the united states of america against cuba",USA,YYYYYY,YYYYYY,NNNNAN,0,0,0,0
+"necessity of ending the economic, commercial and financial embargo imposed by the united states of america against cuba",CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+nuclear disarmament,FRA,AAAYAA,AAANNN,NNNNNN,0,-1,0,-1
+nuclear disarmament,USA,AAAYAA,AAANNN,NNNNNN,0,-1,0,-1
+nuclear disarmament,CHN,AAAYAA,AAANNN,YYYYYY,0,-1,0.333333333,-1.333333333
+oil slick on lebanese shores,FRA,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+oil slick on lebanese shores,USA,YYYYYY,YYYYYY,NNNNNN,1,0,0,0
+oil slick on lebanese shores,CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+operations of the united nations relief and works agency for palestine refugees in the near east,FRA,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+operations of the united nations relief and works agency for palestine refugees in the near east,USA,YYYYYY,YYYYYY,NNNNNN,1,0,0,0
+operations of the united nations relief and works agency for palestine refugees in the near east,CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+palestine refugees' properties and their revenues,FRA,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+palestine refugees' properties and their revenues,USA,YYYYYY,YYYYYY,NNNNNN,1,0,0,0
+palestine refugees' properties and their revenues,CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+peaceful settlement of the question of palestine,FRA,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+peaceful settlement of the question of palestine,USA,YYYYYY,YYYYYY,NNNNNN,1,0,0,0
+peaceful settlement of the question of palestine,CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+"permanent sovereignty of the palestinian people in the occupied palestinian territory, including east jerusalem, and of the arab population in the occupied syrian golan over their natural resources",FRA,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+"permanent sovereignty of the palestinian people in the occupied palestinian territory, including east jerusalem, and of the arab population in the occupied syrian golan over their natural resources",USA,YYYYYY,YYYYYY,NNNNNN,1,0,0,0
+"permanent sovereignty of the palestinian people in the occupied palestinian territory, including east jerusalem, and of the arab population in the occupied syrian golan over their natural resources",CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+persons displaced as a result of the june 1967 and subsequent hostilities,FRA,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+persons displaced as a result of the june 1967 and subsequent hostilities,USA,YYYYYY,YYYYYY,NNNNNN,1,0,0,0
+persons displaced as a result of the june 1967 and subsequent hostilities,CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+prevention of an arms race in outer space,FRA,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+prevention of an arms race in outer space,USA,YYYYYY,YYYYYY,AAAAAA,1,0,0,0
+prevention of an arms race in outer space,CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+promotion of a democratic and equitable international order,FRA,AAYYAA,YYYYYY,NNNNNN,1,0.0,0,0.0
+promotion of a democratic and equitable international order,USA,AAYYAA,YYYYYY,NNNNNN,1,0.0,0,0.0
+promotion of a democratic and equitable international order,CHN,AAYYAA,YYYYYY,YYYYYY,0,0.0,0.0,0.0
+promotion of multilateralism in the area of disarmament and non-proliferation,FRA,AAAAAA,YYYYYY,AAAAAA,1,0,0,0
+promotion of multilateralism in the area of disarmament and non-proliferation,USA,AAAAAA,YYYYYY,NNNNNN,1,0,0,0
+promotion of multilateralism in the area of disarmament and non-proliferation,CHN,AAAAAA,YYYYYY,YYYYYY,0,0,0,0
+reducing nuclear danger,FRA,AAAAAA,AAAAAA,NNNNNN,1,0,0,0
+reducing nuclear danger,USA,AAAAAA,AAAAAA,NNNNNN,1,0,0,0
+reducing nuclear danger,CHN,AAAAAA,AAAAAA,AAAAAA,0,0,0,0
+situation of human rights in the islamic republic of iran,FRA,NNNNNN,NNNNNN,YYYYYY,1,0,0,0
+situation of human rights in the islamic republic of iran,USA,NNNNNN,NNNNNN,YYYYYY,1,0,0,0
+situation of human rights in the islamic republic of iran,CHN,NNNNNN,NNNNNN,NNNNNN,0,0,0,0
+special information programme on the question of palestine of the department of public information of the secretariat,FRA,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+special information programme on the question of palestine of the department of public information of the secretariat,USA,YYYYYY,YYYYYY,NNNNNN,1,0,0,0
+special information programme on the question of palestine of the department of public information of the secretariat,CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+"status of internally displaced persons and refugees from abkhazia, georgia, and the tskhinvali region/south ossetia, georgia",FRA,NNNNNN,NNNNNN,YYYYYY,1,0,0,0
+"status of internally displaced persons and refugees from abkhazia, georgia, and the tskhinvali region/south ossetia, georgia",USA,NNNNNN,NNNNNN,YYYYYY,1,0,0,0
+"status of internally displaced persons and refugees from abkhazia, georgia, and the tskhinvali region/south ossetia, georgia",CHN,NNNNNN,NNNNNN,AAAAAA,1,0,0,0
+the occupied syrian golan,FRA,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+the occupied syrian golan,USA,YYYYYY,YYYYYY,AAAAAA,1,0,0,0
+the occupied syrian golan,CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+the right of the palestinian people to self-determination,FRA,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+the right of the palestinian people to self-determination,USA,YYYYYY,YYYYYY,NNNNNN,1,0,0,0
+the right of the palestinian people to self-determination,CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+the right to development,FRA,YYYYYY,YYYYYY,AYYAAN,0,0,-0.666666667,0.666666667
+the right to development,USA,YYYYYY,YYYYYY,NNNNNN,1,0,0,0
+the right to development,CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+the syrian golan,FRA,YYYYYY,YYYYYY,AAAAAA,1,0,0,0
+the syrian golan,USA,YYYYYY,YYYYYY,NNNNNN,1,0,0,0
+the syrian golan,CHN,YYYYYY,YYYYYY,YYYYYY,0,0,0,0
+work of the special committee to investigate israeli practices affecting the human rights of the palestinian people and other arabs of the occupied territories,FRA,YYYAAA,AAAAAA,AAAAAA,0,1,1,0
+work of the special committee to investigate israeli practices affecting the human rights of the palestinian people and other arabs of the occupied territories,USA,YYYAAA,AAAAAA,NNNNNN,1,1,0,1
+work of the special committee to investigate israeli practices affecting the human rights of the palestinian people and other arabs of the occupied territories,CHN,YYYAAA,AAAAAA,YYYYYY,1,1,-1,2

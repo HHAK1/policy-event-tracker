@@ -23,3 +23,13 @@ For typesetting use pdfLaTeX with Latin Modern, microtype, booktabs, fancyhdr, t
 - [gas.csv](results/gas.csv) gives hypothetical annual costs at 2.229 billion cubic metres and fixed delivered quantities. The source is [Interfax reporting PSRC](https://interfax.com/newsroom/top-stories/116554/). The 2025 HS 2711 customs category in the separate trade study includes other gases. Its value cannot be converted into pipeline volume using a single price.
 
 No independent observations of the terms of a replacement contract, Kremlin intent in 2006 or cabinet preferences absent pressure are assumed. AI-assisted research, code and translation. No peer review.
+
+## Comparator sensitivity addendum, 22 December 2026
+
+[Khachaturyan (2017)](https://journals.rudn.ru/political-science/article/view/15725) already compares Armenia with Russia, France and the US at the UN. [Amanov (2021)](https://ideas.repec.org/p/osf/osfxxx/6xfyu.html) studies EAEU cohesion. [Earlier research](https://doi.org/10.1177/0192512115616540) uses recurring resolutions. Our contribution is a specific attribution and selection check.
+
+Requiring both foreign countries to take fixed, opposing positions through 2017 excludes nuclear disarmament because Russia switched. This mechanically excludes the only title with declining Armenian–Russian agreement in the 36-title panel. Screening their disagreement using only 2010–12 restores that title. For France, the sample rises from 13 to 14 and the mean change moves from zero to −7.14 percentage points. The completed six-year Armenia–Russia panel still conditions on later attendance and recurrence. This is not a prospective causal test.
+
+Among 194 comparator codes, 121 supply at least ten titles under the earlier screen. Agreement with Russia rises on 59 of those comparator-defined sets, is flat on 24 and falls on 38. The sets overlap heavily. They are neither independent trials nor votes on a hypothesis. Across all 36 titles the change is +2.78 points for exact agreement, +0.93 giving half credit for abstention versus yes or no, and zero when only common yes or common no count, retaining all observations in the denominator.
+
+Run python specificity.py results and python -m unittest test_specificity here. [Comparator rows](results/comparators.csv) · [Scoring rules](results/coding.csv). These are exploratory checks prompted by the original results.

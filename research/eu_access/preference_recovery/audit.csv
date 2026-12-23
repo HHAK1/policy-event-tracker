@@ -1,0 +1,10 @@
+file,status,series,bytes,sha256,url
+all_partners_2019.json,HTTP Error 413: Payload Too Large,0,0,,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/ALL/product/ALL/year/2019/datatype/reported?format=JSON
+all_partners_2020.json,HTTP Error 413: Payload Too Large,0,0,,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/ALL/product/ALL/year/2020/datatype/reported?format=JSON
+all_partners_2021.json,HTTP Error 413: Payload Too Large,0,0,,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/ALL/product/ALL/year/2021/datatype/reported?format=JSON
+all_partners_2022.json,HTTP Error 413: Payload Too Large,0,0,,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/ALL/product/ALL/year/2022/datatype/reported?format=JSON
+gsp_20190101.html,ok,0,723163,1280b478d57ee6d0505403846be3249828d33cad4496bdac552a530dc60b3d13,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0978-20190101
+gsp_20200101.html,HTTP Error 404: Not Found,0,0,,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0978-20200101
+gsp_20210101.html,ok,0,684256,bb441fcb38170331db349d8596cecbba9cd4383da423815cc1baad70ebd8f713,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0978-20210101
+gsp_20220101.html,ok,0,687899,b81fedac08e9216881c3cf5d358a9b42416bb06b0d52b7a9d1e0f4593453d5d0,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0978-20220101
+gsp_original.html,ok,0,936433,7c6eaf267a7e4e76aaac6a252fff62ffe899c80f7346fb321fcdae8186e1e66d,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012R0978

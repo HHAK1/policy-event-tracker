@@ -1,0 +1,43 @@
+{
+  "release": "202501",
+  "classification": "HS17",
+  "sha256": "75d975f19fb844b4ad587db104c1e97f44c31f8b39130988c00fe665c52f2b5e",
+  "value_unit": "thousand USD",
+  "years": {
+    "2017": {
+      "source_rows": 9946668,
+      "comparator_rows": 154111,
+      "global_edges": 772626
+    },
+    "2018": {
+      "source_rows": 10791592,
+      "comparator_rows": 165446,
+      "global_edges": 844497
+    },
+    "2019": {
+      "source_rows": 11194511,
+      "comparator_rows": 173839,
+      "global_edges": 880511
+    },
+    "2020": {
+      "source_rows": 10959127,
+      "comparator_rows": 174392,
+      "global_edges": 0
+    },
+    "2021": {
+      "source_rows": 11574294,
+      "comparator_rows": 188021,
+      "global_edges": 0
+    },
+    "2022": {
+      "source_rows": 11612508,
+      "comparator_rows": 211742,
+      "global_edges": 0
+    },
+    "2023": {
+      "source_rows": 11474853,
+      "comparator_rows": 215470,
+      "global_edges": 0
+    }
+  }
+}

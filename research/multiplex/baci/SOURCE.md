@@ -1,0 +1,1 @@
+CEPII BACI HS17 release 202501; Etalab Open Licence 2.0. Cite Gaulier and Zignago (2010), CEPII WP 2010-23. Global HS2 aggregation 2017-2019; HS6 annual comparator extract 2017-2023. Comparator candidates not validated controls. Raw archive not committed.

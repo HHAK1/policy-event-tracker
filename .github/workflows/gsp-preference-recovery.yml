@@ -1,0 +1,52 @@
+name: Recover GSP preference schedules
+on:
+  push:
+    paths:
+      - '.github/workflows/gsp-preference-recovery.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recover all preference groups and legal sources
+        run: |
+          python - <<'PY'
+          import urllib.request,json,gzip,pathlib,csv,hashlib
+          root=pathlib.Path("research/eu_access/preference_recovery");root.mkdir(parents=True,exist_ok=True)
+          audit=[]
+          def get(name,url,kind):
+            try:
+              with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0","Accept":"*/*"}),timeout=240) as r:b=r.read()
+              if kind=="json":
+                d=json.loads(b);n=sum(len(x.get("series",{})) for x in d.get("dataSets",[]));assert n>0,"No series"
+                dims=d.get("structure",{}).get("dimensions",{}).get("series",[])
+                (root/(name+".dimensions.json")).write_text(json.dumps(dims,indent=2))
+              else:
+                assert len(b)>10000 and b"978/2012" in b;n=0
+              with gzip.open(root/(name+".gz"),"wb") as f:f.write(b)
+              audit.append([name,"ok",n,len(b),hashlib.sha256(b).hexdigest(),url])
+            except Exception as e:audit.append([name,str(e),0,0,"",url])
+          for y in [2019,2020,2021,2022]:
+            get(f"all_partners_{y}.json",f"https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/ALL/product/ALL/year/{y}/datatype/reported?format=JSON","json")
+          for y in ["20190101","20200101","20210101","20220101"]:
+            get("gsp_"+y+".html",f"https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02012R0978-{y}","html")
+          get("gsp_original.html","https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32012R0978","html")
+          with (root/"audit.csv").open("w") as f:
+            w=csv.writer(f);w.writerow(["file","status","series","bytes","sha256","url"]);w.writerows(audit)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gsp-recovery
+          path: research/eu_access/preference_recovery/
+      - name: Save audit and sources
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/eu_access/preference_recovery/
+          git commit -m "Save preference group recovery and legal sources"
+          git pull --rebase origin main
+          git push origin HEAD:main

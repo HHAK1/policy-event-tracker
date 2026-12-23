@@ -1,0 +1,66 @@
+name: EU causal trade data acquisition
+on:
+  push:
+    paths:
+      - '.github/workflows/eu-causal-data.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch official Comext monthly slices
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.parse, json, pathlib, time, csv, gzip
+          root=pathlib.Path("research/eu_access/comext")
+          root.mkdir(parents=True,exist_ok=True)
+          base="https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409"
+          audit=[]
+          for year in range(2017,2026):
+            for month in range(1,13):
+              period=f"{year}-{month:02}"
+              for measure in ["VALUE_IN_EUROS","QUANTITY_IN_100KG"]:
+                dest=root/f"{period}_{measure}.json.gz"
+                try:
+                  if dest.exists():
+                    with gzip.open(dest,"rt") as f: data=json.load(f)
+                  else:
+                    query=urllib.parse.urlencode(dict(lang="EN",freq="M",reporter="EU27_2020",partner="AM",flow="1",indicators=measure,time=period))
+                    with urllib.request.urlopen(base+"?"+query,timeout=120) as r: data=json.load(r)
+                  assert data.get("class")=="dataset" and "product" in data["id"]
+                  assert "AM" in data["dimension"]["partner"]["category"]["index"]
+                  assert period in data["dimension"]["time"]["category"]["index"]
+                  vals=data.get("value",{})
+                  assert len(vals)>0,"Empty response"
+                  with gzip.open(dest,"wt") as f: json.dump(data,f)
+                  audit.append([period,measure,"ok",len(vals)])
+                except Exception as e:
+                  audit.append([period,measure,str(e),0])
+                time.sleep(1)
+          with (root/"audit.csv").open("w") as f:
+            w=csv.writer(f);w.writerow(["month","measure","status","cells"]);w.writerows(audit)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: comext-armenia-monthly
+          path: research/eu_access/comext/
+      - name: Save collected slices
+        if: always()
+        run: |
+          test -f research/eu_access/comext/audit.csv
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/eu_access/comext/
+          if ! git diff --cached --quiet; then
+            git commit -m "Save Eurostat Armenian product trade slices and audit"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Verify coverage
+        run: |
+          python -c 'import csv; a=list(csv.DictReader(open("research/eu_access/comext/audit.csv"))); assert len(a)==216 and all(r["status"]=="ok" for r in a)'

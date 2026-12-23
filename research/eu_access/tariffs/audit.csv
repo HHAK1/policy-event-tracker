@@ -1,0 +1,21 @@
+year,partner,kind,status,series,url
+2019,051,reported,HTTP Error 404: Not Found,0,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/051/product/ALL/year/2019/datatype/reported?format=JSON
+2019,051,aveestimated,HTTP Error 404: Not Found,0,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/051/product/ALL/year/2019/datatype/aveestimated?format=JSON
+2019,000,reported,ok,5388,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/000/product/ALL/year/2019/datatype/reported?format=JSON
+2019,000,aveestimated,ok,5388,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/000/product/ALL/year/2019/datatype/aveestimated?format=JSON
+2020,051,reported,HTTP Error 404: Not Found,0,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/051/product/ALL/year/2020/datatype/reported?format=JSON
+2020,051,aveestimated,HTTP Error 404: Not Found,0,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/051/product/ALL/year/2020/datatype/aveestimated?format=JSON
+2020,000,reported,ok,5388,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/000/product/ALL/year/2020/datatype/reported?format=JSON
+2020,000,aveestimated,ok,5388,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/000/product/ALL/year/2020/datatype/aveestimated?format=JSON
+2021,051,reported,HTTP Error 404: Not Found,0,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/051/product/ALL/year/2021/datatype/reported?format=JSON
+2021,051,aveestimated,HTTP Error 404: Not Found,0,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/051/product/ALL/year/2021/datatype/aveestimated?format=JSON
+2021,000,reported,ok,5388,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/000/product/ALL/year/2021/datatype/reported?format=JSON
+2021,000,aveestimated,ok,5388,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/000/product/ALL/year/2021/datatype/aveestimated?format=JSON
+2022,051,reported,HTTP Error 404: Not Found,0,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/051/product/ALL/year/2022/datatype/reported?format=JSON
+2022,051,aveestimated,HTTP Error 404: Not Found,0,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/051/product/ALL/year/2022/datatype/aveestimated?format=JSON
+2022,000,reported,ok,5613,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/000/product/ALL/year/2022/datatype/reported?format=JSON
+2022,000,aveestimated,ok,5613,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/000/product/ALL/year/2022/datatype/aveestimated?format=JSON
+2023,051,reported,HTTP Error 404: Not Found,0,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/051/product/ALL/year/2023/datatype/reported?format=JSON
+2023,051,aveestimated,HTTP Error 404: Not Found,0,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/051/product/ALL/year/2023/datatype/aveestimated?format=JSON
+2023,000,reported,ok,5613,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/000/product/ALL/year/2023/datatype/reported?format=JSON
+2023,000,aveestimated,ok,5613,https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/000/product/ALL/year/2023/datatype/aveestimated?format=JSON

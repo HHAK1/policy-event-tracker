@@ -1,0 +1,53 @@
+name: Causal macro and legal data
+on:
+  push:
+    paths:
+      - '.github/workflows/causal-macro.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Acquire source snapshots
+        run: |
+          python - <<'PY'
+          import urllib.request,json,pathlib,hashlib,csv,re,zipfile,io
+          root=pathlib.Path("research/identification/source_data");root.mkdir(parents=True,exist_ok=True)
+          audit=[]
+          def get(name,url,kind):
+            try:
+              with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0"}),timeout=90) as r: b=r.read()
+              if kind=="wdi":
+                d=json.loads(b);assert isinstance(d,list) and len(d)==2 and d[1]
+                assert any(x["value"] is not None for x in d[1])
+              elif kind=="xlsx": assert zipfile.is_zipfile(io.BytesIO(b))
+              elif kind=="html": assert len(b)>10000 and b"833/2014" in b
+              elif kind=="sdmx": assert b"Obs" in b or b"OBS_VALUE" in b
+              (root/name).write_bytes(b)
+              audit.append([name,url,"ok",len(b),hashlib.sha256(b).hexdigest()])
+            except Exception as e: audit.append([name,url,str(e),0,""])
+          for indicator in ["NY.GDP.MKTP.KD.ZG","FP.CPI.TOTL.ZG","PA.NUS.FCRF","BX.KLT.DINV.WD.GD.ZS","BX.TRF.PWKR.DT.GD.ZS","NE.TRD.GNFS.ZS","SL.UEM.TOTL.ZS","NV.IND.MANF.KD","DT.DOD.DECT.CD"]:
+            get(indicator+".json",f"https://api.worldbank.org/v2/country/ARM;GEO;MDA;SRB;MKD;RUS;TUR;UKR/indicator/{indicator}?date=2000:2025&format=json&per_page=1000","wdi")
+          for c in ["ARM","RUS","GEO","TUR","CHN","MDA","SRB","MKD"]:
+            get(c+"_monthly_fx.xml",f"https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/{c}.XDC_USD.PA_RT.M?startPeriod=2010-01","sdmx")
+          get("commodity_monthly.xlsx","https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx","xlsx")
+          for date in ["20220226","20220316","20220409","20220604","20220722","20221007","20221217","20230226","20230624","20231219"]:
+            get("eu_sanctions_"+date+".html",f"https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0833-{date}","html")
+          with (root/"audit.csv").open("w") as f:
+            w=csv.writer(f);w.writerow(["file","url","status","bytes","sha256"]);w.writerows(audit)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: causal-macro-legal
+          path: research/identification/source_data/
+      - name: Save snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/source_data/
+          git commit -m "Save macro controls and legal source snapshots"
+          git pull --rebase origin main
+          git push origin HEAD:main

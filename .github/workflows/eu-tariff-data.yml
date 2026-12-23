@@ -1,0 +1,56 @@
+name: EU historical tariff acquisition
+on:
+  push:
+    paths:
+      - '.github/workflows/eu-tariff-data.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch tariff schedules
+        run: |
+          python - <<'PY'
+          import urllib.request, json, pathlib, gzip, csv, time
+          root=pathlib.Path("research/eu_access/tariffs")
+          root.mkdir(parents=True,exist_ok=True)
+          audit=[]
+          for year in range(2019,2024):
+            for partner in ["051","000"]:
+              for kind in ["reported","aveestimated"]:
+                url=f"https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/918/partner/{partner}/product/ALL/year/{year}/datatype/{kind}?format=JSON"
+                try:
+                  req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0","Accept":"application/json"})
+                  with urllib.request.urlopen(req,timeout=120) as r: data=json.load(r)
+                  datasets=data.get("dataSets",[])
+                  n=sum(len(d.get("series",{})) for d in datasets)
+                  assert n>0,"No series in response"
+                  with gzip.open(root/f"{year}_{partner}_{kind}.json.gz","wt") as f: json.dump(data,f)
+                  audit.append([year,partner,kind,"ok",n,url])
+                except Exception as e:
+                  audit.append([year,partner,kind,str(e),0,url])
+                time.sleep(2)
+          with (root/"audit.csv").open("w") as f:
+            w=csv.writer(f);w.writerow(["year","partner","kind","status","series","url"]);w.writerows(audit)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eu-tariff-schedules
+          path: research/eu_access/tariffs/
+      - name: Save snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/eu_access/tariffs/
+          if ! git diff --cached --quiet; then
+            git commit -m "Save historical tariff responses and audit"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Check completeness
+        run: python -c 'import csv; a=list(csv.DictReader(open("research/eu_access/tariffs/audit.csv"))); assert len(a)==20 and all(r["status"]=="ok" for r in a)'

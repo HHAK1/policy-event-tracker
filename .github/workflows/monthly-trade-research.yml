@@ -1,0 +1,48 @@
+name: Monthly trade research collection
+on:
+  push:
+    paths:
+      - '.github/workflows/monthly-trade-research.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: monthly-trade-research
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Collect and audit
+        id: collect
+        continue-on-error: true
+        run: python research/multiplex/download_monthly.py 2010-01 2026-10
+      - name: Preserve raw responses and coverage audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: monthly-trade-audited
+          path: research/multiplex/monthly/
+          if-no-files-found: warn
+      - name: Save partial or complete snapshot
+        if: always()
+        run: |
+          test -f research/multiplex/monthly/audit.csv
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/multiplex/monthly/
+          if ! git diff --cached --quiet; then
+            git commit -m "Save monthly trade observations and coverage audit"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Flag incomplete coverage
+        if: steps.collect.outcome != 'success'
+        run: exit 1

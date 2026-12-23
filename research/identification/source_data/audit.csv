@@ -1,0 +1,29 @@
+file,url,status,bytes,sha256
+NY.GDP.MKTP.KD.ZG.json,https://api.worldbank.org/v2/country/ARM;GEO;MDA;SRB;MKD;RUS;TUR;UKR/indicator/NY.GDP.MKTP.KD.ZG?date=2000:2025&format=json&per_page=1000,ok,45086,12f348157fe3783478293fec636838db0d1484d61edaa1895f3a47d52ee3991b
+FP.CPI.TOTL.ZG.json,https://api.worldbank.org/v2/country/ARM;GEO;MDA;SRB;MKD;RUS;TUR;UKR/indicator/FP.CPI.TOTL.ZG?date=2000:2025&format=json&per_page=1000,ok,47780,0fcee2339c4ae76ab9a277c57c08a26ebc18aa1b672f50e052b5f205325f6d53
+PA.NUS.FCRF.json,https://api.worldbank.org/v2/country/ARM;GEO;MDA;SRB;MKD;RUS;TUR;UKR/indicator/PA.NUS.FCRF?date=2000:2025&format=json&per_page=1000,ok,49942,0b6569c764da9efad4a3926831e43a8d61bc72e64807c37288d493aa50f335d6
+BX.KLT.DINV.WD.GD.ZS.json,https://api.worldbank.org/v2/country/ARM;GEO;MDA;SRB;MKD;RUS;TUR;UKR/indicator/BX.KLT.DINV.WD.GD.ZS?date=2000:2025&format=json&per_page=1000,ok,51450,67c483ca994593e794bacdbd76975c7fa2cde543f6d97df2d87d16a04091448d
+BX.TRF.PWKR.DT.GD.ZS.json,https://api.worldbank.org/v2/country/ARM;GEO;MDA;SRB;MKD;RUS;TUR;UKR/indicator/BX.TRF.PWKR.DT.GD.ZS?date=2000:2025&format=json&per_page=1000,ok,49804,4fb28a5b0ea488454dde1383d48780e43294034d4054ee92ff360ff6fad5ca0c
+NE.TRD.GNFS.ZS.json,https://api.worldbank.org/v2/country/ARM;GEO;MDA;SRB;MKD;RUS;TUR;UKR/indicator/NE.TRD.GNFS.ZS?date=2000:2025&format=json&per_page=1000,ok,43376,698e15ac4fa6695d2ee8958656dcbd51a63b758476856003cd369141dc392036
+SL.UEM.TOTL.ZS.json,https://api.worldbank.org/v2/country/ARM;GEO;MDA;SRB;MKD;RUS;TUR;UKR/indicator/SL.UEM.TOTL.ZS?date=2000:2025&format=json&per_page=1000,The read operation timed out,0,
+NV.IND.MANF.KD.json,https://api.worldbank.org/v2/country/ARM;GEO;MDA;SRB;MKD;RUS;TUR;UKR/indicator/NV.IND.MANF.KD?date=2000:2025&format=json&per_page=1000,ok,49262,1feaf58aa0aacf5c212e5dd7881d5efd4ad46f639e219afef78d70799b7d159f
+DT.DOD.DECT.CD.json,https://api.worldbank.org/v2/country/ARM;GEO;MDA;SRB;MKD;RUS;TUR;UKR/indicator/DT.DOD.DECT.CD?date=2000:2025&format=json&per_page=1000,ok,48962,e25379fa255007c47067b0c98f83c70306ba148b1e4f9279d49f0249f4ed970d
+ARM_monthly_fx.xml,"https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/ARM.XDC_USD.PA_RT.M?startPeriod=2010-01",ok,17208,3e05aa871b1663b088cd5c98c27f78dd159ed8faf7df3a397860fd7657b4f27f
+RUS_monthly_fx.xml,"https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/RUS.XDC_USD.PA_RT.M?startPeriod=2010-01",ok,15966,2de9cf4ec10c0173ef3d741bbef26edee85c1e5a1836df93b4091254ce1f9dac
+GEO_monthly_fx.xml,"https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/GEO.XDC_USD.PA_RT.M?startPeriod=2010-01",ok,15613,8b5bee295a4fb1860694e031497837668a3d57b3a3dc6507ca4f41bedc6f8bbe
+TUR_monthly_fx.xml,"https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/TUR.XDC_USD.PA_RT.M?startPeriod=2010-01",ok,17304,1c0915e9a99e57dfb1fbd64804da48760bbe2e29ac17268ce1bdadd6634733a5
+CHN_monthly_fx.xml,"https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/CHN.XDC_USD.PA_RT.M?startPeriod=2010-01",ok,17269,82700a470a268147c24511ab8e0423bf6c325cc3183013dc5efb4eb7778fc4fa
+MDA_monthly_fx.xml,"https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/MDA.XDC_USD.PA_RT.M?startPeriod=2010-01",ok,17378,fc9522157ef002f9043f16487f36cd18a79bcfb354a7dc8ff79def4ecb5b7140
+SRB_monthly_fx.xml,"https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/SRB.XDC_USD.PA_RT.M?startPeriod=2010-01",ok,15988,97190ff65d3f938b6adbc3a40878423af1deccbc13fb4499bea0841d4f96752a
+MKD_monthly_fx.xml,"https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/MKD.XDC_USD.PA_RT.M?startPeriod=2010-01",ok,15866,1e977006c02c2e15399efd5e4df6e170974a848f9d54ae6aa399b886b3fe3146
+commodity_monthly.xlsx,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx,ok,588632,d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14
+eu_sanctions_20220226.html,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0833-20220226,HTTP Error 404: Not Found,0,
+eu_sanctions_20220316.html,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0833-20220316,ok,2932459,3439cf35e8df160a282007b27c0681b1575c5aa9c8a1a91a06aa9c0b23cdadc4
+eu_sanctions_20220409.html,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0833-20220409,HTTP Error 404: Not Found,0,
+eu_sanctions_20220604.html,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0833-20220604,ok,3374949,e2a9e2e8b672bd0aa80b1660117dae1b2dab4e76d7563b085f5c173e18213f24
+eu_sanctions_20220722.html,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0833-20220722,ok,5429682,7d4e214431ea85f1d482917ac221563cbd979902397f9d20eb68ad9ba16c3f3b
+eu_sanctions_20221007.html,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0833-20221007,ok,5590386,230506179a4d6ccafff2587680d1102f9c78ef6c97f46aa2c97aa88138518e17
+eu_sanctions_20221217.html,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0833-20221217,ok,9935371,d081ccb51f9b6587a984de2650e1f391cda245b9c68dec73ce279bc94b479042
+eu_sanctions_20230226.html,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0833-20230226,ok,10186762,cb747bfb138e805fbab9472c5c9eed3beadf6413b1c3dc0ec8340e4541c6e715
+eu_sanctions_20230624.html,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0833-20230624,ok,10084542,8a9f73e524a9bc47773446734bed7f6777f63670a20330ddad95a1e907b5cb6c
+eu_sanctions_20231219.html,https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02014R0833-20231219,ok,10621244,520b2d33569e5a2c48e57ddc7ebc364ed8746a5be7d89e114467c36fa4c7d9c3

@@ -1,0 +1,131 @@
+name: Historical substitutability validation
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/substitutability-validation.yml']
+permissions:
+  contents: write
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 pyfixest==0.30.2 beautifulsoup4 lxml scikit-learn==1.5.2
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,re,pathlib
+          from bs4 import BeautifulSoup
+          import pyfixest as pf
+          p=pathlib.Path('research/identification/sanctions')
+          s=BeautifulSoup((p/'legal_original/32022R0576.html').read_bytes(),'lxml')
+          active=False;codes=set();evidence=[]
+          for el in s.find_all(['p','h1','h2','h3','h4','table']):
+              if el.find_parent('table'):continue
+              t=' '.join(el.stripped_strings)
+              if el.name!='table':
+                  if re.fullmatch(r'[‘“]?ANNEX XXIII[’”]?',t,re.I):active=True
+                  elif active and re.fullmatch(r'[‘“]?ANNEX [IVXLCDM]+[’”]?',t,re.I):break
+                  continue
+              if not active:continue
+              for tr in el.find_all('tr'):
+                  c=tr.find_all(['td','th'],recursive=False)
+                  if len(c)<2:continue
+                  raw=' '.join(c[0].stripped_strings);code=re.sub(r'\s','',raw)
+                  if re.fullmatch(r'\d{4}|\d{6}|\d{8}',code):
+                      codes.add(code);evidence.append((code,raw,' '.join(c[1].stripped_strings)))
+          assert codes,'No full numeric heading or code found; inspect original annex'
+          pd.DataFrame(evidence,columns=['cn8','raw','description']).to_csv(p/'graph_original_headings.csv',index=False)
+          d=pd.read_csv(p/'monthly_cn8.csv.gz',dtype={'cn8':str})
+          d=d[d.month.between('2019-01','2023-03') & d.observed.eq(1)]
+          # Same numerical codes observed in each calendar year; not a legal concordance.
+          stable=d.groupby('cn8').month.agg(lambda x:len(set(y[:4] for y in x if y[:4] in ('2021','2022','2023'))))
+          universe=set(d.loc[d.month.lt('2022-01'),'cn8'])
+          treated={x for x in universe if any(x[:k] in codes for k in (4,6,8))}
+          # Exclude controls matching any numeric prefix from any extracted annex candidate.
+          a=pd.read_csv(p/'legal_original/original_annex_candidates.csv',dtype=str)
+          prefixes=set(x for x in a.normalized_code.dropna() if re.fullmatch(r'\d{4}|\d{6}|\d{8}',x))
+          control={x for x in universe if x not in treated and not any(x[:k] in prefixes for k in (4,6,8))}
+          print('Full numeric headings',len(codes),'stable treated',len(treated),'strict controls',len(control))
+          # Exploratory fallback at HS2 only; retain strict exclusions.
+          sectors={x[:2] for x in treated}&{x[:2] for x in control}
+          products=sorted(x for x in treated|control if x[:2] in sectors)
+          assert products and sectors, 'No common support even at HS2'
+          d=d[d.cn8.isin(products)]
+          assert not d.duplicated(['partner','month','cn8']).any()
+          months=pd.period_range('2019-01','2023-03',freq='M').astype(str)
+          idx=pd.MultiIndex.from_product([sorted(d.partner.unique()),months,products],names=['partner','month','cn8'])
+          z=d.set_index(['partner','month','cn8']).reindex(idx).reset_index()
+          z['reported']=z.value_eur.notna();z['value']=z.value_eur.fillna(0);z['logvalue']=np.log1p(z.value)
+          z['hs4']=z.cn8.str[:2];z['pm']=z.partner+'_'+z.month+'_'+z.hs4;z['pc']=z.partner+'_'+z.cn8
+          z['treated']=z.cn8.isin(treated).astype(int)
+          z['event']=(pd.PeriodIndex(z.month,freq='M').asi8-pd.Period('2022-04',freq='M').ordinal)
+          # Historical export recovery after major destination-specific contractions.
+          # All capacity proxies use information strictly before the shock year.
+          b=pd.read_csv('research/eu_access/comparators/annual_panel.csv.gz',dtype={'hs2017':str})
+          e=pd.read_csv('research/eu_access/comparators/eaeu_extension.csv.gz',dtype={'hs2017':str})
+          b=pd.concat([b,e],ignore_index=True)
+          assert not b.duplicated(['year','exporter','hs2017','destination']).any()
+          b['hs2017']=b.hs2017.str.zfill(6)
+          rows=[]
+          for (i,pcode),h in b.groupby(['exporter','hs2017']):
+              a=h.pivot(index='year',columns='destination',values='value_thousand_usd').reindex(range(2017,2024)).fillna(0)
+              for yr in (2020,2021,2022):
+                  pre=a.loc[yr-3:yr-1];base=pre.iloc[-1];total=base.sum()
+                  if total<100:continue
+                  j=base.idxmax();exposure=base[j]
+                  if exposure<50 or exposure/total<.2:continue
+                  loss=exposure-a.loc[yr,j]
+                  if loss<.3*exposure:continue
+                  other=base.index!=j
+                  # Historical headroom is a proxy, not verified spare capacity.
+                  headroom=(pre.max()-base).clip(lower=0)[other].sum()
+                  recovery=(a.loc[yr,other].sum()-base[other].sum())/loss
+                  recovery_next=(a.loc[yr+1,other].sum()-base[other].sum())/loss
+                  rows.append(dict(exporter=i,hs6=pcode,hs2=pcode[:2],year=yr,destination=j,baseline=total,loss=loss,share=exposure/total,hhi=((base/total)**2).sum(),headroom=headroom/exposure,alternatives=int((pre.max()[other]>0).sum()),recovery=recovery,recovery_next=recovery_next))
+          q=pd.DataFrame(rows)
+          assert len(q)>0
+          q['headroom']=q.headroom.clip(upper=5)
+          q['logalternatives']=np.log1p(q.alternatives)
+          q['logbaseline']=np.log(q.baseline)
+          q['lossfraction']=q.loss/q.baseline
+          q['ey']=q.exporter.astype(str)+'_'+q.year.astype(str)
+          q['sy']=q.hs2+'_'+q.year.astype(str)
+          q['dy']=q.destination.astype(str)+'_'+q.year.astype(str)
+          q['recovered']=(q.recovery>=1).astype(int)
+          q['recovered_next']=(q.recovery_next>=1).astype(int)
+          q.to_csv(p/'substitution_events.csv.gz',index=False,compression='gzip')
+          out=[];errors=[]
+          for y in ['recovered','recovered_next']:
+              for label,terms in [('concentration','share + hhi + logbaseline + lossfraction'),('substitution','share + hhi + logbaseline + lossfraction + headroom + logalternatives')]:
+                  try:
+                      fit=pf.feols(y+' ~ '+terms+' | ey + sy + dy',data=q,vcov={'CRV1':'hs2'})
+                      t=fit.tidy().reset_index();t['model']=label;t['outcome']=y;out.append(t)
+                  except Exception as exc:errors.append([y,label,repr(exc)])
+          # Temporal holdout: fit 2020-21, evaluate 2022, no future information in predictors.
+          from sklearn.linear_model import LogisticRegression
+          from sklearn.metrics import brier_score_loss,roc_auc_score,log_loss
+          from sklearn.preprocessing import StandardScaler
+          from sklearn.pipeline import make_pipeline
+          train=q[q.year.lt(2022)];test=q[q.year.eq(2022)]
+          scores=[]
+          for label,cols in [('concentration',['share','hhi','logbaseline','lossfraction']),('substitution',['share','hhi','logbaseline','lossfraction','headroom','logalternatives'])]:
+              model=make_pipeline(StandardScaler(),LogisticRegression(max_iter=1000))
+              model.fit(train[cols],train.recovered)
+              pred=model.predict_proba(test[cols])[:,1]
+              scores.append(dict(model=label,train=len(train),test=len(test),brier=brier_score_loss(test.recovered,pred),auc=roc_auc_score(test.recovered,pred),logloss=log_loss(test.recovered,pred)))
+          pd.DataFrame(scores).to_csv(p/'substitution_holdout.csv',index=False)
+          q.groupby(['exporter','year']).agg(events=('recovered','size'),recovered=('recovered','mean'),recovered_next=('recovered_next','mean')).reset_index().to_csv(p/'substitution_audit.csv',index=False)
+          pd.DataFrame(errors,columns=['outcome','model','error']).to_csv(p/'substitution_errors.csv',index=False)
+          assert out
+          pd.concat(out).to_csv(p/'substitution_results.csv',index=False)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/sanctions/substitution*.csv research/identification/sanctions/substitution_events.csv.gz
+          git commit -m "Archive historical substitutability validation" || exit 0
+          git pull --rebase
+          git push

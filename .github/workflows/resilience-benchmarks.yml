@@ -1,0 +1,74 @@
+name: Cross-country and portfolio benchmarks
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/resilience-benchmarks.yml']
+permissions:
+  contents: write
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 pyfixest==0.30.2 beautifulsoup4 lxml scikit-learn==1.5.2
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,pathlib
+          from sklearn.linear_model import LogisticRegression
+          from sklearn.preprocessing import StandardScaler
+          from sklearn.pipeline import make_pipeline
+          from sklearn.metrics import roc_auc_score,brier_score_loss,log_loss
+          from scipy.optimize import linprog
+          p=pathlib.Path('research/identification/sanctions')
+          q=pd.read_csv(p/'substitution_events.csv.gz')
+          q['logbaseline']=np.log(q.baseline);q['logalternatives']=np.log1p(q.alternatives)
+          q['target']=(q.recovery>=1).astype(int);q['target_next']=(q.recovery_next>=1).astype(int)
+          base=['share','hhi','logbaseline'];ext=base+['headroom','logalternatives']
+          rows=[]
+          for i in sorted(q.exporter.unique()):
+              for y in ['target','target_next']:
+                  train=q[q.exporter.ne(i)&(q.year+int(y=='target_next')<2022)]
+                  test=q[q.exporter.eq(i)&q.year.eq(2022)]
+                  for label,cols in [('base',base),('extended',ext)]:
+                      model=make_pipeline(StandardScaler(),LogisticRegression(max_iter=1000))
+                      model.fit(train[cols],train[y]);pred=model.predict_proba(test[cols])[:,1]
+                      rows.append(dict(exporter=i,target=y,model=label,n=len(test),auc=roc_auc_score(test[y],pred),brier=brier_score_loss(test[y],pred),logloss=log_loss(test[y],pred)))
+          pd.DataFrame(rows).to_csv(p/'benchmark_country_holdout.csv',index=False)
+          # Rolling destination allocation backtest: train strictly before test year.
+          b=pd.read_csv('research/eu_access/comparators/annual_panel.csv.gz')
+          e=pd.read_csv('research/eu_access/comparators/eaeu_extension.csv.gz')
+          b=pd.concat([b,e],ignore_index=True)
+          rows=[]
+          for i,h in b.groupby('exporter'):
+              a=h.groupby(['year','destination']).value_thousand_usd.sum().unstack(fill_value=0).reindex(range(2017,2024),fill_value=0)
+              for yr in [2021,2022,2023]:
+                  pre=a.loc[2017:yr-1];basev=pre.iloc[-1];keep=basev[basev>0].index
+                  pre=pre[keep];basev=basev[keep];w0=basev.to_numpy()/basev.sum()
+                  cap=np.maximum(w0,pre.max().to_numpy()/basev.sum())
+                  # Same historical capacity and turnover constraints for all strategies.
+                  arr=pre.to_numpy();loss=np.clip(1-arr[1:]/np.maximum(arr[:-1],1e-9),0,1)
+                  realized=np.clip(1-a.loc[yr,keep].to_numpy()/basev.to_numpy(),0,1)
+                  from scipy.optimize import minimize
+                  n=len(w0);cov=np.cov(loss,rowvar=False) if n>1 else np.array([[np.var(loss)]])
+                  cov=.5*cov+.5*np.diag(np.diag(cov))
+                  cons=[{'type':'eq','fun':lambda w:w.sum()-1},{'type':'ineq','fun':lambda w:.15-np.abs(w-w0).sum()/2}]
+                  objectives={'hhi':lambda w:w@w,'minimum_variance':lambda w:w@cov@w,'mean_worst_loss':lambda w:(loss@w).mean()+(loss@w).max()}
+                  for label in ['historical']+list(objectives):
+                      if label=='historical':w=w0;ok=True
+                      else:
+                          fit=minimize(objectives[label],w0,bounds=list(zip(np.zeros(n),cap)),constraints=cons,method='SLSQP',options={'maxiter':300,'ftol':1e-9})
+                          ok=bool(fit.success and abs(fit.x.sum()-1)<1e-6 and np.abs(fit.x-w0).sum()/2<=.150001)
+                          w=fit.x if ok else w0
+                      rows.append(dict(exporter=i,year=yr,model=label,success=ok,realized_gross_loss=realized@w,turnover=np.abs(w-w0).sum()/2,hhi=w@w))
+          pd.DataFrame(rows).to_csv(p/'benchmark_portfolio_holdout.csv',index=False)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/sanctions/benchmark*.csv
+          git commit -m "Archive cross-country and portfolio benchmarks" || exit 0
+          git pull --rebase
+          git push

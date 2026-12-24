@@ -1,0 +1,2 @@
+model,error
+zero_assumed_ppml,ValueError('Demeaning failed after 100_000 iterations.')

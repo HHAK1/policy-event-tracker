@@ -1,0 +1,16 @@
+Coefficient,Estimate,Std. Error,t value,Pr(>|t|),2.5%,97.5%,sample,spec,error
+exposure,0.00016384930434270908,0.0071331262081016835,0.02297019561445749,0.9817222259471396,-0.013997196658448856,0.014324895267134275,all,main,
+arm_exposure,0.01679335612398998,0.01709860786256563,0.9821475677418193,0.32852183276859437,-0.01715167229377855,0.05073838454175851,all,main,
+,,,,,,,all,lead_conditional,"
+            All variables are collinear. Maybe your model specification introduces multicollinearity? If not, please reach out to the package authors!.
+            "
+exposure,0.00014435041961783601,0.006681618465473323,0.0216041098969889,0.9828090672219234,-0.013120339344028608,0.013409040183264281,exclude_russia,main,
+arm_exposure,0.005651279312972964,0.016893193463083035,0.3345299587862292,0.7387171315658607,-0.027885949962087507,0.03918850858803343,exclude_russia,main,
+,,,,,,,exclude_russia,lead_conditional,"
+            All variables are collinear. Maybe your model specification introduces multicollinearity? If not, please reach out to the package authors!.
+            "
+exposure,-5.392644202797998e-05,0.006768638271925329,-0.007967103553406569,0.9936604890795293,-0.01349702629829062,0.013389173414234661,exclude_russia_precious,main,
+arm_exposure,0.0047972329096188605,0.016997205308341312,0.28223656904730315,0.7783960757681694,-0.02896068397968694,0.03855514979892466,exclude_russia_precious,main,
+,,,,,,,exclude_russia_precious,lead_conditional,"
+            All variables are collinear. Maybe your model specification introduces multicollinearity? If not, please reach out to the package authors!.
+            "

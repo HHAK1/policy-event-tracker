@@ -1,0 +1,3 @@
+ # Executed tariff-network merge
+
+Local pandas one-to-one left merge of gsp_harmonized_baseline.csv ProductCode and baseline_network.csv hs2017, both read as strings. 3857 tariff products, 3156 network products. Matched: 1620 treated, 430 zero-MFN controls; unmatched: 1221 treated, 586 controls. Unweighted matched means (treated/control): HHI .789482/.791450; EU share .111191/.115502; Russia share .543394/.388179. Missing network exposure retained as missing. Output gsp_tariff_network.csv local, not committed pending redistribution checks. Baseline Russia imbalance motivates destination-specific shock controls and sensitivity analyses; not a causal result. Reproduce with pandas merge(validate='one_to_one',how='left',left_on='ProductCode',right_on='hs2017').

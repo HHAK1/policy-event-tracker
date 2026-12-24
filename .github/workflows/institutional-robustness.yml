@@ -1,0 +1,84 @@
+name: Institutional robustness and pretrend tests
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/institutional-robustness.yml']
+permissions:
+  contents: write
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install pandas==2.2.3 numpy==1.26.4 pyfixest==0.30.2
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,pyfixest as pf,pathlib
+          p=pathlib.Path('research/identification/sanctions')
+          t=pd.read_csv('research/eu_access/comparators/annual_panel.csv.gz',dtype={'hs2017':str})
+          ext=pd.read_csv('research/eu_access/comparators/eaeu_extension.csv.gz',dtype={'hs2017':str})
+          t=pd.concat([t,ext],ignore_index=True)
+          t=t[t.destination.eq(643)]
+          c=pd.read_csv(p/'industrial_screen_codes.csv',dtype={'hs6_candidate':str})
+          assert not t.duplicated(['exporter','hs2017','year']).any()
+          # Union of pre-2020 Russian-bound products across five exporters.
+          products=sorted(t.loc[t.year.le(2019),'hs2017'].unique())
+          idx=pd.MultiIndex.from_product([sorted(t.exporter.unique()),products,range(2017,2024)],names=['exporter','hs2017','year'])
+          d=t.set_index(['exporter','hs2017','year']).reindex(idx).reset_index()
+          d['value']=d.value_thousand_usd.fillna(0)
+          d['arm']=(d.exporter==51).astype(int)
+          d['eaeu']=d.exporter.isin([51,398,417]).astype(int)
+          d['screen']=d.hs2017.isin(c.hs6_candidate).astype(int)
+          d['ep']=d.exporter.astype(str)+'_'+d.hs2017
+          d['ey']=d.exporter.astype(str)+'_'+d.year.astype(str)
+          d['py']=d.hs2017+'_'+d.year.astype(str)
+          d['hs2']=d.hs2017.str[:2]
+          d['incumbent']=d.ep.isin(d.loc[(d.year<=2019)&(d.value>0),'ep']).astype(int)
+          d['logvalue']=np.log1p(d.value)
+          terms=[];network=[]
+          for y in [2017,2018,2020,2021,2022,2023]:
+              k=f'g{y}';d[k]=d.arm*d.screen*(d.year==y);terms.append(k)
+              k=f'eaeu{y}';d[k]=d.eaeu*d.screen*(d.year==y);terms.append(k)
+              for prefix,v in [('ei',d.eaeu*d.incumbent),('eni',d.eaeu*d.screen*d.incumbent),('ai',d.arm*d.incumbent),('si',d.screen*d.incumbent),('ii',d.incumbent),('ni',d.arm*d.screen*d.incumbent)]:
+                  k=f'{prefix}{y}';d[k]=v*(d.year==y);network.append(k)
+          results=[]; tests=[]; errors=[]
+          for baseline in [2017,2019]:
+              # Freeze product universe across all comparisons.
+              q=d.copy()
+              q['incumbent']=q.ep.isin(q.loc[(q.year<=baseline)&(q.value>0),'ep']).astype(int)
+              for y in [2017,2018,2020,2021,2022,2023]:
+                  for prefix,v in [('ei',q.eaeu*q.incumbent),('eni',q.eaeu*q.screen*q.incumbent),('ai',q.arm*q.incumbent),('si',q.screen*q.incumbent),('ii',q.incumbent),('ni',q.arm*q.screen*q.incumbent)]:
+                      q[f'{prefix}{y}']=v*(q.year==y)
+              for omit in [0,398,417,268,498,688,807]:
+                  s=q[q.exporter.ne(omit)].copy()
+                  for name,extra in [('ols',[]),('network',network)]:
+                      if baseline==2017 and name=='ols':continue
+                      try:
+                          fit=pf.feols('logvalue ~ '+' + '.join(terms+extra)+' | ep + ey + py',data=s,vcov={'CRV1':'hs2'})
+                          z=fit.tidy().reset_index();z['model']=name;z['omit']=omit;z['baseline']=baseline;results.append(z)
+                          # Joint Wald using full clustered coefficient covariance.
+                          from scipy.stats import chi2
+                          names=list(fit.coef().index)
+                          for prefix in (['g','eaeu','ni','eni'] if extra else ['g','eaeu']):
+                              ys=[2018,2020,2021] if baseline==2017 and extra else [2017,2018,2020,2021]
+                              ix=[names.index(f'{prefix}{y}') for y in ys]
+                              b=fit.coef().to_numpy()[ix];V=np.asarray(fit._vcov)[np.ix_(ix,ix)]
+                              rank=np.linalg.matrix_rank(V)
+                              stat=float(b@np.linalg.pinv(V)@b)
+                              tests.append(dict(model=name,omit=omit,baseline=baseline,term=prefix,stat=stat,df=rank,p=chi2.sf(stat,rank)))
+                      except Exception as e:errors.append(dict(model=name,omit=omit,baseline=baseline,error=repr(e)))
+          assert results
+          pd.concat(results,ignore_index=True).to_csv(p/'institutional_robustness.csv',index=False)
+          pd.DataFrame(tests).to_csv(p/'institutional_pretrends.csv',index=False)
+          pd.DataFrame(errors,columns=['model','omit','baseline','error']).to_csv(p/'institutional_robustness_errors.csv',index=False)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/sanctions
+          git commit -m "Archive exploratory product event study and diagnostics" || exit 0
+          git pull --rebase
+          git push

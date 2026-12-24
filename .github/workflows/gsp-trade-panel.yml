@@ -1,0 +1,66 @@
+name: GSP monthly trade outcomes
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/gsp-trade-panel.yml'
+permissions:
+  contents: write
+jobs:
+  aggregate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Decode and aggregate JSON-stat
+        run: |
+          python - <<'PY'
+          import json,gzip,csv,math,re,collections
+          from pathlib import Path
+          root=Path('research/eu_access')
+          out=root/'trade_panel';out.mkdir(exist_ok=True)
+          files=sorted((root/'comext').glob('*_VALUE_IN_EUROS.json.gz'))
+          assert len(files)==108,len(files)
+          audit=[]
+          with gzip.open(out/'monthly_hs6.csv.gz','wt',newline='') as f:
+              w=csv.writer(f);w.writerow(['month','hs_version','hs6','value_eur','observed_cn8','flagged_cells'])
+              for p in files:
+                  x=json.load(gzip.open(p));ids=x['id'];sizes=x['size'];dims=x['dimension']
+                  candidates=[i for i in ids if any(re.fullmatch(r'[0-9]{8}',str(k)) for k in dims[i]['category']['index'])]
+                  assert len(candidates)==1,(p,ids,candidates)
+                  axis=ids.index(candidates[0]);ix=dims[ids[axis]]['category']['index']
+                  codes={v:k for k,v in ix.items()} if isinstance(ix,dict) else dict(enumerate(ix))
+                  stride=math.prod(sizes[axis+1:]);vals=x['value'];status=x.get('status',{})
+                  items=vals.items() if isinstance(vals,dict) else enumerate(vals)
+                  sums=collections.defaultdict(float);counts=collections.Counter();flags=collections.Counter();seen=set();skipped=0
+                  for key,v in items:
+                      if v is None:continue
+                      key=int(key);code=str(codes[(key//stride)%sizes[axis]])
+                      if not re.fullmatch(r'[0-9]{8}',code):skipped+=1;continue
+                      assert code not in seen,(p,code)
+                      seen.add(code);assert math.isfinite(v) and v>=0,(p,code,v)
+                      h=code[:6];sums[h]+=v;counts[h]+=1
+                      flag=status.get(str(key)) if isinstance(status,dict) else status[key] if isinstance(status,list) and key<len(status) else None
+                      flags[h]+=bool(flag)
+                  month=p.name[:7]
+                  for h in sorted(sums):w.writerow([month,'HS2017' if month<'2022-01' else 'HS2022',h,sums[h],counts[h],flags[h]])
+                  audit.append([month,len(seen),len(sums),sum(sums.values()),skipped])
+          with open(out/'audit.csv','w',newline='') as f:
+              w=csv.writer(f);w.writerow(['month','observed_cn8','observed_hs6','total_eur','non_cn8_cells']);w.writerows(audit)
+          assert len(audit)==108 and all(r[1]>0 for r in audit)
+          print('Months',len(audit),'observed HS6 rows',sum(r[2] for r in audit))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gsp-trade-outcomes
+          path: research/eu_access/trade_panel/
+      - name: Save results
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add research/eu_access/trade_panel/
+          git diff --cached --quiet || git commit -m "Save audited observed monthly HS6 trade outcomes"
+          git pull --rebase origin main
+          git push origin HEAD:main

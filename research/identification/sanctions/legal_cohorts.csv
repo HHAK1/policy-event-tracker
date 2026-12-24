@@ -1,0 +1,5 @@
+cohort,contract_cutoff,transition_until,scope,source,status
+A_original,2022-04-09,2022-07-10,Original Annex XXIII,https://eur-lex.europa.eu/eli/reg/2022/576/oj/eng,dates_verified_codes_pending
+coal_addition,2022-10-07,2023-01-08,CN 2701 2702 2703 2704,https://eur-lex.europa.eu/eli/reg/2022/1904/oj/eng,dates_verified_overlap_pending
+B,2022-12-17,2023-01-16,Annex XXIII Part B,https://eur-lex.europa.eu/eli/reg/2022/2474/oj/eng,dates_verified_codes_pending
+C,2023-02-26,2023-03-27,Annex XXIII Part C,https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=consolidation%3A2014R0833%2F20230427_0170010,dates_verified_codes_pending

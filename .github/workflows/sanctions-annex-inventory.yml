@@ -1,0 +1,54 @@
+name: Sanctions annex inventory
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/sanctions-annex-inventory.yml']
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install beautifulsoup4==4.12.3
+      - run: |
+          python - <<'PY'
+          from bs4 import BeautifulSoup
+          import pathlib,re,csv,collections
+          root=pathlib.Path('research/identification/source_data')
+          out=pathlib.Path('research/identification/sanctions');out.mkdir(exist_ok=True)
+          rows=[];audit=[]
+          for path in sorted(root.glob('eu_sanctions_*.html')):
+              date=path.stem.rsplit('_',1)[1]
+              soup=BeautifulSoup(path.read_text(encoding='utf-8'),'html.parser')
+              annex='';heading='';count=0;seen=set()
+              for node in soup.find_all(['p','tr']):
+                  if node.name=='p' and not node.find_parent('tr'):
+                      t=' '.join(node.stripped_strings)
+                      m=re.fullmatch(r'ANNEX\s+([IVXLCDM]+[A-Z]?)',t,re.I)
+                      if m:annex=m.group(1).upper();heading=''
+                      elif annex and not heading and t:heading=t[:500]
+                  if node.name!='tr' or not annex:continue
+                  cells=node.find_all('td',recursive=False)
+                  if not cells:continue
+                  code=' '.join(cells[0].stripped_strings)
+                  desc=' '.join(' '.join(c.stripped_strings) for c in cells[1:])
+                  if not re.fullmatch(r'(?:ex\s+)?\d[\d\s,;–—-]*(?:\s*\(\d+\))?',code,re.I):continue
+                  key=(annex,code,desc)
+                  if key in seen:continue
+                  seen.add(key);count+=1
+                  rows.append([date,annex,heading,code,desc,int(bool(re.search(r'\bex\b',code,re.I))),path.name])
+              audit.append([date,count,len({r[1] for r in rows if r[0]==date})])
+          for name,header,data in [('annex_candidates.csv',['snapshot_date','annex','heading_candidate','raw_code','description','partial_code','source'],rows),('audit.csv',['snapshot_date','candidate_rows','annexes'],audit)]:
+              with open(out/name,'w',newline='') as f:
+                  w=csv.writer(f);w.writerow(header);w.writerows(data)
+          assert rows,'No candidate rows extracted'
+          print(audit)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/sanctions
+          git commit -m "Archive sanctions annex candidates for legal validation" || exit 0
+          git pull --rebase
+          git push

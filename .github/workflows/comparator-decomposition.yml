@@ -1,0 +1,47 @@
+name: Comparator export decomposition
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/comparator-decomposition.yml']
+permissions:
+  contents: write
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python - <<'PY'
+          import csv,gzip,collections,pathlib
+          p=pathlib.Path('research/eu_access/comparators')
+          baseline=set()
+          with gzip.open(p/'baseline_links.csv.gz','rt') as f:
+              for r in csv.DictReader(f):baseline.add((r['exporter'],r['hs2017'],r['destination']))
+          a=collections.defaultdict(float)
+          with gzip.open(p/'annual_panel.csv.gz','rt') as f:
+              for r in csv.DictReader(f):
+                  y,e,h,d=r['year'],r['exporter'],r['hs2017'],r['destination']
+                  region='Russia' if d=='643' else 'EU27' if r['eu27']=='1' else 'Other'
+                  incumbent=int((e,h,d) in baseline)
+                  a[y,e,h[:2],region,incumbent]+=float(r['value_thousand_usd'])
+          with open(p/'decomposition.csv','w',newline='') as f:
+              w=csv.writer(f);w.writerow(['year','exporter','hs2','region','incumbent','value_thousand_usd'])
+              for k,v in sorted(a.items()):w.writerow([*k,v])
+          totals=collections.defaultdict(float)
+          for (y,e,h,r,i),v in a.items():
+              for sample in ['all','exclude71','exclude71_26_74','incumbent','incumbent_exclude71']:
+                  if sample in ['exclude71','incumbent_exclude71'] and h=='71':continue
+                  if sample=='exclude71_26_74' and h in ['71','26','74']:continue
+                  if sample.startswith('incumbent') and not i:continue
+                  totals[y,e,sample,r]+=v
+          with open(p/'robustness.csv','w',newline='') as f:
+              w=csv.writer(f);w.writerow(['year','exporter','sample','region','value_thousand_usd'])
+              for k,v in sorted(totals.items()):w.writerow([*k,v])
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/eu_access/comparators/decomposition.csv research/eu_access/comparators/robustness.csv
+          git commit -m "Archive comparative sector and destination decomposition" || exit 0
+          git pull --rebase
+          git push

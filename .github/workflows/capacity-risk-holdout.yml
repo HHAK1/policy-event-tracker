@@ -91,7 +91,7 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add research/identification/sanctions/product_risk_holdout.csv
-          git commit -m "Archive product constrained substitution risk" || exit 0
+          git add research/identification/sanctions/capacity_risk_holdout.csv
+          git commit -m "Archive capacity constrained risk sensitivity" || exit 0
           git pull --rebase
           git push

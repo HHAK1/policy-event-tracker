@@ -1,0 +1,85 @@
+name: Historical network heterogeneity
+on:
+  push:
+    paths:
+      - '.github/workflows/historical-network-heterogeneity.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 scipy==1.13.1 pyfixest==0.30.2 openpyxl pycountry
+      - run: curl -fL --retry 3 https://www.imf.org/external/pubs/ft/weo/data/WEOhistorical.xlsx -o /tmp/weo.xlsx
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np, pathlib,pyfixest as pf,pycountry,hashlib
+          from scipy.sparse import csr_matrix
+          p=pathlib.Path('research/identification');o=p/'historical_network_heterogeneity';o.mkdir(exist_ok=True)
+          a=pd.read_csv(p/'historical_fixed_shocks/panel.csv.gz',dtype={'hs1992':str,'hs2':str})
+          assert hashlib.sha256(open('/tmp/weo.xlsx','rb').read()).hexdigest()=='de86dff8f8007650f071f2a869be0d5fb799fd85b8f9889ae34b978319b519e0'
+          w=pd.read_excel('/tmp/weo.xlsx',sheet_name='ngdp_rpch')
+          def code(x):
+            c=pycountry.countries.get(alpha_3=str(x));return int(c.numeric) if c else np.nan
+          w['destination']=w.ISOAlpha_3Code.map(code)
+          parts=[]
+          for t in range(2003,2022):
+            keys=['exporter','hs1992']
+            e=pd.concat([pd.read_csv(p/'long_baci'/f'exports_{y}.csv.gz',dtype={'hs1992':str}).assign(baseyear=y) for y in range(t-6,t-3)])
+            l=e.groupby(keys+['destination','baseyear']).value_thousand_usd.sum().unstack(fill_value=0).reindex(columns=range(t-6,t-3),fill_value=0)
+            l=l.reset_index();l['peak']=l[list(range(t-6,t-3))].max(axis=1);l['last']=l[t-4];l['sum']=l[list(range(t-6,t-3))].sum(axis=1)
+            l=l[l['sum']>=30].copy();l['headroom']=(l.peak-l['last']).clip(lower=0);l['dominant']=l['sum']==l.groupby(keys)['sum'].transform('max')
+            l['alt_headroom']=l.headroom.where(~l.dominant,0);l['dominant_value']=l['sum'].where(l.dominant,0)
+            g=l.groupby(keys).agg(headroom=('alt_headroom','sum'),dominant=('dominant_value','sum'),alternatives=('destination','size')).reset_index()
+            g['headroom']=(3*g.headroom/g.dominant).clip(upper=5);g['logalt']=np.log(g.alternatives)
+            n=pd.concat([pd.read_csv(p/'long_global'/f'network_{y}.csv.gz',dtype={'hs2':str}) for y in range(t-6,t-3)]).groupby(['exporter','destination','hs2'],as_index=False).value_thousand_usd.sum()
+            q=w[w.year==t].copy();q['shock']=pd.to_numeric(q[f'S{t+1}ngdp_rpch'],errors='coerce')-pd.to_numeric(q[f'F{t-1}ngdp_rpch'],errors='coerce')
+            q=q[['destination','shock']].dropna().drop_duplicates('destination')
+            links=pd.read_csv(p/'historical_fixed_shocks'/f'shock_weights_{t}.csv.gz',dtype={'hs1992':str});links['hs2']=links.hs1992.str[:2]
+            net=[]
+            for sec,d in n.groupby('hs2'):
+              nodes=np.unique(np.r_[d.exporter,d.destination]);idx={v:i for i,v in enumerate(nodes)}
+              d=d.copy();d['weight']=d.value_thousand_usd/d.groupby('exporter').value_thousand_usd.transform('sum')
+              P=csr_matrix((d.weight,(d.exporter.map(idx),d.destination.map(idx))),shape=(len(nodes),len(nodes)))
+              z=pd.Series(nodes).map(q.set_index('destination').shock).to_numpy();ok=np.isfinite(z).astype(float);z=np.nan_to_num(z)
+              v=P@z;c=P@ok
+              net.append(pd.DataFrame({'destination':nodes,'hs2':sec,'indirect':v,'indirect_coverage':c}))
+            links=links.merge(pd.concat(net),on=['destination','hs2'],how='left')
+            links['indirect']=links.weight*links.indirect.fillna(0);links['indirect_coverage']=links.weight*links.indirect_coverage.fillna(0)
+            r=links.groupby(keys,as_index=False)[['indirect','indirect_coverage']].sum();r=r[r.indirect_coverage>=.95].copy();r.indirect/=r.indirect_coverage
+            parts.append(g.merge(r,on=keys,how='left').assign(year=t))
+          a=a.merge(pd.concat(parts),on=['exporter','hs1992','year'],how='left')
+          a['zh']=a.z*a.headroom;a['za']=a.z*a.logalt;a['zi']=a.z*a.hhi
+          a.to_csv(o/'panel.csv.gz',index=False)
+          results=[];errors=[]
+          for label,b in [('all',a),('no_covid',a[a.year<2020]),('no_commodities',a[~a.hs2.isin(['26','27','71','74'])])]:
+            for h in [-2,0,1]:
+              for name,f in [('substitution','growth~z+hhi+zi+headroom+logalt+zh+za'),('recursive','growth~z+hhi+zi+headroom+logalt+zh+za+indirect')]:
+                q=b[b.horizon==h].dropna(subset=['headroom','logalt']+(['indirect'] if name=='recursive' else []))
+                try:
+                  m=pf.feols(f+'|ep+ey+py',q,vcov={'CRV1':'hs2+year'})
+                  r=m.tidy().reset_index();r['sample']=label;r['horizon']=h;r['model']=name;r['candidate_n']=len(q);results.append(r)
+                except Exception as e:errors.append({'sample':label,'horizon':h,'model':name,'error':str(e)})
+          pd.concat(results).to_csv(o/'estimates.csv',index=False)
+          pd.DataFrame(errors,columns=['sample','horizon','model','error']).to_csv(o/'errors.csv',index=False)
+          a.groupby(['year','horizon']).agg(rows=('z','size'),network_covered=('indirect','count')).to_csv(o/'audit.csv')
+          assert len(results)==18,errors
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: network-estimates
+          path: research/identification/historical_network_heterogeneity/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/historical_network_heterogeneity/
+          git commit -m "Historical substitutability and indirect network exposure estimates"
+          git pull --rebase origin main
+          git push origin HEAD:main

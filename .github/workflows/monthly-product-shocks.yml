@@ -1,0 +1,41 @@
+name: Monthly product shock data
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/monthly-product-shocks.yml']
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python - <<'PY'
+          import urllib.request,urllib.parse,json,gzip,pathlib,csv,time
+          p=pathlib.Path('research/identification/sanctions/monthly_eu');p.mkdir(parents=True,exist_ok=True)
+          audit=[]
+          for y in range(2019,2025):
+              for m in range(1,13):
+                  for partner in ['AM','KZ','KG','RU','GE','MD']:
+                      period=f'{y}-{m:02}'
+                      f=p/f'{partner}_{period}.json.gz'
+                      args=dict(lang='EN',freq='M',reporter='EU27_2020',partner=partner,flow='2',indicators='VALUE_IN_EUROS',time=period)
+                      url='https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?'+urllib.parse.urlencode(args)
+                      try:
+                          with urllib.request.urlopen(url,timeout=90) as r: raw=r.read()
+                          j=json.loads(raw);assert 'dimension' in j and 'value' in j
+                          with gzip.open(f,'wb') as out:out.write(raw)
+                          audit.append([partner,period,'ok',len(j['value']),url])
+                      except Exception as e:audit.append([partner,period,str(e),0,url])
+                      time.sleep(.25)
+          with open(p/'audit.csv','w') as f:
+              w=csv.writer(f);w.writerow(['partner','month','status','cells','url']);w.writerows(audit)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/sanctions/monthly_eu
+          git commit -m "Archive monthly EU export data and retrieval audit" || exit 0
+          git pull --rebase
+          git push

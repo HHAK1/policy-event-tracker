@@ -1,0 +1,48 @@
+{
+  "baseline_products": 3156,
+  "annual_observed_rows": 72545,
+  "baseline_years": [
+    2017,
+    2018,
+    2019
+  ],
+  "outcome_years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "eu_codes": [
+    40,
+    56,
+    100,
+    191,
+    196,
+    203,
+    208,
+    233,
+    246,
+    251,
+    276,
+    300,
+    348,
+    372,
+    380,
+    428,
+    440,
+    442,
+    470,
+    528,
+    616,
+    620,
+    642,
+    703,
+    705,
+    724,
+    752
+  ],
+  "limitations": "Observed BACI flows only; no zero imputation. EU codes require verification against source country table. HHI is realized concentration, not causal resilience or spare capacity."
+}

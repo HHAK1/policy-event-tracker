@@ -72,6 +72,7 @@ jobs:
                   m=pf.feols(formula,q,vcov={'CRV1':'hs2+year'})
                   r=m.tidy().reset_index();r['sample']=label;r['horizon']=h;r['model']=kind;r['candidate_n']=len(q);results.append(r)
                 except Exception as e:errors.append({'sample':label,'horizon':h,'model':kind,'error':str(e)})
+          assert len(results)==39, errors
           pd.concat(results).to_csv(o/'estimates.csv',index=False)
           pd.DataFrame(errors).to_csv(o/'errors.csv',index=False)
           a.groupby(['year','horizon']).agg(rows=('z','size'),mean_coverage=('covered','mean'),shock_sd=('z','std')).to_csv(o/'audit.csv')
@@ -79,7 +80,7 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add research/identification/historical_shocks/
+          git add research/identification/historical_fixed_shocks/
           git commit -m "Historical nonoverlapping exposure estimates and asymmetric shock tests"
           git pull --rebase origin main
           git push origin HEAD:main

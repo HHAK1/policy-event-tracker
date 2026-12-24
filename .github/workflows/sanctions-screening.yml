@@ -1,0 +1,49 @@
+name: Sanctions exposure screening
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/sanctions-screening.yml']
+permissions:
+  contents: write
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python - <<'PY'
+          import csv,gzip,re,collections,pathlib
+          p=pathlib.Path('research/identification/sanctions')
+          # Annex XXIII: industrial capacity goods, Article 3k. Screening only:
+          # CN8 coverage may be partial at HS6, HS vintage may differ.
+          codes=collections.defaultdict(set)
+          with open(p/'annex_candidates.csv') as f:
+              for r in csv.DictReader(f):
+                  if r['annex']!='XXIII':continue
+                  raw=r['raw_code']
+                  if r['partial_code']=='1':continue
+                  if not re.fullmatch(r'[0-9\s]+',raw):continue
+                  c=re.sub(r'\s','',raw)
+                  if len(c) not in (6,8):continue
+                  codes[c[:6]].add((r['snapshot_date'],c))
+          assert codes,'No Annex XXIII exact codes found'
+          with open(p/'industrial_screen_codes.csv','w',newline='') as f:
+              w=csv.writer(f);w.writerow(['hs6_candidate','first_observed_snapshot','distinct_raw_codes'])
+              for c,v in sorted(codes.items()):w.writerow([c,min(d for d,k in v),len({k for d,k in v})])
+          a=collections.defaultdict(float)
+          with gzip.open('research/eu_access/comparators/annual_panel.csv.gz','rt') as f:
+              for r in csv.DictReader(f):
+                  if r['destination']!='643':continue
+                  c=r['hs2017'];a[r['year'],r['exporter'],int(c in codes)]+=float(r['value_thousand_usd'])
+          with open(p/'industrial_screen_trade.csv','w',newline='') as f:
+              w=csv.writer(f);w.writerow(['year','exporter','candidate_code_match','russia_exports_thousand_usd'])
+              for k,v in sorted(a.items()):w.writerow([*k,v])
+          print('Candidate HS6 codes:',len(codes))
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/sanctions/industrial_screen*
+          git commit -m "Archive exploratory industrial restriction screening" || exit 0
+          git pull --rebase
+          git push

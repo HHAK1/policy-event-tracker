@@ -1,0 +1,40 @@
+name: EAEU comparator extension
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/eaeu-comparators.yml']
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl --fail --retry 3 -L https://www.cepii.fr/DATA_DOWNLOAD/baci/legacy/202501/BACI_HS17_V202501.zip -o /tmp/baci.zip
+          python - <<'PY'
+          import zipfile,csv,gzip,io,pathlib,collections,hashlib
+          p=pathlib.Path('research/eu_access/comparators')
+          counts=collections.Counter()
+          with zipfile.ZipFile('/tmp/baci.zip') as z,gzip.open(p/'eaeu_extension.csv.gz','wt',newline='') as f:
+              w=csv.writer(f);w.writerow(['year','exporter','hs2017','destination','value_thousand_usd','quantity_tonnes'])
+              for y in range(2017,2024):
+                  names=[n for n in z.namelist() if f'BACI_HS17_Y{y}_' in n and n.endswith('.csv')]
+                  assert len(names)==1,names
+                  with z.open(names[0]) as src:
+                      for r in csv.DictReader(io.TextIOWrapper(src,encoding='utf-8-sig')):
+                          if int(r['i']) not in (398,417):continue
+                          w.writerow([y,r['i'],r['k'].zfill(6),r['j'],r['v'],r['q']])
+                          counts[y,r['i']]+=1
+          assert len(counts)==14,counts
+          with open(p/'eaeu_extension_audit.csv','w',newline='') as f:
+              w=csv.writer(f);w.writerow(['year','exporter','rows'])
+              for k,v in sorted(counts.items()):w.writerow([*k,v])
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/eu_access/comparators/eaeu_extension*
+          git commit -m "Archive Kazakhstan and Kyrgyzstan comparator data" || exit 0
+          git pull --rebase
+          git push

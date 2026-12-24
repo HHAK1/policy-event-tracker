@@ -18,7 +18,7 @@ jobs:
           from bs4 import BeautifulSoup
           from urllib.parse import urljoin
           p=pathlib.Path('research/identification/imf_vintages');p.mkdir(parents=True,exist_ok=True)
-          urls=['https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/WEOhistorical.ashx']
+          urls=['https://data.imf.org/-/media/iData/External-Storage/Documents/D2AC2BB4C12C4A8CB2B6DAF1159263EB/en/WEOhistorical.xlsx','https://www.imf.org/external/pubs/ft/weo/data/WEOhistorical.xlsx']
           page='https://data.imf.org/datasets/WEO'
           r=requests.get(page,timeout=90)
           for a in BeautifulSoup(r.text,'html.parser').find_all('a',href=True):
@@ -43,3 +43,4 @@ jobs:
           git commit -m "Archive IMF vintage acquisition audit and workbook schema"
           git pull --rebase origin main
           git push origin HEAD:main
+      - run: test -s research/identification/imf_vintages/workbook_schema.json

@@ -1,0 +1,51 @@
+{
+  "2017": {
+    "market_cells": 145496,
+    "observed_market_cells": 144574,
+    "zero_filled_market_cells": 922,
+    "source": "BACI HS17 V202501",
+    "selection": "fixed union of markets served by seven exporters 2017-2019; absent BACI records treated as zero"
+  },
+  "2018": {
+    "market_cells": 145496,
+    "observed_market_cells": 144867,
+    "zero_filled_market_cells": 629,
+    "source": "BACI HS17 V202501",
+    "selection": "fixed union of markets served by seven exporters 2017-2019; absent BACI records treated as zero"
+  },
+  "2019": {
+    "market_cells": 145496,
+    "observed_market_cells": 144881,
+    "zero_filled_market_cells": 615,
+    "source": "BACI HS17 V202501",
+    "selection": "fixed union of markets served by seven exporters 2017-2019; absent BACI records treated as zero"
+  },
+  "2020": {
+    "market_cells": 145496,
+    "observed_market_cells": 144491,
+    "zero_filled_market_cells": 1005,
+    "source": "BACI HS17 V202501",
+    "selection": "fixed union of markets served by seven exporters 2017-2019; absent BACI records treated as zero"
+  },
+  "2021": {
+    "market_cells": 145496,
+    "observed_market_cells": 144538,
+    "zero_filled_market_cells": 958,
+    "source": "BACI HS17 V202501",
+    "selection": "fixed union of markets served by seven exporters 2017-2019; absent BACI records treated as zero"
+  },
+  "2022": {
+    "market_cells": 145496,
+    "observed_market_cells": 144028,
+    "zero_filled_market_cells": 1468,
+    "source": "BACI HS17 V202501",
+    "selection": "fixed union of markets served by seven exporters 2017-2019; absent BACI records treated as zero"
+  },
+  "2023": {
+    "market_cells": 145496,
+    "observed_market_cells": 143748,
+    "zero_filled_market_cells": 1748,
+    "source": "BACI HS17 V202501",
+    "selection": "fixed union of markets served by seven exporters 2017-2019; absent BACI records treated as zero"
+  }
+}

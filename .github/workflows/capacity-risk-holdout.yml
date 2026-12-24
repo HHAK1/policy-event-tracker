@@ -62,7 +62,7 @@ jobs:
                   for k,g in enumerate(np.unique(groups)):
                       ix=np.flatnonzero(groups==g);eq[k,ix]=1;rhs.append(w0[ix].sum())
                   for label in ['historical','gross_risk','substitution_risk']:
-                      if label=='historical':w=w0
+                      if label=='historical':w=w0;ok=True
                       else:
                           L=loss if label=='gross_risk' else loss*res
                           c=np.r_[L.mean(axis=0)-.25*growth.mean(axis=0),np.full(n,.02),1,np.full(m,1/m)]
@@ -74,11 +74,18 @@ jobs:
                           A[2*n,n:2*n]=1
                           for k in range(m):A[2*n+1+k,:n]=L[k];A[2*n+1+k,2*n]=-1
                           fit=linprog(c,A_ub=A.tocsr(),b_ub=ub,A_eq=eq.tocsr(),b_eq=rhs,bounds=list(zip(np.zeros(n),cap))+[(0,None)]*n+[(0,1)]+[(0,0)]*m,method='highs')
-                          assert fit.success,fit.message
-                          w=fit.x[:n]
+                          if not fit.success:
+                              fit=linprog(c,A_ub=A.tocsr(),b_ub=ub,A_eq=eq.tocsr(),b_eq=rhs,bounds=list(zip(np.zeros(n),cap))+[(0,None)]*n+[(0,1)]+[(0,0)]*m,method='highs-ds',options={'presolve':False})
+                          if not fit.success:
+                              print('Solver failure',i,yr,label,fit.message,flush=True)
+                              w=w0.copy();ok=False
+                          else:
+                              w=fit.x[:n];ok=True
+                          assert np.max(np.abs(eq[:,:n]@w-np.asarray(rhs)))<1e-6
+                          assert np.max(w-cap)<1e-6
                       # Actual gross losses and signed export growth are observed scenario proxies.
                       # Net loss is model-imputed, not realized recovery under counterfactual weights.
-                      rows.append(dict(exporter=i,year=yr,model=label,links=n,coverage=total/h[h.year.eq(yr-1)].value_thousand_usd.sum(),gross_loss=realized@w,imputed_net_loss=(realized*res)@w,signed_growth=(actual/last.to_numpy()-1)@w,bounded_growth=np.clip(actual/last.to_numpy()-1,-1,1)@w,turnover=np.abs(w-w0).sum()/2))
+                      rows.append(dict(exporter=i,year=yr,model=label,success=ok,links=n,coverage=total/h[h.year.eq(yr-1)].value_thousand_usd.sum(),gross_loss=realized@w,imputed_net_loss=(realized*res)@w,signed_growth=(actual/last.to_numpy()-1)@w,bounded_growth=np.clip(actual/last.to_numpy()-1,-1,1)@w,turnover=np.abs(w-w0).sum()/2))
           pd.DataFrame(rows).to_csv(p/'capacity_risk_holdout.csv',index=False)
           PY
       - run: |

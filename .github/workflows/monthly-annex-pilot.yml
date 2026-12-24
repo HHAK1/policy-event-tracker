@@ -47,19 +47,21 @@ jobs:
           # Exclude controls matching any numeric prefix from any extracted annex candidate.
           a=pd.read_csv(p/'legal_original/original_annex_candidates.csv',dtype=str)
           prefixes=set(x for x in a.normalized_code.dropna() if re.fullmatch(r'\d{4}|\d{6}|\d{8}',x))
-          control={x for x in universe if not any(x[:k] in prefixes for k in (4,6,8))}
-          sectors={x[:4] for x in treated}&{x[:4] for x in control}
-          products=sorted(x for x in treated|control if x[:4] in sectors)
-          assert products and sectors
+          control={x for x in universe if x not in treated and not any(x[:k] in prefixes for k in (4,6,8))}
+          print('Exact codes',len(codes),'stable treated',len(treated),'strict controls',len(control))
+          # Exploratory fallback at HS2 only; retain strict exclusions.
+          sectors={x[:2] for x in treated}&{x[:2] for x in control}
+          products=sorted(x for x in treated|control if x[:2] in sectors)
+          assert products and sectors, 'No common support even at HS2'
           d=d[d.cn8.isin(products)]
           assert not d.duplicated(['partner','month','cn8']).any()
           months=pd.period_range('2021-01','2023-03',freq='M').astype(str)
           idx=pd.MultiIndex.from_product([sorted(d.partner.unique()),months,products],names=['partner','month','cn8'])
           z=d.set_index(['partner','month','cn8']).reindex(idx).reset_index()
           z['reported']=z.value_eur.notna();z['value']=z.value_eur.fillna(0);z['logvalue']=np.log1p(z.value)
-          z['hs4']=z.cn8.str[:4];z['pm']=z.partner+'_'+z.month+'_'+z.hs4;z['pc']=z.partner+'_'+z.cn8
+          z['hs4']=z.cn8.str[:2];z['pm']=z.partner+'_'+z.month+'_'+z.hs4;z['pc']=z.partner+'_'+z.cn8
           z['treated']=z.cn8.isin(treated).astype(int)
-          z['event']=(pd.PeriodIndex(z.month,freq='M')-pd.Period('2022-04',freq='M')).map(lambda x:x.n)
+          z['event']=(pd.PeriodIndex(z.month,freq='M').asi8-pd.Period('2022-04',freq='M').ordinal)
           terms=[]
           for k in sorted(z.event.unique()):
               if k==-1:continue
@@ -73,7 +75,7 @@ jobs:
                       t=fit.tidy().reset_index();t['partner']=partner;t['model']=model;out.append(t)
                   except Exception as e:errors.append([partner,model,repr(e)])
           pd.DataFrame(errors,columns=['partner','model','error']).to_csv(p/'monthly_pilot_errors.csv',index=False)
-          pd.DataFrame([{'exact_original_codes':len(codes),'treated_in_sample':len(set(products)&treated),'controls_in_sample':len(set(products)&control),'hs4':len(sectors),'rows':len(z),'reported':int(z.reported.sum())}]).to_csv(p/'monthly_pilot_audit.csv',index=False)
+          pd.DataFrame([{'exact_original_codes':len(codes),'treated_in_sample':len(set(products)&treated),'controls_in_sample':len(set(products)&control),'hs2':len(sectors),'rows':len(z),'reported':int(z.reported.sum())}]).to_csv(p/'monthly_pilot_audit.csv',index=False)
           assert out,'All pilot fits failed'
           pd.concat(out).to_csv(p/'monthly_pilot_results.csv',index=False)
           PY

@@ -1,0 +1,55 @@
+name: Extract original legal annexes
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/legal-annex-extract.yml']
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install beautifulsoup4 lxml
+      - run: |
+          python - <<'PY'
+          from bs4 import BeautifulSoup
+          import pathlib,csv,re
+          p=pathlib.Path('research/identification/sanctions/legal_original')
+          rows=[];audit=[];contexts=[]
+          for f in sorted(p.glob('320*.html')):
+              s=BeautifulSoup(f.read_bytes(),'lxml')
+              heading='';context='';n=0;table_no=0
+              for el in s.find_all(['p','h1','h2','h3','h4','table']):
+                  if el.find_parent('table'):continue
+                  t=' '.join(el.stripped_strings)
+                  if el.name!='table':
+                      if re.search(r'ANNEX\s+[IVXLCDM]+\b',t,re.I) and len(t)<160:
+                          heading=t
+                      if 'XXIII' in t and len(t)<2500:
+                          context=t;contexts.append([f.stem,heading,t])
+                      continue
+                  table_no+=1
+                  for tr in el.find_all('tr'):
+                      cells=tr.find_all(['td','th'],recursive=False)
+                      if len(cells)<2:continue
+                      raw=' '.join(cells[0].stripped_strings)
+                      desc=' '.join(cells[1].stripped_strings)
+                      if not re.fullmatch(r'(?:ex\s+)?\d[\d\s.,–—/-]*',raw,re.I):continue
+                      code=re.sub(r'\s','',raw)
+                      exact=bool(re.fullmatch(r'\d{8}',code))
+                      rows.append([f.stem,table_no,heading,context,raw,code,desc,int(exact),int('XXIII' in (heading+' '+context)), 'candidate_not_validated'])
+                      n+=1
+              audit.append([f.stem,table_no,n])
+          for name,header,data in [('original_annex_candidates.csv',['celex','table','heading','preceding_xxiii_context','raw_code','normalized_code','description','exact_cn8','xxiii_context_candidate','status'],rows),('original_annex_context.csv',['celex','heading','text'],contexts),('original_annex_audit.csv',['celex','tables','candidate_rows'],audit)]:
+              with open(p/name,'w') as f:
+                  w=csv.writer(f);w.writerow(header);w.writerows(data)
+          assert rows and contexts
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/sanctions/legal_original/*.csv
+          git commit -m "Archive original annex extraction candidates" || exit 0
+          git pull --rebase
+          git push

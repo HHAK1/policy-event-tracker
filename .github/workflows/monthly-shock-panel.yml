@@ -1,0 +1,50 @@
+name: Monthly shock panel normalization
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/monthly-shock-panel.yml']
+permissions:
+  contents: write
+jobs:
+  normalize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python - <<'PY'
+          import json,gzip,csv,pathlib,re,math
+          p=pathlib.Path('research/identification/sanctions')
+          files=sorted((p/'monthly_eu').glob('*.json.gz'));assert len(files)==432
+          audit=[]
+          with gzip.open(p/'monthly_cn8.csv.gz','wt',newline='') as f:
+              w=csv.writer(f);w.writerow(['partner','month','cn8','value_eur','status','observed'])
+              for file in files:
+                  partner,month=file.name.split('.')[0].split('_')
+                  with gzip.open(file,'rt') as g:j=json.load(g)
+                  ids=j['id'];sizes=j['size'];dim=j['dimension']
+                  candidates=[k for k in ids if k.lower() in ('product','product_cn','cn8','product_nc')]
+                  if not candidates:
+                      candidates=[k for k in ids if sum(bool(re.fullmatch(r'\d{8}',x)) for x in dim[k]['category']['index'])>100]
+                  assert len(candidates)==1,(file,ids)
+                  pos=ids.index(candidates[0]);ix=dim[ids[pos]]['category']['index']
+                  inv={v:k for k,v in ix.items()} if isinstance(ix,dict) else dict(enumerate(ix))
+                  stride=math.prod(sizes[pos+1:])
+                  def sparse(x):return {str(i):v for i,v in enumerate(x) if v is not None} if isinstance(x,list) else x
+                  values=sparse(j['value']);statuses=sparse(j.get('status',{}));n=missing=flagged=zero=0;total=0
+                  for key in sorted(set(values)|set(statuses),key=int):
+                      code=inv[(int(key)//stride)%sizes[pos]]
+                      if not re.fullmatch(r'\d{8}',code):continue
+                      val=values.get(key);status=statuses.get(key,'')
+                      w.writerow([partner,month,code,val,status,int(val is not None)])
+                      n+=1;missing+=val is None;flagged+=bool(status);zero+=val==0;total+=val or 0
+                  audit.append([partner,month,n,missing,flagged,zero,total])
+          with open(p/'monthly_cn8_audit.csv','w') as f:
+              w=csv.writer(f);w.writerow(['partner','month','rows','status_only','flagged','explicit_zero','sum_cn8_eur']);w.writerows(audit)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/sanctions/monthly_cn8*
+          git commit -m "Archive normalized monthly CN8 panel and coverage audit" || exit 0
+          git pull --rebase
+          git push

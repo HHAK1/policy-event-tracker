@@ -1,0 +1,4 @@
+sample,rows,products,baseline_links
+all,97713,4203,65757
+exclude_russia,88088,4053,60562
+exclude_russia_precious,86135,3947,59455

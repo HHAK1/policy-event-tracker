@@ -1,0 +1,64 @@
+name: Structural risk frontier pilot
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/structural-risk-frontier.yml']
+permissions:
+  contents: write
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 pyfixest==0.30.2 beautifulsoup4 lxml scikit-learn==1.5.2
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,pathlib
+          from scipy.optimize import linprog
+          p=pathlib.Path('research/identification/sanctions')
+          b=pd.read_csv('research/eu_access/comparators/annual_panel.csv.gz',dtype={'hs2017':str})
+          b=b[b.exporter.eq(51)].copy()
+          # Freeze 2017-19 portfolio; historical 2020-23 joint destination shocks.
+          a=b.groupby(['year','destination']).value_thousand_usd.sum().unstack(fill_value=0).reindex(range(2017,2024),fill_value=0)
+          base=a.loc[2017:2019].mean();keep=base[base>0].index
+          a=a[keep];base=base[keep];w0=base.to_numpy()/base.sum()
+          # Four joint annual loss scenarios, no independent resampling of partners.
+          losses=np.maximum(0,1-a.loc[2020:2023].to_numpy()/base.to_numpy())
+          # Historical export headroom proxy, frozen before scenarios.
+          cap=np.maximum(w0,a.loc[2017:2019].max().to_numpy()/base.sum())
+          n=len(w0);m=len(losses);alpha=.75
+          rows=[]
+          for penalty in [0,.01,.05,.1]:
+              for risk in [0,.5,1,2]:
+                  # w, absolute reallocations u, VaR threshold eta, tail slacks.
+                  c=np.r_[losses.mean(axis=0),np.full(n,penalty),risk,np.full(m,risk/((1-alpha)*m))]
+                  A=[];rhs=[]
+                  for j in range(n):
+                      v=np.zeros(2*n+1+m);v[j]=1;v[n+j]=-1;A.append(v);rhs.append(w0[j])
+                      v=np.zeros(2*n+1+m);v[j]=-1;v[n+j]=-1;A.append(v);rhs.append(-w0[j])
+                  for k in range(m):
+                      v=np.zeros(2*n+1+m);v[:n]=losses[k];v[2*n]=-1;v[2*n+1+k]=-1;A.append(v);rhs.append(0)
+                  eq=np.zeros((1,2*n+1+m));eq[0,:n]=1
+                  fit=linprog(c,A_ub=A,b_ub=rhs,A_eq=eq,b_eq=[1],bounds=list(zip(np.zeros(n),cap))+[(0,None)]*n+[(0,1)]+[(0,None)]*m,method='highs')
+                  assert fit.success,fit.message
+                  w=fit.x[:n];l=losses@w
+                  rows.append(dict(penalty=penalty,risk_weight=risk,mean_loss=l.mean(),es75=l.max(),turnover=np.abs(w-w0).sum()/2,baseline_mean=(losses@w0).mean(),baseline_es75=(losses@w0).max()))
+          pd.DataFrame(rows).to_csv(p/'structural_risk_frontier.csv',index=False)
+          pd.DataFrame(losses,index=range(2020,2024),columns=keep).to_csv(p/'structural_risk_scenarios.csv')
+          # Recovery calibration is separate: selected historical events only.
+          q=pd.read_csv(p/'substitution_events.csv.gz')
+          q=q[q.year.lt(2022)].copy()
+          q['residual']=np.clip(1-q.recovery,0,1)
+          q['headroom_bin']=pd.cut(q.headroom,[-np.inf,0,.25,1,np.inf])
+          q.groupby('headroom_bin',observed=True).agg(events=('residual','size'),mean_residual=('residual','mean')).reset_index().to_csv(p/'structural_recovery_calibration.csv',index=False)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/sanctions/structural*.csv
+          git commit -m "Archive structural risk frontier pilot" || exit 0
+          git pull --rebase
+          git push

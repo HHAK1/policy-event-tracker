@@ -1,0 +1,77 @@
+name: Predetermined exposure demand diagnostics
+on:
+  push:
+    paths:
+      - 'research/identification/fixed_market_capacity/audit.json'
+      - '.github/workflows/predetermined-demand.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: test -f research/identification/fixed_market_capacity/demand_2023.csv.gz
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 pyfixest==0.30.2
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np, pathlib,pyfixest as pf
+          p=pathlib.Path('research/identification/fixed_market_capacity')
+          q=pathlib.Path('research/eu_access/comparators')
+          x=pd.concat([pd.read_csv(q/f,dtype={'hs2017':str}) for f in ['annual_panel.csv.gz','eaeu_extension.csv.gz']],ignore_index=True)
+          x.hs2017=x.hs2017.str.zfill(6)
+          k=['exporter','hs2017','destination']
+          x=x.groupby(k+['year'],as_index=False).value_thousand_usd.sum()
+          b=x[x.year.between(2017,2019)].groupby(k,as_index=False).value_thousand_usd.sum()
+          b=b[b.value_thousand_usd>=30].copy()
+          d=pd.concat([pd.read_csv(p/f'demand_{y}.csv.gz',dtype={'hs2017':str}).assign(year=y) for y in range(2017,2024)])
+          d=d.sort_values(['hs2017','destination','year'])
+          v=d.external_competitor_imports_thousand_usd
+          lag=d.groupby(['hs2017','destination']).external_competitor_imports_thousand_usd.shift()
+          d['shock']=2*(v-lag)/(v+lag).replace(0,np.nan)
+          d.loc[(v==0)&(lag==0),'shock']=0
+          rows=[];aud=[]
+          for sample in ['all','exclude_russia','exclude_russia_precious']:
+            c=b.copy();xx=x.copy()
+            if sample!='all':
+              c=c[c.destination.ne(643)];xx=xx[xx.destination.ne(643)]
+            if sample=='exclude_russia_precious':
+              c=c[~c.hs2017.str[:2].isin(['71','26','74'])];xx=xx[~xx.hs2017.str[:2].isin(['71','26','74'])]
+            c['weight']=c.value_thousand_usd/c.groupby(['exporter','hs2017']).value_thousand_usd.transform('sum')
+            a=c.merge(d[['hs2017','destination','year','shock']],on=['hs2017','destination'],how='left')
+            a['weighted']=a.weight*a.shock
+            z=a.groupby(['exporter','hs2017','year']).weighted.sum(min_count=1).reset_index(name='exposure')
+            totals=xx.groupby(['exporter','hs2017','year']).value_thousand_usd.sum().reset_index()
+            z=z.merge(totals,how='left').sort_values(['exporter','hs2017','year'])
+            z.value_thousand_usd=z.value_thousand_usd.fillna(0)
+            lagx=z.groupby(['exporter','hs2017']).value_thousand_usd.shift()
+            z['growth']=2*(z.value_thousand_usd-lagx)/(z.value_thousand_usd+lagx).replace(0,np.nan)
+            z.loc[(z.value_thousand_usd==0)&(lagx==0),'growth']=0
+            z['lead']=z.groupby(['exporter','hs2017']).exposure.shift(-1)
+            z['arm']=z.exporter.eq(51).astype(int)
+            z['arm_exposure']=z.arm*z.exposure
+            z['arm_lead']=z.arm*z.lead
+            z['ep']=z.exporter.astype(str)+'_'+z.hs2017
+            z['ey']=z.exporter.astype(str)+'_'+z.year.astype(str)
+            z['py']=z.hs2017+'_'+z.year.astype(str)
+            z['hs2']=z.hs2017.str[:2]
+            for spec,formula in [('main','growth ~ exposure + arm_exposure'),('lead_conditional','growth ~ exposure + arm_exposure + lead + arm_lead')]:
+              try:
+                fit=pf.feols(formula+' | ep + ey + py',data=z,vcov={'CRV1':'hs2'})
+                t=fit.tidy().reset_index();t['sample']=sample;t['spec']=spec;rows.append(t)
+              except Exception as e:rows.append(pd.DataFrame([{'sample':sample,'spec':spec,'error':str(e)}]))
+            aud.append({'sample':sample,'rows':len(z),'products':z.hs2017.nunique(),'baseline_links':len(c)})
+          pd.concat(rows,ignore_index=True).to_csv(p/'predetermined_response.csv',index=False)
+          pd.DataFrame(aud).to_csv(p/'predetermined_audit.csv',index=False)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/fixed_market_capacity/*csv
+          git commit -m "Archive predetermined exposure diagnostics"
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -1,0 +1,37 @@
+{
+  "2017": {
+    "market_cells": 93682,
+    "source": "BACI HS17 V202501",
+    "selection": "markets served by at least one of seven exporters in this year"
+  },
+  "2018": {
+    "market_cells": 98952,
+    "source": "BACI HS17 V202501",
+    "selection": "markets served by at least one of seven exporters in this year"
+  },
+  "2019": {
+    "market_cells": 103073,
+    "source": "BACI HS17 V202501",
+    "selection": "markets served by at least one of seven exporters in this year"
+  },
+  "2020": {
+    "market_cells": 99606,
+    "source": "BACI HS17 V202501",
+    "selection": "markets served by at least one of seven exporters in this year"
+  },
+  "2021": {
+    "market_cells": 107747,
+    "source": "BACI HS17 V202501",
+    "selection": "markets served by at least one of seven exporters in this year"
+  },
+  "2022": {
+    "market_cells": 113982,
+    "source": "BACI HS17 V202501",
+    "selection": "markets served by at least one of seven exporters in this year"
+  },
+  "2023": {
+    "market_cells": 118088,
+    "source": "BACI HS17 V202501",
+    "selection": "markets served by at least one of seven exporters in this year"
+  }
+}

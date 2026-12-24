@@ -1,0 +1,180 @@
+{
+  "archive_sha256": "9b36cd9529d6dae0df3fc42ac42af2daecd1f4cd6fb9c281ee66187974fa025c",
+  "classification": "HS1992",
+  "years": {
+    "1995": {
+      "source_rows": 4981382,
+      "network_edges": 456458,
+      "market_cells": 657797,
+      "world_value_thousand_usd": 5064428174.732397
+    },
+    "1996": {
+      "source_rows": 5337010,
+      "network_edges": 487960,
+      "market_cells": 673716,
+      "world_value_thousand_usd": 5366727699.270464
+    },
+    "1997": {
+      "source_rows": 5616781,
+      "network_edges": 512461,
+      "market_cells": 685392,
+      "world_value_thousand_usd": 5597860603.13792
+    },
+    "1998": {
+      "source_rows": 5847753,
+      "network_edges": 531973,
+      "market_cells": 689665,
+      "world_value_thousand_usd": 5553340385.218752
+    },
+    "1999": {
+      "source_rows": 5994574,
+      "network_edges": 548527,
+      "market_cells": 702868,
+      "world_value_thousand_usd": 5749299545.210093
+    },
+    "2000": {
+      "source_rows": 7272711,
+      "network_edges": 649540,
+      "market_cells": 770709,
+      "world_value_thousand_usd": 6503191115.059456
+    },
+    "2001": {
+      "source_rows": 7517477,
+      "network_edges": 667304,
+      "market_cells": 776444,
+      "world_value_thousand_usd": 6310722986.697493
+    },
+    "2002": {
+      "source_rows": 7726249,
+      "network_edges": 685970,
+      "market_cells": 780852,
+      "world_value_thousand_usd": 6618312168.242446
+    },
+    "2003": {
+      "source_rows": 7981414,
+      "network_edges": 704174,
+      "market_cells": 788056,
+      "world_value_thousand_usd": 7657279655.971148
+    },
+    "2004": {
+      "source_rows": 8359781,
+      "network_edges": 731076,
+      "market_cells": 796746,
+      "world_value_thousand_usd": 9237959123.133518
+    },
+    "2005": {
+      "source_rows": 8656743,
+      "network_edges": 749610,
+      "market_cells": 805608,
+      "world_value_thousand_usd": 10484495782.550833
+    },
+    "2006": {
+      "source_rows": 9002249,
+      "network_edges": 772767,
+      "market_cells": 812301,
+      "world_value_thousand_usd": 12078701628.776608
+    },
+    "2007": {
+      "source_rows": 9194707,
+      "network_edges": 793814,
+      "market_cells": 809930,
+      "world_value_thousand_usd": 13987587828.862888
+    },
+    "2008": {
+      "source_rows": 9347084,
+      "network_edges": 807829,
+      "market_cells": 802078,
+      "world_value_thousand_usd": 16142365704.872496
+    },
+    "2009": {
+      "source_rows": 9218584,
+      "network_edges": 805857,
+      "market_cells": 795767,
+      "world_value_thousand_usd": 12454475017.236496
+    },
+    "2010": {
+      "source_rows": 9470772,
+      "network_edges": 823324,
+      "market_cells": 795394,
+      "world_value_thousand_usd": 15034762851.92395
+    },
+    "2011": {
+      "source_rows": 9640708,
+      "network_edges": 831311,
+      "market_cells": 800434,
+      "world_value_thousand_usd": 17938870883.45081
+    },
+    "2012": {
+      "source_rows": 9937054,
+      "network_edges": 847160,
+      "market_cells": 807089,
+      "world_value_thousand_usd": 18046312723.481472
+    },
+    "2013": {
+      "source_rows": 10098944,
+      "network_edges": 861188,
+      "market_cells": 806841,
+      "world_value_thousand_usd": 18219441731.020317
+    },
+    "2014": {
+      "source_rows": 10145677,
+      "network_edges": 865361,
+      "market_cells": 801163,
+      "world_value_thousand_usd": 18350201574.16711
+    },
+    "2015": {
+      "source_rows": 10499688,
+      "network_edges": 883751,
+      "market_cells": 807786,
+      "world_value_thousand_usd": 16045996635.728073
+    },
+    "2016": {
+      "source_rows": 10527844,
+      "network_edges": 896457,
+      "market_cells": 801604,
+      "world_value_thousand_usd": 15658446465.06119
+    },
+    "2017": {
+      "source_rows": 10769746,
+      "network_edges": 912715,
+      "market_cells": 808531,
+      "world_value_thousand_usd": 17545742844.22562
+    },
+    "2018": {
+      "source_rows": 10857812,
+      "network_edges": 919604,
+      "market_cells": 808316,
+      "world_value_thousand_usd": 19081178319.9469
+    },
+    "2019": {
+      "source_rows": 10977736,
+      "network_edges": 926204,
+      "market_cells": 804142,
+      "world_value_thousand_usd": 18522642649.42509
+    },
+    "2020": {
+      "source_rows": 10595726,
+      "network_edges": 900590,
+      "market_cells": 793310,
+      "world_value_thousand_usd": 17137837699.71093
+    },
+    "2021": {
+      "source_rows": 11123461,
+      "network_edges": 942814,
+      "market_cells": 795613,
+      "world_value_thousand_usd": 21412712320.483414
+    },
+    "2022": {
+      "source_rows": 11069620,
+      "network_edges": 936000,
+      "market_cells": 793877,
+      "world_value_thousand_usd": 24120846088.29855
+    },
+    "2023": {
+      "source_rows": 10836275,
+      "network_edges": 911415,
+      "market_cells": 786608,
+      "world_value_thousand_usd": 22603129713.648792
+    }
+  }
+}

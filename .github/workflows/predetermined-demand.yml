@@ -1,17 +1,19 @@
 name: Predetermined exposure demand diagnostics
 on:
-  push:
-    paths:
-      - 'research/identification/fixed_market_capacity/audit.json'
-      - '.github/workflows/predetermined-demand.yml'
+  workflow_run:
+    workflows: ['Fixed pre-shock market universe']
+    types: [completed]
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   estimate:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - run: test -f research/identification/fixed_market_capacity/demand_2023.csv.gz
       - uses: actions/setup-python@v5
         with:

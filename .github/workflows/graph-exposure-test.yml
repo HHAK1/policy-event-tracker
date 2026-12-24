@@ -1,0 +1,120 @@
+name: Predetermined graph exposure test
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/graph-exposure-test.yml']
+permissions:
+  contents: write
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 pyfixest==0.30.2 beautifulsoup4 lxml
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,re,pathlib
+          from bs4 import BeautifulSoup
+          import pyfixest as pf
+          p=pathlib.Path('research/identification/sanctions')
+          s=BeautifulSoup((p/'legal_original/32022R0576.html').read_bytes(),'lxml')
+          active=False;codes=set();evidence=[]
+          for el in s.find_all(['p','h1','h2','h3','h4','table']):
+              if el.find_parent('table'):continue
+              t=' '.join(el.stripped_strings)
+              if el.name!='table':
+                  if re.fullmatch(r'[‘“]?ANNEX XXIII[’”]?',t,re.I):active=True
+                  elif active and re.fullmatch(r'[‘“]?ANNEX [IVXLCDM]+[’”]?',t,re.I):break
+                  continue
+              if not active:continue
+              for tr in el.find_all('tr'):
+                  c=tr.find_all(['td','th'],recursive=False)
+                  if len(c)<2:continue
+                  raw=' '.join(c[0].stripped_strings);code=re.sub(r'\s','',raw)
+                  if re.fullmatch(r'\d{4}|\d{6}|\d{8}',code):
+                      codes.add(code);evidence.append((code,raw,' '.join(c[1].stripped_strings)))
+          assert codes,'No full numeric heading or code found; inspect original annex'
+          pd.DataFrame(evidence,columns=['cn8','raw','description']).to_csv(p/'graph_original_headings.csv',index=False)
+          d=pd.read_csv(p/'monthly_cn8.csv.gz',dtype={'cn8':str})
+          d=d[d.month.between('2019-01','2023-03') & d.observed.eq(1)]
+          # Same numerical codes observed in each calendar year; not a legal concordance.
+          stable=d.groupby('cn8').month.agg(lambda x:len(set(y[:4] for y in x if y[:4] in ('2021','2022','2023'))))
+          universe=set(d.loc[d.month.lt('2022-01'),'cn8'])
+          treated={x for x in universe if any(x[:k] in codes for k in (4,6,8))}
+          # Exclude controls matching any numeric prefix from any extracted annex candidate.
+          a=pd.read_csv(p/'legal_original/original_annex_candidates.csv',dtype=str)
+          prefixes=set(x for x in a.normalized_code.dropna() if re.fullmatch(r'\d{4}|\d{6}|\d{8}',x))
+          control={x for x in universe if x not in treated and not any(x[:k] in prefixes for k in (4,6,8))}
+          print('Full numeric headings',len(codes),'stable treated',len(treated),'strict controls',len(control))
+          # Exploratory fallback at HS2 only; retain strict exclusions.
+          sectors={x[:2] for x in treated}&{x[:2] for x in control}
+          products=sorted(x for x in treated|control if x[:2] in sectors)
+          assert products and sectors, 'No common support even at HS2'
+          d=d[d.cn8.isin(products)]
+          assert not d.duplicated(['partner','month','cn8']).any()
+          months=pd.period_range('2019-01','2023-03',freq='M').astype(str)
+          idx=pd.MultiIndex.from_product([sorted(d.partner.unique()),months,products],names=['partner','month','cn8'])
+          z=d.set_index(['partner','month','cn8']).reindex(idx).reset_index()
+          z['reported']=z.value_eur.notna();z['value']=z.value_eur.fillna(0);z['logvalue']=np.log1p(z.value)
+          z['hs4']=z.cn8.str[:2];z['pm']=z.partner+'_'+z.month+'_'+z.hs4;z['pc']=z.partner+'_'+z.cn8
+          z['treated']=z.cn8.isin(treated).astype(int)
+          z['event']=(pd.PeriodIndex(z.month,freq='M').asi8-pd.Period('2022-04',freq='M').ordinal)
+          # Country-sector directed export network, frozen 2017-19.
+          edges=[]
+          for yr in (2017,2018,2019):
+              edges.append(pd.read_csv('research/multiplex/baci/global_hs2_'+str(yr)+'.csv.gz',dtype={'hs2':str}))
+          b=pd.concat(edges,ignore_index=True)
+          b['hs2']=b.hs2.str.zfill(2)
+          nodes=sorted(set(b.exporter)|set(b.importer));ix={v:i for i,v in enumerate(nodes)}
+          assert 643 in ix
+          records=[]
+          for sector,h in b.groupby('hs2'):
+              W=np.zeros((len(nodes),len(nodes)))
+              np.add.at(W,(h.exporter.map(ix).to_numpy(),h.importer.map(ix).to_numpy()),h.value_thousand_usd.to_numpy())
+              np.fill_diagonal(W,0)
+              sums=W.sum(axis=1)
+              P=np.divide(W,sums[:,None],out=np.zeros_like(W),where=sums[:,None]>0)
+              shock=np.zeros(len(nodes));shock[ix[643]]=1
+              # First arrival at Russia: remove outgoing Russia edges to avoid repeated counting.
+              P[ix[643],:]=0
+              e1=P@shock;e2=P@e1;e3=P@e2
+              assert np.all(e1+e2+e3<=1+1e-8)
+              for i in nodes:
+                  if sums[ix[i]]>0:records.append((i,sector,e1[ix[i]],e2[ix[i]],e3[ix[i]],np.sum(P[ix[i]]**2)))
+          ex=pd.DataFrame(records,columns=['i','hs4','e1','e2','e3','hhi'])
+          ex.to_csv(p/'graph_exposures.csv',index=False)
+          z['i']=z.partner.map({'AM':51,'GE':268,'MD':498,'KZ':398,'KG':417,'RU':643})
+          z=z.merge(ex,on=['i','hs4'],how='left',validate='many_to_one')
+          z['year']=z.month.str[:4];z['calendar']=z.month.str[-2:]
+          g=z[z.partner.ne('RU') & z.e1.notna() & z.year.isin(['2019','2020','2021','2022']) & ~z.calendar.isin(['04','07'])].copy()
+          g['product_month']=g.cn8+'_'+g.month;g['season']=g.pc+'_'+g.calendar;g['product_year']=g.pc+'_'+g.year
+          # Scale exposure by 10 percentage points, fixed sample across nested models.
+          out=[];errors=[]
+          for sample,h in [('zero_assumed',g),('reported_only',g[g.reported])]:
+              h=h.copy()
+              for label,features in [('direct',['e1']),('recursive',['e1','e2','e3']),('concentration',['e1','e2','e3','hhi'])]:
+                  terms=[]
+                  for yr in ('2019','2020','2022'):
+                      for phase,months in [('transition',['05','06']),('post',['08','09','10','11','12'])]:
+                          for f in features:
+                              n=f+'_'+yr+'_'+phase
+                              h[n]=10*h[f]*h.treated*h.year.eq(yr)*h.calendar.isin(months);terms.append(n)
+                  try:
+                      fit=pf.feols('logvalue ~ '+' + '.join(terms)+' | season + product_year + product_month + pm',data=h,vcov={'CRV1':'hs4'})
+                      t=fit.tidy().reset_index();t['model']=label;t['sample']=sample;out.append(t)
+                  except Exception as e:errors.append([sample,label,repr(e)])
+          pd.DataFrame(errors,columns=['sample','model','error']).to_csv(p/'graph_errors.csv',index=False)
+          pd.DataFrame([{'rows':len(g),'reported':int(g.reported.sum()),'products':g.cn8.nunique(),'sectors':g.hs4.nunique(),'nodes':len(nodes)}]).to_csv(p/'graph_audit.csv',index=False)
+          assert out
+          pd.concat(out).to_csv(p/'graph_results.csv',index=False)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/sanctions/graph*.csv
+          git commit -m "Archive predetermined graph exposure tests" || exit 0
+          git pull --rebase
+          git push

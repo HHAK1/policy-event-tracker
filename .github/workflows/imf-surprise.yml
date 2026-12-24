@@ -1,0 +1,95 @@
+name: IMF forecast surprise reduced form
+on:
+  push:
+    paths:
+      - '.github/workflows/imf-surprise.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: test -f research/identification/fixed_market_capacity/demand_2023.csv.gz
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 pyfixest==0.30.2 openpyxl requests pycountry
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np, pathlib,pyfixest as pf
+          p=pathlib.Path('research/identification/fixed_market_capacity')
+          q=pathlib.Path('research/eu_access/comparators')
+          x=pd.concat([pd.read_csv(q/f,dtype={'hs2017':str}) for f in ['annual_panel.csv.gz','eaeu_extension.csv.gz']],ignore_index=True)
+          x.hs2017=x.hs2017.str.zfill(6)
+          k=['exporter','hs2017','destination']
+          x=x.groupby(k+['year'],as_index=False).value_thousand_usd.sum()
+          b=x[x.year.between(2017,2019)].groupby(k,as_index=False).value_thousand_usd.sum()
+          b=b[b.value_thousand_usd>=30].copy()
+          d=pd.concat([pd.read_csv(p/f'demand_{y}.csv.gz',dtype={'hs2017':str}).assign(year=y) for y in range(2017,2024)])
+          import requests,io,hashlib,pycountry
+          raw=requests.get('https://www.imf.org/external/pubs/ft/weo/data/WEOhistorical.xlsx',timeout=120)
+          raw.raise_for_status()
+          assert hashlib.sha256(raw.content).hexdigest()=='de86dff8f8007650f071f2a869be0d5fb799fd85b8f9889ae34b978319b519e0'
+          w=pd.read_excel(io.BytesIO(raw.content),sheet_name='ngdp_rpch')
+          shocks=[]
+          for y in range(2017,2022):
+            a=w[w.year.eq(y)].copy()
+            a['shock']=pd.to_numeric(a[f'S{y+1}ngdp_rpch'],errors='coerce')-pd.to_numeric(a[f'F{y-1}ngdp_rpch'],errors='coerce')
+            a['destination']=a.ISOAlpha_3Code.map(lambda v: int(c.numeric) if isinstance(v,str) and (c:=pycountry.countries.get(alpha_3=v)) else np.nan)
+            shocks.append(a[['destination','year','shock']].dropna())
+          shocks=pd.concat(shocks,ignore_index=True)
+          assert not shocks.duplicated(['destination','year']).any()
+          shocks.to_csv(p/'imf_surprises.csv',index=False)
+          d=d[d.year.le(2021)].merge(shocks,on=['destination','year'],how='left',validate='many_to_one')
+          d=d.sort_values(['hs2017','destination','year'])
+          rows=[];aud=[]
+          for sample in ['all','exclude_russia','exclude_russia_precious']:
+            c=b.copy();xx=x.copy()
+            if sample!='all':
+              c=c[c.destination.ne(643)];xx=xx[xx.destination.ne(643)]
+            if sample=='exclude_russia_precious':
+              c=c[~c.hs2017.str[:2].isin(['71','26','74'])];xx=xx[~xx.hs2017.str[:2].isin(['71','26','74'])]
+            c['weight']=c.value_thousand_usd/c.groupby(['exporter','hs2017']).value_thousand_usd.transform('sum')
+            a=c.merge(d[['hs2017','destination','year','shock']],on=['hs2017','destination'],how='left')
+            a['weighted']=a.weight*a.shock
+            a['covered']=a.weight*a.shock.notna()
+            z=a.groupby(['exporter','hs2017','year']).weighted.sum(min_count=1).reset_index(name='exposure')
+            coverage=a.groupby(['exporter','hs2017','year']).covered.sum().reset_index()
+            z=z.merge(coverage,on=['exporter','hs2017','year'])
+            z.loc[z.covered.lt(.95),'exposure']=np.nan
+            z.exposure=z.exposure/z.covered.replace(0,np.nan)
+            totals=xx.groupby(['exporter','hs2017','year']).value_thousand_usd.sum().reset_index()
+            z=z.merge(totals,how='left').sort_values(['exporter','hs2017','year'])
+            z.value_thousand_usd=z.value_thousand_usd.fillna(0)
+            lagx=z.groupby(['exporter','hs2017']).value_thousand_usd.shift()
+            z['growth']=2*(z.value_thousand_usd-lagx)/(z.value_thousand_usd+lagx).replace(0,np.nan)
+            z.loc[(z.value_thousand_usd==0)&(lagx==0),'growth']=0
+            z['lead']=z.groupby(['exporter','hs2017']).exposure.shift(-1)
+            z['arm']=z.exporter.eq(51).astype(int)
+            z['arm_exposure']=z.arm*z.exposure
+            z['arm_lead']=z.arm*z.lead
+            z['ep']=z.exporter.astype(str)+'_'+z.hs2017
+            z['ey']=z.exporter.astype(str)+'_'+z.year.astype(str)
+            z['py']=z.hs2017+'_'+z.year.astype(str)
+            z['hs2']=z.hs2017.str[:2]
+            z=z[z.year.ge(2020)].copy()
+            for spec,formula in [('main','growth ~ exposure + arm_exposure'),('lead_conditional','growth ~ exposure + arm_exposure + lead + arm_lead')]:
+              try:
+                fit=pf.feols(formula+' | ep + ey + py',data=z,vcov={'CRV1':'hs2'})
+                t=fit.tidy().reset_index();t['sample']=sample;t['spec']=spec;rows.append(t)
+              except Exception as e:rows.append(pd.DataFrame([{'sample':sample,'spec':spec,'error':str(e)}]))
+            aud.append({'sample':sample,'rows':len(z),'products':z.hs2017.nunique(),'baseline_links':len(c)})
+          pd.concat(rows,ignore_index=True).to_csv(p/'imf_reduced_form.csv',index=False)
+          pd.DataFrame(aud).to_csv(p/'imf_reduced_form_audit.csv',index=False)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/fixed_market_capacity/*csv
+          git commit -m "Archive IMF forecast surprise reduced form"
+          git pull --rebase origin main
+          git push origin HEAD:main

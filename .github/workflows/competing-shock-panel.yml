@@ -1,0 +1,49 @@
+name: Competing shock comparator panel
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/competing-shock-panel.yml']
+permissions:
+  contents: write
+jobs:
+  panel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Construct comparator panel
+        run: |
+          python - <<'PY'
+          import csv,gzip,json,pathlib,collections
+          root=pathlib.Path('research/multiplex/baci')
+          out=pathlib.Path('research/eu_access/comparators');out.mkdir(parents=True,exist_ok=True)
+          exporters={51,268,498,688,807}
+          eu={40,56,100,191,196,203,208,233,246,251,276,300,348,372,380,428,440,442,470,528,616,620,642,703,705,724,752}
+          counts=collections.Counter(); totals=collections.defaultdict(float); links=collections.defaultdict(float)
+          with gzip.open(out/'annual_panel.csv.gz','wt',newline='') as f:
+              w=csv.writer(f);w.writerow(['year','exporter','hs2017','destination','eu27','value_thousand_usd','quantity_tonnes'])
+              for year in range(2017,2024):
+                  with gzip.open(root/f'comparators_{year}.csv.gz','rt') as src:
+                      for row in csv.DictReader(src):
+                          i,j=int(row['i']),int(row['j'])
+                          if i not in exporters:continue
+                          p=row['k'].zfill(6);v=float(row['v'])
+                          w.writerow([year,i,p,j,int(j in eu),v,row['q']])
+                          counts[year,i]+=1;totals[year,i]+=v
+                          if year<=2019:links[i,p,j]+=v/3
+          with gzip.open(out/'baseline_links.csv.gz','wt',newline='') as f:
+              w=csv.writer(f);w.writerow(['exporter','hs2017','destination','annual_mean_value_thousand_usd'])
+              for key,v in sorted(links.items()):w.writerow([*key,v])
+          with open(out/'audit.csv','w',newline='') as f:
+              w=csv.writer(f);w.writerow(['year','exporter','observed_rows','value_thousand_usd'])
+              for key,n in sorted(counts.items()):w.writerow([*key,n,totals[key]])
+          assert len(counts)==35,counts
+          print('Observed rows',sum(counts.values()),'baseline links',len(links))
+          PY
+      - name: Commit derived panel
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/eu_access/comparators
+          git commit -m "Archive annual comparator panel and predetermined links" || exit 0
+          git pull --rebase
+          git push

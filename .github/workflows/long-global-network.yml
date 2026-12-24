@@ -1,0 +1,53 @@
+name: Historical global network and demand
+on:
+  push:
+    paths:
+      - '.github/workflows/long-global-network.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - run: curl -fL --retry 3 'https://www.cepii.fr/DATA_DOWNLOAD/baci/legacy/202501/BACI_HS92_V202501.zip' -o /tmp/baci92.zip
+      - run: |
+          python - <<'PY'
+          import zipfile,csv,io,gzip,pathlib,collections,json,hashlib
+          p=pathlib.Path('research/identification/long_global');p.mkdir(parents=True,exist_ok=True)
+          countries={51,268,498,688,807,398,417}
+          audit={}
+          with zipfile.ZipFile('/tmp/baci92.zip') as z:
+            for y in range(1995,2024):
+              member=next(n for n in z.namelist() if n.endswith(f'BACI_HS92_Y{y}_V202501.csv'))
+              edges=collections.defaultdict(float)
+              demand=collections.defaultdict(lambda:[0.,0.,0.,0])
+              total=0.;rows=0
+              with z.open(member) as f:
+                for r in csv.DictReader(io.TextIOWrapper(f)):
+                  i,j,k,v=int(r['i']),int(r['j']),r['k'].zfill(6),float(r['v'])
+                  edges[i,j,k[:2]]+=v
+                  a=demand[j,k];a[0]+=v;a[3]+=1
+                  if i not in countries:a[1]+=v;a[2]=max(a[2],v)
+                  total+=v;rows+=1
+              assert abs(sum(edges.values())-total)<max(1,total*1e-9)
+              assert abs(sum(a[0] for a in demand.values())-total)<max(1,total*1e-9)
+              with gzip.open(p/f'network_{y}.csv.gz','wt') as f:
+                w=csv.writer(f);w.writerow(['exporter','destination','hs2','value_thousand_usd']);w.writerows((*k,v) for k,v in sorted(edges.items()))
+              with gzip.open(p/f'demand_{y}.csv.gz','wt') as f:
+                w=csv.writer(f);w.writerow(['destination','hs1992','world_imports_thousand_usd','external_competitor_imports_thousand_usd','largest_external_supplier_thousand_usd','supplier_count']);w.writerows((*k,*v) for k,v in sorted(demand.items()))
+              audit[y]={'source_rows':rows,'network_edges':len(edges),'market_cells':len(demand),'world_value_thousand_usd':total}
+              print(y,audit[y],flush=True)
+          with open('/tmp/baci92.zip','rb') as f: digest=hashlib.file_digest(f,'sha256').hexdigest()
+          (p/'audit.json').write_text(json.dumps({'archive_sha256':digest,'classification':'HS1992','years':audit},indent=2))
+          assert len(audit)==29
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/long_global/
+          git commit -m "Archive historical global sector networks and all observed product markets"
+          git pull --rebase origin main
+          git push origin HEAD:main

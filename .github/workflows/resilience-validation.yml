@@ -1,0 +1,64 @@
+name: Ex ante resilience validation
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/resilience-validation.yml']
+permissions:
+  contents: write
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 pyfixest==0.30.2 beautifulsoup4 lxml scikit-learn==1.5.2
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,pathlib
+          from sklearn.linear_model import LogisticRegression
+          from sklearn.preprocessing import StandardScaler
+          from sklearn.pipeline import make_pipeline
+          from sklearn.metrics import roc_auc_score,brier_score_loss,log_loss
+          p=pathlib.Path('research/identification/sanctions')
+          q=pd.read_csv(p/'substitution_events.csv.gz',dtype={'hs6':str,'hs2':str})
+          q['logbaseline']=np.log(q.baseline);q['logalternatives']=np.log1p(q.alternatives)
+          q['lossfraction']=q.loss/q.baseline
+          # Ex ante conditional scenario: omit realized loss magnitude from predictors.
+          q['target']=(q.recovery>=1).astype(int)
+          q['target_next']=(q.recovery_next>=1).astype(int)
+          q['residual']=np.clip(1-q.recovery,0,1)
+          base=['share','hhi','logbaseline'];ext=base+['headroom','logalternatives']
+          rng=np.random.default_rng(42);scores=[];boots=[];preds=[]
+          for target in ['target','target_next']:
+              for hold in [2021,2022]:
+                  train=q[q.year.lt(hold) & ((q.year+int(target=='target_next'))<hold)]
+                  test=q[q.year.eq(hold)].copy()
+                  if train.empty:continue
+                  for label,cols in [('base',base),('extended',ext)]:
+                      m=make_pipeline(StandardScaler(),LogisticRegression(max_iter=1000))
+                      m.fit(train[cols],train[target]);test[label]=m.predict_proba(test[cols])[:,1]
+                      scores.append(dict(target=target,year=hold,model=label,train=len(train),test=len(test),auc=roc_auc_score(test[target],test[label]),brier=brier_score_loss(test[target],test[label]),logloss=log_loss(test[target],test[label])))
+                  # Paired sector block bootstrap, conditional on fitted models.
+                  groups=[h.index.to_numpy() for _,h in test.groupby('hs2')]
+                  for rep in range(1000):
+                      h=test.loc[np.concatenate([groups[i] for i in rng.integers(len(groups),size=len(groups))])]
+                      if h[target].nunique()<2:continue
+                      boots.append(dict(target=target,year=hold,rep=rep,auc_gain=roc_auc_score(h[target],h.extended)-roc_auc_score(h[target],h.base),brier_gain=brier_score_loss(h[target],h.base)-brier_score_loss(h[target],h.extended)))
+                  test['horizon']=target;preds.append(test)
+          pd.DataFrame(scores).to_csv(p/'resilience_validation.csv',index=False)
+          pd.DataFrame(boots).groupby(['target','year'])[['auc_gain','brier_gain']].quantile([.025,.5,.975]).to_csv(p/'resilience_bootstrap.csv')
+          pd.concat(preds).to_csv(p/'resilience_predictions.csv.gz',index=False,compression='gzip')
+          # Empirical joint loss distribution across sectors, preserving historical year blocks.
+          # Conditional on selected disruptions; not a national unconditional VaR.
+          q['unrecovered_loss']=q.loss*q.residual
+          q.groupby(['exporter','year']).agg(initial_loss=('loss','sum'),unrecovered_loss=('unrecovered_loss','sum'),events=('loss','size')).reset_index().to_csv(p/'resilience_loss_audit.csv',index=False)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/sanctions/resilience*.csv research/identification/sanctions/resilience_predictions.csv.gz
+          git commit -m "Archive ex ante resilience and paired bootstrap validation" || exit 0
+          git pull --rebase
+          git push

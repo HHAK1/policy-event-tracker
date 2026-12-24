@@ -12,7 +12,10 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - run: pip install pandas==2.2.3 numpy==1.26.4 openpyxl pycountry pyfixest==0.30.2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 scipy==1.13.1 openpyxl pycountry pyfixest==0.30.2
       - run: curl -fL --retry 3 https://www.imf.org/external/pubs/ft/weo/data/WEOhistorical.xlsx -o /tmp/weo.xlsx
       - run: |
           python - <<'PY'
@@ -55,7 +58,8 @@ jobs:
               q['year']=t;q['horizon']=h;panels.append(q)
           a=pd.concat(panels,ignore_index=True);a['hs2']=a.hs1992.str.zfill(6).str[:2];a['ep']=a.exporter.astype(str)+'_'+a.hs1992;a['ey']=a.exporter.astype(str)+'_'+a.year.astype(str);a['py']=a.hs1992+'_'+a.year.astype(str)
           a.to_csv(o/'panel.csv.gz',index=False)
-          pd.concat(exposures).to_csv(o/'shock_weights.csv.gz',index=False)
+          for y,part in pd.concat(exposures).groupby('year'):
+            part.to_csv(o/f'shock_weights_{y}.csv.gz',index=False)
           results=[];errors=[]
           for label,b in [('all',a),('no_covid',a[a.year<2020]),('no_commodities',a[~a.hs2.isin(['26','27','71','74'])])]:
             for h in [-2,0,1]:

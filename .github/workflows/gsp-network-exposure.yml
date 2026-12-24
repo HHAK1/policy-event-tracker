@@ -1,0 +1,57 @@
+name: GSP predetermined network exposure
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/gsp-network-exposure.yml'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Construct baseline metrics and annual outcomes
+        run: |
+          python - <<'PY'
+          import csv,gzip,collections,math,json
+          from pathlib import Path
+          root=Path('research/multiplex/baci')
+          out=Path('research/eu_access/network');out.mkdir(exist_ok=True)
+          eu={40,56,100,191,196,203,208,233,246,251,276,300,348,372,380,428,440,442,470,528,616,620,642,703,705,724,752}
+          baseline=collections.defaultdict(lambda:collections.defaultdict(float))
+          annual=collections.defaultdict(float)
+          for y in range(2017,2024):
+              with gzip.open(root/f'comparators_{y}.csv.gz','rt') as f:
+                  for r in csv.DictReader(f):
+                      if int(r['i'])!=51:continue
+                      j=int(r['j']);p=r['k'].zfill(6);v=float(r['v'])
+                      assert len(p)==6 and math.isfinite(v) and v>=0
+                      if y<=2019:baseline[p][j]+=v
+                      annual[y,p,j]+=v
+          with (out/'baseline_network.csv').open('w',newline='') as f:
+              w=csv.writer(f);w.writerow(['hs2017','baseline_value_thousand_usd','destinations','hhi','effective_destinations','eu_share','russia_share','non_eu_hhi'])
+              for p,d in sorted(baseline.items()):
+                  total=sum(d.values())
+                  if total<=0:continue
+                  h=sum((v/total)**2 for v in d.values())
+                  non={j:v for j,v in d.items() if j not in eu};n=sum(non.values())
+                  w.writerow([p,total,sum(v>0 for v in d.values()),h,1/h,sum(v for j,v in d.items() if j in eu)/total,d.get(643,0)/total,sum((v/n)**2 for v in non.values()) if n else ''])
+          with gzip.open(out/'annual_destination_outcomes.csv.gz','wt',newline='') as f:
+              w=csv.writer(f);w.writerow(['year','hs2017','destination','eu27','value_thousand_usd'])
+              for (y,p,j),v in sorted(annual.items()):w.writerow([y,p,j,int(j in eu),v])
+          (out/'audit.json').write_text(json.dumps({'baseline_products':len(baseline),'annual_observed_rows':len(annual),'baseline_years':[2017,2018,2019],'outcome_years':list(range(2017,2024)),'eu_codes':sorted(eu),'limitations':'Observed BACI flows only; no zero imputation. EU codes require verification against source country table. HHI is realized concentration, not causal resilience or spare capacity.'},indent=2))
+          print((out/'audit.json').read_text())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gsp-network-exposure
+          path: research/eu_access/network/
+      - name: Commit outputs
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add research/eu_access/network/
+          git diff --cached --quiet || git commit -m "Save predetermined product network metrics and annual bilateral outcomes"
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -1,0 +1,89 @@
+name: Integrated historical disruption study
+on:
+  push:
+    paths:
+      - '.github/workflows/integrated-disruptions.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 scipy==1.13.1 pyfixest==0.30.2
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,pathlib,pyfixest as pf,json
+          from scipy.stats import norm
+          p=pathlib.Path('research/identification');o=p/'integrated_disruptions';o.mkdir(exist_ok=True)
+          # Events are hypotheses, not certified exogenous treatments.
+          events=[('russia_2014',2014,[643]),('eaeu_2015',2015,[643,398,417,112]),('covid_2020',2020,[]),('gsp_2022',2022,[40,56,100,191,196,203,208,233,246,250,276,300,348,372,380,428,440,442,470,528,616,620,642,703,705,724,752]),('sanctions_2022',2022,[643])]
+          keys=['exporter','hs1992'];E={}
+          for y in range(2006,2024):
+            E[y]=pd.read_csv(p/'long_baci'/f'exports_{y}.csv.gz',dtype={'hs1992':str}).groupby(keys+['destination'],as_index=False).value_thousand_usd.sum()
+          results=[];errors=[];panels=[];audits=[]
+          for event,t,targets in events:
+            years=list(range(t-6,t-3));b=pd.concat([E[y].assign(baseyear=y) for y in years])
+            b=b.groupby(keys+['destination','baseyear']).value_thousand_usd.sum().unstack(fill_value=0).reindex(columns=years,fill_value=0).reset_index()
+            b['base']=b[years].mean(axis=1);b=b[b.base>=10].copy()
+            b['weight']=b.base/b.groupby(keys).base.transform('sum');b['hhi']=b.weight**2
+            b['target']=b.destination.isin(targets)
+            # COVID: predetermined concentration is a heterogeneity proxy, not a treated/control assignment.
+            b['exposure']=b.weight*b.target if targets else b.hhi
+            b['headroom']=(b[years].max(axis=1)-b[years[-1]]).clip(lower=0)*~b.target
+            b['targetvalue']=b.base*b.target
+            g=b.groupby(keys,as_index=False).agg(exposure=('exposure','sum'),hhi=('hhi','sum'),headroom=('headroom','sum'),base=('base','sum'),targetvalue=('targetvalue','sum'),markets=('destination','size'))
+            g=g[g.base>=100].copy();g['headroom']=(g.headroom/g.base).clip(upper=5);g['logmarkets']=np.log(g.markets)
+            g['arm']=(g.exporter==51).astype(int);g['eaeu']=(g.exporter.isin([51,398,417])).astype(int)
+            g['eh']=g.exposure*g.headroom;g['ea']=g.exposure*g.arm;g['ee']=g.exposure*g.eaeu
+            for y in range(t-3,min(t+3,2024)):
+              v=E[y].groupby(keys).value_thousand_usd.sum().rename('total')
+              u=E[y][E[y].destination.isin(targets)].groupby(keys).value_thousand_usd.sum().rename('target')
+              q=g.merge(v,on=keys,how='left').merge(u,on=keys,how='left').fillna({'total':0,'target':0})
+              q['other']=q.total-q.target;q['year']=y;q['rel']=y-t;q['event']=event
+              q['outcome']=np.log1p(q.total);q['otherout']=np.log1p(q.other);q['targetout']=np.log1p(q.target)
+              panels.append(q)
+            a=pd.concat([q for q in panels if q.event.iloc[0]==event],ignore_index=True)
+            a['ep']=a.exporter.astype(str)+'_'+a.hs1992;a['ey']=a.exporter.astype(str)+'_'+a.year.astype(str);a['py']=a.hs1992+'_'+a.year.astype(str);a['hs2']=a.hs1992.str.zfill(6).str[:2]
+            # Reference year -1. Explicit interactions permit dynamic pretrend diagnostics.
+            rels=sorted(set(a.rel)-{-1})
+            for k in rels:
+              tag=('m'+str(-k)) if k<0 else ('p'+str(k))
+              for v in ['exposure','eh','ea','ee']:
+                a[v+'_'+tag]=a[v]*(a.rel==k)
+            for sample,q in [('all',a),('no_commodities',a[~a.hs2.isin(['26','27','71','74'])])]:
+              for outcome in ['outcome','otherout','targetout'] if targets else ['outcome']:
+                for model,vs in [('base',['exposure']),('headroom',['exposure','eh']),('armenia',['exposure','ea'])]+([('eaeu',['exposure','ee'])] if event in ['eaeu_2015','sanctions_2022'] else []):
+                  terms=[v+'_'+(('m'+str(-k)) if k<0 else ('p'+str(k))) for v in vs for k in rels]
+                  try:
+                    m=pf.feols(outcome+'~'+'+'.join(terms)+'|ep+ey+py',q,vcov={'CRV1':'hs2'})
+                    r=m.tidy().reset_index();r['event']=event;r['sample']=sample;r['outcome']=outcome;r['model']=model;r['candidate_n']=len(q);results.append(r)
+                  except Exception as e:errors.append(dict(event=event,sample=sample,outcome=outcome,model=model,error=str(e)))
+            audits.append(dict(event=event,baseline=str(years),products=len(g),rows=len(a),exposure_mean=g.exposure.mean(),exposure_sd=g.exposure.std(),armenia_products=int(g.arm.sum())))
+          out=pd.concat(results,ignore_index=True)
+          # Holm adjustment across the full exploratory coefficient family.
+          pv=out['Pr(>|t|)'].to_numpy();ix=np.argsort(np.nan_to_num(pv,nan=1));adj=np.empty(len(pv));adj[ix]=np.minimum(1,np.maximum.accumulate((len(pv)-np.arange(len(pv)))*np.nan_to_num(pv[ix],nan=1)));out['holm_all']=adj
+          out.to_csv(o/'estimates.csv',index=False)
+          pd.DataFrame(errors,columns=['event','sample','outcome','model','error']).to_csv(o/'errors.csv',index=False)
+          pd.DataFrame(audits).to_csv(o/'audit.csv',index=False)
+          pd.concat(panels,ignore_index=True).to_csv(o/'panel.csv.gz',index=False)
+          (o/'design.json').write_text(json.dumps({'events':events,'reference':-1,'baseline':'t-6 to t-4, fixed within event','limitations':['Exposure event studies, not causal proof','GSP geographic exposure is not tariff treatment','Sanctions geographic exposure is not legal product treatment','COVID concentration is not exogenous assignment','EAEU exposure overlaps Russia crisis','Annual data cannot isolate within-year timing','Missing trade treated as zero','HS2 clustering does not establish independent shock assignment','Headroom is historical proxy, not capacity']},indent=2))
+          assert not errors,errors
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: integrated-disruption-results
+          path: research/identification/integrated_disruptions/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/integrated_disruptions/
+          git commit -m "Integrated historical disruption event studies and diagnostics"
+          git pull --rebase origin main
+          git push origin HEAD:main

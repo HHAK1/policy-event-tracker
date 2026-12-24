@@ -34,21 +34,21 @@ jobs:
                   c=tr.find_all(['td','th'],recursive=False)
                   if len(c)<2:continue
                   raw=' '.join(c[0].stripped_strings);code=re.sub(r'\s','',raw)
-                  if re.fullmatch(r'\d{8}',code):
+                  if re.fullmatch(r'\d{4}|\d{6}|\d{8}',code):
                       codes.add(code);evidence.append((code,raw,' '.join(c[1].stripped_strings)))
-          assert codes,'No exact CN8 codes found; inspect original annex'
-          pd.DataFrame(evidence,columns=['cn8','raw','description']).to_csv(p/'pilot_original_codes.csv',index=False)
+          assert codes,'No full numeric heading or code found; inspect original annex'
+          pd.DataFrame(evidence,columns=['cn8','raw','description']).to_csv(p/'pilot_original_headings.csv',index=False)
           d=pd.read_csv(p/'monthly_cn8.csv.gz',dtype={'cn8':str})
           d=d[d.month.between('2021-01','2023-03') & d.observed.eq(1)]
           # Same numerical codes observed in each calendar year; not a legal concordance.
           stable=d.groupby('cn8').month.agg(lambda x:len(set(y[:4] for y in x)))
           universe=set(stable[stable==3].index)
-          treated=codes&universe
+          treated={x for x in universe if any(x[:k] in codes for k in (4,6,8))}
           # Exclude controls matching any numeric prefix from any extracted annex candidate.
           a=pd.read_csv(p/'legal_original/original_annex_candidates.csv',dtype=str)
           prefixes=set(x for x in a.normalized_code.dropna() if re.fullmatch(r'\d{4}|\d{6}|\d{8}',x))
           control={x for x in universe if x not in treated and not any(x[:k] in prefixes for k in (4,6,8))}
-          print('Exact codes',len(codes),'stable treated',len(treated),'strict controls',len(control))
+          print('Full numeric headings',len(codes),'stable treated',len(treated),'strict controls',len(control))
           # Exploratory fallback at HS2 only; retain strict exclusions.
           sectors={x[:2] for x in treated}&{x[:2] for x in control}
           products=sorted(x for x in treated|control if x[:2] in sectors)
@@ -75,7 +75,7 @@ jobs:
                       t=fit.tidy().reset_index();t['partner']=partner;t['model']=model;out.append(t)
                   except Exception as e:errors.append([partner,model,repr(e)])
           pd.DataFrame(errors,columns=['partner','model','error']).to_csv(p/'monthly_pilot_errors.csv',index=False)
-          pd.DataFrame([{'exact_original_codes':len(codes),'treated_in_sample':len(set(products)&treated),'controls_in_sample':len(set(products)&control),'hs2':len(sectors),'rows':len(z),'reported':int(z.reported.sum())}]).to_csv(p/'monthly_pilot_audit.csv',index=False)
+          pd.DataFrame([{'original_full_numeric_headings':len(codes),'treated_in_sample':len(set(products)&treated),'controls_in_sample':len(set(products)&control),'hs2':len(sectors),'rows':len(z),'reported':int(z.reported.sum())}]).to_csv(p/'monthly_pilot_audit.csv',index=False)
           assert out,'All pilot fits failed'
           pd.concat(out).to_csv(p/'monthly_pilot_results.csv',index=False)
           PY

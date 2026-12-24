@@ -1,0 +1,80 @@
+name: Historical forecast shock identification
+on:
+  push:
+    paths:
+      - '.github/workflows/historical-shocks.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pandas==2.2.3 numpy==1.26.4 openpyxl pycountry pyfixest==0.30.2
+      - run: curl -fL --retry 3 https://www.imf.org/external/pubs/ft/weo/data/WEOhistorical.xlsx -o /tmp/weo.xlsx
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,pycountry, pathlib,hashlib,pyfixest as pf
+          p=pathlib.Path('research/identification');o=p/'historical_shocks';o.mkdir(exist_ok=True)
+          assert hashlib.sha256(open('/tmp/weo.xlsx','rb').read()).hexdigest()=='de86dff8f8007650f071f2a869be0d5fb799fd85b8f9889ae34b978319b519e0'
+          w=pd.read_excel('/tmp/weo.xlsx',sheet_name='ngdp_rpch')
+          def code(x):
+            c=pycountry.countries.get(alpha_3=str(x));return int(c.numeric) if c else np.nan
+          w['destination']=w.ISOAlpha_3Code.map(code)
+          shocks={}
+          for t in range(2003,2022):
+            a=w[w.year==t].copy()
+            a['shock']=pd.to_numeric(a[f'S{t+1}ngdp_rpch'],errors='coerce')-pd.to_numeric(a[f'F{t-1}ngdp_rpch'],errors='coerce')
+            shocks[t]=a[['destination','shock']].dropna().drop_duplicates('destination')
+          E={};D={}
+          for t in range(2000,2023):
+            E[t]=pd.read_csv(p/'long_baci'/f'exports_{t}.csv.gz',dtype={'hs1992':str}).groupby(['exporter','hs1992','destination'],as_index=False).value_thousand_usd.sum()
+            D[t]=pd.read_csv(p/'long_global'/f'demand_{t}.csv.gz',dtype={'hs1992':str},usecols=['destination','hs1992','external_competitor_imports_thousand_usd'])
+          panels=[]; exposures=[]
+          for t in range(2003,2022):
+            b=pd.concat([E[y] for y in range(t-3,t)]).groupby(['exporter','hs1992','destination'],as_index=False).value_thousand_usd.sum()
+            b=b[b.value_thousand_usd>=30].copy()
+            keys=['exporter','hs1992']
+            b['weight']=b.value_thousand_usd/b.groupby(keys).value_thousand_usd.transform('sum')
+            b=b.merge(shocks[t],on='destination',how='left')
+            d=D[t].merge(D[t-1],on=['destination','hs1992'],how='outer',suffixes=('_now','_prev')).fillna(0)
+            a=d.external_competitor_imports_thousand_usd_now;c=d.external_competitor_imports_thousand_usd_prev
+            d['demand']=np.divide(2*(a-c),a+c,out=np.zeros(len(d)),where=(a+c)>0)
+            b=b.merge(d[['destination','hs1992','demand']],on=['destination','hs1992'],how='left')
+            b['covered']=b.weight*b.shock.notna();b['z']=b.weight*b.shock.fillna(0);b['x']=b.weight*b.demand.fillna(0)
+            exposures.append(b.assign(year=t)[keys+['destination','year','weight','shock']])
+            g=b.groupby(keys,as_index=False)[['covered','z','x']].sum();g=g[g.covered>=.95].copy();g.z/=g.covered
+            for h in [-2,0,1]:
+              if t+h<2001 or t+h>2022:continue
+              prev=E[t-1 if h>=0 else t-3].groupby(keys).value_thousand_usd.sum().rename('prev')
+              now=E[t+h if h>=0 else t-2].groupby(keys).value_thousand_usd.sum().rename('now')
+              q=g.merge(prev,on=keys,how='left').merge(now,on=keys,how='left').fillna({'prev':0,'now':0})
+              q['growth']=np.divide(2*(q.now-q.prev),q.now+q.prev,out=np.zeros(len(q)),where=(q.now+q.prev)>0)
+              q['year']=t;q['horizon']=h;panels.append(q)
+          a=pd.concat(panels,ignore_index=True);a['hs2']=a.hs1992.str.zfill(6).str[:2];a['ep']=a.exporter.astype(str)+'_'+a.hs1992;a['ey']=a.exporter.astype(str)+'_'+a.year.astype(str);a['py']=a.hs1992+'_'+a.year.astype(str)
+          a.to_csv(o/'panel.csv.gz',index=False)
+          pd.concat(exposures).to_csv(o/'shock_weights.csv.gz',index=False)
+          results=[];errors=[]
+          for label,b in [('all',a),('no_covid',a[a.year<2020]),('no_commodities',a[~a.hs2.isin(['26','27','71','74'])])]:
+            for h in [-2,0,1]:
+              q=b[b.horizon==h].copy()
+              for kind,f in [('reduced','growth~z'),('first','x~z'),('iv','growth~1')]:
+                if kind=='iv' and h!=0:continue
+                try:
+                  formula=f+'|ep+ey+py'+('|x~z' if kind=='iv' else '')
+                  m=pf.feols(formula,q,vcov={'CRV1':'hs2'})
+                  r=m.tidy().reset_index();r['sample']=label;r['horizon']=h;r['model']=kind;r['candidate_n']=len(q);results.append(r)
+                except Exception as e:errors.append({'sample':label,'horizon':h,'model':kind,'error':str(e)})
+          pd.concat(results).to_csv(o/'estimates.csv',index=False)
+          pd.DataFrame(errors).to_csv(o/'errors.csv',index=False)
+          a.groupby(['year','horizon']).agg(rows=('z','size'),mean_coverage=('covered','mean'),shock_sd=('z','std')).to_csv(o/'audit.csv')
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/historical_shocks/
+          git commit -m "Historical rolling exposure forecast shock estimates and replication data"
+          git pull --rebase origin main
+          git push origin HEAD:main

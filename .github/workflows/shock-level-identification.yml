@@ -1,0 +1,73 @@
+name: Shock-level identification and matched samples
+on:
+  push:
+    paths:
+      - '.github/workflows/shock-level-identification.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 scipy==1.13.1 pyfixest==0.30.2
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np, pathlib,pyfixest as pf
+          from scipy.stats import t as student
+          p=pathlib.Path('research/identification');o=p/'shock_level_identification';o.mkdir(exist_ok=True)
+          a=pd.read_csv(p/'historical_network_heterogeneity/panel.csv.gz',dtype={'hs1992':str,'hs2':str})
+          keys=['exporter','hs1992','year']
+          l=pd.concat([pd.read_csv(p/'historical_fixed_shocks'/f'shock_weights_{y}.csv.gz',dtype={'hs1992':str}) for y in range(2003,2022)],ignore_index=True).dropna(subset=['shock'])
+          l['weight']=l.weight/l.groupby(keys).weight.transform('sum')
+          a['nh']=a.negative*a.headroom;a['ph']=a.positive*a.headroom
+          results=[];shockresults=[];audits=[]
+          for h in [-2,0,1]:
+            b=a[a.horizon==h].copy()
+            for label,q in [('all',b),('matched',b.dropna(subset=['indirect'])),('armenia',b[b.exporter==51])]:
+              fe='ep+ey+py' if label!='armenia' else 'ep+year+hs2^year'
+              q=q.reset_index(drop=True)
+              for name,f in [('base','growth~z'),('concentration','growth~z+hhi+zi'),('substitution','growth~z+hhi+zi+headroom+logalt+zh+za'),('adverse','growth~negative+positive+headroom+nh+ph+hhi+logalt')]+([('network','growth~z+hhi+zi+headroom+logalt+zh+za+indirect')] if label=='matched' else []):
+                m=pf.feols(f+'|'+fe,q,vcov={'CRV1':'hs2+year'})
+                r=m.tidy().reset_index();r['sample']=label;r['horizon']=h;r['model']=name;results.append(r)
+              if label=='armenia':continue
+              # Shock-level score inference for the just-identified reduced form, after FWL.
+              # Cluster shocks by destination over time; also report two-way destination/year.
+              y=pf.feols('growth~1|'+fe,q).resid()
+              z=pf.feols('z~1|'+fe,q).resid()
+              assert len(y)==len(q)==len(z)
+              beta=float(z@y/(z@z));q['residual']=y-beta*z
+              s=l.merge(q[keys+['residual']],on=keys,how='inner')
+              s['score']=s.weight*s.shock*s.residual
+              s=s.groupby(['destination','year'],as_index=False).score.sum()
+              den=float(z@z)
+              assert abs(s.score.sum())<1e-5*max(1,abs(den))
+              def meat(cols):
+                v=s.groupby(cols).score.sum();return float(v@v)*len(v)/(len(v)-1)
+              for method,v,df in [('destination',meat(['destination']),s.destination.nunique()-1),('destination_year',meat(['destination'])+meat(['year'])-meat(['destination','year']),min(s.destination.nunique(),s.year.nunique())-1)]:
+                se=np.sqrt(v)/den if v>0 else np.nan
+                shockresults.append(dict(sample=label,horizon=h,method=method,beta=beta,se=se,p=2*student.sf(abs(beta/se),df),df=df,n=len(q),shock_cells=len(s)))
+            for (year,exporter),q in b.groupby(['year','exporter']):
+              audits.append(dict(year=year,exporter=exporter,horizon=h,n=len(q),covered=q.indirect.notna().sum(),mean_coverage=q.indirect_coverage.mean()))
+          pd.concat(results).to_csv(o/'matched_estimates.csv',index=False)
+          pd.DataFrame(shockresults).to_csv(o/'shock_scores.csv',index=False)
+          pd.DataFrame(audits).to_csv(o/'coverage.csv',index=False)
+          assert len(results)==39 and len(shockresults)==12
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shock-level-results
+          path: research/identification/shock_level_identification/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/shock_level_identification/
+          git commit -m "Matched sample and shock-level score diagnostics"
+          git pull --rebase origin main
+          git push origin HEAD:main

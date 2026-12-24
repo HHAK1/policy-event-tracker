@@ -1,0 +1,61 @@
+name: External demand response validation
+on:
+  push:
+    paths:
+      - '.github/workflows/external-demand-response.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 pyfixest==0.30.2
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np, pathlib,pyfixest as pf
+          p=pathlib.Path('research/identification/market_capacity')
+          q=pathlib.Path('research/eu_access/comparators')
+          x=pd.concat([pd.read_csv(q/f,dtype={'hs2017':str}) for f in ['annual_panel.csv.gz','eaeu_extension.csv.gz']],ignore_index=True)
+          x.hs2017=x.hs2017.str.zfill(6)
+          keys=['exporter','hs2017','destination']
+          x=x.groupby(keys+['year'],as_index=False).value_thousand_usd.sum()
+          base=x[x.year.between(2017,2019)].groupby(keys,as_index=False).value_thousand_usd.sum()
+          base=base[base.value_thousand_usd>=30].drop(columns='value_thousand_usd')
+          a=base.merge(pd.DataFrame({'year':range(2017,2024)}),how='cross').merge(x,on=keys+['year'],how='left')
+          a['reported']=a.value_thousand_usd.notna();a.value_thousand_usd=a.value_thousand_usd.fillna(0)
+          d=pd.concat([pd.read_csv(p/f'demand_{y}.csv.gz',dtype={'hs2017':str}).assign(year=y) for y in range(2017,2024)])
+          a=a.merge(d,on=['hs2017','destination','year'],how='left',validate='many_to_one').sort_values(keys+['year'])
+          a['logd']=np.log1p(a.external_competitor_imports_thousand_usd)
+          a['logx']=np.log1p(a.value_thousand_usd)
+          a['demand_growth']=a.groupby(keys).logd.diff()
+          a['export_growth']=a.groupby(keys).logx.diff()
+          a['lag_demand_growth']=a.groupby(keys).demand_growth.shift()
+          a['lead_demand_growth']=a.groupby(keys).demand_growth.shift(-1)
+          a['hs2']=a.hs2017.str[:2]
+          for name,cols in [('ep',['exporter','hs2017']),('ey',['exporter','year']),('py',['hs2017','year']),('dy',['destination','year']),('link',keys)]:
+            a[name]=a[cols].astype(str).agg('_'.join,axis=1)
+          rows=[]
+          for sample,b in [('all',a),('reported_only',a[a.reported]),('armenia',a[a.exporter.eq(51)])]:
+            for term in ['demand_growth','lag_demand_growth','lead_demand_growth']:
+              z=b.dropna(subset=[term,'export_growth'])
+              try:
+                fit=pf.feols('export_growth ~ '+term+' | link + ey + py + dy',data=z,vcov={'CRV1':'hs2'})
+                t=fit.tidy().reset_index()
+                t['sample']=sample;t['term_test']=term;t['candidate_rows']=len(z);rows.append(t)
+              except Exception as e:
+                rows.append(pd.DataFrame([{'sample':sample,'term_test':term,'error':str(e)}]))
+          pd.concat(rows,ignore_index=True).to_csv(p/'demand_response.csv',index=False)
+          a.groupby(['exporter','year']).agg(rows=('reported','size'),reported=('reported','sum'),demand_observed=('logd','count')).reset_index().to_csv(p/'response_audit.csv',index=False)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/market_capacity/*csv
+          git commit -m "Archive external demand response and falsification diagnostics"
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -1,0 +1,90 @@
+name: Capacity constrained risk sensitivity
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/capacity-risk-holdout.yml']
+permissions:
+  contents: write
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 pyfixest==0.30.2 beautifulsoup4 lxml scikit-learn==1.5.2
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,pathlib
+          from scipy.optimize import linprog
+          p=pathlib.Path('research/identification/sanctions')
+          b=pd.read_csv('research/eu_access/comparators/annual_panel.csv.gz',dtype={'hs2017':str})
+          e=pd.read_csv('research/eu_access/comparators/eaeu_extension.csv.gz',dtype={'hs2017':str})
+          b=pd.concat([b,e],ignore_index=True)
+          q=pd.read_csv(p/'substitution_events.csv.gz')
+          q['residual']=np.clip(1-q.recovery,0,1)
+          bins=[-np.inf,0,.25,1,np.inf]
+          q['bin']=pd.cut(q.headroom,bins,labels=False)
+          rows=[]
+          # Product-level allocation with fixed product totals; historical shock scenarios.
+          # Calibrate residual fraction only from prior observed disruptions.
+          for i,h in b.groupby('exporter'):
+              for yr in [2021,2022,2023]:
+                  cal=q[q.year.lt(yr)].groupby('bin').residual.agg(['mean','size'])
+                  fallback=q[q.year.lt(yr)].residual.mean()
+                  rates=cal['mean'].reindex(range(4)).fillna(fallback).to_numpy()
+                  pre=h[h.year.lt(yr)]
+                  a=pre.pivot_table(index='year',columns=['hs2017','destination'],values='value_thousand_usd',aggfunc='sum',fill_value=0).reindex(range(2017,yr),fill_value=0)
+                  last=a.iloc[-1];keep=last[last>0].index
+                  a=a[keep];last=last[keep];total=last.sum()
+                  # Limit computational size to products covering 90% of baseline exports.
+                  prod=last.groupby(level=0).sum().sort_values(ascending=False)
+                  selected=prod.index[prod.cumsum().shift(fill_value=0)<.9*total]
+                  keep=keep[keep.get_level_values(0).isin(selected)]
+                  a=a[keep];last=last[keep];total=last.sum();w0=last.to_numpy()/total
+                  n=len(w0);arr=a.to_numpy();cap=np.minimum(np.maximum(w0,arr.max(axis=0)/total),1.25*w0)
+                  loss=np.clip(1-arr[1:]/np.maximum(arr[:-1],1e-9),0,1)
+                  growth=np.clip(arr[1:]/np.maximum(arr[:-1],1e-9)-1,-1,1)
+                  # Alternative headroom excludes the affected link, computed from prior years.
+                  head=np.maximum(arr[-3:].max(axis=0)-arr[-1],0)
+                  groups=np.asarray(keep.get_level_values(0));res=np.empty(n)
+                  for g in np.unique(groups):
+                      ix=np.flatnonzero(groups==g)
+                      ratio=(head[ix].sum()-head[ix])/last.to_numpy()[ix]
+                      res[ix]=rates[np.digitize(ratio,[0,.25,1],right=True)]
+                  actual=h[h.year.eq(yr)].groupby(['hs2017','destination']).value_thousand_usd.sum().reindex(keep,fill_value=0).to_numpy()
+                  realized=np.clip(1-actual/last.to_numpy(),0,1)
+                  # Sparse LP: fixed product weights, turnover <=15%, shared feasible set.
+                  from scipy.sparse import lil_matrix
+                  m=len(loss);N=2*n+1+m
+                  eq=lil_matrix((len(np.unique(groups)),N));rhs=[]
+                  for k,g in enumerate(np.unique(groups)):
+                      ix=np.flatnonzero(groups==g);eq[k,ix]=1;rhs.append(w0[ix].sum())
+                  for label in ['historical','gross_risk','substitution_risk']:
+                      if label=='historical':w=w0
+                      else:
+                          L=loss if label=='gross_risk' else loss*res
+                          c=np.r_[L.mean(axis=0)-.25*growth.mean(axis=0),np.full(n,.02),1,np.full(m,1/m)]
+                          # Worst-case loss via eta; slacks fixed zero.
+                          c[2*n+1:]=0
+                          A=lil_matrix((2*n+1+m,N));ub=np.r_[w0,-w0,.30,np.zeros(m)]
+                          for j in range(n):
+                              A[j,j]=1;A[j,n+j]=-1;A[n+j,j]=-1;A[n+j,n+j]=-1
+                          A[2*n,n:2*n]=1
+                          for k in range(m):A[2*n+1+k,:n]=L[k];A[2*n+1+k,2*n]=-1
+                          fit=linprog(c,A_ub=A.tocsr(),b_ub=ub,A_eq=eq.tocsr(),b_eq=rhs,bounds=list(zip(np.zeros(n),cap))+[(0,None)]*n+[(0,1)]+[(0,0)]*m,method='highs')
+                          assert fit.success,fit.message
+                          w=fit.x[:n]
+                      # Actual gross losses and signed export growth are observed scenario proxies.
+                      # Net loss is model-imputed, not realized recovery under counterfactual weights.
+                      rows.append(dict(exporter=i,year=yr,model=label,links=n,coverage=total/h[h.year.eq(yr-1)].value_thousand_usd.sum(),gross_loss=realized@w,imputed_net_loss=(realized*res)@w,signed_growth=(actual/last.to_numpy()-1)@w,bounded_growth=np.clip(actual/last.to_numpy()-1,-1,1)@w,turnover=np.abs(w-w0).sum()/2))
+          pd.DataFrame(rows).to_csv(p/'capacity_risk_holdout.csv',index=False)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/sanctions/product_risk_holdout.csv
+          git commit -m "Archive product constrained substitution risk" || exit 0
+          git pull --rebase
+          git push

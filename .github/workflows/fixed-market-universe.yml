@@ -38,8 +38,8 @@ jobs:
                   v=float(r['v']);a=agg[k];a[0]+=v;a[3]+=1
                   if int(r['i']) not in countries:a[1]+=v;a[2]=max(a[2],v)
               observed=len(agg)
-            assert set(agg).issubset(keys)
-            with gzip.open(p/f'demand_{y}.csv.gz','wt') as f:
+              assert set(agg).issubset(keys)
+              with gzip.open(p/f'demand_{y}.csv.gz','wt') as f:
                 w=csv.writer(f);w.writerow(['hs2017','destination','world_imports_thousand_usd','external_competitor_imports_thousand_usd','largest_external_supplier_thousand_usd','supplier_count'])
                 w.writerows((*k,*v) for k,v in sorted((k,agg[k]) for k in keys))
               audit[y]={'market_cells':len(keys),'observed_market_cells':observed,'zero_filled_market_cells':len(keys)-observed,'source':'BACI HS17 V202501','selection':'fixed union of markets served by seven exporters 2017-2019; absent BACI records treated as zero'}

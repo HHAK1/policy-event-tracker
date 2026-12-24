@@ -1,6 +1,13 @@
 [
   {
-    "url": "https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/WEOhistorical.ashx",
-    "error": "404 Client Error: Not Found for url: https://www.imf.org/-/media/Files/Publications/WEO/WEO-Database/WEOhistorical.ashx"
+    "url": "https://data.imf.org/-/media/iData/External-Storage/Documents/D2AC2BB4C12C4A8CB2B6DAF1159263EB/en/WEOhistorical.xlsx",
+    "error": "403 Client Error: Forbidden for url: https://data.imf.org/-/media/iData/External-Storage/Documents/D2AC2BB4C12C4A8CB2B6DAF1159263EB/en/WEOhistorical.xlsx"
+  },
+  {
+    "url": "https://www.imf.org/external/pubs/ft/weo/data/WEOhistorical.xlsx",
+    "resolved_url": "https://www.imf.org/external/pubs/ft/weo/data/WEOhistorical.xlsx",
+    "sha256": "de86dff8f8007650f071f2a869be0d5fb799fd85b8f9889ae34b978319b519e0",
+    "bytes": 8980906,
+    "status": "workbook_verified"
   }
 ]

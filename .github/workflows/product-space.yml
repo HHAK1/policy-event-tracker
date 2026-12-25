@@ -1,0 +1,75 @@
+name: Product space entry and persistence
+on:
+  push:
+    paths: ['.github/workflows/product-space.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4 pandas==2.2.3 scipy==1.13.1 scikit-learn==1.5.2
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,pathlib
+          from sklearn.linear_model import LogisticRegression
+          from sklearn.metrics import roc_auc_score,brier_score_loss,log_loss
+          p=pathlib.Path('research/identification');o=p/'product_space';o.mkdir(exist_ok=True)
+          countries=[51,268,498,688,807,398,417]
+          data={}
+          for y in range(2005,2024):
+            a=pd.read_csv(p/'long_global'/f'network_{y}.csv.gz',dtype={'hs2':str});a.hs2=a.hs2.str.zfill(2)
+            data[y]=a.groupby(['exporter','hs2']).value_thousand_usd.sum().unstack(fill_value=0)
+          rows=[];edges=[]
+          for y in range(2008,2022):
+            a=pd.concat([data[t].stack() for t in range(y-2,y+1)],axis=1).fillna(0).mean(axis=1).unstack(fill_value=0)
+            a=a.loc[a.sum(axis=1)>=100000,a.sum(axis=0)>=1000]
+            rca=a.div(a.sum(axis=1),axis=0).div(a.sum(axis=0)/a.to_numpy().sum(),axis=1)
+            M=(rca>=1).astype(float);B=M.drop(index=countries,errors='ignore').to_numpy()
+            n=B.sum(axis=0);phi=np.divide(B.T@B,np.maximum(n[:,None],n[None,:]),out=np.zeros((len(n),len(n))),where=np.maximum(n[:,None],n[None,:])>0);np.fill_diagonal(phi,0)
+            assert np.allclose(phi,phi.T) and np.max(phi)<=1+1e-10
+            density=np.divide(M.to_numpy()@phi,phi.sum(axis=0),out=np.zeros(M.shape),where=phi.sum(axis=0)>0)
+            if y==2021:
+              for i,k in enumerate(a.columns):
+                for j,l in enumerate(a.columns):
+                  if i<j:edges.append(dict(hs2_a=k,hs2_b=l,proximity=phi[i,j]))
+            future=[]
+            for t in [y+1,y+2]:
+              f=data[t];rr=f.div(f.sum(axis=1),axis=0).div(f.sum(axis=0)/f.to_numpy().sum(),axis=1);future.append(rr.reindex(index=a.index,columns=a.columns).fillna(0))
+            for c in countries:
+              if c not in a.index:continue
+              i=a.index.get_loc(c)
+              for j,k in enumerate(a.columns):
+                if M.iloc[i,j]:continue
+                rows.append(dict(year=y,country=c,hs2=k,density=density[i,j],log_rca=np.log1p(rca.iloc[i,j]),log_value=np.log1p(a.iloc[i,j]),ubiquity=n[j]/len(B),entry=int(future[0].iloc[i,j]>=1),persistent=int(future[0].iloc[i,j]>=1 and future[1].iloc[i,j]>=1)))
+          d=pd.DataFrame(rows);d.to_csv(o/'panel.csv.gz',index=False);pd.DataFrame(edges).to_csv(o/'proximity_2021.csv.gz',index=False)
+          results=[];pred=[]
+          for outcome in ['entry','persistent']:
+            for cutoff in [2015,2017,2019]:
+              train=d[d.year<=cutoff-2];test=d[d.year.between(cutoff,cutoff+1)]
+              for model,cols in [('baseline',['log_rca','log_value','ubiquity']),('network',['log_rca','log_value','ubiquity','density'])]:
+                f=LogisticRegression(max_iter=2000).fit(train[cols],train[outcome]);q=test.copy();q['probability']=f.predict_proba(q[cols])[:,1];q['model']=model;q['outcome']=outcome;q['cutoff']=cutoff;pred.append(q)
+                for group,a in [('all',q),('Armenia',q[q.country==51])]:
+                  if a[outcome].nunique()<2:continue
+                  results.append(dict(outcome=outcome,cutoff=cutoff,model=model,group=group,n=len(a),auc=roc_auc_score(a[outcome],a.probability),brier=brier_score_loss(a[outcome],a.probability),logloss=log_loss(a[outcome],a.probability)))
+          pd.DataFrame(results).to_csv(o/'validation.csv',index=False);pd.concat(pred).to_csv(o/'predictions.csv.gz',index=False)
+          train=d[d.year<=2019];q=d[(d.year==2021)&(d.country==51)].copy();cols=['log_rca','log_value','ubiquity','density'];f=LogisticRegression(max_iter=2000).fit(train[cols],train.persistent);q['probability']=f.predict_proba(q[cols])[:,1];q.sort_values('probability',ascending=False).to_csv(o/'armenia_2021_holdout.csv',index=False)
+          (o/'DESIGN.md').write_text('HS2 sector product-space benchmark, not detailed HS6 capabilities. Three-year trailing RCA, global co-occurrence excluding seven focal economies, proximity min conditional probabilities. Entry next year RCA>=1, persistence both next years. Temporal splits embargo two years to avoid overlapping outcome windows. Logistic baseline vs network density; no causal claim, no industrial policy recommendation without domestic production validation. 2021 Armenian holdout is retrospective, not current forecast.')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: product-space
+          path: research/identification/product_space/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/product_space
+          git commit -m "Archive sector product space and temporal prediction benchmarks"
+          git pull --rebase origin main
+          git push origin HEAD:main

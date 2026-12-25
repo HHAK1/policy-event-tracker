@@ -1,0 +1,41 @@
+name: Download official product concordances
+on:
+  push:
+    paths: ['.github/workflows/concordance-download.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests pandas openpyxl
+      - run: |
+          python - <<'PY'
+          import requests, pathlib, zipfile, io, hashlib, pandas as pd
+          p=pathlib.Path('research/identification/concordances');p.mkdir(exist_ok=True)
+          audit=[]
+          for code in ['I3','CP','BE']:
+            u=f'https://wits.worldbank.org/data/public/concordance/Concordance_H0_to_{code}.zip'
+            try:
+              r=requests.get(u,timeout=90);r.raise_for_status()
+              z=zipfile.ZipFile(io.BytesIO(r.content))
+              for n in z.namelist():
+                if n.endswith('/'):continue
+                b=z.read(n);audit.append(dict(code=code,url=u,archive_sha256=hashlib.sha256(r.content).hexdigest(),member=n,bytes=len(b),member_sha256=hashlib.sha256(b).hexdigest(),preview=b[:2000].decode('utf-8',errors='replace') if n.lower().endswith(('.csv','.txt')) else '',status='ok'))
+              (p/f'H0_{code}.zip').write_bytes(r.content)
+            except Exception as e:audit.append(dict(code=code,url=u,status=repr(e)))
+          pd.DataFrame(audit).to_csv(p/'audit.csv',index=False)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: official-concordance-archives
+          path: research/identification/concordances/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/concordances/audit.csv
+          git commit -m "Archive concordance download audit and schema previews"
+          git pull --rebase origin main
+          git push origin HEAD:main

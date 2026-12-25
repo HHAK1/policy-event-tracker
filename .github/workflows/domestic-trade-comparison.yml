@@ -1,0 +1,55 @@
+name: Domestic production and trade comparison
+on:
+  push:
+    paths: ['.github/workflows/domestic-trade-comparison.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,pathlib
+          p=pathlib.Path('research/identification');o=p/'domestic_trade_comparison';o.mkdir(exist_ok=True)
+          a=pd.read_csv(p/'armstat_recovery/priority_industry_indices.csv')
+          col=next(c for c in a if 'activity' in c and c.endswith('_label'))
+          a['isic']=a[col].str.extract(r'^(\d{2})\s')[0]
+          a=a.rename(columns={'years_label':'year','numeric':'production_index'})
+          assert not a.duplicated(['isic','year']).any()
+          mapping={'07':['26'],'24':['72','74','75','76','78','79','80','81'],'26':['85','90'],'27':['85'],'28':['84'],'29':['87'],'32':['71','90']}
+          rows=[]
+          for y in range(2010,2024):
+            t=pd.read_csv(p/'long_baci'/f'exports_{y}.csv.gz',dtype={'hs1992':str})
+            t=t[t.exporter==51].copy();t['hs2']=t.hs1992.str.zfill(6).str[:2]
+            for i,hs in mapping.items():
+              q=t[t.hs2.isin(hs)]
+              rows.append(dict(year=y,isic=i,hs2=';'.join(hs),exports=q.value_thousand_usd.sum(),russia=q.loc[q.destination==643,'value_thousand_usd'].sum()))
+          b=pd.DataFrame(rows).merge(a[['isic','year','production_index']],on=['isic','year'],validate='one_to_one').sort_values(['isic','year'])
+          b['export_growth']=b.groupby('isic').exports.pct_change(fill_method=None)
+          b['production_growth_assuming_previous_year']=b.production_index/100-1
+          b.to_csv(o/'panel.csv',index=False)
+          out=[]
+          for i,q in b.groupby('isic'):
+            q=q.set_index('year');v=q.loc[2021,'exports'];w=q.loc[2023,'exports'];idx=q.loc[[2022,2023],'production_index']
+            out.append(dict(isic=i,hs2=q.hs2.iloc[0],exports_2021=v,exports_2023=w,export_growth=w/v-1 if v>0 else np.nan,conditional_real_production_growth=idx.prod()/10000-1 if idx.notna().all() else np.nan,russia_share_2021=q.loc[2021,'russia']/v if v>0 else np.nan,russia_share_2023=q.loc[2023,'russia']/w if w>0 else np.nan))
+          pd.DataFrame(out).to_csv(o/'comparison.csv',index=False)
+          (o/'DESIGN.md').write_text('Exploratory many-to-many chapter proxies, not official HS-ISIC concordance. Overlapping baskets must not be summed. Exports nominal USD; production indices chained only conditionally on previous-year=100 definition, not yet independently verified. No causal inference or estimate of reexports. Absolute production and employment unavailable.')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: domestic-trade-comparison
+          path: research/identification/domestic_trade_comparison/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/domestic_trade_comparison
+          git commit -m "Archive exploratory domestic production and export comparison"
+          git pull --rebase origin main
+          git push origin HEAD:main

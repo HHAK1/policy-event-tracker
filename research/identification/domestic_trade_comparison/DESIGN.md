@@ -1,0 +1,1 @@
+Exploratory many-to-many chapter proxies, not official HS-ISIC concordance. Overlapping baskets must not be summed. Exports nominal USD; production indices chained only conditionally on previous-year=100 definition, not yet independently verified. No causal inference or estimate of reexports. Absolute production and employment unavailable.

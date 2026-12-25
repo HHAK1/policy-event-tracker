@@ -1,0 +1,62 @@
+name: Direct ArmStat production panel
+on:
+  push:
+    paths: ['.github/workflows/armstat-direct.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.3 pandas==2.2.3
+      - run: |
+          python - <<'PY'
+          import requests,pandas as pd,pathlib,json,itertools,hashlib
+          o=pathlib.Path('research/identification/armstat_direct');o.mkdir(exist_ok=True)
+          ids=['armstat-ic-ind-y-01-09698823fe','armstat-ic-ind-y-02-8d7df730e5','armstat-ic-ind-y-04-9826db2dd9','armstat-ic-ind-y-05-f2efa85459','armstat-ic-ind-m-01-dba2ae5a58']
+          rows=[];audit=[]
+          for name in ids:
+            try:
+              r=requests.get('https://data.opendata.am/api/3/action/package_show',params={'id':name},timeout=60);r.raise_for_status();m=r.json()['result']
+              (o/(name+'.metadata.json')).write_text(json.dumps(m,ensure_ascii=False))
+              res=next(v for v in m['resources'] if 'json' in v.get('format','').lower())
+              r=requests.get(res['url'],timeout=90);r.raise_for_status();j=r.json()
+              assert j['class']=='dataset'
+              dims=j['id'];sizes=j['size'];cats=[]
+              for d in dims:
+                cat=j['dimension'][d]['category'];idx=cat['index'];keys=sorted(idx,key=idx.get) if isinstance(idx,dict) else idx
+                cats.append([(k,cat.get('label',{}).get(k,k)) for k in keys])
+              assert [len(c) for c in cats]==sizes
+              vals=j['value'];status=j.get('status',{})
+              for i,combo in enumerate(itertools.product(*cats)):
+                v=vals.get(str(i)) if isinstance(vals,dict) else vals[i]
+                st=status.get(str(i)) if isinstance(status,dict) else status[i] if isinstance(status,list) else status
+                row={'dataset':name,'value':v,'status':st}
+                for d,(k,l) in zip(dims,combo):row[d+'_code']=k;row[d+'_label']=l
+                rows.append(row)
+              audit.append(dict(dataset=name,status='ok',cells=len(list(itertools.product(*cats))),sha256=hashlib.sha256(r.content).hexdigest(),url=res['url'],license=m.get('license_id')))
+              if m.get('license_id') in ['cc-by','cc-zero','odc-by','odc-pddl','cc-by-sa']:
+                (o/(name+'.json')).write_bytes(r.content)
+            except Exception as e:audit.append(dict(dataset=name,status=repr(e)))
+          pd.DataFrame(audit).to_csv(o/'audit.csv',index=False)
+          pd.DataFrame(rows).to_csv(o/'panel.csv.gz',index=False)
+          print(pd.DataFrame(audit).to_string(index=False))
+          assert rows,'No validated JSON-stat data'
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: armstat-direct
+          path: research/identification/armstat_direct/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/armstat_direct
+          git commit -m "Archive normalized ArmStat panel and source metadata"
+          git pull --rebase origin main
+          git push origin HEAD:main

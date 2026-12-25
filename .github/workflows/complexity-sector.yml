@@ -66,16 +66,18 @@ jobs:
           (p/'DESIGN.md').write_text('''# Complexity sensitivity
           Global annual HS92 HS2 sector RCA matrix (coarse fallback, not HS6 product complexity), second eigenvector of normalized country similarity, sign oriented by diversity. ECI standardized within year; PCI derived from country eigenvector and standardized. Adjusted scores are fixed-reference PCI averages, not recalculated ECI. Persistent basket requires positive exports in preceding two years, product-level not bilateral. Discount 0–100% of same-product non-Russian import/Russian export overlap; sensitivity only, not verified domestic origin. Annual global reference changes, so time comparisons are relative. Country threshold USD100m and product threshold USD1m. No causal inference or claim of novelty.
           ''')
+          assert len(results)==12*7*6, len(results)
+          print(pd.DataFrame(results).query('country == 51 and year >= 2021').to_string(index=False),flush=True)
           PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: complexity
-          path: research/identification/complexity/
+          path: research/identification/complexity_sector/
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add research/identification/complexity
+          git add research/identification/complexity_sector
           git commit -m "Archive coarse sector complexity and intermediation sensitivity estimates"
           git pull --rebase origin main
           git push origin HEAD:main

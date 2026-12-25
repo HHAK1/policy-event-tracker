@@ -1,0 +1,83 @@
+name: Export relationship survival and growth decomposition
+on:
+  push:
+    paths: ['.github/workflows/export-survival.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 scipy==1.13.1 pyfixest==0.30.2
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,pathlib,pyfixest as pf
+          p=pathlib.Path('research/identification');o=p/'export_survival';o.mkdir(exist_ok=True)
+          a=pd.concat([pd.read_csv(p/'long_baci'/f'exports_{y}.csv.gz',dtype={'hs1992':str}) for y in range(2010,2024)],ignore_index=True)
+          a.hs1992=a.hs1992.str.zfill(6);a.quantity_tonnes=pd.to_numeric(a.quantity_tonnes,errors='coerce')
+          k=['exporter','hs1992','destination'];assert not a.duplicated(k+['year']).any()
+          a['region']=np.where(a.destination.eq(643),'Russia','Other')
+          out=[];surv=[]
+          for threshold in [0,10,50]:
+            b=a[a.value_thousand_usd>threshold].copy()
+            for y in range(2013,2024):
+              prev=b[b.year.eq(y-1)].set_index(k);cur=b[b.year.eq(y)].set_index(k)
+              m=prev[['value_thousand_usd','quantity_tonnes']].join(cur[['value_thousand_usd','quantity_tonnes']],how='outer',lsuffix='_0',rsuffix='_1').reset_index()
+              v0=m.value_thousand_usd_0.fillna(0);v1=m.value_thousand_usd_1.fillna(0)
+              m['entry']=v1.where(v0.eq(0),0);m['exit']=-v0.where(v1.eq(0),0);m['incumbent']=(v1-v0).where(v0.gt(0)&v1.gt(0),0)
+              m['delta']=v1-v0;m['region']=np.where(m.destination.eq(643),'Russia','Other')
+              q0=m.quantity_tonnes_0;q1=m.quantity_tonnes_1;valid=(v0>0)&(v1>0)&(q0>0)&(q1>0)
+              p0=v0/q0;p1=v1/q1
+              m['price']=((p1-p0)*(q1+q0)/2).where(valid,0);m['quantity']=((q1-q0)*(p1+p0)/2).where(valid,0)
+              m['unmatched_incumbent']=m.incumbent.where(~valid,0)
+              assert np.allclose(m.delta,m.entry+m.exit+m.price+m.quantity+m.unmatched_incumbent)
+              g=m.groupby(['exporter','region'])[['entry','exit','incumbent','delta','price','quantity','unmatched_incumbent']].sum().reset_index();g['year']=y;g['threshold']=threshold;out.append(g)
+              # New link means absent for preceding three years, not necessarily first ever.
+              new=cur.reset_index();hist=b[b.year.between(y-3,y-1)][k].drop_duplicates()
+              new=new.merge(hist.assign(prior=1),on=k,how='left');new=new[new.prior.isna()].copy()
+              new['cohort']=y;new['threshold']=threshold
+              for h in [1,2,3]:
+                if y+h<=2023:
+                  future=b[b.year.eq(y+h)][k].assign(**{f'alive{h}':1})
+                  new=new.merge(future,on=k,how='left');new[f'alive{h}']=new[f'alive{h}'].fillna(0)
+                else:new[f'alive{h}']=np.nan
+              surv.append(new[k+['region','cohort','threshold','value_thousand_usd','alive1','alive2','alive3']])
+          pd.concat(out).to_csv(o/'growth_decomposition.csv',index=False)
+          d=pd.concat(surv,ignore_index=True);d.to_csv(o/'cohorts.csv.gz',index=False)
+          d.groupby(['exporter','region','cohort','threshold']).agg(links=('alive1','size'),value=('value_thousand_usd','sum'),survival1=('alive1','mean'),survival2=('alive2','mean'),survival3=('alive3','mean')).to_csv(o/'survival_summary.csv')
+          # Compare one-year persistence of 2022 entrants with earlier cohorts.
+          results=[];errors=[]
+          for threshold in [0,10,50]:
+            q=d[(d.threshold==threshold)&d.alive1.notna()].copy()
+            q['hs2']=q.hs1992.str[:2];q['ep']=q.exporter.astype(str)+'_'+q.hs1992;q['ey']=q.exporter.astype(str)+'_'+q.cohort.astype(str);q['dy']=q.destination.astype(str)+'_'+q.cohort.astype(str);q['py']=q.hs1992+'_'+q.cohort.astype(str)
+            q['ru']=q.destination.eq(643).astype(int);q['eaeu']=q.exporter.isin([51,398,417]).astype(int);q['arm']=q.exporter.eq(51).astype(int);q['post']=q.cohort.eq(2022).astype(int)
+            q['er']=q.eaeu*q.ru;q['ar']=q.arm*q.ru;q['erp']=q.er*q.post;q['arp']=q.ar*q.post
+            q['logsize']=np.log1p(q.value_thousand_usd)
+            for name,extra in [('base',''),('size','+logsize')]:
+              try:
+                m=pf.feols('alive1~er+ar+erp+arp'+extra+'|ep+ey+dy+py',q,vcov={'CRV1':'hs2'})
+                t=m.tidy().reset_index();t['threshold']=threshold;t['model']=name;results.append(t)
+              except Exception as e:errors.append(dict(threshold=threshold,model=name,error=repr(e)))
+          pd.concat(results).to_csv(o/'estimates.csv',index=False);pd.DataFrame(errors,columns=['threshold','model','error']).to_csv(o/'errors.csv',index=False)
+          (o/'DESIGN.md').write_text('''# Export persistence and decomposition
+          BACI HS92, 2010–23. Entry absent in prior three years, not necessarily first ever. Survival is presence at horizon, not uninterrupted survival. 2022 entrants observed only one year; 2023 entrants right-censored. Thresholds USD 0/10k/50k. Symmetric midpoint price/quantity decomposition for continuing links with positive observed quantities; unit values include quality and composition, not pure prices. Missing trade assumed zero. Conditional persistence regressions are descriptive, selection into entry and initial size may be endogenous. No causal claim.
+          ''')
+          assert not errors,errors
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: export-survival
+          path: research/identification/export_survival/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/export_survival
+          git commit -m "Archive export persistence and exact growth decomposition"
+          git pull --rebase origin main
+          git push origin HEAD:main

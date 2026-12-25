@@ -1,0 +1,45 @@
+name: Apply official product concordances
+on:
+  push:
+    paths: ['.github/workflows/concordance-apply.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pandas requests
+      - run: |
+          python - <<'PY'
+          import pandas as pd,requests,zipfile,io,pathlib,hashlib
+          p=pathlib.Path('research/identification');o=p/'concordance_applied';o.mkdir(exist_ok=True)
+          audit=pd.read_csv(p/'concordances/audit.csv')
+          maps={}
+          for code in ['I3','CP','BE']:
+            a=audit[(audit.code==code)&audit.member.str.lower().str.endswith('.csv')].iloc[0]
+            r=requests.get(a.url,timeout=90);r.raise_for_status();assert hashlib.sha256(r.content).hexdigest()==a.archive_sha256
+            z=zipfile.ZipFile(io.BytesIO(r.content));b=z.read(a.member);assert hashlib.sha256(b).hexdigest()==a.member_sha256
+            m=pd.read_csv(io.BytesIO(b),dtype=str,encoding='latin1');m=m.iloc[:,[0,2]].copy();m.columns=['hs','category'];m=m.dropna().drop_duplicates();m.hs=m.hs.str.zfill(6)
+            m.to_csv(o/f'{code}_mapping.csv',index=False);maps[code]=m
+          results=[];coverage=[]
+          for y in range(1995,2024):
+            t=pd.read_csv(p/'long_baci'/f'exports_{y}.csv.gz',dtype={'hs1992':str});t=t[t.exporter==51].copy();t['hs']=t.hs1992.str.zfill(6)
+            for code,m in maps.items():
+              unique=m[~m.hs.duplicated(keep=False)]
+              q=t.merge(unique,on='hs',how='left',validate='many_to_one')
+              q['category']=q.category.fillna('UNMAPPED_OR_AMBIGUOUS')
+              g=q.groupby(['category','destination'],as_index=False).value_thousand_usd.sum();g['year']=y;g['classification']=code;results.append(g)
+              total=t.value_thousand_usd.sum();assert abs(g.value_thousand_usd.sum()-total)<1e-5*max(1,total)
+              coverage.append(dict(year=y,classification=code,total=total,mapped=q.loc[q.category!='UNMAPPED_OR_AMBIGUOUS','value_thousand_usd'].sum(),ambiguous_codes=m.loc[m.hs.duplicated(False),'hs'].nunique()))
+          pd.concat(results).to_csv(o/'armenia_trade.csv.gz',index=False,compression='gzip')
+          pd.DataFrame(coverage).to_csv(o/'coverage.csv',index=False)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/concordance_applied
+          git commit -m "Archive official concordance mappings and Armenian classified trade"
+          git pull --rebase origin main
+          git push origin HEAD:main

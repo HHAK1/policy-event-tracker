@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "701c1bad-f23e-4ac1-8c48-98ab049c25ae",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T18:50:28.220636",
+  "metadata_modified": "2026-10-30T20:28:25.044058",
+  "name": "armstat-ps-ed-gei14-d0d40fb3d2",
+  "notes": "## Contents\n\nGross enrollment ratio of pupils by indicators and years\n\n- **ArmStat matrix:** `ps-ed-gei14`\n- **Topic:** 2. Population and social processes / 2.2 Education / 2.2.02 General education institutions\n- **Source updated:** 9999-12-31T19:59:59Z\n- **Statbank subject area:** Population and social processes\n\n## Data structure\n\nThe full dataset contains **180 cells** across **3 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Gross enrollment ratio of pupils; unit: %, 1 decimals.\n- **indicators** (`indicators`): 12 categories; examples: Net enrollment ratio in primary schools, total, Net enrollment ratio in primary schools, girls, Net enrollment ratio in primary schools, boys, ….\n- **years** (`years`): 15 categories; period: 2011–2025.\n\nThe CSV resource contains **12 data rows** and **16 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2%20Population%20and%20social%20processes__22%20Education__222%20General%20education%20institutions/ps-ed-gei14.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Gross enrollment ratio of pupils by indicators and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2 Population and social processes__22 Education__222 General education institutions/ps-ed-gei14.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "2. Population and social processes"
+    },
+    {
+      "key": "csv_rows",
+      "value": "12"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"2.2 Education\", \"2.2.02 General education institutions\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "180"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"indicators\", \"label\": \"indicators\", \"size\": 12}, {\"id\": \"years\", \"label\": \"years\", \"size\": 15}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "16"
+    },
+    {
+      "key": "source_updated",
+      "value": "9999-12-31T19:59:59Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "ps-ed-gei14"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T18:50:28.391497",
+      "description": "Original CSV export of ArmStat table ps-ed-gei14",
+      "format": "CSV",
+      "hash": "6056d82ff255cd7c8fbb0d07d81c7069653eb6acaa7caf85cb4fba73ef94242f",
+      "id": "8b131037-7542-40f4-9450-6bd53d64194c",
+      "last_modified": "2026-10-30T18:50:28.377123",
+      "metadata_modified": "2026-10-30T18:50:28.384117",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ps-ed-gei14-d0d40fb3d2.csv",
+      "package_id": "701c1bad-f23e-4ac1-8c48-98ab049c25ae",
+      "position": 0,
+      "resource_type": null,
+      "size": 1732,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/701c1bad-f23e-4ac1-8c48-98ab049c25ae/resource/8b131037-7542-40f4-9450-6bd53d64194c/download/armstat-ps-ed-gei14-d0d40fb3d2.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:28:24.897992",
+      "description": "Excel workbook with table values and source metadata. ArmStat table ps-ed-gei14.",
+      "format": "XLSX",
+      "hash": "53dfab347ecddfdbe59c8270b484e4d4baf273549c63a212284f41b174b3e647",
+      "id": "5a01270e-41ee-46fc-8fc5-20855585bed1",
+      "last_modified": "2026-10-30T20:28:24.884519",
+      "metadata_modified": "2026-10-30T20:28:24.891216",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ps-ed-gei14-d0d40fb3d2.xlsx",
+      "package_id": "701c1bad-f23e-4ac1-8c48-98ab049c25ae",
+      "position": 1,
+      "resource_type": null,
+      "size": 8690,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/701c1bad-f23e-4ac1-8c48-98ab049c25ae/resource/5a01270e-41ee-46fc-8fc5-20855585bed1/download/armstat-ps-ed-gei14-d0d40fb3d2.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:28:25.041944",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table ps-ed-gei14.",
+      "format": "JSON-stat 2",
+      "hash": "fa64bdc401b6711e15b3f625f8632d6289cefaec197e1b88b28aa8df18c76914",
+      "id": "44f9a1c5-847b-4630-9f2f-d2172273947e",
+      "last_modified": "2026-10-30T20:28:25.027311",
+      "metadata_modified": "2026-10-30T20:28:25.034488",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ps-ed-gei14-d0d40fb3d2.json",
+      "package_id": "701c1bad-f23e-4ac1-8c48-98ab049c25ae",
+      "position": 2,
+      "resource_type": null,
+      "size": 3001,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/701c1bad-f23e-4ac1-8c48-98ab049c25ae/resource/44f9a1c5-847b-4630-9f2f-d2172273947e/download/armstat-ps-ed-gei14-d0d40fb3d2.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "f5a44a24-1cb3-41bb-a8b3-1807346a758c",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T18:48:33.406275",
+  "metadata_modified": "2026-10-30T20:25:54.619191",
+  "name": "armstat-ps-cl-nrp03-ad333d7eb6",
+  "notes": "## Contents\n\nPublication of newspapers by indicators, languages and years\n\n- **ArmStat matrix:** `ps-cl-nrp03`\n- **Topic:** 2. Population and social processes / 2.1 Culture / 2.1.07 Publications\n- **Source updated:** 9999-12-31T19:59:59Z\n- **Statbank subject area:** Population and social processes\n\n## Data structure\n\nThe full dataset contains **192 cells** across **4 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Publication of newspapers; unit: unit, 1 decimals.\n- **indicators** (`indicators`): 2 categories; examples: Number of publications, Number of examples.\n- **languages** (`languages`): 6 categories; examples: Armenian, Russian, English, ….\n- **years** (`years`): 16 categories; period: 2010–2025.\n\nThe CSV resource contains **12 data rows** and **18 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2%20Population%20and%20social%20processes__21%20Culture__217%20Publications/ps-cl-nrp03.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Publication of newspapers by indicators, languages and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2 Population and social processes__21 Culture__217 Publications/ps-cl-nrp03.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "2. Population and social processes"
+    },
+    {
+      "key": "csv_rows",
+      "value": "12"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"2.1 Culture\", \"2.1.07 Publications\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "192"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"indicators\", \"label\": \"indicators\", \"size\": 2}, {\"id\": \"languages\", \"label\": \"languages\", \"size\": 6}, {\"id\": \"years\", \"label\": \"years\", \"size\": 16}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "18"
+    },
+    {
+      "key": "source_updated",
+      "value": "9999-12-31T19:59:59Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "ps-cl-nrp03"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T18:48:33.577365",
+      "description": "Original CSV export of ArmStat table ps-cl-nrp03",
+      "format": "CSV",
+      "hash": "4010e983fab36aafba682ae181caf9a56a179ad29f11958ba6a84c590fe5cc8e",
+      "id": "0c356daa-3cb1-40ef-9899-bf9daa367152",
+      "last_modified": "2026-10-30T18:48:33.563830",
+      "metadata_modified": "2026-10-30T18:48:33.570155",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ps-cl-nrp03-ad333d7eb6.csv",
+      "package_id": "f5a44a24-1cb3-41bb-a8b3-1807346a758c",
+      "position": 0,
+      "resource_type": null,
+      "size": 1238,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/f5a44a24-1cb3-41bb-a8b3-1807346a758c/resource/0c356daa-3cb1-40ef-9899-bf9daa367152/download/armstat-ps-cl-nrp03-ad333d7eb6.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:25:54.473252",
+      "description": "Excel workbook with table values and source metadata. ArmStat table ps-cl-nrp03.",
+      "format": "XLSX",
+      "hash": "c7d6b7e0c5cc25bc7e6562f5e52e3a73388a6924bf55cbc5a0b13f295a497199",
+      "id": "8eb25660-0372-4c15-92d5-351d2f11bf41",
+      "last_modified": "2026-10-30T20:25:54.458986",
+      "metadata_modified": "2026-10-30T20:25:54.466041",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ps-cl-nrp03-ad333d7eb6.xlsx",
+      "package_id": "f5a44a24-1cb3-41bb-a8b3-1807346a758c",
+      "position": 1,
+      "resource_type": null,
+      "size": 8660,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/f5a44a24-1cb3-41bb-a8b3-1807346a758c/resource/8eb25660-0372-4c15-92d5-351d2f11bf41/download/armstat-ps-cl-nrp03-ad333d7eb6.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:25:54.617355",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table ps-cl-nrp03.",
+      "format": "JSON-stat 2",
+      "hash": "147de6db5f702f0892640c4fc3f1e756106de1fd29244d589dd8e8904d54cf2f",
+      "id": "35cabdae-1634-43dc-9acb-237e21a6db04",
+      "last_modified": "2026-10-30T20:25:54.603634",
+      "metadata_modified": "2026-10-30T20:25:54.610420",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ps-cl-nrp03-ad333d7eb6.json",
+      "package_id": "f5a44a24-1cb3-41bb-a8b3-1807346a758c",
+      "position": 2,
+      "resource_type": null,
+      "size": 3119,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/f5a44a24-1cb3-41bb-a8b3-1807346a758c/resource/35cabdae-1634-43dc-9acb-237e21a6db04/download/armstat-ps-cl-nrp03-ad333d7eb6.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

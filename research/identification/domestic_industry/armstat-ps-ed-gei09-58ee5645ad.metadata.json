@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "d1c0234e-2d1f-4e87-bb10-cff8f1e2df5f",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T18:50:15.973841",
+  "metadata_modified": "2026-10-30T20:28:09.606651",
+  "name": "armstat-ps-ed-gei09-58ee5645ad",
+  "notes": "## Contents\n\nNumber of repeaters and of pupils left school (leaving study incomplete) by indicators, marzes and years\n\n- **ArmStat matrix:** `ps-ed-gei09`\n- **Topic:** 2. Population and social processes / 2.2 Education / 2.2.02 General education institutions\n- **Source updated:** 9999-12-31T19:59:59Z\n- **Statbank subject area:** Population and social processes\n\n## Data structure\n\nThe full dataset contains **768 cells** across **4 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Number of repeaters and of pupils left school (leaving study incomplete); unit: person, 0 decimals.\n- **indicators** (`indicators`): 4 categories; examples: Number of repeaters, total, Number of repeaters, girls, Number of pupils left schools (leaving study incomplete), total, ….\n- **marzes** (`marzes`): 12 categories; examples: Yerevan city, Aragatsotn, Ararat, ….\n- **years** (`years`): 16 categories; period: 2010–2025.\n\nThe CSV resource contains **48 data rows** and **18 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2%20Population%20and%20social%20processes__22%20Education__222%20General%20education%20institutions/ps-ed-gei09.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Number of repeaters and of pupils left school (leaving study incomplete) by indicators, marzes and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2 Population and social processes__22 Education__222 General education institutions/ps-ed-gei09.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "2. Population and social processes"
+    },
+    {
+      "key": "csv_rows",
+      "value": "48"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"2.2 Education\", \"2.2.02 General education institutions\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "768"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"indicators\", \"label\": \"indicators\", \"size\": 4}, {\"id\": \"marzes\", \"label\": \"marzes\", \"size\": 12}, {\"id\": \"years\", \"label\": \"years\", \"size\": 16}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "18"
+    },
+    {
+      "key": "source_updated",
+      "value": "9999-12-31T19:59:59Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "ps-ed-gei09"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T18:50:16.141260",
+      "description": "Original CSV export of ArmStat table ps-ed-gei09",
+      "format": "CSV",
+      "hash": "3e692f367300d927cbef079a564f5ef726cbffc6df53107520e07bf1080c7d3b",
+      "id": "d27cce8f-83b0-434e-9d5a-346b0d88f58b",
+      "last_modified": "2026-10-30T18:50:16.127388",
+      "metadata_modified": "2026-10-30T18:50:16.133801",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ps-ed-gei09-58ee5645ad.csv",
+      "package_id": "d1c0234e-2d1f-4e87-bb10-cff8f1e2df5f",
+      "position": 0,
+      "resource_type": null,
+      "size": 5379,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/d1c0234e-2d1f-4e87-bb10-cff8f1e2df5f/resource/d27cce8f-83b0-434e-9d5a-346b0d88f58b/download/armstat-ps-ed-gei09-58ee5645ad.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:28:09.438498",
+      "description": "Excel workbook with table values and source metadata. ArmStat table ps-ed-gei09.",
+      "format": "XLSX",
+      "hash": "8bc524e4eb9bf223044ace591abae44a4137af4490328c6217d611221d6062c9",
+      "id": "a662a914-bda1-4d11-a8bf-dc88aa6e946a",
+      "last_modified": "2026-10-30T20:28:09.424004",
+      "metadata_modified": "2026-10-30T20:28:09.431045",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ps-ed-gei09-58ee5645ad.xlsx",
+      "package_id": "d1c0234e-2d1f-4e87-bb10-cff8f1e2df5f",
+      "position": 1,
+      "resource_type": null,
+      "size": 11577,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/d1c0234e-2d1f-4e87-bb10-cff8f1e2df5f/resource/a662a914-bda1-4d11-a8bf-dc88aa6e946a/download/armstat-ps-ed-gei09-58ee5645ad.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:28:09.604670",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table ps-ed-gei09.",
+      "format": "JSON-stat 2",
+      "hash": "42cbe7442618a89f9c603adcf2daa42fde3cd625d0d35f7a9b534f5615f02dc1",
+      "id": "65a26ec8-84d1-4240-9ff7-aa54a86c5ab4",
+      "last_modified": "2026-10-30T20:28:09.590665",
+      "metadata_modified": "2026-10-30T20:28:09.597491",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ps-ed-gei09-58ee5645ad.json",
+      "package_id": "d1c0234e-2d1f-4e87-bb10-cff8f1e2df5f",
+      "position": 2,
+      "resource_type": null,
+      "size": 5027,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/d1c0234e-2d1f-4e87-bb10-cff8f1e2df5f/resource/65a26ec8-84d1-4240-9ff7-aa54a86c5ab4/download/armstat-ps-ed-gei09-58ee5645ad.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "906f4a7d-2a91-48df-a4c7-efca6e448b9c",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T19:09:23.129821",
+  "metadata_modified": "2026-10-30T21:15:02.042445",
+  "name": "armstat-tt-com-9-fe889ad6cd",
+  "notes": "## Contents\n\nREVENUES FROM COMMUNICATION SERVICES by indicators and years\n\n- **ArmStat matrix:** `TT-com-9`\n- **Topic:** 4. Transport, communication and tourism / 4.2 Communication\n- **Source updated:** 2021-09-10T14:00:00Z\n- **Statbank subject area:** Transport and tourism\n\n## Data structure\n\nThe full dataset contains **216 cells** across **3 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: REVENUES FROM COMMUNICATION SERVICES; unit: million drams, 1 decimals.\n- **indicators** (`indicators`): 12 categories; examples: Revenues from communication services, total, Revenues from communication services - including: creating and broadcasting of radio and television programs, Revenues from communication services - including: telecommunication, ….\n- **years** (`years`): 18 categories; period: 2007–2024.\n\nThe CSV resource contains **12 data rows** and **19 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__4%20Transport%20and%20tourism__42%20Communication/TT-com-9.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "REVENUES FROM COMMUNICATION SERVICES",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__4 Transport and tourism__42 Communication/TT-com-9.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "4. Transport, communication and tourism"
+    },
+    {
+      "key": "csv_rows",
+      "value": "12"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"4.2 Communication\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "216"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"indicators\", \"label\": \"indicators\", \"size\": 12}, {\"id\": \"years\", \"label\": \"years\", \"size\": 18}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "19"
+    },
+    {
+      "key": "source_updated",
+      "value": "2021-09-10T14:00:00Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "TT-com-9"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T19:09:23.315333",
+      "description": "Original CSV export of ArmStat table TT-com-9",
+      "format": "CSV",
+      "hash": "ae655fb4ba7d4b8eed721cdbe5bbd857dc22b2efcffa7b4bb55f130acc43de73",
+      "id": "2be62172-43df-4d26-b4eb-27ec3cfd5c40",
+      "last_modified": "2026-10-30T19:09:23.301851",
+      "metadata_modified": "2026-10-30T19:09:23.308413",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-tt-com-9-fe889ad6cd.csv",
+      "package_id": "906f4a7d-2a91-48df-a4c7-efca6e448b9c",
+      "position": 0,
+      "resource_type": null,
+      "size": 2836,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/906f4a7d-2a91-48df-a4c7-efca6e448b9c/resource/2be62172-43df-4d26-b4eb-27ec3cfd5c40/download/armstat-tt-com-9-fe889ad6cd.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T21:15:01.813470",
+      "description": "Excel workbook with table values and source metadata. ArmStat table TT-com-9.",
+      "format": "XLSX",
+      "hash": "ef880724b1e6792a611413cb85dd095a777be880d09de661fc59fe50abeb9f28",
+      "id": "12e08e70-44ce-49d1-9813-cd432a6e716a",
+      "last_modified": "2026-10-30T21:15:01.798978",
+      "metadata_modified": "2026-10-30T21:15:01.806160",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-tt-com-9-fe889ad6cd.xlsx",
+      "package_id": "906f4a7d-2a91-48df-a4c7-efca6e448b9c",
+      "position": 1,
+      "resource_type": null,
+      "size": 9463,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/906f4a7d-2a91-48df-a4c7-efca6e448b9c/resource/12e08e70-44ce-49d1-9813-cd432a6e716a/download/armstat-tt-com-9-fe889ad6cd.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T21:15:02.040649",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table TT-com-9.",
+      "format": "JSON-stat 2",
+      "hash": "7d89c3504280eca99ddbf8558b7a12bafd0b80f542edb19f3c16f69313efc3a7",
+      "id": "9fa81ed0-ee2e-4d56-827b-28e98948cf34",
+      "last_modified": "2026-10-30T21:15:02.026321",
+      "metadata_modified": "2026-10-30T21:15:02.032992",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-tt-com-9-fe889ad6cd.json",
+      "package_id": "906f4a7d-2a91-48df-a4c7-efca6e448b9c",
+      "position": 2,
+      "resource_type": null,
+      "size": 4461,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/906f4a7d-2a91-48df-a4c7-efca6e448b9c/resource/9fa81ed0-ee2e-4d56-827b-28e98948cf34/download/armstat-tt-com-9-fe889ad6cd.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

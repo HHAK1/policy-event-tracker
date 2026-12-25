@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "20e1e690-d5e9-4709-b6de-a06a12af8551",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T18:54:17.148601",
+  "metadata_modified": "2026-10-30T20:38:49.139321",
+  "name": "armstat-ps-ed-ste10-14a991802b",
+  "notes": "## Contents\n\nGross expenditures on research and developments by indicators and years\n\n- **ArmStat matrix:** `ps-ed-ste10`\n- **Topic:** 2. Population and social processes / 2.2 Education / 2.2.09 Scientific and technical activity\n- **Source updated:** 9999-12-31T19:59:59Z\n- **Statbank subject area:** Population and social processes\n\n## Data structure\n\nThe full dataset contains **60 cells** across **3 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Gross expenditures on research and developments; unit: mln. drams, 4 decimals.\n- **indicators** (`indicators`): 5 categories; examples: Gross expenditures on research and developments, total, Internal expenditures on research and developments,         internal current expenses (without amortization), ….\n- **years** (`years`): 12 categories; period: 2014–2025.\n\nThe CSV resource contains **5 data rows** and **13 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2%20Population%20and%20social%20processes__22%20Education__229%20Scientific%20and%20technical%20activity/ps-ed-ste10.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Gross expenditures on research and developments by indicators and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2 Population and social processes__22 Education__229 Scientific and technical activity/ps-ed-ste10.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "2. Population and social processes"
+    },
+    {
+      "key": "csv_rows",
+      "value": "5"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"2.2 Education\", \"2.2.09 Scientific and technical activity\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "60"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"indicators\", \"label\": \"indicators\", \"size\": 5}, {\"id\": \"years\", \"label\": \"years\", \"size\": 12}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "13"
+    },
+    {
+      "key": "source_updated",
+      "value": "9999-12-31T19:59:59Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "ps-ed-ste10"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T18:54:17.336332",
+      "description": "Original CSV export of ArmStat table ps-ed-ste10",
+      "format": "CSV",
+      "hash": "cd2e48d8949e452ffe1548e32b80a61532f1bb46480e2c1f517068f3a304806e",
+      "id": "95846f50-0391-431b-860e-ce242e93ed58",
+      "last_modified": "2026-10-30T18:54:17.322079",
+      "metadata_modified": "2026-10-30T18:54:17.329210",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ps-ed-ste10-14a991802b.csv",
+      "package_id": "20e1e690-d5e9-4709-b6de-a06a12af8551",
+      "position": 0,
+      "resource_type": null,
+      "size": 887,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/20e1e690-d5e9-4709-b6de-a06a12af8551/resource/95846f50-0391-431b-860e-ce242e93ed58/download/armstat-ps-ed-ste10-14a991802b.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:38:48.923752",
+      "description": "Excel workbook with table values and source metadata. ArmStat table ps-ed-ste10.",
+      "format": "XLSX",
+      "hash": "6e0afe7856aa50d308deaeee05bb7923c378607788852325d6aed61dc4dd06bc",
+      "id": "743e13a7-ab35-4273-8506-71f35abb291f",
+      "last_modified": "2026-10-30T20:38:48.910480",
+      "metadata_modified": "2026-10-30T20:38:48.917012",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ps-ed-ste10-14a991802b.xlsx",
+      "package_id": "20e1e690-d5e9-4709-b6de-a06a12af8551",
+      "position": 1,
+      "resource_type": null,
+      "size": 8182,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/20e1e690-d5e9-4709-b6de-a06a12af8551/resource/743e13a7-ab35-4273-8506-71f35abb291f/download/armstat-ps-ed-ste10-14a991802b.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:38:49.137514",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table ps-ed-ste10.",
+      "format": "JSON-stat 2",
+      "hash": "5d03e43e36f2cac152e1143998cabfd749a6a997bb9b56e3900cda20ec0552fa",
+      "id": "33ce8e24-c4ee-4f4a-b6bb-fb61457831dc",
+      "last_modified": "2026-10-30T20:38:49.124064",
+      "metadata_modified": "2026-10-30T20:38:49.130625",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ps-ed-ste10-14a991802b.json",
+      "package_id": "20e1e690-d5e9-4709-b6de-a06a12af8551",
+      "position": 2,
+      "resource_type": null,
+      "size": 2117,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/20e1e690-d5e9-4709-b6de-a06a12af8551/resource/33ce8e24-c4ee-4f4a-b6bb-fb61457831dc/download/armstat-ps-ed-ste10-14a991802b.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

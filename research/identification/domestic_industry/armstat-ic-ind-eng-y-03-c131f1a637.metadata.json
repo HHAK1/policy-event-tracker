@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "c12fc6b9-8859-4107-a015-db71d4a34047",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T19:05:50.329484",
+  "metadata_modified": "2026-10-30T20:55:44.294318",
+  "name": "armstat-ic-ind-eng-y-03-c131f1a637",
+  "notes": "## Contents\n\nThe Structure of Electricity Use in Industry by types of economic activity and years\n\n- **ArmStat matrix:** `IC-ind-eng-y-03`\n- **Topic:** 3. Industry (including Energy), construction, trade and services / 3.2 Industry (including Energy) / 3.2.3 Energy, yearly\n- **Source updated:** 2012-08-02T12:26:00Z\n- **Statbank subject area:** Industry (including energy), construction, trade and services\n\n## Data structure\n\nThe full dataset contains **560 cells** across **3 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: The Structure of Electricity Use in Industry; unit: %, 1 decimals.\n- **types of economic activity** (`types of economic activity`): 35 categories; examples: TOTAL INDUSTRY, B. MINING AND QUARRYING, 07. Mining of metal ores, ….\n- **years** (`years`): 16 categories; period: 2009–2024.\n\nThe CSV resource contains **35 data rows** and **17 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__3%20Industry%2C%20Construction%2C%20trade%20and%20services__32%20Industry__323/IC-ind-eng-y-03.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "The Structure of Electricity Use in Industry by types of economic activity according to the two-digit classification and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__3 Industry, Construction, trade and services__32 Industry__323/IC-ind-eng-y-03.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "3. Industry (including Energy), construction, trade and services"
+    },
+    {
+      "key": "csv_rows",
+      "value": "35"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"3.2 Industry (including Energy)\", \"3.2.3 Energy, yearly\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "560"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"types of economic activity\", \"label\": \"types of economic activity\", \"size\": 35}, {\"id\": \"years\", \"label\": \"years\", \"size\": 16}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "17"
+    },
+    {
+      "key": "source_updated",
+      "value": "2012-08-02T12:26:00Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "IC-ind-eng-y-03"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T19:05:50.522258",
+      "description": "Original CSV export of ArmStat table IC-ind-eng-y-03",
+      "format": "CSV",
+      "hash": "34eafcd40f6b2df4f72f8b2fd031bd0f0998fcf31156a00f49aff8db1e9581a4",
+      "id": "da4067eb-d3c6-4e28-a68e-0514df86729d",
+      "last_modified": "2026-10-30T19:05:50.508513",
+      "metadata_modified": "2026-10-30T19:05:50.515415",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ic-ind-eng-y-03-c131f1a637.csv",
+      "package_id": "c12fc6b9-8859-4107-a015-db71d4a34047",
+      "position": 0,
+      "resource_type": null,
+      "size": 4332,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/c12fc6b9-8859-4107-a015-db71d4a34047/resource/da4067eb-d3c6-4e28-a68e-0514df86729d/download/armstat-ic-ind-eng-y-03-c131f1a637.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:55:44.085726",
+      "description": "Excel workbook with table values and source metadata. ArmStat table IC-ind-eng-y-03.",
+      "format": "XLSX",
+      "hash": "227d60375f043914bf07199ca80fe58489f47ec77b69627fc938c8fe3e582786",
+      "id": "dbd79119-30db-428c-8095-d0117d0fbb91",
+      "last_modified": "2026-10-30T20:55:44.070863",
+      "metadata_modified": "2026-10-30T20:55:44.078322",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ic-ind-eng-y-03-c131f1a637.xlsx",
+      "package_id": "c12fc6b9-8859-4107-a015-db71d4a34047",
+      "position": 1,
+      "resource_type": null,
+      "size": 10885,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/c12fc6b9-8859-4107-a015-db71d4a34047/resource/dbd79119-30db-428c-8095-d0117d0fbb91/download/armstat-ic-ind-eng-y-03-c131f1a637.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:55:44.292195",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table IC-ind-eng-y-03.",
+      "format": "JSON-stat 2",
+      "hash": "88c4a7b16ab3169daca2623daa15b0958584f0823bec44c09571465783276c85",
+      "id": "5583f3ed-7361-4aa1-9137-96ab1a944625",
+      "last_modified": "2026-10-30T20:55:44.277917",
+      "metadata_modified": "2026-10-30T20:55:44.285154",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ic-ind-eng-y-03-c131f1a637.json",
+      "package_id": "c12fc6b9-8859-4107-a015-db71d4a34047",
+      "position": 2,
+      "resource_type": null,
+      "size": 6714,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/c12fc6b9-8859-4107-a015-db71d4a34047/resource/5583f3ed-7361-4aa1-9137-96ab1a944625/download/armstat-ic-ind-eng-y-03-c131f1a637.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

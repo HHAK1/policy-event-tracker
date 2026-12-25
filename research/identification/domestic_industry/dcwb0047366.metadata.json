@@ -1,0 +1,81 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "3268ca47-58cd-4c5b-bcf6-82ee7de5bcf9",
+  "isopen": false,
+  "license_id": null,
+  "license_title": null,
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2023-07-07T22:05:55.224876",
+  "metadata_modified": "2023-07-07T22:05:55.441817",
+  "name": "dcwb0047366",
+  "notes": "The startling drop in incomes and increase in inequality accompanying the transition to market economies in Eastern Europe and the former Soviet Union raise critical questions: Who is most likely to be poor? How well are existing social assistance programs reaching those who most need help? And what kind of programs would be most effective in reducing poverty? As part of a project analyzing poverty and social assistance in the transition economies, a Bank research team created a database of household expenditure and income data from recent surveys - the HEIDE database. (See the book by J. Braithwaite, Ch. Grootaert and B. Milanovic, \"Poverty and social assistance in Transition Countries, St. Martin's Press, 1999\" and the book by B. Milanovic, Income, inequality, and poverty during the transition from planned to market economy, World Bank, 1998.)<br><br>The HEIDE database includes four countries in both Eastern Europe and the Former Soviet Union. Latvia was then added at a later stage.<br><br>The four files are:<br>-hhold: Household data consists of the variables in Variable List at household level.<br>-ind: Individual data consists of the variables in Variable List at individual level.<br>-modelh: Household data consists of the variables used in regression models.<br>-modeli: Individual data consists of the variables used in regression models.<br><br>Prefixes are used to indicate countries for the data files, i.e.<br>A- Rural Armenia<br>B- Bulgaria<br>E- Estonia<br>H- Hungary<br>K- Kyrgyz<br>P- Poland<br>R- Russia<br>S- Slovak<br>Y- Urban Armenia<br><br>The survey data were cleaned for possible inconsistencies and errors and adjusted for missing data and outliers. The compilation of almost 100 variables with similar definitions for the eight countries allows ready cross-country analysis and comparisons. A consistent syntax is used for the variables to enable researchers to use the same macro routines across countries. There are more than 3 million data points.",
+  "num_resources": 1,
+  "num_tags": 1,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Household Expenditure and Income Data for Transitional Economies 1993-1998",
+  "type": "dataset",
+  "url": "https://datacatalog.worldbank.org/search/dataset/0047366",
+  "version": null,
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2023-07-07T22:05:55.452120",
+      "description": null,
+      "format": "HTML",
+      "hash": "",
+      "id": "2c37aa6e-83c9-4ae7-85f3-734b911022d3",
+      "last_modified": null,
+      "metadata_modified": "2023-07-07T22:05:55.447034",
+      "mimetype": null,
+      "mimetype_inner": null,
+      "name": "Visit the Microdata Library to access data and documentation.",
+      "package_id": "3268ca47-58cd-4c5b-bcf6-82ee7de5bcf9",
+      "position": 0,
+      "resource_type": null,
+      "size": null,
+      "state": "active",
+      "url": "https://microdata.worldbank.org/index.php/catalog/401",
+      "url_type": null
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "wb_waterdata",
+      "id": "861620d2-cbaa-452c-95f8-9c9b6889e908",
+      "name": "wb_waterdata",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "extras": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

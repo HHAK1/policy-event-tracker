@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "24ffb070-9387-43a5-94ec-4ed5ba261f4d",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T18:44:58.963452",
+  "metadata_modified": "2026-10-30T20:21:25.618339",
+  "name": "armstat-ef-pp-ipppi-4-c1b2b06cf3",
+  "notes": "## Contents\n\nIndustrial product producer price indexes by divisions of the classification of economic activity, compared to the previous year, from 2018 by years and divisions\n\n- **ArmStat matrix:** `EF-PP-IPPPI-4`\n- **Topic:** 1. Economy and finances / 1.6 Producer Prices / 1.6.1 Industrial product producer price index\n- **Source updated:** 2023-07-28T10:13:00Z\n- **Statbank subject area:** Economy and finance\n\n## Data structure\n\nThe full dataset contains **36 cells** across **3 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Industrial product producer price indexes by divisions of the classification of economic activity, compared to the previous year, from 2018; unit: to the previous year, %, 4 decimals.\n- **years** (`years`): 9 categories; period: 2018–2026.\n- **divisions** (`divisions`): 4 categories; examples: B. MINING AND QUARRYING, C. MANUFACTURING INDUSTRY, D. ELECTRICITY, GAS, STEAM AND AIR CONDITIONING SUPPLY, ….\n\nThe CSV resource contains **9 data rows** and **5 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__1%20Econnomy%20and%20finance__16%20Producer%20Prices__161%20IPPPI/EF-PP-IPPPI-4.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Industrial product producer price indexes by divisions of the classification of economic activity, compared to the previous year, from 2018",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__1 Econnomy and finance__16 Producer Prices__161 IPPPI/EF-PP-IPPPI-4.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "1. Economy and finances"
+    },
+    {
+      "key": "csv_rows",
+      "value": "9"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"1.6 Producer Prices\", \"1.6.1 Industrial product producer price index\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "36"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"years\", \"label\": \"years\", \"size\": 9}, {\"id\": \"divisions\", \"label\": \"divisions\", \"size\": 4}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "5"
+    },
+    {
+      "key": "source_updated",
+      "value": "2023-07-28T10:13:00Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "EF-PP-IPPPI-4"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T18:44:59.221537",
+      "description": "Original CSV export of ArmStat table EF-PP-IPPPI-4",
+      "format": "CSV",
+      "hash": "1f95f42b32e79a3e36b2c459f7d9abfb9fb8d095b1a7c93e9ad66041cd191fde",
+      "id": "b4d72229-1ff0-466b-a982-128aaa46d63d",
+      "last_modified": "2026-10-30T18:44:59.207748",
+      "metadata_modified": "2026-10-30T18:44:59.214302",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ef-pp-ipppi-4-c1b2b06cf3.csv",
+      "package_id": "24ffb070-9387-43a5-94ec-4ed5ba261f4d",
+      "position": 0,
+      "resource_type": null,
+      "size": 611,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/24ffb070-9387-43a5-94ec-4ed5ba261f4d/resource/b4d72229-1ff0-466b-a982-128aaa46d63d/download/armstat-ef-pp-ipppi-4-c1b2b06cf3.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:21:25.471581",
+      "description": "Excel workbook with table values and source metadata. ArmStat table EF-PP-IPPPI-4.",
+      "format": "XLSX",
+      "hash": "c762e0ff0b7a6f1eaa3c6a806828386e439dde315395928e40a6244f7a1d5c69",
+      "id": "259777ae-4022-40ec-bf7d-0025deabca06",
+      "last_modified": "2026-10-30T20:21:25.458304",
+      "metadata_modified": "2026-10-30T20:21:25.464657",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ef-pp-ipppi-4-c1b2b06cf3.xlsx",
+      "package_id": "24ffb070-9387-43a5-94ec-4ed5ba261f4d",
+      "position": 1,
+      "resource_type": null,
+      "size": 8061,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/24ffb070-9387-43a5-94ec-4ed5ba261f4d/resource/259777ae-4022-40ec-bf7d-0025deabca06/download/armstat-ef-pp-ipppi-4-c1b2b06cf3.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:21:25.616475",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table EF-PP-IPPPI-4.",
+      "format": "JSON-stat 2",
+      "hash": "f3fb933e46fef3413d5419601cd78605c0d974210b8cd73d7bb9f1fb709eb3ab",
+      "id": "2754f713-de4f-4a49-8029-c9b06422b8a5",
+      "last_modified": "2026-10-30T20:21:25.602164",
+      "metadata_modified": "2026-10-30T20:21:25.609082",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ef-pp-ipppi-4-c1b2b06cf3.json",
+      "package_id": "24ffb070-9387-43a5-94ec-4ed5ba261f4d",
+      "position": 2,
+      "resource_type": null,
+      "size": 2128,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/24ffb070-9387-43a5-94ec-4ed5ba261f4d/resource/2754f713-de4f-4a49-8029-c9b06422b8a5/download/armstat-ef-pp-ipppi-4-c1b2b06cf3.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

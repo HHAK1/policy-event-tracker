@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "7735c78a-6011-419e-b4d4-8464e1ee22dd",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T18:52:53.977656",
+  "metadata_modified": "2026-10-30T20:31:29.199483",
+  "name": "armstat-ps-ed-h1pe22-52c096de96",
+  "notes": "## Contents\n\nGross enrollment ratio of students by indicators, marzes and years\n\n- **ArmStat matrix:** `ps-ed-h1pe22`\n- **Topic:** 2. Population and social processes / 2.2 Education / 2.2.06 Activity of educational institutions conducting first degree educational programs of higher education\n- **Source updated:** 9999-12-31T19:59:59Z\n- **Statbank subject area:** Population and social processes\n\n## Data structure\n\nThe full dataset contains **540 cells** across **4 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Gross enrollment ratio of students; unit: %, 1 decimals.\n- **indicators** (`indicators`): 3 categories; examples: Gross enrollment ratio of students, total, Gross enrollment ratio of students, female, Gross enrollment ratio of students, male.\n- **marzes** (`marzes`): 12 categories; examples: Yerevan city, Aragatsotn, Ararat, ….\n- **years** (`years`): 15 categories; period: 2011–2025.\n\nThe CSV resource contains **36 data rows** and **17 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2%20Population%20and%20social%20processes__22%20Education__226%20Activity%20of%20educational%20institutions%20conducting%20first%20degree%20educational%20programs%20of%20higher%20education/ps-ed-h1pe22.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Gross enrollment ratio of students by indicators, marzes and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2 Population and social processes__22 Education__226 Activity of educational institutions conducting first degree educational programs of higher education/ps-ed-h1pe22.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "2. Population and social processes"
+    },
+    {
+      "key": "csv_rows",
+      "value": "36"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"2.2 Education\", \"2.2.06 Activity of educational institutions conducting first degree educational programs of higher education\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "540"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"indicators\", \"label\": \"indicators\", \"size\": 3}, {\"id\": \"marzes\", \"label\": \"marzes\", \"size\": 12}, {\"id\": \"years\", \"label\": \"years\", \"size\": 15}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "17"
+    },
+    {
+      "key": "source_updated",
+      "value": "9999-12-31T19:59:59Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "ps-ed-h1pe22"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T18:52:54.163384",
+      "description": "Original CSV export of ArmStat table ps-ed-h1pe22",
+      "format": "CSV",
+      "hash": "e58639c75bb9af6938e0b0515cbe050c3cd03e9cb9d639da7691079ccfbd288d",
+      "id": "e2f20d26-00a2-4ccc-a294-58da1d050503",
+      "last_modified": "2026-10-30T18:52:54.150115",
+      "metadata_modified": "2026-10-30T18:52:54.156305",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ps-ed-h1pe22-52c096de96.csv",
+      "package_id": "7735c78a-6011-419e-b4d4-8464e1ee22dd",
+      "position": 0,
+      "resource_type": null,
+      "size": 4498,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/7735c78a-6011-419e-b4d4-8464e1ee22dd/resource/e2f20d26-00a2-4ccc-a294-58da1d050503/download/armstat-ps-ed-h1pe22-52c096de96.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:31:29.060399",
+      "description": "Excel workbook with table values and source metadata. ArmStat table ps-ed-h1pe22.",
+      "format": "XLSX",
+      "hash": "66efb5a7067f8a13e992f47bf69af8b9f5c6db09de3d4e33c9edc9327050979c",
+      "id": "32468925-e901-4725-9c75-f602cf17ccb8",
+      "last_modified": "2026-10-30T20:31:29.047040",
+      "metadata_modified": "2026-10-30T20:31:29.053730",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ps-ed-h1pe22-52c096de96.xlsx",
+      "package_id": "7735c78a-6011-419e-b4d4-8464e1ee22dd",
+      "position": 1,
+      "resource_type": null,
+      "size": 10425,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/7735c78a-6011-419e-b4d4-8464e1ee22dd/resource/32468925-e901-4725-9c75-f602cf17ccb8/download/armstat-ps-ed-h1pe22-52c096de96.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:31:29.197730",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table ps-ed-h1pe22.",
+      "format": "JSON-stat 2",
+      "hash": "95d8a1378681a2b6cbd0f05a18c555825b44bff74ae1c9e82f8f75a9151e634c",
+      "id": "4d0fbf36-dcf7-4871-a3f5-73adb47baff0",
+      "last_modified": "2026-10-30T20:31:29.184026",
+      "metadata_modified": "2026-10-30T20:31:29.190610",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ps-ed-h1pe22-52c096de96.json",
+      "package_id": "7735c78a-6011-419e-b4d4-8464e1ee22dd",
+      "position": 2,
+      "resource_type": null,
+      "size": 5380,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/7735c78a-6011-419e-b4d4-8464e1ee22dd/resource/4d0fbf36-dcf7-4871-a3f5-73adb47baff0/download/armstat-ps-ed-h1pe22-52c096de96.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

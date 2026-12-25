@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "7ba02002-5bc2-4abb-bf98-bcc99cdb05ba",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T19:10:09.812645",
+  "metadata_modified": "2026-10-30T21:16:11.273154",
+  "name": "armstat-ghh-4-2014-20da4ad07d",
+  "notes": "## Contents\n\nSources of irrigation of actually irrigated lands (01.08.2013-31.07.2014) by legal status, sources of irrigation and marzes\n\n- **ArmStat matrix:** `GHH-4`\n- **Topic:** 6. Agriculture, forestry and fishing / 6.1 Agricultural Census 2014\n- **Source updated:** 2017-04-11T13:24:00Z\n- **Statbank subject area:** Agricultural Census\n\n## Data structure\n\nThe full dataset contains **120 cells** across **4 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Sources of irrigation of actually irrigated lands (01.08.2013-31.07.2014); unit: (unit), 0 decimals.\n- **legal status** (`legal status`): 2 categories; examples: Holdings without legal status, Holdings with legal status.\n- **sources of irrigation** (`sources of irrigation`): 5 categories; examples: general irrigation network, river, stream, lake, deep wells, ….\n- **marzes** (`marzes`): 12 categories; examples: Republic of Armenia, total, Aragatsotn, Ararat, ….\n\nThe CSV resource contains **10 data rows** and **14 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__6%20Agriculture%2C%20forestry%20and%20fishing__61%20Agricultural%20Census%202014/GHH-4-2014.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Sources of irrigation of actually irrigated lands (01.08.2013-31.07.2014) by legal status, sources of irrigation and marzes",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__6 Agriculture, forestry and fishing__61 Agricultural Census 2014/GHH-4-2014.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "6. Agriculture, forestry and fishing"
+    },
+    {
+      "key": "csv_rows",
+      "value": "10"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"6.1 Agricultural Census 2014\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "120"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"legal status\", \"label\": \"legal status\", \"size\": 2}, {\"id\": \"sources of irrigation\", \"label\": \"sources of irrigation\", \"size\": 5}, {\"id\": \"marzes\", \"label\": \"marzes\", \"size\": 12}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "14"
+    },
+    {
+      "key": "source_updated",
+      "value": "2017-04-11T13:24:00Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "GHH-4-2014"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T19:10:09.973849",
+      "description": "Original CSV export of ArmStat table GHH-4-2014",
+      "format": "CSV",
+      "hash": "7348d19f012b373ff0f161002edf814ec73bd9446b0aacd9ad6492e3e76b085e",
+      "id": "99d96dd1-7635-45c5-924c-4a7447861963",
+      "last_modified": "2026-10-30T19:10:09.960765",
+      "metadata_modified": "2026-10-30T19:10:09.967104",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ghh-4-2014-20da4ad07d.csv",
+      "package_id": "7ba02002-5bc2-4abb-bf98-bcc99cdb05ba",
+      "position": 0,
+      "resource_type": null,
+      "size": 1223,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/7ba02002-5bc2-4abb-bf98-bcc99cdb05ba/resource/99d96dd1-7635-45c5-924c-4a7447861963/download/armstat-ghh-4-2014-20da4ad07d.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T21:16:11.098169",
+      "description": "Excel workbook with table values and source metadata. ArmStat table GHH-4-2014.",
+      "format": "XLSX",
+      "hash": "1390513bb0096fffb7ad08cc1175c35b99f0a0e62f00db6924c502c21cbc177e",
+      "id": "7b3e6a49-4ac1-4e26-b80e-cff331a9e33c",
+      "last_modified": "2026-10-30T21:16:11.084875",
+      "metadata_modified": "2026-10-30T21:16:11.091280",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ghh-4-2014-20da4ad07d.xlsx",
+      "package_id": "7ba02002-5bc2-4abb-bf98-bcc99cdb05ba",
+      "position": 1,
+      "resource_type": null,
+      "size": 8465,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/7ba02002-5bc2-4abb-bf98-bcc99cdb05ba/resource/7b3e6a49-4ac1-4e26-b80e-cff331a9e33c/download/armstat-ghh-4-2014-20da4ad07d.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T21:16:11.271055",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table GHH-4-2014.",
+      "format": "JSON-stat 2",
+      "hash": "4732698d9685f3670805c1e433291f53aacf512d562f1a741c80a6dbd7fc23dd",
+      "id": "826293ff-d12a-41ab-8d22-92c011c64bc8",
+      "last_modified": "2026-10-30T21:16:11.256125",
+      "metadata_modified": "2026-10-30T21:16:11.263524",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ghh-4-2014-20da4ad07d.json",
+      "package_id": "7ba02002-5bc2-4abb-bf98-bcc99cdb05ba",
+      "position": 2,
+      "resource_type": null,
+      "size": 2641,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/7ba02002-5bc2-4abb-bf98-bcc99cdb05ba/resource/826293ff-d12a-41ab-8d22-92c011c64bc8/download/armstat-ghh-4-2014-20da4ad07d.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

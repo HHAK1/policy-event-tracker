@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "76c37222-892b-4036-8946-ed18144f3a07",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T19:05:29.019517",
+  "metadata_modified": "2026-10-30T20:55:25.329615",
+  "name": "armstat-ic-ind-marz-04-5788a647f0",
+  "notes": "## Contents\n\nRealization of Industrial Products to CIS countries (of which: EAEU) at current prices by marzes, types of economic activity according to the two-digit classification and years\n\n- **ArmStat matrix:** `ind-marz-04`\n- **Topic:** 3. Industry (including Energy), construction, trade and services / 3.2 Industry (including Energy) / 3.2.2 Industry, by marzes and Yerevan city\n- **Source updated:** 2012-06-22T11:47:00Z\n- **Statbank subject area:** Industry (including energy), construction, trade and services\n\n## Data structure\n\nThe full dataset contains **10,800 cells** across **4 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Realization of Industrial Products to CIS countries (of which: EAEU) at current prices; unit: thousand drams, 0 decimals.\n- **marzes** (`marzes`): 12 categories; examples: Republic of Armenia, Yerevan city, Aragatsotn Marz, ….\n- **types of economic activity according to the two-digit classification** (`types of economic activity according to the two-digit classification`): 36 categories; examples: TOTAL INDUSTRY, B. MINING AND QUARRYING, 07. Mining of metal ores, ….\n- **years** (`years`): 25 categories; period: 2010–of which: EAEU 2025.\n\nThe CSV resource contains **432 data rows** and **27 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__3%20Industry%2C%20Construction%2C%20trade%20and%20services__32%20Industry__322%20Industry%2C%20by%20marzes%20and%20Yerevan%20city/IC-ind-marz-04.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Realization of Industrial Products to CIS countries (of which: EAEU) at current prices by types of economic activity according to the two-digit classification, by marzes and Yerevan city and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__3 Industry, Construction, trade and services__32 Industry__322 Industry, by marzes and Yerevan city/IC-ind-marz-04.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "3. Industry (including Energy), construction, trade and services"
+    },
+    {
+      "key": "csv_rows",
+      "value": "432"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"3.2 Industry (including Energy)\", \"3.2.2 Industry, by marzes and Yerevan city\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "10800"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"marzes\", \"label\": \"marzes\", \"size\": 12}, {\"id\": \"types of economic activity according to the two-digit classification\", \"label\": \"types of economic activity according to the two-digit classification\", \"size\": 36}, {\"id\": \"years\", \"label\": \"years\", \"size\": 25}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "27"
+    },
+    {
+      "key": "source_updated",
+      "value": "2012-06-22T11:47:00Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "IC-ind-marz-04"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T19:05:29.199622",
+      "description": "Original CSV export of ArmStat table IC-ind-marz-04",
+      "format": "CSV",
+      "hash": "0edb1ab384d5d0d4f60aec905839014f822d5da551aa313f0249fc5bba0739a9",
+      "id": "965fc539-2420-4b2e-90b7-036023ae1d34",
+      "last_modified": "2026-10-30T19:05:29.185824",
+      "metadata_modified": "2026-10-30T19:05:29.192478",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ic-ind-marz-04-5788a647f0.csv",
+      "package_id": "76c37222-892b-4036-8946-ed18144f3a07",
+      "position": 0,
+      "resource_type": null,
+      "size": 74909,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/76c37222-892b-4036-8946-ed18144f3a07/resource/965fc539-2420-4b2e-90b7-036023ae1d34/download/armstat-ic-ind-marz-04-5788a647f0.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:55:24.848141",
+      "description": "Excel workbook with table values and source metadata. ArmStat table IC-ind-marz-04.",
+      "format": "XLSX",
+      "hash": "8b3c2867f1844a549619678a70bd0a186d3ac86fee92a2b99ea2f291572bdfff",
+      "id": "7a3c1c26-a684-4738-a5dd-e2f59b16be0c",
+      "last_modified": "2026-10-30T20:55:24.834347",
+      "metadata_modified": "2026-10-30T20:55:24.841147",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ic-ind-marz-04-5788a647f0.xlsx",
+      "package_id": "76c37222-892b-4036-8946-ed18144f3a07",
+      "position": 1,
+      "resource_type": null,
+      "size": 52813,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/76c37222-892b-4036-8946-ed18144f3a07/resource/7a3c1c26-a684-4738-a5dd-e2f59b16be0c/download/armstat-ic-ind-marz-04-5788a647f0.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:55:25.327806",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table IC-ind-marz-04.",
+      "format": "JSON-stat 2",
+      "hash": "706e3b93d5fcceaa09fe8dceab400f50cf8aa67b468ce345162f22cd8b5c7359",
+      "id": "6da8db62-5c7b-4db0-8ad4-6f7f9ef73a63",
+      "last_modified": "2026-10-30T20:55:25.313878",
+      "metadata_modified": "2026-10-30T20:55:25.320826",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ic-ind-marz-04-5788a647f0.json",
+      "package_id": "76c37222-892b-4036-8946-ed18144f3a07",
+      "position": 2,
+      "resource_type": null,
+      "size": 158326,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/76c37222-892b-4036-8946-ed18144f3a07/resource/6da8db62-5c7b-4db0-8ad4-6f7f9ef73a63/download/armstat-ic-ind-marz-04-5788a647f0.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

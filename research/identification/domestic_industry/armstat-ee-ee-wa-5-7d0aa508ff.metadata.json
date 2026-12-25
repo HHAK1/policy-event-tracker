@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "0f039460-0ce7-411a-b057-c239113325ba",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T19:13:01.143998",
+  "metadata_modified": "2026-10-30T21:20:18.364683",
+  "name": "armstat-ee-ee-wa-5-7d0aa508ff",
+  "notes": "## Contents\n\nKey Indicators by type and years\n\n- **ArmStat matrix:** `EE-EE-WA-5`\n- **Topic:** 8 Environment / Environmental economic accounts / Water Accounts\n- **Source updated:** 2014-04-28T11:19:00Z\n- **Statbank subject area:** ENVIRONMENT AND ENERGY\n\n## Data structure\n\nThe full dataset contains **72 cells** across **3 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Key Indicators.\n- **type** (`type`): 8 categories; examples: K1 Water consumption [mln m3], K2 Water consumption per GVA (gross value added) [m3 per 1000 drams], K3 Water consumption per Production Output [m3 per 1000 drams], ….\n- **years** (`years`): 9 categories; period: 2015–2023.\n\nThe CSV resource contains **8 data rows** and **10 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__8%20Environment__Environmental%20economic%20accounts__Water%20Accounts/EE-EE-WA-5.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Key Indicators by type and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__8 Environment__Environmental economic accounts__Water Accounts/EE-EE-WA-5.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "8 Environment"
+    },
+    {
+      "key": "csv_rows",
+      "value": "8"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"Environmental economic accounts\", \"Water Accounts\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "72"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"type\", \"label\": \"type\", \"size\": 8}, {\"id\": \"years\", \"label\": \"years\", \"size\": 9}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "10"
+    },
+    {
+      "key": "source_updated",
+      "value": "2014-04-28T11:19:00Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "EE-EE-WA-5"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T19:13:01.310446",
+      "description": "Original CSV export of ArmStat table EE-EE-WA-5",
+      "format": "CSV",
+      "hash": "5fad55dff0e7ffb41e62af57e1b44ef62671d0e8a9f3d426309c80bcd13f8728",
+      "id": "4a4f2668-2d33-412b-b013-1d696a3af5b4",
+      "last_modified": "2026-10-30T19:13:01.296667",
+      "metadata_modified": "2026-10-30T19:13:01.303219",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ee-ee-wa-5-7d0aa508ff.csv",
+      "package_id": "0f039460-0ce7-411a-b057-c239113325ba",
+      "position": 0,
+      "resource_type": null,
+      "size": 991,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/0f039460-0ce7-411a-b057-c239113325ba/resource/4a4f2668-2d33-412b-b013-1d696a3af5b4/download/armstat-ee-ee-wa-5-7d0aa508ff.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T21:20:18.107116",
+      "description": "Excel workbook with table values and source metadata. ArmStat table EE-EE-WA-5.",
+      "format": "XLSX",
+      "hash": "fb69bcfe390f8547821aa4feab9e2a809db12a8478377969745c6b94eeafe745",
+      "id": "78410866-ecf7-4932-b7fd-4264134a5d8c",
+      "last_modified": "2026-10-30T21:20:18.092338",
+      "metadata_modified": "2026-10-30T21:20:18.099715",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ee-ee-wa-5-7d0aa508ff.xlsx",
+      "package_id": "0f039460-0ce7-411a-b057-c239113325ba",
+      "position": 1,
+      "resource_type": null,
+      "size": 8185,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/0f039460-0ce7-411a-b057-c239113325ba/resource/78410866-ecf7-4932-b7fd-4264134a5d8c/download/armstat-ee-ee-wa-5-7d0aa508ff.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T21:20:18.362692",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table EE-EE-WA-5.",
+      "format": "JSON-stat 2",
+      "hash": "4cb45e6bd9247b666ae20152f9fb29c15a23708a1847b2b228062e52278ffe88",
+      "id": "56077b5a-06d2-446a-a6ac-a97748c6e5b9",
+      "last_modified": "2026-10-30T21:20:18.348793",
+      "metadata_modified": "2026-10-30T21:20:18.355476",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ee-ee-wa-5-7d0aa508ff.json",
+      "package_id": "0f039460-0ce7-411a-b057-c239113325ba",
+      "position": 2,
+      "resource_type": null,
+      "size": 2046,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/0f039460-0ce7-411a-b057-c239113325ba/resource/56077b5a-06d2-446a-a6ac-a97748c6e5b9/download/armstat-ee-ee-wa-5-7d0aa508ff.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

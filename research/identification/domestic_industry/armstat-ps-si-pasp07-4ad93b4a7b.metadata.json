@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "f7843aa8-8a53-4869-886c-b02a3ffe65da",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T18:57:44.305876",
+  "metadata_modified": "2026-10-30T20:43:47.663763",
+  "name": "armstat-ps-si-pasp07-4ad93b4a7b",
+  "notes": "## Contents\n\nNumber of military service pensioners by indicators, type of pension and years\n\n- **ArmStat matrix:** `ps-si-pasp07`\n- **Topic:** 2. Population and social processes / 2.4 Social Issues / 2.4.05 Number of pensioners and average sizes of pensions\n- **Source updated:** 9999-12-31T19:59:59Z\n- **Statbank subject area:** Population and social processes\n\n## Data structure\n\nThe full dataset contains **66 cells** across **4 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Number of military service pensioners; unit: person, 0 decimals.\n- **indicators** (`indicators`): 2 categories; examples: Number of pensioners, total, Number of pensioners, female.\n- **type of pension** (`type of pension`): 3 categories; examples: Total, Disabled during military service, Disabled of The Patriotic War and persons equal to them.\n- **years** (`years`): 11 categories; period: 2015–2025.\n\nThe CSV resource contains **6 data rows** and **13 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2%20Population%20and%20social%20processes__24%20Social%20issues__2405-si-pasp/ps-si-pasp07.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Number of military service pensioners by indicators, type of pension and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2 Population and social processes__24 Social issues__2405-si-pasp/ps-si-pasp07.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "2. Population and social processes"
+    },
+    {
+      "key": "csv_rows",
+      "value": "6"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"2.4 Social Issues\", \"2.4.05 Number of pensioners and average sizes of pensions\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "66"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"indicators\", \"label\": \"indicators\", \"size\": 2}, {\"id\": \"type of pension\", \"label\": \"type of pension\", \"size\": 3}, {\"id\": \"years\", \"label\": \"years\", \"size\": 11}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "13"
+    },
+    {
+      "key": "source_updated",
+      "value": "9999-12-31T19:59:59Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "ps-si-pasp07"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T18:57:44.497704",
+      "description": "Original CSV export of ArmStat table ps-si-pasp07",
+      "format": "CSV",
+      "hash": "c7cb8122ecf4171e754fbdd2640d54eae0054a90a3b0a03c11efc430eaa28cd8",
+      "id": "41f9e969-ba93-4309-bd08-893dc509486e",
+      "last_modified": "2026-10-30T18:57:44.483974",
+      "metadata_modified": "2026-10-30T18:57:44.490744",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ps-si-pasp07-4ad93b4a7b.csv",
+      "package_id": "f7843aa8-8a53-4869-886c-b02a3ffe65da",
+      "position": 0,
+      "resource_type": null,
+      "size": 810,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/f7843aa8-8a53-4869-886c-b02a3ffe65da/resource/41f9e969-ba93-4309-bd08-893dc509486e/download/armstat-ps-si-pasp07-4ad93b4a7b.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:43:47.444681",
+      "description": "Excel workbook with table values and source metadata. ArmStat table ps-si-pasp07.",
+      "format": "XLSX",
+      "hash": "7d8a2ce6121be17a913f96f998b78fcd2a41d616405f92c38ecd9d528cc4eb95",
+      "id": "018d662c-34a2-45f7-8f36-b218a5636724",
+      "last_modified": "2026-10-30T20:43:47.429961",
+      "metadata_modified": "2026-10-30T20:43:47.437076",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ps-si-pasp07-4ad93b4a7b.xlsx",
+      "package_id": "f7843aa8-8a53-4869-886c-b02a3ffe65da",
+      "position": 1,
+      "resource_type": null,
+      "size": 8063,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/f7843aa8-8a53-4869-886c-b02a3ffe65da/resource/018d662c-34a2-45f7-8f36-b218a5636724/download/armstat-ps-si-pasp07-4ad93b4a7b.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:43:47.661787",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table ps-si-pasp07.",
+      "format": "JSON-stat 2",
+      "hash": "85cb55d843d351b892b51276e4eee42ca8bb9943faaa0c776832a53d22829003",
+      "id": "a8ded1bb-cb47-497e-ab9e-9bfcc622a144",
+      "last_modified": "2026-10-30T20:43:47.646938",
+      "metadata_modified": "2026-10-30T20:43:47.654318",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ps-si-pasp07-4ad93b4a7b.json",
+      "package_id": "f7843aa8-8a53-4869-886c-b02a3ffe65da",
+      "position": 2,
+      "resource_type": null,
+      "size": 2078,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/f7843aa8-8a53-4869-886c-b02a3ffe65da/resource/a8ded1bb-cb47-497e-ab9e-9bfcc622a144/download/armstat-ps-si-pasp07-4ad93b4a7b.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

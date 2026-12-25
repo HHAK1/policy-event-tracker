@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "7fb29dd8-a0a3-4597-b4f9-a11ab089ac4e",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T19:06:02.166566",
+  "metadata_modified": "2026-10-30T20:55:54.774421",
+  "name": "armstat-ic-tr-4-2024-a284e88602",
+  "notes": "## Contents\n\nRetail trade turnover by indicators and years\n\n- **ArmStat matrix:** `IC-tr-1`\n- **Topic:** 3. Industry (including Energy), construction, trade and services / 3.3 Trade\n- **Source updated:** 2021-05-26T04:00:00Z\n- **Statbank subject area:** Industry, construction, trade and services\n\n## Data structure\n\nThe full dataset contains **72 cells** across **3 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Retail trade turnover.\n- **indicators** (`indicators`): 4 categories; examples: Retail trade turnover of the Republic of Armenia, mln.drams (at current prices), Retail trade turnover of the Republic of Armenia, per capita, drams, Stock of commodities in  retail trade of the Republic of Armenia,  at the end of year,  mln. drams, ….\n- **years** (`years`): 18 categories; period: 2007–2024.\n\nThe CSV resource contains **4 data rows** and **19 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__3%20Industry%2C%20Construction%2C%20trade%20and%20services__33%20Trade/IC-tr-4-2024.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Retail trade turnover by indicators and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__3 Industry, Construction, trade and services__33 Trade/IC-tr-4-2024.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "3. Industry (including Energy), construction, trade and services"
+    },
+    {
+      "key": "csv_rows",
+      "value": "4"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"3.3 Trade\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "72"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"indicators\", \"label\": \"indicators\", \"size\": 4}, {\"id\": \"years\", \"label\": \"years\", \"size\": 18}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "19"
+    },
+    {
+      "key": "source_updated",
+      "value": "2021-05-26T04:00:00Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "IC-tr-4-2024"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T19:06:02.534421",
+      "description": "Original CSV export of ArmStat table IC-tr-4-2024",
+      "format": "CSV",
+      "hash": "bc77c78165fcb3d9867aff13720df38bb35ef4705cb7ff87d7430b9539754b43",
+      "id": "a8480415-2892-47b3-8ccc-48353f3447d0",
+      "last_modified": "2026-10-30T19:06:02.520930",
+      "metadata_modified": "2026-10-30T19:06:02.527447",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ic-tr-4-2024-a284e88602.csv",
+      "package_id": "7fb29dd8-a0a3-4597-b4f9-a11ab089ac4e",
+      "position": 0,
+      "resource_type": null,
+      "size": 1117,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/7fb29dd8-a0a3-4597-b4f9-a11ab089ac4e/resource/a8480415-2892-47b3-8ccc-48353f3447d0/download/armstat-ic-tr-4-2024-a284e88602.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:55:54.556172",
+      "description": "Excel workbook with table values and source metadata. ArmStat table IC-tr-4-2024.",
+      "format": "XLSX",
+      "hash": "39a98bed98d7c6881546ae5e3231f009c907326c75b4824611480b64bde8f908",
+      "id": "77dc560c-4448-4a56-b427-d25ae95f355e",
+      "last_modified": "2026-10-30T20:55:54.541879",
+      "metadata_modified": "2026-10-30T20:55:54.548388",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ic-tr-4-2024-a284e88602.xlsx",
+      "package_id": "7fb29dd8-a0a3-4597-b4f9-a11ab089ac4e",
+      "position": 1,
+      "resource_type": null,
+      "size": 8336,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/7fb29dd8-a0a3-4597-b4f9-a11ab089ac4e/resource/77dc560c-4448-4a56-b427-d25ae95f355e/download/armstat-ic-tr-4-2024-a284e88602.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:55:54.772570",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table IC-tr-4-2024.",
+      "format": "JSON-stat 2",
+      "hash": "456e71b7149b04db4c5828607a3ef450256ef1d0e2b14ceb5ad61235f832fdf3",
+      "id": "36cbb906-9db3-4850-af34-5b25ae1084dc",
+      "last_modified": "2026-10-30T20:55:54.756907",
+      "metadata_modified": "2026-10-30T20:55:54.763775",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ic-tr-4-2024-a284e88602.json",
+      "package_id": "7fb29dd8-a0a3-4597-b4f9-a11ab089ac4e",
+      "position": 2,
+      "resource_type": null,
+      "size": 2403,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/7fb29dd8-a0a3-4597-b4f9-a11ab089ac4e/resource/36cbb906-9db3-4850-af34-5b25ae1084dc/download/armstat-ic-tr-4-2024-a284e88602.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

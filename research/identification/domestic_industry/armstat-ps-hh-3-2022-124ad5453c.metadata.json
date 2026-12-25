@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "3ef8076a-d85a-4654-96e6-6ba91cbce96e",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T19:00:14.337851",
+  "metadata_modified": "2026-10-30T20:47:10.948443",
+  "name": "armstat-ps-hh-3-2022-124ad5453c",
+  "notes": "## Contents\n\nPer capita consumer expenditures of the household on food by indicators and years\n\n- **ArmStat matrix:** `PS-hh-3`\n- **Topic:** 2. Population and social processes / 2.5 Households\n- **Source updated:** 2013-07-11T06:25:00Z\n- **Statbank subject area:** Population and social prosesses\n\n## Data structure\n\nThe full dataset contains **475 cells** across **3 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Per capita consumer expenditures of the household on food; unit: monthly average, dram, 0 decimals.\n- **indicators** (`indicators`): 25 categories; examples: Per capita consumer expenditures of the household оn food by marzes and Yerevan city - National average, Per capita consumer expenditures of the household on food by marzes and Yerevan city - Yerevan, Per capita consumer expenditures of the household оn food by marzes and Yerevan city - Aragatsotn, ….\n- **years** (`years`): 19 categories; period: 2006–2024.\n\nThe CSV resource contains **25 data rows** and **20 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2%20Population%20and%20social%20processes__25%20Households/PS-hh-3-2022.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Per capita consumer expenditures of the household on food by indicators and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2 Population and social processes__25 Households/PS-hh-3-2022.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "2. Population and social processes"
+    },
+    {
+      "key": "csv_rows",
+      "value": "25"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"2.5 Households\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "475"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"indicators\", \"label\": \"indicators\", \"size\": 25}, {\"id\": \"years\", \"label\": \"years\", \"size\": 19}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "20"
+    },
+    {
+      "key": "source_updated",
+      "value": "2013-07-11T06:25:00Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "PS-hh-3-2022"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T19:00:14.520244",
+      "description": "Original CSV export of ArmStat table PS-hh-3-2022",
+      "format": "CSV",
+      "hash": "de485a7df5907c266d24304fe15cd68562a051164866d5f3904bc28cef55d5dc",
+      "id": "be86e6ae-ed34-4dd3-bad2-a6ff04d37941",
+      "last_modified": "2026-10-30T19:00:14.504933",
+      "metadata_modified": "2026-10-30T19:00:14.512922",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ps-hh-3-2022-124ad5453c.csv",
+      "package_id": "3ef8076a-d85a-4654-96e6-6ba91cbce96e",
+      "position": 0,
+      "resource_type": null,
+      "size": 5647,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/3ef8076a-d85a-4654-96e6-6ba91cbce96e/resource/be86e6ae-ed34-4dd3-bad2-a6ff04d37941/download/armstat-ps-hh-3-2022-124ad5453c.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:47:10.757190",
+      "description": "Excel workbook with table values and source metadata. ArmStat table PS-hh-3-2022.",
+      "format": "XLSX",
+      "hash": "a2cb7a2682f43688a1c7232e47d089d11af7b24446cadc3df88676542ae02158",
+      "id": "a81a7315-546f-47a0-8e0d-a2281bc9b0af",
+      "last_modified": "2026-10-30T20:47:10.742543",
+      "metadata_modified": "2026-10-30T20:47:10.750109",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ps-hh-3-2022-124ad5453c.xlsx",
+      "package_id": "3ef8076a-d85a-4654-96e6-6ba91cbce96e",
+      "position": 1,
+      "resource_type": null,
+      "size": 11012,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/3ef8076a-d85a-4654-96e6-6ba91cbce96e/resource/a81a7315-546f-47a0-8e0d-a2281bc9b0af/download/armstat-ps-hh-3-2022-124ad5453c.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:47:10.946668",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table PS-hh-3-2022.",
+      "format": "JSON-stat 2",
+      "hash": "68ba6be21e82a473f9395575b4d0c579e7171f7705b341738d2237dd0422abfe",
+      "id": "d1c10364-584f-4233-8b0a-52c6f107c63d",
+      "last_modified": "2026-10-30T20:47:10.932712",
+      "metadata_modified": "2026-10-30T20:47:10.939545",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ps-hh-3-2022-124ad5453c.json",
+      "package_id": "3ef8076a-d85a-4654-96e6-6ba91cbce96e",
+      "position": 2,
+      "resource_type": null,
+      "size": 7243,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/3ef8076a-d85a-4654-96e6-6ba91cbce96e/resource/d1c10364-584f-4233-8b0a-52c6f107c63d/download/armstat-ps-hh-3-2022-124ad5453c.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

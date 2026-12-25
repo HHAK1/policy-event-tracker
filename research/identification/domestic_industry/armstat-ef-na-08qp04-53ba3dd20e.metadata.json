@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "06c17cfb-50cc-47be-b8ee-448ca4eed0bf",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T18:42:00.700575",
+  "metadata_modified": "2026-10-30T20:17:36.289374",
+  "name": "armstat-ef-na-08qp04-53ba3dd20e",
+  "notes": "## Contents\n\nGDP volume indices by NACE 2 classification by types of economic activity by SNA 2008 and quarterly\n\n- **ArmStat matrix:** `EF-na-08QP04`\n- **Topic:** 1. Economy and finances / 1.5 National Accounts, Gross Dometic Product / 1.5.1  SNA 2008 / 1.5.1.2 Quarterly data / 1.5.1.2.1 Production of GDP\n- **Source updated:** 2021-04-20T13:14:00Z\n- **Statbank subject area:** Economy and finance\n\n## Data structure\n\nThe full dataset contains **1,200 cells** across **3 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: GDP volume indices by NACE 2 classification; unit: to the corresponding quarter of the previous year, %, 12 decimals.\n- **types of economic activity by SNA 2008** (`types of economic activity by SNA 2008`): 24 categories; examples: Domestic product (gross, market prices), Taxes on products (minus subsidies), Gross value added (basic prices), ….\n- **quarterly** (`quarterly`): 50 categories; period: 2014-Q1–2026-Q2.\n\nThe CSV resource contains **24 data rows** and **51 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__1%20Econnomy%20and%20finance__15%20National%20Accounts__151%20SNA%202008__1512%20Quarterly%20data__15121%20Production%20of%20GDP/EF-NA-08QP04.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "GDP volume indices by NACE 2 classification by types of economic activity by SNA 2008 and quarterly by types of economic activity by SNA 2008 and quarterly",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__1 Econnomy and finance__15 National Accounts__151 SNA 2008__1512 Quarterly data__15121 Production of GDP/EF-NA-08QP04.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "1. Economy and finances"
+    },
+    {
+      "key": "csv_rows",
+      "value": "24"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"1.5 National Accounts, Gross Dometic Product\", \"1.5.1  SNA 2008\", \"1.5.1.2 Quarterly data\", \"1.5.1.2.1 Production of GDP\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "1200"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"types of economic activity by SNA 2008\", \"label\": \"types of economic activity by SNA 2008\", \"size\": 24}, {\"id\": \"quarterly\", \"label\": \"quarterly\", \"size\": 50}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "51"
+    },
+    {
+      "key": "source_updated",
+      "value": "2021-04-20T13:14:00Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "EF-NA-08QP04"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T18:42:00.949838",
+      "description": "Original CSV export of ArmStat table EF-NA-08QP04",
+      "format": "CSV",
+      "hash": "afb4f48b78216093429a69ba49dee626b4786f1392ea7f66a73c323664d86714",
+      "id": "e3158abf-c57f-40c7-ae91-940a9a32e87f",
+      "last_modified": "2026-10-30T18:42:00.935833",
+      "metadata_modified": "2026-10-30T18:42:00.942487",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ef-na-08qp04-53ba3dd20e.csv",
+      "package_id": "06c17cfb-50cc-47be-b8ee-448ca4eed0bf",
+      "position": 0,
+      "resource_type": null,
+      "size": 8607,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/06c17cfb-50cc-47be-b8ee-448ca4eed0bf/resource/e3158abf-c57f-40c7-ae91-940a9a32e87f/download/armstat-ef-na-08qp04-53ba3dd20e.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:17:36.094545",
+      "description": "Excel workbook with table values and source metadata. ArmStat table EF-NA-08QP04.",
+      "format": "XLSX",
+      "hash": "a43a77f4bb74979a11efd19c9773917885e23281dd9266ef6c992e39e3d6fa59",
+      "id": "906007ac-3c9d-4555-8cc0-feed113014a1",
+      "last_modified": "2026-10-30T20:17:36.079584",
+      "metadata_modified": "2026-10-30T20:17:36.086556",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ef-na-08qp04-53ba3dd20e.xlsx",
+      "package_id": "06c17cfb-50cc-47be-b8ee-448ca4eed0bf",
+      "position": 1,
+      "resource_type": null,
+      "size": 14692,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/06c17cfb-50cc-47be-b8ee-448ca4eed0bf/resource/906007ac-3c9d-4555-8cc0-feed113014a1/download/armstat-ef-na-08qp04-53ba3dd20e.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:17:36.287377",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table EF-NA-08QP04.",
+      "format": "JSON-stat 2",
+      "hash": "250b8b9ae8cb5fdd23157ef1b00a20b1dc27f61ce455bcfbddde7b16fb2632b0",
+      "id": "238abfcc-5432-4c06-a18b-ffa5e87031a3",
+      "last_modified": "2026-10-30T20:17:36.273487",
+      "metadata_modified": "2026-10-30T20:17:36.280040",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ef-na-08qp04-53ba3dd20e.json",
+      "package_id": "06c17cfb-50cc-47be-b8ee-448ca4eed0bf",
+      "position": 2,
+      "resource_type": null,
+      "size": 10496,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/06c17cfb-50cc-47be-b8ee-448ca4eed0bf/resource/238abfcc-5432-4c06-a18b-ffa5e87031a3/download/armstat-ef-na-08qp04-53ba3dd20e.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

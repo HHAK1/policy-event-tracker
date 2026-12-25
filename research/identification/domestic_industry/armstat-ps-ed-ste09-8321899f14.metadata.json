@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "f6ceb58e-7000-4d05-8079-99c1d1f93d76",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T18:54:15.140023",
+  "metadata_modified": "2026-10-30T20:38:46.527816",
+  "name": "armstat-ps-ed-ste09-8321899f14",
+  "notes": "## Contents\n\nVolume of scientific and technical works by indicators, the main types of economic activities and years\n\n- **ArmStat matrix:** `ps-ed-ste09`\n- **Topic:** 2. Population and social processes / 2.2 Education / 2.2.09 Scientific and technical activity\n- **Source updated:** 9999-12-31T19:59:59Z\n- **Statbank subject area:** Population and social processes\n\n## Data structure\n\nThe full dataset contains **720 cells** across **4 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Volume of scientific and technical works; unit: mln. drams, 4 decimals.\n- **indicators** (`indicators`): 6 categories; examples: Volume of scientific and technical works by types, total, Volume of scientific and technical works, scientific research, Volume of scientific and technical works, design engineering and technological, ….\n- **the main types of economic activities** (`the main types of economic activities`): 10 categories; examples: Agriculture, forestry and fishing (A), Manufacturing industry (C), Wholesale and retail trade; repair of motor vehicles and motorcycles (G), ….\n- **years** (`years`): 12 categories; period: 2014–2025.\n\nThe CSV resource contains **60 data rows** and **14 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2%20Population%20and%20social%20processes__22%20Education__229%20Scientific%20and%20technical%20activity/ps-ed-ste09.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Volume of scientific and technical works by indicators, the main types of economic activities and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2 Population and social processes__22 Education__229 Scientific and technical activity/ps-ed-ste09.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "2. Population and social processes"
+    },
+    {
+      "key": "csv_rows",
+      "value": "60"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"2.2 Education\", \"2.2.09 Scientific and technical activity\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "720"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"indicators\", \"label\": \"indicators\", \"size\": 6}, {\"id\": \"the main types of economic activities\", \"label\": \"the main types of economic activities\", \"size\": 10}, {\"id\": \"years\", \"label\": \"years\", \"size\": 12}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "14"
+    },
+    {
+      "key": "source_updated",
+      "value": "9999-12-31T19:59:59Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "ps-ed-ste09"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T18:54:15.343316",
+      "description": "Original CSV export of ArmStat table ps-ed-ste09",
+      "format": "CSV",
+      "hash": "cf3185b72f93a8dcb83335d9f673e19add8f69a30eb14a11a2dde352b5a2f1e3",
+      "id": "1ff74e43-4c67-45be-93e1-ef4116d47ad0",
+      "last_modified": "2026-10-30T18:54:15.329785",
+      "metadata_modified": "2026-10-30T18:54:15.336064",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ps-ed-ste09-8321899f14.csv",
+      "package_id": "f6ceb58e-7000-4d05-8079-99c1d1f93d76",
+      "position": 0,
+      "resource_type": null,
+      "size": 10075,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/f6ceb58e-7000-4d05-8079-99c1d1f93d76/resource/1ff74e43-4c67-45be-93e1-ef4116d47ad0/download/armstat-ps-ed-ste09-8321899f14.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:38:46.258335",
+      "description": "Excel workbook with table values and source metadata. ArmStat table ps-ed-ste09.",
+      "format": "XLSX",
+      "hash": "b498cb6a476d2ff7ab84e7b1e70df133994f55c7ae716778fc00edd9301dc7f9",
+      "id": "a51cc2de-abeb-47c6-b40f-995ff6e420f0",
+      "last_modified": "2026-10-30T20:38:46.243381",
+      "metadata_modified": "2026-10-30T20:38:46.250728",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ps-ed-ste09-8321899f14.xlsx",
+      "package_id": "f6ceb58e-7000-4d05-8079-99c1d1f93d76",
+      "position": 1,
+      "resource_type": null,
+      "size": 11507,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/f6ceb58e-7000-4d05-8079-99c1d1f93d76/resource/a51cc2de-abeb-47c6-b40f-995ff6e420f0/download/armstat-ps-ed-ste09-8321899f14.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:38:46.525713",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table ps-ed-ste09.",
+      "format": "JSON-stat 2",
+      "hash": "75f27d4851416d4271ce4a0164a8a1ccef6cc61004845ea51564c93fdc7b6fe1",
+      "id": "7855df04-4d9c-422a-8925-b08d033c34d9",
+      "last_modified": "2026-10-30T20:38:46.511614",
+      "metadata_modified": "2026-10-30T20:38:46.518356",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ps-ed-ste09-8321899f14.json",
+      "package_id": "f6ceb58e-7000-4d05-8079-99c1d1f93d76",
+      "position": 2,
+      "resource_type": null,
+      "size": 10243,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/f6ceb58e-7000-4d05-8079-99c1d1f93d76/resource/7855df04-4d9c-422a-8925-b08d033c34d9/download/armstat-ps-ed-ste09-8321899f14.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

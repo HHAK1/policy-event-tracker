@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "c7582040-5cc0-4553-828b-108a9371f89c",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T19:02:17.043451",
+  "metadata_modified": "2026-10-30T20:49:33.899933",
+  "name": "armstat-ps-hs-gs06-f337768dd3",
+  "notes": "## Contents\n\nThe volume of natural gas by indicators, urban areas and years\n\n- **ArmStat matrix:** `ps-hsgs06`\n- **Topic:** 2. Population and social processes / 2.6 Housing stock and communal economy / 2.6.5 Gas supply of the settlements of the Republic\n- **Source updated:** 9999-12-31T19:59:59Z\n- **Statbank subject area:** Population and social processes\n\n## Data structure\n\nThe full dataset contains **1,911 cells** across **4 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: The volume of natural gas; unit: mln. m3, 3 decimals.\n- **indicators** (`indicators`): 3 categories; examples: The volume of gas supplied to population, The volume of gas supplied to communal and household objects, The volume of gas supplied to production.\n- **urban areas** (`urban areas`): 49 categories; examples: Yerevan, Ashtarak, Talin, ….\n- **years** (`years`): 13 categories; period: 2012–2024.\n\nThe CSV resource contains **147 data rows** and **15 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2%20Population%20and%20social%20processes__26%20Housing__265%20Gaz/PS-hs-gs06.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "The volume of natural gas by indicators, urban areas and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2 Population and social processes__26 Housing__265 Gaz/PS-hs-gs06.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "2. Population and social processes"
+    },
+    {
+      "key": "csv_rows",
+      "value": "147"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"2.6 Housing stock and communal economy\", \"2.6.5 Gas supply of the settlements of the Republic\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "1911"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"indicators\", \"label\": \"indicators\", \"size\": 3}, {\"id\": \"urban areas\", \"label\": \"urban areas\", \"size\": 49}, {\"id\": \"years\", \"label\": \"years\", \"size\": 13}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "15"
+    },
+    {
+      "key": "source_updated",
+      "value": "9999-12-31T19:59:59Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "PS-hs-gs06"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T19:02:17.234404",
+      "description": "Original CSV export of ArmStat table PS-hs-gs06",
+      "format": "CSV",
+      "hash": "e5428b4402f0cc7cab1b0bcc87b7154e9fa9cfb72f94eee70797dc6adbce9aa9",
+      "id": "24e7f83a-187d-46d0-b71a-d662a8ef479c",
+      "last_modified": "2026-10-30T19:02:17.219397",
+      "metadata_modified": "2026-10-30T19:02:17.227220",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ps-hs-gs06-f337768dd3.csv",
+      "package_id": "c7582040-5cc0-4553-828b-108a9371f89c",
+      "position": 0,
+      "resource_type": null,
+      "size": 20249,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/c7582040-5cc0-4553-828b-108a9371f89c/resource/24e7f83a-187d-46d0-b71a-d662a8ef479c/download/armstat-ps-hs-gs06-f337768dd3.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:49:33.691112",
+      "description": "Excel workbook with table values and source metadata. ArmStat table PS-hs-gs06.",
+      "format": "XLSX",
+      "hash": "7b5f858ac4a8b699dc67aeadcd1038e6e092c2b786164a8af6a6fc7da16cb18d",
+      "id": "794b4f82-3a07-4891-868f-fab8b8896d76",
+      "last_modified": "2026-10-30T20:49:33.677030",
+      "metadata_modified": "2026-10-30T20:49:33.683902",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ps-hs-gs06-f337768dd3.xlsx",
+      "package_id": "c7582040-5cc0-4553-828b-108a9371f89c",
+      "position": 1,
+      "resource_type": null,
+      "size": 18828,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/c7582040-5cc0-4553-828b-108a9371f89c/resource/794b4f82-3a07-4891-868f-fab8b8896d76/download/armstat-ps-hs-gs06-f337768dd3.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:49:33.898039",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table PS-hs-gs06.",
+      "format": "JSON-stat 2",
+      "hash": "8bb75d32d6d21580ec42848d18dc79fdf8946a21d40f46889cc47099f8eeae41",
+      "id": "608230e5-f94d-458b-a648-59d156292f98",
+      "last_modified": "2026-10-30T20:49:33.884528",
+      "metadata_modified": "2026-10-30T20:49:33.891310",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ps-hs-gs06-f337768dd3.json",
+      "package_id": "c7582040-5cc0-4553-828b-108a9371f89c",
+      "position": 2,
+      "resource_type": null,
+      "size": 15991,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/c7582040-5cc0-4553-828b-108a9371f89c/resource/608230e5-f94d-458b-a648-59d156292f98/download/armstat-ps-hs-gs06-f337768dd3.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

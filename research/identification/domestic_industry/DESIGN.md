@@ -1,0 +1,1 @@
+Discovery via Data Catalog Armenia CKAN API; original ArmStatBank source links preserved in metadata. No assumption that HS trade chapters correspond one-to-one to economic activities. Review licenses and classification before using data. Output is acquisition audit, not a validated production panel.

@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "5792665d-92c0-451a-9c5f-29465115a363",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T19:09:25.807917",
+  "metadata_modified": "2026-10-30T21:15:06.899647",
+  "name": "armstat-tt-tu-1-2025-edfb3750f1",
+  "notes": "## Contents\n\nHotels* by marzes, indicators and years\n\n- **ArmStat matrix:** `TT-tu-1`\n- **Topic:** 4. Transport, communication and tourism / 4.3 Tourism\n- **Source updated:** 2012-08-02T12:22:00Z\n- **Statbank subject area:** Transport and tourism\n\n## Data structure\n\nThe full dataset contains **540 cells** across **4 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Hotels*.\n- **marzes** (`marzes`): 12 categories; examples: REPUBLIC OF ARMENIA, YEREVAN CITY, ARAGATSOTN MARZ, ….\n- **indicators** (`indicators`): 3 categories; examples: Number of hotels*, Average nominal (monthly) number of employees used for salary calculation, person, Proceeds, mln.dram***.\n- **years** (`years`): 15 categories; period: 2011–2025**.\n\nThe CSV resource contains **36 data rows** and **17 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__4%20Transport%20and%20tourism__43%20Tourism/TT-tu-1-2025.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Hotels* by marzes, indicators and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__4 Transport and tourism__43 Tourism/TT-tu-1-2025.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "4. Transport, communication and tourism"
+    },
+    {
+      "key": "csv_rows",
+      "value": "36"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"4.3 Tourism\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "540"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"marzes\", \"label\": \"marzes\", \"size\": 12}, {\"id\": \"indicators\", \"label\": \"indicators\", \"size\": 3}, {\"id\": \"years\", \"label\": \"years\", \"size\": 15}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "17"
+    },
+    {
+      "key": "source_updated",
+      "value": "2012-08-02T12:22:00Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "TT-tu-1-2025"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T19:09:26.034913",
+      "description": "Original CSV export of ArmStat table TT-tu-1-2025",
+      "format": "CSV",
+      "hash": "3a02d2f71a87d22ae066df7b9dccdf3e1afcd526ba34348a301f706461facf4e",
+      "id": "ced71b03-6226-4f70-b82e-f205d9923509",
+      "last_modified": "2026-10-30T19:09:26.019864",
+      "metadata_modified": "2026-10-30T19:09:26.026982",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-tt-tu-1-2025-edfb3750f1.csv",
+      "package_id": "5792665d-92c0-451a-9c5f-29465115a363",
+      "position": 0,
+      "resource_type": null,
+      "size": 5426,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/5792665d-92c0-451a-9c5f-29465115a363/resource/ced71b03-6226-4f70-b82e-f205d9923509/download/armstat-tt-tu-1-2025-edfb3750f1.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T21:15:06.712971",
+      "description": "Excel workbook with table values and source metadata. ArmStat table TT-tu-1-2025.",
+      "format": "XLSX",
+      "hash": "0bf72226e3e519e6af2fecf41bb0790c5baa6fac6eb7525d3dbfd338091c272c",
+      "id": "31d168b4-0ea8-46b2-9a0d-69e254ec28cb",
+      "last_modified": "2026-10-30T21:15:06.698524",
+      "metadata_modified": "2026-10-30T21:15:06.705754",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-tt-tu-1-2025-edfb3750f1.xlsx",
+      "package_id": "5792665d-92c0-451a-9c5f-29465115a363",
+      "position": 1,
+      "resource_type": null,
+      "size": 11109,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/5792665d-92c0-451a-9c5f-29465115a363/resource/31d168b4-0ea8-46b2-9a0d-69e254ec28cb/download/armstat-tt-tu-1-2025-edfb3750f1.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T21:15:06.897918",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table TT-tu-1-2025.",
+      "format": "JSON-stat 2",
+      "hash": "f7bc242a1f3e32aa1b2eabc9199377203462a1cffcce49ebfcdc7d56025aa898",
+      "id": "e34cd840-296d-4627-865b-eca6e3260ddb",
+      "last_modified": "2026-10-30T21:15:06.884324",
+      "metadata_modified": "2026-10-30T21:15:06.891190",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-tt-tu-1-2025-edfb3750f1.json",
+      "package_id": "5792665d-92c0-451a-9c5f-29465115a363",
+      "position": 2,
+      "resource_type": null,
+      "size": 4541,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/5792665d-92c0-451a-9c5f-29465115a363/resource/e34cd840-296d-4627-865b-eca6e3260ddb/download/armstat-tt-tu-1-2025-edfb3750f1.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

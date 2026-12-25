@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "2a24f28a-b899-4503-a9ca-07e9a1c61302",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T19:39:21.810785",
+  "metadata_modified": "2026-10-30T20:54:37.967803",
+  "name": "armstat-ic-ind-y-03-fbf418ab06",
+  "notes": "## Contents\n\nRealisation of Industrial Products at current prices by types of economic activity according to the five-digit classification and years\n\n- **ArmStat matrix:** `IC-ind-y-03`\n- **Topic:** 3. Industry (including Energy), construction, trade and services / 3.2 Industry (including Energy) / 3.2.1 Industry, RA / 3.2.1.1 Industry, yearly\n- **Source updated:** 2023-12-14T04:00:00Z\n- **Statbank subject area:** Industry (including energy), construction, trade and services\n\n## Data structure\n\nThe full dataset contains **10,816 cells** across **3 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Realisation of Industrial Products at current prices; unit: thousand drams, 1 decimals.\n- **types of economic activity according to the five-digit classification** (`types of economic activity according to the five-digit classification`): 676 categories; examples: TOTAL INDUSTRY, B MINING AND QUARRYING, 07 Mining of metal ores, ….\n- **years** (`years`): 16 categories; period: 2010–2025.\n\nThe CSV resource contains **676 data rows** and **17 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__3%20Industry%2C%20Construction%2C%20trade%20and%20services__32%20Industry__321%20Industry%2C%20RA__3211%20Yearly%20indicators/IC-ind-y-03.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Realisation of Industrial Products at current prices by types of economic activity according to the five-digit classification",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__3 Industry, Construction, trade and services__32 Industry__321 Industry, RA__3211 Yearly indicators/IC-ind-y-03.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "3. Industry (including Energy), construction, trade and services"
+    },
+    {
+      "key": "csv_rows",
+      "value": "676"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"3.2 Industry (including Energy)\", \"3.2.1 Industry, RA\", \"3.2.1.1 Industry, yearly\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "10816"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"types of economic activity according to the five-digit classification\", \"label\": \"types of economic activity according to the five-digit classification\", \"size\": 676}, {\"id\": \"years\", \"label\": \"years\", \"size\": 16}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "17"
+    },
+    {
+      "key": "source_updated",
+      "value": "2023-12-14T04:00:00Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "IC-ind-y-03"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T19:39:22.003204",
+      "description": "Original CSV export of ArmStat table IC-ind-y-03",
+      "format": "CSV",
+      "hash": "f78d0bf9efcf5ae133f23201ae185b7b32bff7727a9817f0a3c4d09ce38c0d63",
+      "id": "6059e1d3-cc27-48c1-a50f-1162a60f68b4",
+      "last_modified": "2026-10-30T19:39:21.989397",
+      "metadata_modified": "2026-10-30T19:39:21.995995",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ic-ind-y-03-fbf418ab06.csv",
+      "package_id": "2a24f28a-b899-4503-a9ca-07e9a1c61302",
+      "position": 0,
+      "resource_type": null,
+      "size": 107655,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/2a24f28a-b899-4503-a9ca-07e9a1c61302/resource/6059e1d3-cc27-48c1-a50f-1162a60f68b4/download/armstat-ic-ind-y-03-fbf418ab06.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:54:36.529428",
+      "description": "Excel workbook with table values and source metadata. ArmStat table IC-ind-y-03.",
+      "format": "XLSX",
+      "hash": "64bb02143a459fa8420c2b4cade31413ac39fbc6309e036b62554fa68b3b06d5",
+      "id": "d80cad1a-48ab-4cd4-a272-c8c19bd46b07",
+      "last_modified": "2026-10-30T20:54:36.511433",
+      "metadata_modified": "2026-10-30T20:54:36.519569",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ic-ind-y-03-fbf418ab06.xlsx",
+      "package_id": "2a24f28a-b899-4503-a9ca-07e9a1c61302",
+      "position": 1,
+      "resource_type": null,
+      "size": 81178,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/2a24f28a-b899-4503-a9ca-07e9a1c61302/resource/d80cad1a-48ab-4cd4-a272-c8c19bd46b07/download/armstat-ic-ind-y-03-fbf418ab06.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:54:37.965727",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table IC-ind-y-03.",
+      "format": "JSON-stat 2",
+      "hash": "0e0222e0c236e04cfea8f322d69aec467decf629b3ca5fa00ef0be0d3f4dedfd",
+      "id": "a72aa80f-b9b0-4ffd-93bb-545d7409620e",
+      "last_modified": "2026-10-30T20:54:37.951503",
+      "metadata_modified": "2026-10-30T20:54:37.958348",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ic-ind-y-03-fbf418ab06.json",
+      "package_id": "2a24f28a-b899-4503-a9ca-07e9a1c61302",
+      "position": 2,
+      "resource_type": null,
+      "size": 151348,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/2a24f28a-b899-4503-a9ca-07e9a1c61302/resource/a72aa80f-b9b0-4ffd-93bb-545d7409620e/download/armstat-ic-ind-y-03-fbf418ab06.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

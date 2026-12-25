@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "b7b5b33d-eb92-4e90-9d39-bfc2995133a4",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T19:07:18.034333",
+  "metadata_modified": "2026-10-30T20:57:06.808586",
+  "name": "armstat-tt-tr-rwt3-a7ab0ad196",
+  "notes": "## Contents\n\nShipment by general purpose railway transport by types of freights by indicators and years\n\n- **ArmStat matrix:** `TT-tr-rwt3`\n- **Topic:** 4. Transport, communication and tourism / 4.1 Transport / 4.1.02 Railway transport\n- **Source updated:** 2021-11-18T10:00:00Z\n- **Statbank subject area:** Transport and tourism\n\n## Data structure\n\nThe full dataset contains **198 cells** across **3 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Shipment by general purpose railway transport by types of freights; unit: ths. tonnes, 1 decimals.\n- **indicators** (`ըստ ցուցանիշների`): 11 categories; examples: Shipped freights - total, Shipped freights - including: mineral building materials, Shipped freights - including: cement, ….\n- **years** (`ըստ տարիների`): 18 categories; examples: 2007, 2008, 2009, ….\n\nThe CSV resource contains **11 data rows** and **19 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__4%20Transport%20and%20tourism__41%20Transport__4102%20Railway%20transport/TT-tr-rwt3.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Shipment by general purpose railway transport by types of freights by indicators and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__4 Transport and tourism__41 Transport__4102 Railway transport/TT-tr-rwt3.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "4. Transport, communication and tourism"
+    },
+    {
+      "key": "csv_rows",
+      "value": "11"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"4.1 Transport\", \"4.1.02 Railway transport\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "198"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"ըստ ցուցանիշների\", \"label\": \"indicators\", \"size\": 11}, {\"id\": \"ըստ տարիների\", \"label\": \"years\", \"size\": 18}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "19"
+    },
+    {
+      "key": "source_updated",
+      "value": "2021-11-18T10:00:00Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "TT-tr-rwt3"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T19:07:18.216763",
+      "description": "Original CSV export of ArmStat table TT-tr-rwt3",
+      "format": "CSV",
+      "hash": "b6547bf01cd8e2b599ea6aab65156456426f2500cfba379800c54534f7163678",
+      "id": "4237bba8-f412-4e6b-a9d2-7d7a71f97fcf",
+      "last_modified": "2026-10-30T19:07:18.202945",
+      "metadata_modified": "2026-10-30T19:07:18.209460",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-tt-tr-rwt3-a7ab0ad196.csv",
+      "package_id": "b7b5b33d-eb92-4e90-9d39-bfc2995133a4",
+      "position": 0,
+      "resource_type": null,
+      "size": 1725,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/b7b5b33d-eb92-4e90-9d39-bfc2995133a4/resource/4237bba8-f412-4e6b-a9d2-7d7a71f97fcf/download/armstat-tt-tr-rwt3-a7ab0ad196.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:57:06.585730",
+      "description": "Excel workbook with table values and source metadata. ArmStat table TT-tr-rwt3.",
+      "format": "XLSX",
+      "hash": "1776c9f34320ac19ae6f3b07ec2362500bf76921e8b2a9815e9fa64ac0a8630c",
+      "id": "e2c5453f-a5f6-4d98-ae89-75da799a6ba3",
+      "last_modified": "2026-10-30T20:57:06.572027",
+      "metadata_modified": "2026-10-30T20:57:06.578731",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-tt-tr-rwt3-a7ab0ad196.xlsx",
+      "package_id": "b7b5b33d-eb92-4e90-9d39-bfc2995133a4",
+      "position": 1,
+      "resource_type": null,
+      "size": 8962,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/b7b5b33d-eb92-4e90-9d39-bfc2995133a4/resource/e2c5453f-a5f6-4d98-ae89-75da799a6ba3/download/armstat-tt-tr-rwt3-a7ab0ad196.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:57:06.806667",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table TT-tr-rwt3.",
+      "format": "JSON-stat 2",
+      "hash": "e73dc89eed60e446d0adedc96ec08d43659cc7819a67b8d3e3e9c8fd11510969",
+      "id": "e0caea2e-d2e9-4f79-a33f-d792ca92a8fe",
+      "last_modified": "2026-10-30T20:57:06.791830",
+      "metadata_modified": "2026-10-30T20:57:06.799298",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-tt-tr-rwt3-a7ab0ad196.json",
+      "package_id": "b7b5b33d-eb92-4e90-9d39-bfc2995133a4",
+      "position": 2,
+      "resource_type": null,
+      "size": 3878,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/b7b5b33d-eb92-4e90-9d39-bfc2995133a4/resource/e0caea2e-d2e9-4f79-a33f-d792ca92a8fe/download/armstat-tt-tr-rwt3-a7ab0ad196.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "331fa903-af8f-4e76-898e-96edaa43ea98",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T19:11:17.783243",
+  "metadata_modified": "2026-10-30T21:18:00.754314",
+  "name": "armstat-ee-b3-2-1efe5a02c9",
+  "notes": "## Contents\n\nAggregated emissions of Greenhouse gas (Kt CO2 eq) by sectors and years*\n\n- **ArmStat matrix:** `EE-b3-2`\n- **Topic:** 8 Environment / (B) Climate change / (B3) Greenhouse gas emissions\n- **Source updated:** 2014-04-28T11:08:00Z\n- **Statbank subject area:** ENVIRONMENT\n\n## Data structure\n\nThe full dataset contains **96 cells** across **3 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Aggregated emissions of Greenhouse gas (Kt CO2 eq); unit: Kt CO2 eq (Kt - kilotones), 10 decimals.\n- **sectors** (`sectors`): 8 categories; examples: Energy, Industrial processes and product use, Agriculture, ….\n- **years*** (`years*`): 12 categories; period: 1990–2022.\n\nThe CSV resource contains **8 data rows** and **13 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__8%20Environment__%28B%29%20Climate%20change__%28B3%29%20Greenhouse%20gas%20emissions/EE-b3-2.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Aggregated emissions of Greenhouse gas (Kt CO2 eq) by sectors and years*",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__8 Environment__(B) Climate change__(B3) Greenhouse gas emissions/EE-b3-2.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "8 Environment"
+    },
+    {
+      "key": "csv_rows",
+      "value": "8"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"(B) Climate change\", \"(B3) Greenhouse gas emissions\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "96"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"sectors\", \"label\": \"sectors\", \"size\": 8}, {\"id\": \"years*\", \"label\": \"years*\", \"size\": 12}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "13"
+    },
+    {
+      "key": "source_updated",
+      "value": "2014-04-28T11:08:00Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "EE-b3-2"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T19:11:18.009484",
+      "description": "Original CSV export of ArmStat table EE-b3-2",
+      "format": "CSV",
+      "hash": "b04aba57fb0bdb7ab348273124cded4e61167cb338a402efea6d9b41b7219bb7",
+      "id": "0bfca547-8ad2-4265-8788-f83df67b6b06",
+      "last_modified": "2026-10-30T19:11:17.994875",
+      "metadata_modified": "2026-10-30T19:11:18.002060",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ee-b3-2-1efe5a02c9.csv",
+      "package_id": "331fa903-af8f-4e76-898e-96edaa43ea98",
+      "position": 0,
+      "resource_type": null,
+      "size": 1189,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/331fa903-af8f-4e76-898e-96edaa43ea98/resource/0bfca547-8ad2-4265-8788-f83df67b6b06/download/armstat-ee-b3-2-1efe5a02c9.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T21:18:00.524978",
+      "description": "Excel workbook with table values and source metadata. ArmStat table EE-b3-2.",
+      "format": "XLSX",
+      "hash": "488c91c2a3197cdefe91dc8ec3e1a5ba47e358b3ff5bf03a6b0896b18c052728",
+      "id": "2e4fb312-12b2-4f13-a544-0c3be850ec72",
+      "last_modified": "2026-10-30T21:18:00.511595",
+      "metadata_modified": "2026-10-30T21:18:00.518275",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ee-b3-2-1efe5a02c9.xlsx",
+      "package_id": "331fa903-af8f-4e76-898e-96edaa43ea98",
+      "position": 1,
+      "resource_type": null,
+      "size": 8842,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/331fa903-af8f-4e76-898e-96edaa43ea98/resource/2e4fb312-12b2-4f13-a544-0c3be850ec72/download/armstat-ee-b3-2-1efe5a02c9.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T21:18:00.752204",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table EE-b3-2.",
+      "format": "JSON-stat 2",
+      "hash": "cee62c5421a321eceba94e4816011deaeba8f5d8ff76112143999213ef9ab4f8",
+      "id": "28fb3a90-cd36-4647-88cf-56997c8dd50d",
+      "last_modified": "2026-10-30T21:18:00.737431",
+      "metadata_modified": "2026-10-30T21:18:00.744974",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ee-b3-2-1efe5a02c9.json",
+      "package_id": "331fa903-af8f-4e76-898e-96edaa43ea98",
+      "position": 2,
+      "resource_type": null,
+      "size": 2828,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/331fa903-af8f-4e76-898e-96edaa43ea98/resource/28fb3a90-cd36-4647-88cf-56997c8dd50d/download/armstat-ee-b3-2-1efe5a02c9.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "366563de-4544-45df-bf88-9578751ad6e5",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T18:43:49.647900",
+  "metadata_modified": "2026-10-30T20:19:56.333364",
+  "name": "armstat-ef-na-93ag02-9a98d4b2e3",
+  "notes": "## Contents\n\nGDP by income generation by NACE 1.1. classification by types of economic activity by SNA 1993, years and income catigories\n\n- **ArmStat matrix:** `EF-na-93AG02`\n- **Topic:** 1. Economy and finances / 1.5 National Accounts, Gross Dometic Product / 1.5.2  SNA 1993 / 1.5.2.1 Annual data / 1.5.2.1.3 GDP by Income generation\n- **Source updated:** 2021-09-07T04:00:00Z\n- **Statbank subject area:** National Accounts, Gross Dometic Product\n\n## Data structure\n\nThe full dataset contains **720 cells** across **4 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: GDP by income generation by NACE 1.1. classification; unit: at current prices, million AMD, 1 decimals.\n- **types of economic activity by SNA 1993** (`types of economic activity by SNA 1993`): 18 categories; examples: A. Agriculture, hunting and forestry, B. Fishing, C. Mining and quarrying, ….\n- **years** (`years`): 8 categories; period: 2003–2010.\n- **income catigories** (`income catigories`): 5 categories; examples: Resources, gross value added, Uses, compensation of employees, Uses, other net taxes on production, ….\n\nThe CSV resource contains **18 data rows** and **41 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__1%20Econnomy%20and%20finance__15%20National%20Accounts__152%20SNA%201993__1521%20Annual%20data__15213%20GDP%20by%20Income%20generation/EF-NA-93AG02.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "GDP by income generation by NACE 1.1. classification by types of economic activity by SNA 1993, years and income catigories",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__1 Econnomy and finance__15 National Accounts__152 SNA 1993__1521 Annual data__15213 GDP by Income generation/EF-NA-93AG02.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "1. Economy and finances"
+    },
+    {
+      "key": "csv_rows",
+      "value": "18"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"1.5 National Accounts, Gross Dometic Product\", \"1.5.2  SNA 1993\", \"1.5.2.1 Annual data\", \"1.5.2.1.3 GDP by Income generation\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "720"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"types of economic activity by SNA 1993\", \"label\": \"types of economic activity by SNA 1993\", \"size\": 18}, {\"id\": \"years\", \"label\": \"years\", \"size\": 8}, {\"id\": \"income catigories\", \"label\": \"income catigories\", \"size\": 5}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "41"
+    },
+    {
+      "key": "source_updated",
+      "value": "2021-09-07T04:00:00Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "EF-NA-93AG02"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T18:43:49.842959",
+      "description": "Original CSV export of ArmStat table EF-NA-93AG02",
+      "format": "CSV",
+      "hash": "2b57599ca5139c5f232729e5920a07d3f7a8c609ce3b84853081dd4b81d83f83",
+      "id": "ee62a65e-a5fb-402f-ac6f-82a846ff8e87",
+      "last_modified": "2026-10-30T18:43:49.827423",
+      "metadata_modified": "2026-10-30T18:43:49.835678",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ef-na-93ag02-9a98d4b2e3.csv",
+      "package_id": "366563de-4544-45df-bf88-9578751ad6e5",
+      "position": 0,
+      "resource_type": null,
+      "size": 7908,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/366563de-4544-45df-bf88-9578751ad6e5/resource/ee62a65e-a5fb-402f-ac6f-82a846ff8e87/download/armstat-ef-na-93ag02-9a98d4b2e3.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:19:56.113544",
+      "description": "Excel workbook with table values and source metadata. ArmStat table EF-NA-93AG02.",
+      "format": "XLSX",
+      "hash": "fd0c8718806c04e71a03025d9b624045af80a9616e589598dd567a6321ce20f1",
+      "id": "377c5b67-3e7b-4878-9f26-66240b8e0ec3",
+      "last_modified": "2026-10-30T20:19:56.098224",
+      "metadata_modified": "2026-10-30T20:19:56.105942",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ef-na-93ag02-9a98d4b2e3.xlsx",
+      "package_id": "366563de-4544-45df-bf88-9578751ad6e5",
+      "position": 1,
+      "resource_type": null,
+      "size": 12953,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/366563de-4544-45df-bf88-9578751ad6e5/resource/377c5b67-3e7b-4878-9f26-66240b8e0ec3/download/armstat-ef-na-93ag02-9a98d4b2e3.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:19:56.331548",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table EF-NA-93AG02.",
+      "format": "JSON-stat 2",
+      "hash": "0ead62c0d6cb1f35e4e3f23d2904b095657287678fd162df2e46af37c4d023de",
+      "id": "ce88e714-06dd-4470-a16f-c624b4f04069",
+      "last_modified": "2026-10-30T20:19:56.317854",
+      "metadata_modified": "2026-10-30T20:19:56.324842",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ef-na-93ag02-9a98d4b2e3.json",
+      "package_id": "366563de-4544-45df-bf88-9578751ad6e5",
+      "position": 2,
+      "resource_type": null,
+      "size": 7563,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/366563de-4544-45df-bf88-9578751ad6e5/resource/ce88e714-06dd-4470-a16f-c624b4f04069/download/armstat-ef-na-93ag02-9a98d4b2e3.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

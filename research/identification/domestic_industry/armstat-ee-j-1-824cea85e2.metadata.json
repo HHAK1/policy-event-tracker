@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "34f518e9-10e9-4fb8-be38-23afe4b2998d",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T19:12:43.276009",
+  "metadata_modified": "2026-10-30T21:19:53.670756",
+  "name": "armstat-ee-j-1-824cea85e2",
+  "notes": "## Contents\n\nCurent expenditure for nature protection and fixed assets by indicators and years\n\n- **ArmStat matrix:** `EE-j-1`\n- **Topic:** 8 Environment / (J) Environmental financing\n- **Source updated:** 2013-01-15T07:31:00Z\n- **Statbank subject area:** ENVIRONMENT\n\n## Data structure\n\nThe full dataset contains **425 cells** across **3 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Curent expenditure for nature protection and fixed assets.\n- **indicators** (`indicators`): 17 categories; examples: Current expenditure for nature protection, mln drams, Current expenditure for water resources protection and efficient use, mln drams, Paid to other organizations for waste-water reception and treatment, mln drams, ….\n- **years** (`years`): 25 categories; period: 2000–2024.\n\nThe CSV resource contains **17 data rows** and **26 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__8%20Environment__%28J%29%20Environmental%20financing/EE-j-1.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Curent expenditure for nature protection and fixed assets by indicators and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__8 Environment__(J) Environmental financing/EE-j-1.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "8 Environment"
+    },
+    {
+      "key": "csv_rows",
+      "value": "17"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"(J) Environmental financing\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "425"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"indicators\", \"label\": \"indicators\", \"size\": 17}, {\"id\": \"years\", \"label\": \"years\", \"size\": 25}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "26"
+    },
+    {
+      "key": "source_updated",
+      "value": "2013-01-15T07:31:00Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "EE-j-1"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T19:12:43.477300",
+      "description": "Original CSV export of ArmStat table EE-j-1",
+      "format": "CSV",
+      "hash": "2e0a73cadf6a9c97726118ac3a10860821f07363414dc26d9e7a2678aaf7d2ad",
+      "id": "851213b5-cd4e-4c2c-9a70-45180db15dc7",
+      "last_modified": "2026-10-30T19:12:43.463709",
+      "metadata_modified": "2026-10-30T19:12:43.470217",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ee-j-1-824cea85e2.csv",
+      "package_id": "34f518e9-10e9-4fb8-be38-23afe4b2998d",
+      "position": 0,
+      "resource_type": null,
+      "size": 4517,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/34f518e9-10e9-4fb8-be38-23afe4b2998d/resource/851213b5-cd4e-4c2c-9a70-45180db15dc7/download/armstat-ee-j-1-824cea85e2.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T21:19:53.473365",
+      "description": "Excel workbook with table values and source metadata. ArmStat table EE-j-1.",
+      "format": "XLSX",
+      "hash": "8eb6449804922f6aa4c6143f1e8d2e631c47b4ecf38f1cfc3f8caee105d95a80",
+      "id": "b861f942-bf74-446a-90b9-b471ba4fa998",
+      "last_modified": "2026-10-30T21:19:53.458612",
+      "metadata_modified": "2026-10-30T21:19:53.466037",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ee-j-1-824cea85e2.xlsx",
+      "package_id": "34f518e9-10e9-4fb8-be38-23afe4b2998d",
+      "position": 1,
+      "resource_type": null,
+      "size": 10981,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/34f518e9-10e9-4fb8-be38-23afe4b2998d/resource/b861f942-bf74-446a-90b9-b471ba4fa998/download/armstat-ee-j-1-824cea85e2.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T21:19:53.668796",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table EE-j-1.",
+      "format": "JSON-stat 2",
+      "hash": "bd23354ceaa536fe166bcf7f9106f3b7d7eb56447b6b34c212fc04a03035d8c3",
+      "id": "15c7148d-498d-434b-a61f-9eadb8480218",
+      "last_modified": "2026-10-30T21:19:53.655355",
+      "metadata_modified": "2026-10-30T21:19:53.661809",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ee-j-1-824cea85e2.json",
+      "package_id": "34f518e9-10e9-4fb8-be38-23afe4b2998d",
+      "position": 2,
+      "resource_type": null,
+      "size": 6041,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/34f518e9-10e9-4fb8-be38-23afe4b2998d/resource/15c7148d-498d-434b-a61f-9eadb8480218/download/armstat-ee-j-1-824cea85e2.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

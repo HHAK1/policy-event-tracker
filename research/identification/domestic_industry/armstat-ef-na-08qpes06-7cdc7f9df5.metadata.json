@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "790d65fc-0c5e-41f3-b288-4d9da92081ed",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T18:43:25.390612",
+  "metadata_modified": "2026-10-30T20:19:25.356210",
+  "name": "armstat-ef-na-08qpes06-7cdc7f9df5",
+  "notes": "## Contents\n\nChained indices-deflators of GDP, 2015 =100, calculation seasonal adjustment by production approach ESA 2010 A 10 aggregation (NACE Rev.2) and with expenditure approah by expenditure components and quarterly\n\n- **ArmStat matrix:** `EF-na-08QPES03`\n- **Topic:** 1. Economy and finances / 1.5 National Accounts, Gross Dometic Product / 1.5.1  SNA 2008 / 1.5.1.2 Quarterly data / 1.5.1.2.3 Calculation of quarterly data of GDP with seasonal adjustment\n- **Source updated:** 2022-12-08T04:00:00Z\n- **Statbank subject area:** Economy and finance\n\n## Data structure\n\nThe full dataset contains **1,196 cells** across **3 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Chained indices-deflators of GDP, 2015 =100, calculation seasonal adjustment; unit: %, 12 decimals.\n- **production approach ESA 2010 A 10 aggregation (NACE Rev.2) and with expenditure approah by expenditure components** (`production approach ESA 2010 A 10 aggregation (NACE Rev.2) and with expenditure approah by expenditure components`): 26 categories; examples: Domestic product (gross, market prices), Taxes on products (minus subsidies), Gross value added (basic prices), ….\n- **quarterly** (`quarterly`): 46 categories; period: 2015-Q1–2026-Q2.\n\nThe CSV resource contains **26 data rows** and **47 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__1%20Econnomy%20and%20finance__15%20National%20Accounts__151%20SNA%202008__1512%20Quarterly%20data__15123%20Calculation%20of%20quarterly%20data%20of%20GDP%20with%20seasonal%20adjustment/EF-NA-08QPES06.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Chained indices-deflators of GDP, 2015 =100, calculation seasonal adjustment by production approach ESA 2010 A 10 aggregation (NACE Rev.2) and with expenditure approah by expenditure components and quarterly",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__1 Econnomy and finance__15 National Accounts__151 SNA 2008__1512 Quarterly data__15123 Calculation of quarterly data of GDP with seasonal adjustment/EF-NA-08QPES06.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "1. Economy and finances"
+    },
+    {
+      "key": "csv_rows",
+      "value": "26"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"1.5 National Accounts, Gross Dometic Product\", \"1.5.1  SNA 2008\", \"1.5.1.2 Quarterly data\", \"1.5.1.2.3 Calculation of quarterly data of GDP with seasonal adjustment\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "1196"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"production approach ESA 2010 A 10 aggregation (NACE Rev.2) and with expenditure approah by expenditure components\", \"label\": \"production approach ESA 2010 A 10 aggregation (NACE Rev.2) and with expenditure approah by expenditure components\", \"size\": 26}, {\"id\": \"quarterly\", \"label\": \"quarterly\", \"size\": 46}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "47"
+    },
+    {
+      "key": "source_updated",
+      "value": "2022-12-08T04:00:00Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "EF-NA-08QPES06"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T18:43:25.595663",
+      "description": "Original CSV export of ArmStat table EF-NA-08QPES06",
+      "format": "CSV",
+      "hash": "d8cfbdee2521cba5b21bbf29049f50dffd298b76b079a6b48801928f4e6a172a",
+      "id": "eb985d97-69d0-4645-8b51-bde7f01ec401",
+      "last_modified": "2026-10-30T18:43:25.582381",
+      "metadata_modified": "2026-10-30T18:43:25.588620",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ef-na-08qpes06-7cdc7f9df5.csv",
+      "package_id": "790d65fc-0c5e-41f3-b288-4d9da92081ed",
+      "position": 0,
+      "resource_type": null,
+      "size": 8470,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/790d65fc-0c5e-41f3-b288-4d9da92081ed/resource/eb985d97-69d0-4645-8b51-bde7f01ec401/download/armstat-ef-na-08qpes06-7cdc7f9df5.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:19:25.204462",
+      "description": "Excel workbook with table values and source metadata. ArmStat table EF-NA-08QPES06.",
+      "format": "XLSX",
+      "hash": "dccdf2415352a2c0b6f7aab982e740923b616892ec9d2233f28bd0168624a0d5",
+      "id": "5ea921f0-b69f-43ce-8e05-9a9e36c623c2",
+      "last_modified": "2026-10-30T20:19:25.190986",
+      "metadata_modified": "2026-10-30T20:19:25.197539",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ef-na-08qpes06-7cdc7f9df5.xlsx",
+      "package_id": "790d65fc-0c5e-41f3-b288-4d9da92081ed",
+      "position": 1,
+      "resource_type": null,
+      "size": 14665,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/790d65fc-0c5e-41f3-b288-4d9da92081ed/resource/5ea921f0-b69f-43ce-8e05-9a9e36c623c2/download/armstat-ef-na-08qpes06-7cdc7f9df5.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:19:25.353603",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table EF-NA-08QPES06.",
+      "format": "JSON-stat 2",
+      "hash": "bfb6da07f3e2bd2e2fe150a0d9bf3d74a1082c94e78f4e9962dfcc2e246e27ed",
+      "id": "df0a388b-9035-4bd3-999e-b609d1413ab8",
+      "last_modified": "2026-10-30T20:19:25.338570",
+      "metadata_modified": "2026-10-30T20:19:25.345638",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ef-na-08qpes06-7cdc7f9df5.json",
+      "package_id": "790d65fc-0c5e-41f3-b288-4d9da92081ed",
+      "position": 2,
+      "resource_type": null,
+      "size": 12170,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/790d65fc-0c5e-41f3-b288-4d9da92081ed/resource/df0a388b-9035-4bd3-999e-b609d1413ab8/download/armstat-ef-na-08qpes06-7cdc7f9df5.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

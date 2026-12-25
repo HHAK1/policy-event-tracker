@@ -1,0 +1,73 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "1ed9ec85-d278-4e8f-a756-2ea509d6cdc9",
+  "isopen": false,
+  "license_id": null,
+  "license_title": null,
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2023-07-07T22:04:59.447380",
+  "metadata_modified": "2023-07-07T22:04:59.706376",
+  "name": "dcwb0040667",
+  "notes": "<p>The database from Bown and Reynolds (2014, \"Trade Flows and Trade Disputes\") maps information on the policies that triggered WTO dispute settlement actions between 1995 and 2011 to highly disaggregated, product-level trade data so as to potentially learn from more precise measures of market access. This mapping includes three important elements i) information on the timing of the respondent’s policy change which triggered the dispute; ii) information on the different types of WTO-violating policies imposed, particularly whether they are ‘global’ policies (imposed against all trading partners) or ‘partial’ policies (imposed against a subset of trading partners); and iii) the value, volume, and calculated unit values of imports from all trading partners directly impacted by the respondent’s policy change.</p>\n",
+  "num_resources": 1,
+  "num_tags": 0,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "WTO Trade Flows and Trade Disputes",
+  "type": "dataset",
+  "url": "https://datacatalog.worldbank.org/search/dataset/0040667",
+  "version": null,
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2023-07-07T22:04:59.714430",
+      "description": null,
+      "format": "ZIP",
+      "hash": "",
+      "id": "2b5f0d43-584c-4b2c-8e34-c21115d752e1",
+      "last_modified": null,
+      "metadata_modified": "2023-07-07T22:04:59.711216",
+      "mimetype": null,
+      "mimetype_inner": null,
+      "name": "Data",
+      "package_id": "1ed9ec85-d278-4e8f-a756-2ea509d6cdc9",
+      "position": 0,
+      "resource_type": null,
+      "size": null,
+      "state": "active",
+      "url": "https://datacatalogfiles.worldbank.org/ddh-published/0040667/DR0050703/bown-reynolds-tftd-july-2014-database_0.zip?versionId=2023-01-19T11:14:38.4863852Z",
+      "url_type": null
+    }
+  ],
+  "extras": [],
+  "tags": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "b2f787c2-5420-4759-a4f5-607baca2916c",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T19:08:48.770697",
+  "metadata_modified": "2026-10-30T21:14:10.530414",
+  "name": "armstat-tt-tr-fa1-703806a13f",
+  "notes": "## Contents\n\nAVAILABILITY OF FIXED ASSETS IN RAILWAY, ROAD, AIR, PIPELINE AND ELECTRIC TRANSPORT ORGANIZATIONS AT INITIAL COST, at the end of the year by indicators and years\n\n- **ArmStat matrix:** `TT-tr-fa1`\n- **Topic:** 4. Transport, communication and tourism / 4.1 Transport / 4.1.12 Fixed assets\n- **Source updated:** 2021-11-19T07:00:00Z\n- **Statbank subject area:** transport and tourism\n\n## Data structure\n\nThe full dataset contains **144 cells** across **3 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: AVAILABILITY OF FIXED ASSETS IN RAILWAY, ROAD, AIR, PIPELINE AND ELECTRIC TRANSPORT ORGANIZATIONS AT INITIAL COST, at the end of the year; unit: mln. drams, 1 decimals.\n- **indicators** (`ըստ ցուցանիշների`): 8 categories; examples: Fixed assets, total, Fixed assets - including: buildings, Fixed assets - including: constructions, ….\n- **years** (`ըստ տարիների`): 18 categories; examples: 2007, 2008, 2009, ….\n\nThe CSV resource contains **8 data rows** and **19 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__4%20Transport%20and%20tourism__41%20Transport__4112%20Fixed%20assets/TT-tr-fa1.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "AVAILABILITY OF FIXED ASSETS IN RAILWAY, ROAD, AIR, PIPELINE AND ELECTRIC TRANSPORT ORGANIZATIONS AT INITIAL COST, at the end of the year by indicators and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__4 Transport and tourism__41 Transport__4112 Fixed assets/TT-tr-fa1.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "4. Transport, communication and tourism"
+    },
+    {
+      "key": "csv_rows",
+      "value": "8"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"4.1 Transport\", \"4.1.12 Fixed assets\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "144"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"ըստ ցուցանիշների\", \"label\": \"indicators\", \"size\": 8}, {\"id\": \"ըստ տարիների\", \"label\": \"years\", \"size\": 18}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "19"
+    },
+    {
+      "key": "source_updated",
+      "value": "2021-11-19T07:00:00Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "TT-tr-fa1"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T19:08:48.942399",
+      "description": "Original CSV export of ArmStat table TT-tr-fa1",
+      "format": "CSV",
+      "hash": "8739e6482371fb3f7d129ebb0e3160672440735cb6bd6aa3160cbde6c9262ea1",
+      "id": "4a7a168c-76f3-4159-93a1-af2ddddeee92",
+      "last_modified": "2026-10-30T19:08:48.929006",
+      "metadata_modified": "2026-10-30T19:08:48.935592",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-tt-tr-fa1-703806a13f.csv",
+      "package_id": "b2f787c2-5420-4759-a4f5-607baca2916c",
+      "position": 0,
+      "resource_type": null,
+      "size": 1810,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/b2f787c2-5420-4759-a4f5-607baca2916c/resource/4a7a168c-76f3-4159-93a1-af2ddddeee92/download/armstat-tt-tr-fa1-703806a13f.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T21:14:10.335115",
+      "description": "Excel workbook with table values and source metadata. ArmStat table TT-tr-fa1.",
+      "format": "XLSX",
+      "hash": "cf37b1748a0d77043b7aa88146072e913f127d00194018ffc9aadd8fbae010b5",
+      "id": "0a548fcf-5763-4f6e-85bd-eef6946ced08",
+      "last_modified": "2026-10-30T21:14:10.320877",
+      "metadata_modified": "2026-10-30T21:14:10.328074",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-tt-tr-fa1-703806a13f.xlsx",
+      "package_id": "b2f787c2-5420-4759-a4f5-607baca2916c",
+      "position": 1,
+      "resource_type": null,
+      "size": 9019,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/b2f787c2-5420-4759-a4f5-607baca2916c/resource/0a548fcf-5763-4f6e-85bd-eef6946ced08/download/armstat-tt-tr-fa1-703806a13f.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T21:14:10.528592",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table TT-tr-fa1.",
+      "format": "JSON-stat 2",
+      "hash": "ed6efdc86f250e48581aabe1081736c6548ff78226182073ad7cd5299143a2ac",
+      "id": "fea2efa7-f0a3-432e-8a51-2d16a3ef2f61",
+      "last_modified": "2026-10-30T21:14:10.514527",
+      "metadata_modified": "2026-10-30T21:14:10.521513",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-tt-tr-fa1-703806a13f.json",
+      "package_id": "b2f787c2-5420-4759-a4f5-607baca2916c",
+      "position": 2,
+      "resource_type": null,
+      "size": 3605,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/b2f787c2-5420-4759-a4f5-607baca2916c/resource/fea2efa7-f0a3-432e-8a51-2d16a3ef2f61/download/armstat-tt-tr-fa1-703806a13f.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "443d075c-152d-4d3a-be61-3499613b7c16",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T19:04:47.082748",
+  "metadata_modified": "2026-10-30T20:53:51.516402",
+  "name": "armstat-ps-li-gei16-7a58abf6ad",
+  "notes": "## Contents\n\nNumber of juvenile convicts by crimes and years\n\n- **ArmStat matrix:** `ps-li-gei16`\n- **Topic:** 2. Population and social processes / 2.9 Legal issues / 2.9.06 Number of convicts by crimes\n- **Source updated:** 9999-12-31T19:59:59Z\n- **Statbank subject area:** Population and social processes\n\n## Data structure\n\nThe full dataset contains **165 cells** across **3 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Number of juvenile convicts; unit: person, 0 decimals.\n- **crimes** (`crimes`): 11 categories; examples: Stealing, Burglary, Robbery, ….\n- **years** (`years`): 15 categories; period: 2011–2025.\n\nThe CSV resource contains **11 data rows** and **16 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2%20Population%20and%20social%20processes__29%20Legal%20issues__2906-li-gei/ps-li-gei16.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Number of juvenile convicts by crimes and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2 Population and social processes__29 Legal issues__2906-li-gei/ps-li-gei16.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "2. Population and social processes"
+    },
+    {
+      "key": "csv_rows",
+      "value": "11"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"2.9 Legal issues\", \"2.9.06 Number of convicts by crimes\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "165"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"crimes\", \"label\": \"crimes\", \"size\": 11}, {\"id\": \"years\", \"label\": \"years\", \"size\": 15}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "16"
+    },
+    {
+      "key": "source_updated",
+      "value": "9999-12-31T19:59:59Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "ps-li-gei16"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T19:04:47.258241",
+      "description": "Original CSV export of ArmStat table ps-li-gei16",
+      "format": "CSV",
+      "hash": "5634bf127248f4237d393ab6022bd8529eb8cce7ad4f481ec6e8ac5e6b19146d",
+      "id": "5be111ad-58b2-4114-b6a5-f7ddec608867",
+      "last_modified": "2026-10-30T19:04:47.244843",
+      "metadata_modified": "2026-10-30T19:04:47.251397",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ps-li-gei16-7a58abf6ad.csv",
+      "package_id": "443d075c-152d-4d3a-be61-3499613b7c16",
+      "position": 0,
+      "resource_type": null,
+      "size": 733,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/443d075c-152d-4d3a-be61-3499613b7c16/resource/5be111ad-58b2-4114-b6a5-f7ddec608867/download/armstat-ps-li-gei16-7a58abf6ad.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:53:51.300536",
+      "description": "Excel workbook with table values and source metadata. ArmStat table ps-li-gei16.",
+      "format": "XLSX",
+      "hash": "e2b816de3c4c3bc4af65c12ee7baa069d814d05842592257fbe7196cde925c43",
+      "id": "c0afce84-4ef2-4540-a8b9-ca4e8a81bcb4",
+      "last_modified": "2026-10-30T20:53:51.286771",
+      "metadata_modified": "2026-10-30T20:53:51.293579",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ps-li-gei16-7a58abf6ad.xlsx",
+      "package_id": "443d075c-152d-4d3a-be61-3499613b7c16",
+      "position": 1,
+      "resource_type": null,
+      "size": 8474,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/443d075c-152d-4d3a-be61-3499613b7c16/resource/c0afce84-4ef2-4540-a8b9-ca4e8a81bcb4/download/armstat-ps-li-gei16-7a58abf6ad.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:53:51.514505",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table ps-li-gei16.",
+      "format": "JSON-stat 2",
+      "hash": "6f016daed5d3d1cd1c72da2bb968901f74eeb83d6d73d6cecd757f5ff1748e9c",
+      "id": "ad81d76d-74c3-4e27-8a0a-95af7ef5a9bd",
+      "last_modified": "2026-10-30T20:53:51.500022",
+      "metadata_modified": "2026-10-30T20:53:51.506556",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ps-li-gei16-7a58abf6ad.json",
+      "package_id": "443d075c-152d-4d3a-be61-3499613b7c16",
+      "position": 2,
+      "resource_type": null,
+      "size": 2687,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/443d075c-152d-4d3a-be61-3499613b7c16/resource/ad81d76d-74c3-4e27-8a0a-95af7ef5a9bd/download/armstat-ps-li-gei16-7a58abf6ad.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

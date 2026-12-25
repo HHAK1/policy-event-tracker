@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "e24754c9-7e1d-4ae1-8024-b1cf409afab5",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T18:42:44.512872",
+  "metadata_modified": "2026-10-30T20:18:33.586328",
+  "name": "armstat-ef-na-08qe06-b0821a5bf6",
+  "notes": "## Contents\n\nGDP volume indices, 2013=100 by main expenditure components by SNA 2008 and quarterly\n\n- **ArmStat matrix:** `EF-na-08QE06`\n- **Topic:** 1. Economy and finances / 1.5 National Accounts, Gross Dometic Product / 1.5.1  SNA 2008 / 1.5.1.2 Quarterly data / 1.5.1.2.2 Expenditure of GDP (by main consumption elements)\n- **Source updated:** 2021-04-06T04:00:00Z\n- **Statbank subject area:** Economy and finance\n\n## Data structure\n\nThe full dataset contains **616 cells** across **3 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: GDP volume indices, 2013=100; unit: volume chain-link indices, percent, 2013=100, 1 decimals.\n- **main expenditure components by SNA 2008** (`main expenditure components by SNA 2008`): 14 categories; examples: B.1*g Domestic product (gross, market prices), P.3 Total final consumption expenditure, Household final consumption expenditure, ….\n- **quarterly** (`quarterly`): 44 categories; period: 2014-Q1–2024-Q4.\n\nThe CSV resource contains **14 data rows** and **45 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__1%20Econnomy%20and%20finance__15%20National%20Accounts__151%20SNA%202008__1512%20Quarterly%20data__15122%20Expenditure%20of%20GDP%20%28by%20main%20consumption%20elements%29/EF-NA-08QE06.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "GDP volume indices, 2013=100 by main expenditure components by SNA 2008 and quarterly",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__1 Econnomy and finance__15 National Accounts__151 SNA 2008__1512 Quarterly data__15122 Expenditure of GDP (by main consumption elements)/EF-NA-08QE06.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "1. Economy and finances"
+    },
+    {
+      "key": "csv_rows",
+      "value": "14"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"1.5 National Accounts, Gross Dometic Product\", \"1.5.1  SNA 2008\", \"1.5.1.2 Quarterly data\", \"1.5.1.2.2 Expenditure of GDP (by main consumption elements)\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "616"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"main expenditure components by SNA 2008\", \"label\": \"main expenditure components by SNA 2008\", \"size\": 14}, {\"id\": \"quarterly\", \"label\": \"quarterly\", \"size\": 44}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "45"
+    },
+    {
+      "key": "source_updated",
+      "value": "2021-04-06T04:00:00Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "EF-NA-08QE06"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T18:42:44.703001",
+      "description": "Original CSV export of ArmStat table EF-NA-08QE06",
+      "format": "CSV",
+      "hash": "d358f4a1ee82cc6eca95f0b030470620ad0bfe96f019043b695572d6203a6337",
+      "id": "c96c9193-78fe-497f-ac4c-f9966d20c174",
+      "last_modified": "2026-10-30T18:42:44.689710",
+      "metadata_modified": "2026-10-30T18:42:44.696277",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ef-na-08qe06-b0821a5bf6.csv",
+      "package_id": "e24754c9-7e1d-4ae1-8024-b1cf409afab5",
+      "position": 0,
+      "resource_type": null,
+      "size": 4199,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/e24754c9-7e1d-4ae1-8024-b1cf409afab5/resource/c96c9193-78fe-497f-ac4c-f9966d20c174/download/armstat-ef-na-08qe06-b0821a5bf6.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:18:33.435917",
+      "description": "Excel workbook with table values and source metadata. ArmStat table EF-NA-08QE06.",
+      "format": "XLSX",
+      "hash": "a7b03a81cef73fa49fdd052d1291b13a88baa3c9b1bf0fa32257ba291ed7fe0f",
+      "id": "dd8b8ce0-9e53-483d-9f7f-99f1f325e7d5",
+      "last_modified": "2026-10-30T20:18:33.421929",
+      "metadata_modified": "2026-10-30T20:18:33.428747",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ef-na-08qe06-b0821a5bf6.xlsx",
+      "package_id": "e24754c9-7e1d-4ae1-8024-b1cf409afab5",
+      "position": 1,
+      "resource_type": null,
+      "size": 11424,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/e24754c9-7e1d-4ae1-8024-b1cf409afab5/resource/dd8b8ce0-9e53-483d-9f7f-99f1f325e7d5/download/armstat-ef-na-08qe06-b0821a5bf6.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:18:33.584428",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table EF-NA-08QE06.",
+      "format": "JSON-stat 2",
+      "hash": "4a9ea01b3833a98fc258b3e2bf9ef23dd6abc98bae4e513c5a023518832f0c0b",
+      "id": "fb991f99-7cb6-4ec1-810c-90564ff26383",
+      "last_modified": "2026-10-30T20:18:33.570258",
+      "metadata_modified": "2026-10-30T20:18:33.576909",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ef-na-08qe06-b0821a5bf6.json",
+      "package_id": "e24754c9-7e1d-4ae1-8024-b1cf409afab5",
+      "position": 2,
+      "resource_type": null,
+      "size": 7662,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/e24754c9-7e1d-4ae1-8024-b1cf409afab5/resource/fb991f99-7cb6-4ec1-810c-90564ff26383/download/armstat-ef-na-08qe06-b0821a5bf6.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

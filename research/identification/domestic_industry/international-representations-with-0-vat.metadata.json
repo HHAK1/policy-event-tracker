@@ -1,0 +1,79 @@
+{
+  "author": "",
+  "author_email": "",
+  "creator_user_id": "f39f3c7c-0ad8-4866-9020-a1d45765060a",
+  "id": "93221970-6071-452d-9918-cb7666944b1f",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": "",
+  "maintainer_email": "",
+  "metadata_created": "2023-05-25T21:23:53.100627",
+  "metadata_modified": "2023-05-25T21:24:09.378734",
+  "name": "international-representations-with-0-vat",
+  "notes": "Lists of diplomatic representations and international organizations with the same privileges (zero value-added tax) since 2018 with amendments",
+  "num_resources": 1,
+  "num_tags": 2,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "International Representations with 0 VAT",
+  "type": "dataset",
+  "url": "https://www.petekamutner.am",
+  "version": "",
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2023-05-25T21:24:09.256529",
+      "description": "",
+      "format": "XLS",
+      "hash": "",
+      "id": "18b353a0-f0ac-432b-99a3-1f88fd3b6be0",
+      "last_modified": "2023-05-25T21:24:09.243280",
+      "metadata_modified": "2023-05-25T21:24:09.251359",
+      "mimetype": "application/zip",
+      "mimetype_inner": null,
+      "name": "diplomatic-representations.zip",
+      "package_id": "93221970-6071-452d-9918-cb7666944b1f",
+      "position": 0,
+      "resource_type": null,
+      "size": 4092826,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/93221970-6071-452d-9918-cb7666944b1f/resource/18b353a0-f0ac-432b-99a3-1f88fd3b6be0/download/diplomatic-representations.zip",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "diplomacy",
+      "id": "6977e48b-2c72-44b1-b092-6b84b46d7e9b",
+      "name": "diplomacy",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "taxes",
+      "id": "b6ac6760-ea03-499a-b1d6-543a0e819e05",
+      "name": "taxes",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "extras": [],
+  "groups": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

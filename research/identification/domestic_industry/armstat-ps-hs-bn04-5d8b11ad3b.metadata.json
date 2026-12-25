@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "bf41a333-4b7e-424d-8ec9-776663cc1fc9",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T19:00:31.954077",
+  "metadata_modified": "2026-10-30T20:47:29.873154",
+  "name": "armstat-ps-hs-bn04-5d8b11ad3b",
+  "notes": "## Contents\n\nThe number of multiple dwellings by indicators, marzes and years\n\n- **ArmStat matrix:** `ps-hsbn04`\n- **Topic:** 2. Population and social processes / 2.6 Housing stock and communal economy / 2.6.1 Housing stock\n- **Source updated:** 9999-12-31T19:59:59Z\n- **Statbank subject area:** Population and social processes\n\n## Data structure\n\nThe full dataset contains **900 cells** across **4 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: The number of multiple dwellings; unit: unit, 0 decimals.\n- **indicators** (`indicators`): 5 categories; examples: Number of stone buildings, Number of panelic buildings, Number of monolithic buildings, ….\n- **marzes** (`marzes`): 12 categories; examples: Yerevan city, Aragatsotn, Ararat, ….\n- **years** (`years`): 15 categories; period: 2010–2024.\n\nThe CSV resource contains **60 data rows** and **17 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2%20Population%20and%20social%20processes__26%20Housing__261%20Bnakfond/PS-hs-bn04.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "The number of multiple dwellings by indicators, marzes and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2 Population and social processes__26 Housing__261 Bnakfond/PS-hs-bn04.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "2. Population and social processes"
+    },
+    {
+      "key": "csv_rows",
+      "value": "60"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"2.6 Housing stock and communal economy\", \"2.6.1 Housing stock\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "900"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"indicators\", \"label\": \"indicators\", \"size\": 5}, {\"id\": \"marzes\", \"label\": \"marzes\", \"size\": 12}, {\"id\": \"years\", \"label\": \"years\", \"size\": 15}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "17"
+    },
+    {
+      "key": "source_updated",
+      "value": "9999-12-31T19:59:59Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "PS-hs-bn04"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T19:00:32.195553",
+      "description": "Original CSV export of ArmStat table PS-hs-bn04",
+      "format": "CSV",
+      "hash": "aa3e98130cdb2d07160d2995d3f357573dc86a894ab0581c19c7ebffc0749208",
+      "id": "5ca565de-1cd6-4d3f-8258-82810ca6fd33",
+      "last_modified": "2026-10-30T19:00:32.179114",
+      "metadata_modified": "2026-10-30T19:00:32.187146",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ps-hs-bn04-5d8b11ad3b.csv",
+      "package_id": "bf41a333-4b7e-424d-8ec9-776663cc1fc9",
+      "position": 0,
+      "resource_type": null,
+      "size": 5552,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/bf41a333-4b7e-424d-8ec9-776663cc1fc9/resource/5ca565de-1cd6-4d3f-8258-82810ca6fd33/download/armstat-ps-hs-bn04-5d8b11ad3b.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:47:29.626154",
+      "description": "Excel workbook with table values and source metadata. ArmStat table PS-hs-bn04.",
+      "format": "XLSX",
+      "hash": "2d66597b1b892e3acc40c0ecefaf1b5b11736bfb9f4ce286c313f7c2612f44f6",
+      "id": "35a68504-0dc9-4bdd-a823-c9949a609c83",
+      "last_modified": "2026-10-30T20:47:29.610035",
+      "metadata_modified": "2026-10-30T20:47:29.616494",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ps-hs-bn04-5d8b11ad3b.xlsx",
+      "package_id": "bf41a333-4b7e-424d-8ec9-776663cc1fc9",
+      "position": 1,
+      "resource_type": null,
+      "size": 11490,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/bf41a333-4b7e-424d-8ec9-776663cc1fc9/resource/35a68504-0dc9-4bdd-a823-c9949a609c83/download/armstat-ps-hs-bn04-5d8b11ad3b.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:47:29.871208",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table PS-hs-bn04.",
+      "format": "JSON-stat 2",
+      "hash": "1ac8a6114090aa65663b2a8a8318894ba7f1ae35485d3986630596b1fadc87cd",
+      "id": "62957447-fb97-4629-950e-162c27a79cb9",
+      "last_modified": "2026-10-30T20:47:29.856583",
+      "metadata_modified": "2026-10-30T20:47:29.863911",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ps-hs-bn04-5d8b11ad3b.json",
+      "package_id": "bf41a333-4b7e-424d-8ec9-776663cc1fc9",
+      "position": 2,
+      "resource_type": null,
+      "size": 6885,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/bf41a333-4b7e-424d-8ec9-776663cc1fc9/resource/62957447-fb97-4629-950e-162c27a79cb9/download/armstat-ps-hs-bn04-5d8b11ad3b.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

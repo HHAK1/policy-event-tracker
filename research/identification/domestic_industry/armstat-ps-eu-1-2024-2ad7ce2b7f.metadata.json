@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "8c8cfbaf-9051-4925-aba6-2fe78c648851",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T18:55:02.503639",
+  "metadata_modified": "2026-10-30T20:39:46.804017",
+  "name": "armstat-ps-eu-1-2024-2ad7ce2b7f",
+  "notes": "## Contents\n\nUnemployment Rate by indicators and years\n\n- **ArmStat matrix:** `PS-eu-1`\n- **Topic:** 2. Population and social processes / 2.3 Employment and Unemployment\n- **Source updated:** 2013-07-29T08:46:00Z\n- **Statbank subject area:** Population and social prosesses\n\n## Data structure\n\nThe full dataset contains **646 cells** across **3 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Unemployment Rate; unit: %, 14 decimals.\n- **indicators** (`indicators`): 38 categories; examples: Unemployment Rate, Total, Unemployed-by sex- Male, Unemployed-by sex-Female, ….\n- **years** (`years`): 17 categories; period: 2008–2024.\n\nThe CSV resource contains **38 data rows** and **18 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2%20Population%20and%20social%20processes__23%20Employment%20and%20unemployment/PS-eu-1-2024.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Unemployment Rate by indicators and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2 Population and social processes__23 Employment and unemployment/PS-eu-1-2024.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "2. Population and social processes"
+    },
+    {
+      "key": "csv_rows",
+      "value": "38"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"2.3 Employment and Unemployment\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "646"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"indicators\", \"label\": \"indicators\", \"size\": 38}, {\"id\": \"years\", \"label\": \"years\", \"size\": 17}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "18"
+    },
+    {
+      "key": "source_updated",
+      "value": "2013-07-29T08:46:00Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "PS-eu-1-2024"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T18:55:02.901957",
+      "description": "Original CSV export of ArmStat table PS-eu-1-2024",
+      "format": "CSV",
+      "hash": "9622f51deebaa4b94d16ad13477d2bf41142c570ad037b40999ce873aa902caa",
+      "id": "e9e328d2-63d9-4ef5-a126-d615e9a319f3",
+      "last_modified": "2026-10-30T18:55:02.888151",
+      "metadata_modified": "2026-10-30T18:55:02.895108",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ps-eu-1-2024-2ad7ce2b7f.csv",
+      "package_id": "8c8cfbaf-9051-4925-aba6-2fe78c648851",
+      "position": 0,
+      "resource_type": null,
+      "size": 4860,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/8c8cfbaf-9051-4925-aba6-2fe78c648851/resource/e9e328d2-63d9-4ef5-a126-d615e9a319f3/download/armstat-ps-eu-1-2024-2ad7ce2b7f.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:39:46.605263",
+      "description": "Excel workbook with table values and source metadata. ArmStat table PS-eu-1-2024.",
+      "format": "XLSX",
+      "hash": "9f7f84369e3dc4c91979aa13960f8848a4a841d8a44e5e17dad23e89a5057a8e",
+      "id": "bb86ac3b-12fc-4c79-99a6-32909462a76d",
+      "last_modified": "2026-10-30T20:39:46.589830",
+      "metadata_modified": "2026-10-30T20:39:46.598095",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ps-eu-1-2024-2ad7ce2b7f.xlsx",
+      "package_id": "8c8cfbaf-9051-4925-aba6-2fe78c648851",
+      "position": 1,
+      "resource_type": null,
+      "size": 11727,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/8c8cfbaf-9051-4925-aba6-2fe78c648851/resource/bb86ac3b-12fc-4c79-99a6-32909462a76d/download/armstat-ps-eu-1-2024-2ad7ce2b7f.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:39:46.802079",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table PS-eu-1-2024.",
+      "format": "JSON-stat 2",
+      "hash": "f80ad77dc45e4ee54d97b9c97a201f41e6347d161c1cfa7a4ff738b2f5028c62",
+      "id": "328eeeec-614b-40e7-9d6b-fc4fc7aa4950",
+      "last_modified": "2026-10-30T20:39:46.787307",
+      "metadata_modified": "2026-10-30T20:39:46.794445",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ps-eu-1-2024-2ad7ce2b7f.json",
+      "package_id": "8c8cfbaf-9051-4925-aba6-2fe78c648851",
+      "position": 2,
+      "resource_type": null,
+      "size": 7068,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/8c8cfbaf-9051-4925-aba6-2fe78c648851/resource/328eeeec-614b-40e7-9d6b-fc4fc7aa4950/download/armstat-ps-eu-1-2024-2ad7ce2b7f.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

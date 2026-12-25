@@ -1,0 +1,88 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "d54e7971-6b09-4506-ace9-e710a9a19535",
+  "isopen": false,
+  "license_id": null,
+  "license_title": null,
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2023-07-07T22:04:48.303527",
+  "metadata_modified": "2023-07-07T22:04:48.543442",
+  "name": "dcwb0047336",
+  "notes": "The STEP (Skills Toward Employment and Productivity) Measurement program is the first ever initiative to generate internationally comparable data on skills available in developing countries. The program implements standardized surveys to gather information on the supply and distribution of skills and the demand for skills in labor market of low-income countries. <br><br>The uniquely designed modules in the Employer Survey aim to assess the structure of the labor force; the skills (cognitive skills, behavior and personality traits, and job-relevant skills) currently being used; the skills that employers look for when hiring new workers; the propensity of firms to provide training (including satisfaction with education, training, and levels of specific skills) and the link between skills and compensation and promotion. The survey also captures background characteristics (size, legal form, industry, full time vs. non-standard employment and occupational breakdown), performance (revenues, wages and other costs, profits and scope of market), key labor market challenges and their ranking relative to other challenges, and job skill requirements of the firms being interviewed.<br><br>The questionnaire can be adapted to address a sample of firms in both informal and formal sectors, with varying sizes and industry classifications.",
+  "num_resources": 1,
+  "num_tags": 2,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Armenia - STEP Skills Measurement Employer Survey 2013 (Wave 2)",
+  "type": "dataset",
+  "url": "https://datacatalog.worldbank.org/search/dataset/0047336",
+  "version": null,
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2023-07-07T22:04:48.554505",
+      "description": null,
+      "format": "HTML",
+      "hash": "",
+      "id": "8a9f98bb-2a77-4311-8cd5-870b2d24db93",
+      "last_modified": null,
+      "metadata_modified": "2023-07-07T22:04:48.548102",
+      "mimetype": null,
+      "mimetype_inner": null,
+      "name": "Visit the Microdata Library to access data and documentation.",
+      "package_id": "d54e7971-6b09-4506-ace9-e710a9a19535",
+      "position": 0,
+      "resource_type": null,
+      "size": null,
+      "state": "active",
+      "url": "https://microdata.worldbank.org/index.php/catalog/2567",
+      "url_type": null
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "water_deliver_services",
+      "id": "f6d38b72-2277-48f3-b1ba-c70aafad37a9",
+      "name": "water_deliver_services",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "wb_waterdata",
+      "id": "861620d2-cbaa-452c-95f8-9c9b6889e908",
+      "name": "wb_waterdata",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "extras": [],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

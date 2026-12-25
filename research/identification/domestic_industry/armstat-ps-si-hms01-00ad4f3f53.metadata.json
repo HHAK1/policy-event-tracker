@@ -1,0 +1,170 @@
+{
+  "author": null,
+  "author_email": null,
+  "creator_user_id": "1653afae-f0b8-4e43-8759-545e3e1088ef",
+  "id": "6e2d7603-8ee4-4e62-933a-67ad4a33295c",
+  "isopen": true,
+  "license_id": "other-pd",
+  "license_title": "Other (Public Domain)",
+  "maintainer": null,
+  "maintainer_email": null,
+  "metadata_created": "2026-10-30T18:55:29.774250",
+  "metadata_modified": "2026-10-30T20:40:33.417115",
+  "name": "armstat-ps-si-hms01-00ad4f3f53",
+  "notes": "## Contents\n\nMorbidity by indicators, groups of diseases and years\n\n- **ArmStat matrix:** `ps-si-hms01`\n- **Topic:** 2. Population and social processes / 2.4 Social Issues / 2.4.01 Healthcare system, diseases and medical service\n- **Source updated:** 9999-12-31T19:59:59Z\n- **Statbank subject area:** Population and social processes\n\n## Data structure\n\nThe full dataset contains **1,800 cells** across **4 dimensions**.\n\n- **EliminatedContents** (`ContentsCode`): 1 categories; examples: Morbidity; unit: unit, 0 decimals.\n- **indicators** (`indicators`): 6 categories; examples: General morbidity, total, General morbidity, adults and adolescents, General morbidity, 0-13 years old children, ….\n- **groups of diseases** (`groups of diseases`): 20 categories; examples: Infection and parasitic diseases, Neoplasms, Diseases of the endocrin system, nutrition and metabolic disorders, ….\n- **years** (`years`): 15 categories; period: 2011–2025.\n\nThe CSV resource contains **120 data rows** and **17 columns**, including dimension columns. The first row is the table title; the third row contains column headings.\n\n## Resources\n\n- **CSV:** tabular data for spreadsheets and programmatic processing.\n- **XLSX:** Excel workbook with values and source metadata.\n- **JSON-stat 2:** structured values, dimensions, units, and missing-value statuses.\n\n## Source\n\nStatistical Committee of the Republic of Armenia (ArmStat), Statbank.\n[Original Statbank table](https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2%20Population%20and%20social%20processes__24%20Social%20issues__2401-si-hms/ps-si-hms01.px/).",
+  "num_resources": 3,
+  "num_tags": 3,
+  "organization": {
+    "id": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+    "name": "opendataam",
+    "title": "Open Data Armenia",
+    "type": "organization",
+    "description": "Open Data Armenia community",
+    "image_url": "2023-04-04-102748.760843ODAm-ava.png",
+    "created": "2023-03-29T12:05:36.394491",
+    "is_organization": true,
+    "approval_status": "approved",
+    "state": "active"
+  },
+  "owner_org": "d0915abd-14ff-4f4c-bf34-516ef0bbf989",
+  "private": false,
+  "state": "active",
+  "title": "Morbidity by indicators, groups of diseases and years",
+  "type": "dataset",
+  "url": "https://statbank.armstat.am/pxweb/en/ArmStatBank/ArmStatBank__2 Population and social processes__24 Social issues__2401-si-hms/ps-si-hms01.px/",
+  "version": null,
+  "extras": [
+    {
+      "key": "topic",
+      "value": "2. Population and social processes"
+    },
+    {
+      "key": "csv_rows",
+      "value": "120"
+    },
+    {
+      "key": "subtopics",
+      "value": "[\"2.4 Social Issues\", \"2.4.01 Healthcare system, diseases and medical service\"]"
+    },
+    {
+      "key": "cell_count",
+      "value": "1800"
+    },
+    {
+      "key": "dimensions",
+      "value": "[{\"id\": \"ContentsCode\", \"label\": \"EliminatedContents\", \"size\": 1}, {\"id\": \"indicators\", \"label\": \"indicators\", \"size\": 6}, {\"id\": \"groups of diseases\", \"label\": \"groups of diseases\", \"size\": 20}, {\"id\": \"years\", \"label\": \"years\", \"size\": 15}]"
+    },
+    {
+      "key": "csv_columns",
+      "value": "17"
+    },
+    {
+      "key": "source_updated",
+      "value": "9999-12-31T19:59:59Z"
+    },
+    {
+      "key": "statbank_table_id",
+      "value": "ps-si-hms01"
+    }
+  ],
+  "groups": [
+    {
+      "description": "Statistics and all statistics related datasets",
+      "display_name": "Statistics",
+      "id": "1cd0d2a6-7e8c-4c7d-be0f-ce4f4bdac08b",
+      "image_display_url": "https://data.opendata.am/uploads/group/2023-04-10-132506.797372ODAm-group-stat.png",
+      "name": "statistics",
+      "title": "Statistics"
+    }
+  ],
+  "resources": [
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T18:55:29.970023",
+      "description": "Original CSV export of ArmStat table ps-si-hms01",
+      "format": "CSV",
+      "hash": "c2f1e7ad94e347ae59c34ae79c00425587cfc3ccc18f34357df4ffba4692ae96",
+      "id": "97b6bfe6-00ca-433f-ad0b-43ab8e916655",
+      "last_modified": "2026-10-30T18:55:29.956659",
+      "metadata_modified": "2026-10-30T18:55:29.963191",
+      "mimetype": "text/csv",
+      "mimetype_inner": null,
+      "name": "armstat-ps-si-hms01-00ad4f3f53.csv",
+      "package_id": "6e2d7603-8ee4-4e62-933a-67ad4a33295c",
+      "position": 0,
+      "resource_type": null,
+      "size": 21709,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/6e2d7603-8ee4-4e62-933a-67ad4a33295c/resource/97b6bfe6-00ca-433f-ad0b-43ab8e916655/download/armstat-ps-si-hms01-00ad4f3f53.csv",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:40:33.205220",
+      "description": "Excel workbook with table values and source metadata. ArmStat table ps-si-hms01.",
+      "format": "XLSX",
+      "hash": "fcce8513d0c535a36994ea39e9345a2394b4b3c878460dbb0e5ea8ddf9126346",
+      "id": "178f30ce-6276-41b3-b3b2-8095612818ae",
+      "last_modified": "2026-10-30T20:40:33.192087",
+      "metadata_modified": "2026-10-30T20:40:33.198486",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "mimetype_inner": null,
+      "name": "armstat-ps-si-hms01-00ad4f3f53.xlsx",
+      "package_id": "6e2d7603-8ee4-4e62-933a-67ad4a33295c",
+      "position": 1,
+      "resource_type": null,
+      "size": 19151,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/6e2d7603-8ee4-4e62-933a-67ad4a33295c/resource/178f30ce-6276-41b3-b3b2-8095612818ae/download/armstat-ps-si-hms01-00ad4f3f53.xlsx",
+      "url_type": "upload"
+    },
+    {
+      "cache_last_updated": null,
+      "cache_url": null,
+      "created": "2026-10-30T20:40:33.414914",
+      "description": "JSON-stat 2 dataset with dimensions, units, values, and missing-value statuses. ArmStat table ps-si-hms01.",
+      "format": "JSON-stat 2",
+      "hash": "5597d74bcdd146cd6b9ddf45029824d4e181fcda5268dcecfc3713f997e2af6e",
+      "id": "e341dbc0-b313-42eb-ba51-c91574b219f4",
+      "last_modified": "2026-10-30T20:40:33.401344",
+      "metadata_modified": "2026-10-30T20:40:33.407784",
+      "mimetype": "application/json",
+      "mimetype_inner": null,
+      "name": "armstat-ps-si-hms01-00ad4f3f53.json",
+      "package_id": "6e2d7603-8ee4-4e62-933a-67ad4a33295c",
+      "position": 2,
+      "resource_type": null,
+      "size": 14647,
+      "state": "active",
+      "url": "https://data.opendata.am/dataset/6e2d7603-8ee4-4e62-933a-67ad4a33295c/resource/e341dbc0-b313-42eb-ba51-c91574b219f4/download/armstat-ps-si-hms01-00ad4f3f53.json",
+      "url_type": "upload"
+    }
+  ],
+  "tags": [
+    {
+      "display_name": "armenia",
+      "id": "ca6548a5-9c28-4c1b-be19-4cc8fe21feab",
+      "name": "armenia",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "armstat",
+      "id": "c9ab73f0-8318-48e7-9fab-1667c8806b98",
+      "name": "armstat",
+      "state": "active",
+      "vocabulary_id": null
+    },
+    {
+      "display_name": "statbank",
+      "id": "feebd1b7-46cc-46b0-85e8-5745021c7882",
+      "name": "statbank",
+      "state": "active",
+      "vocabulary_id": null
+    }
+  ],
+  "relationships_as_subject": [],
+  "relationships_as_object": []
+}

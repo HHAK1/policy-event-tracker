@@ -1,0 +1,57 @@
+name: ArmStat coverage and direct official recovery
+on:
+  push:
+    paths: ['.github/workflows/armstat-recovery.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests==2.32.3 pandas==2.2.3
+      - run: |
+          python - <<'PY'
+          import pandas as pd,requests,pathlib,json,re,hashlib
+          from requests.adapters import HTTPAdapter
+          from urllib3.util.retry import Retry
+          p=pathlib.Path('research/identification/armstat_direct');o=p.parent/'armstat_recovery';o.mkdir(exist_ok=True)
+          a=pd.read_csv(p/'panel.csv.gz');print(a.columns.tolist())
+          activity=next(c for c in a if 'activity' in c and c.endswith('_label'));year=next(c for c in a if 'years' in c and c.endswith('_label'))
+          a['numeric']=pd.to_numeric(a.value,errors='coerce')
+          a.groupby(year).numeric.agg(['size','count','min','max']).to_csv(o/'coverage.csv')
+          a[a[activity].astype(str).str.match(r'^(07|26|27|28|29|30|32|24)(\s|$)')].to_csv(o/'priority_industry_indices.csv',index=False)
+          session=requests.Session();session.mount('https://',HTTPAdapter(max_retries=Retry(total=3,backoff_factor=2,status_forcelist=[429,500,502,503,504],allowed_methods=['GET','POST'])))
+          base='https://statbank.armstat.am/pxweb/api/v1/en/ArmStatBank/'
+          meta=json.loads(next(p.glob('*y-02*.metadata.json')).read_text())
+          url=re.search(r'\[Original Statbank table\]\(([^)]+)\)',meta['notes']).group(1).replace('/pxweb/en/','/pxweb/api/v1/en/').rstrip('/')
+          audit=[]
+          for matrix in ['IC-ind-y-01','IC-ind-y-02','IC-ind-y-03','IC-ind-y-04','IC-ind-y-05','IC-ind-y-06','IC-ind-y-07','IC-ind-y-08','IC-ind-y-09']:
+            u=url.replace('IC-ind-y-02',matrix)
+            try:
+              r=session.get(u,timeout=40);r.raise_for_status();m=r.json();(o/(matrix+'.metadata.json')).write_text(json.dumps(m,ensure_ascii=False))
+              q={'query':[{'code':v['code'],'selection':{'filter':'all','values':['*']}} for v in m['variables']],'response':{'format':'json-stat2'}}
+              r=session.post(u,json=q,timeout=90);r.raise_for_status();j=r.json();assert j.get('class')=='dataset'
+              (o/(matrix+'.json')).write_bytes(r.content)
+              vals=j['value'];nonmissing=sum(v is not None for v in (vals.values() if isinstance(vals,dict) else vals))
+              audit.append(dict(matrix=matrix,title=m.get('title'),status='ok',nonmissing=nonmissing,sha256=hashlib.sha256(r.content).hexdigest(),url=u))
+            except Exception as e:audit.append(dict(matrix=matrix,status=repr(e),url=u))
+          pd.DataFrame(audit).to_csv(o/'audit.csv',index=False)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: armstat-recovery
+          path: research/identification/armstat_recovery/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/armstat_recovery/*.csv
+          git add research/identification/armstat_recovery/*metadata.json || true
+          git commit -m "Archive industrial coverage and official source recovery audit"
+          git pull --rebase origin main
+          git push origin HEAD:main

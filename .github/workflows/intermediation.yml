@@ -1,0 +1,96 @@
+name: Trade intermediation and quantity decomposition
+on:
+  push:
+    paths: ['.github/workflows/intermediation.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 scipy==1.13.1 pyfixest==0.30.2
+      - run: curl -fL --retry 3 'https://www.cepii.fr/DATA_DOWNLOAD/baci/legacy/202501/BACI_HS92_V202501.zip' -o /tmp/baci.zip
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,zipfile,pathlib,pyfixest as pf
+          from scipy.stats import chi2
+          p=pathlib.Path('research/identification/intermediation');p.mkdir(exist_ok=True)
+          countries=[51,268,498,688,807,398,417]
+          rows=[]
+          with zipfile.ZipFile('/tmp/baci.zip') as z:
+            for y in range(2010,2024):
+              member=next(n for n in z.namelist() if n.endswith(f'BACI_HS92_Y{y}_V202501.csv'))
+              parts=[]
+              with z.open(member) as f:
+                for a in pd.read_csv(f,chunksize=500000,dtype={'k':str},na_values=['NA']):
+                  a.k=a.k.str.zfill(6);a.q=pd.to_numeric(a.q,errors='coerce')
+                  a['qvalid']=a.q.notna()&(a.q>0);a['vq']=a.v.where(a.qvalid,0);a['q']=a.q.where(a.qvalid,0)
+                  for direction,own,partner in [('m','j','i'),('x','i','j')]:
+                    b=a[a[own].isin(countries)].copy()
+                    b['region']=np.where(b[partner].eq(643),'ru','other')
+                    b=b.groupby([own,'k','region'])[['v','q','vq']].sum().reset_index().rename(columns={own:'country'})
+                    b['direction']=direction;parts.append(b)
+              b=pd.concat(parts).groupby(['country','k','region','direction'],as_index=False)[['v','q','vq']].sum();b['year']=y;rows.append(b)
+          a=pd.concat(rows,ignore_index=True);a.to_csv(p/'flows.csv.gz',index=False)
+          w=a.pivot(index=['country','k','year'],columns=['direction','region'],values=['v','q','vq']).fillna(0)
+          w.columns=['_'.join(c) for c in w.columns];w=w.reset_index()
+          base=w[w.year.between(2016,2018)].groupby(['country','k'])[['v_x_ru','v_x_other','v_m_ru','v_m_other']].mean()
+          base=base[base.sum(axis=1)>=100].copy()
+          base['ru_share']=base.v_x_ru/(base.v_x_ru+base.v_x_other).replace(0,np.nan)
+          base['import_intensity']=(base.v_m_ru+base.v_m_other)/(base.sum(axis=1));base=base.fillna(0)
+          d=base[['ru_share','import_intensity']].reset_index().merge(pd.DataFrame({'year':range(2019,2024)}),how='cross').merge(w,on=['country','k','year'],how='left').fillna(0)
+          d['arm']=d.country.eq(51).astype(int);d['eaeu']=d.country.isin([51,398,417]).astype(int)
+          d['ep']=d.country.astype(str)+'_'+d.k;d['ey']=d.country.astype(str)+'_'+d.year.astype(str);d['py']=d.k+'_'+d.year.astype(str);d['hs2']=d.k.str[:2]
+          d['matched_value']=np.minimum(d.v_m_other,d.v_x_ru)
+          d['matched_quantity']=np.minimum(d.q_m_other,d.q_x_ru)
+          d['quantity_coverage']=d.vq_x_ru/d.v_x_ru.replace(0,np.nan)
+          for v in ['v_x_ru','v_x_other','v_m_other','matched_value','q_x_ru','matched_quantity']:d['l_'+v]=np.log1p(d[v])
+          terms=[]
+          for y in [2019,2020,2022,2023]:
+            for n,v in [('er',d.eaeu*d.ru_share),('ar',d.arm*d.ru_share),('ei',d.eaeu*d.import_intensity),('ai',d.arm*d.import_intensity),('r',d.ru_share),('i',d.import_intensity)]:
+              k=n+str(y);d[k]=v*d.year.eq(y);terms.append(k)
+          results=[];tests=[];errors=[]
+          for sample,q in [('all',d),('no_commodities',d[~d.hs2.isin(['26','27','71','74'])])]:
+            for outcome in ['v_x_ru','v_x_other','v_m_other','matched_value','q_x_ru','matched_quantity']:
+              try:
+                m=pf.feols('l_'+outcome+'~'+'+'.join(terms)+'|ep+ey+py',q,vcov={'CRV1':'hs2'})
+                t=m.tidy().reset_index();t['sample']=sample;t['outcome']=outcome;results.append(t)
+                names=list(m.coef().index)
+                for n in ['er','ar','ei','ai','r','i']:
+                  ix=[names.index(n+str(y)) for y in [2019,2020] if n+str(y) in names]
+                  if not ix:continue
+                  b=m.coef().to_numpy()[ix];V=np.asarray(m._vcov)[np.ix_(ix,ix)];rank=np.linalg.matrix_rank(V)
+                  tests.append(dict(sample=sample,outcome=outcome,term=n,p=chi2.sf(float(b@np.linalg.pinv(V)@b),rank)))
+              except Exception as e:errors.append(dict(sample=sample,outcome=outcome,error=repr(e)))
+          pd.concat(results).to_csv(p/'estimates.csv',index=False);pd.DataFrame(tests).to_csv(p/'pretrends.csv',index=False);pd.DataFrame(errors,columns=['sample','outcome','error']).to_csv(p/'errors.csv',index=False)
+          d.to_csv(p/'panel.csv.gz',index=False)
+          # Full basket descriptive overlap, not restricted to incumbent sample.
+          w['overlap']=np.minimum(w.v_m_other,w.v_x_ru)
+          w['overlap_q']=np.minimum(w.q_m_other,w.q_x_ru)
+          w['matched_export_value']=w.v_x_ru.where((w.v_m_other>0)&(w.v_x_ru>0),0)
+          w['unit_value']=w.vq_x_ru/w.q_x_ru.replace(0,np.nan)
+          w.to_csv(p/'product_overlap.csv.gz',index=False)
+          w.groupby(['country','year'])[['v_x_ru','v_x_other','v_m_other','overlap','matched_export_value','vq_x_ru','q_x_ru']].sum().to_csv(p/'summary.csv')
+          (p/'DESIGN.md').write_text('''# Trade intermediation diagnostics
+          BACI HS92 2010–2023. Same-product same-year non-Russian imports and Russian exports overlap is a screening proxy, not verified reexports or domestic value added. Inventory, processing, domestic consumption, unit values and timing prevent causal attribution. Quantity missing values set to zero for aggregation; quantity results require coverage checks and are exploratory. Fixed 2016–18 baseline, 2019–23 outcomes, 2021 reference, sector clustered FE. EAEU and Armenia interactions are associations, not legal treatment. Missing trade cells assumed zero. No tariff concordance needed. Gross flows are nominal USD thousand and tonnes. No aggregate unit value comparison across heterogeneous products.
+          ''')
+          assert not errors,errors
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: intermediation-results
+          path: research/identification/intermediation/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/intermediation
+          git commit -m "Archive bilateral import export overlap and quantity diagnostics"
+          git pull --rebase origin main
+          git push origin HEAD:main

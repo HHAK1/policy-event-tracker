@@ -1,0 +1,6 @@
+indicator,code,status,observed
+manufacturing,NV.IND.MANF.KD,ok,73
+manufacturing_share,NV.IND.MANF.ZS,ok,78
+industry_employment,SL.IND.EMPL.ZS,ok,84
+productivity,SL.GDP.PCAP.EM.KD,ok,84
+industry_value_added,NV.IND.TOTL.KD,ok,84

@@ -1,0 +1,36 @@
+name: ILOSTAT employment acquisition
+on:
+  push:
+    paths: ['.github/workflows/ilo-employment.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pandas requests
+      - run: |
+          python - <<'PY'
+          import pandas as pd,requests,io,pathlib,hashlib
+          p=pathlib.Path('research/identification/ilo_employment');p.mkdir(exist_ok=True)
+          audit=[]
+          for code in ['EMP_TEMP_SEX_ECO_NB_A','EMP_TEMP_SEX_EC2_NB_A']:
+            u=f'https://rplumber.ilo.org/data/indicator/{code}.csv.gz'
+            try:
+              r=requests.get(u,timeout=120);r.raise_for_status()
+              d=pd.read_csv(io.BytesIO(r.content),compression='gzip',low_memory=False)
+              q=d[d.ref_area.isin(['ARM','GEO','MDA','KAZ','KGZ','SRB','MKD'])].copy()
+              q.to_csv(p/f'{code}.csv.gz',index=False,compression='gzip')
+              audit.append(dict(code=code,url=u,status='ok',sha256=hashlib.sha256(r.content).hexdigest(),rows=len(q),armenia_rows=int((q.ref_area=='ARM').sum())))
+            except Exception as e:audit.append(dict(code=code,url=u,status=repr(e)))
+          pd.DataFrame(audit).to_csv(p/'audit.csv',index=False)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/ilo_employment
+          git commit -m "Archive ILO employment acquisition and coverage audit"
+          git pull --rebase origin main
+          git push origin HEAD:main

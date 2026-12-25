@@ -1,0 +1,3024 @@
+{
+  "id": 149,
+  "name": "INDSTAT 2026, ISIC Revision 3",
+  "location": "840",
+  "production_year": "2026",
+  "dat_ins": "07 May 2026",
+  "units": "D",
+  "countries": [
+    {
+      "iso2": "AF",
+      "iso3": "AFG",
+      "c": "004",
+      "lang": {
+        "en": "Afghanistan"
+      }
+    },
+    {
+      "iso2": "AL",
+      "iso3": "ALB",
+      "c": "008",
+      "lang": {
+        "en": "Albania"
+      }
+    },
+    {
+      "iso2": "DZ",
+      "iso3": "DZA",
+      "c": "012",
+      "lang": {
+        "en": "Algeria"
+      }
+    },
+    {
+      "iso2": "AO",
+      "iso3": "AGO",
+      "c": "024",
+      "lang": {
+        "en": "Angola"
+      }
+    },
+    {
+      "iso2": "AR",
+      "iso3": "ARG",
+      "c": "032",
+      "lang": {
+        "en": "Argentina"
+      }
+    },
+    {
+      "iso2": "AM",
+      "iso3": "ARM",
+      "c": "051",
+      "lang": {
+        "en": "Armenia"
+      }
+    },
+    {
+      "iso2": "AW",
+      "iso3": "ABW",
+      "c": "533",
+      "lang": {
+        "en": "Aruba"
+      }
+    },
+    {
+      "iso2": "AU",
+      "iso3": "AUS",
+      "c": "036",
+      "lang": {
+        "en": "Australia"
+      }
+    },
+    {
+      "iso2": "AT",
+      "iso3": "AUT",
+      "c": "040",
+      "lang": {
+        "en": "Austria"
+      }
+    },
+    {
+      "iso2": "AZ",
+      "iso3": "AZE",
+      "c": "031",
+      "lang": {
+        "en": "Azerbaijan"
+      }
+    },
+    {
+      "iso2": "BS",
+      "iso3": "BHS",
+      "c": "044",
+      "lang": {
+        "en": "Bahamas"
+      }
+    },
+    {
+      "iso2": "BH",
+      "iso3": "BHR",
+      "c": "048",
+      "lang": {
+        "en": "Bahrain"
+      }
+    },
+    {
+      "iso2": "BD",
+      "iso3": "BGD",
+      "c": "050",
+      "lang": {
+        "en": "Bangladesh"
+      }
+    },
+    {
+      "iso2": "BB",
+      "iso3": "BRB",
+      "c": "052",
+      "lang": {
+        "en": "Barbados"
+      }
+    },
+    {
+      "iso2": "BY",
+      "iso3": "BLR",
+      "c": "112",
+      "lang": {
+        "en": "Belarus"
+      }
+    },
+    {
+      "iso2": "BE",
+      "iso3": "BEL",
+      "c": "056",
+      "lang": {
+        "en": "Belgium"
+      }
+    },
+    {
+      "iso2": "BZ",
+      "iso3": "BLZ",
+      "c": "084",
+      "lang": {
+        "en": "Belize"
+      }
+    },
+    {
+      "iso2": "BJ",
+      "iso3": "BEN",
+      "c": "204",
+      "lang": {
+        "en": "Benin"
+      }
+    },
+    {
+      "iso2": "BM",
+      "iso3": "BMU",
+      "c": "060",
+      "lang": {
+        "en": "Bermuda"
+      }
+    },
+    {
+      "currency": "Ngultrum",
+      "iso2": "BT",
+      "iso3": "BTN",
+      "c": "064",
+      "lang": {
+        "en": "Bhutan"
+      }
+    },
+    {
+      "iso2": "BO",
+      "iso3": "BOL",
+      "c": "068",
+      "lang": {
+        "en": "Bolivia (Plurinational State of)"
+      }
+    },
+    {
+      "iso2": "BA",
+      "iso3": "BIH",
+      "c": "070",
+      "lang": {
+        "en": "Bosnia and Herzegovina"
+      }
+    },
+    {
+      "iso2": "BW",
+      "iso3": "BWA",
+      "c": "072",
+      "lang": {
+        "en": "Botswana"
+      }
+    },
+    {
+      "iso2": "BR",
+      "iso3": "BRA",
+      "c": "076",
+      "lang": {
+        "en": "Brazil"
+      }
+    },
+    {
+      "iso2": "BN",
+      "iso3": "BRN",
+      "c": "096",
+      "lang": {
+        "en": "Brunei Darussalam"
+      }
+    },
+    {
+      "iso2": "BG",
+      "iso3": "BGR",
+      "c": "100",
+      "lang": {
+        "en": "Bulgaria"
+      }
+    },
+    {
+      "iso2": "BF",
+      "iso3": "BFA",
+      "c": "854",
+      "lang": {
+        "en": "Burkina Faso"
+      }
+    },
+    {
+      "iso2": "BI",
+      "iso3": "BDI",
+      "c": "108",
+      "lang": {
+        "en": "Burundi"
+      }
+    },
+    {
+      "iso2": "CV",
+      "iso3": "CPV",
+      "c": "132",
+      "lang": {
+        "en": "Cabo Verde"
+      }
+    },
+    {
+      "iso2": "KH",
+      "iso3": "KHM",
+      "c": "116",
+      "lang": {
+        "en": "Cambodia"
+      }
+    },
+    {
+      "iso2": "CM",
+      "iso3": "CMR",
+      "c": "120",
+      "lang": {
+        "en": "Cameroon"
+      }
+    },
+    {
+      "iso2": "CA",
+      "iso3": "CAN",
+      "c": "124",
+      "lang": {
+        "en": "Canada"
+      }
+    },
+    {
+      "iso2": "CF",
+      "iso3": "CAF",
+      "c": "140",
+      "lang": {
+        "en": "Central African Republic"
+      }
+    },
+    {
+      "iso2": "CL",
+      "iso3": "CHL",
+      "c": "152",
+      "lang": {
+        "en": "Chile"
+      }
+    },
+    {
+      "iso2": "CN",
+      "iso3": "CHN",
+      "c": "156",
+      "lang": {
+        "en": "China"
+      }
+    },
+    {
+      "iso2": "HK",
+      "iso3": "HKG",
+      "c": "344",
+      "lang": {
+        "en": "China, Hong Kong SAR"
+      }
+    },
+    {
+      "iso2": "MO",
+      "iso3": "MAC",
+      "c": "446",
+      "lang": {
+        "en": "China, Macao SAR"
+      }
+    },
+    {
+      "iso2": "CO",
+      "iso3": "COL",
+      "c": "170",
+      "lang": {
+        "en": "Colombia"
+      }
+    },
+    {
+      "iso2": "CG",
+      "iso3": "COG",
+      "c": "178",
+      "lang": {
+        "en": "Congo"
+      }
+    },
+    {
+      "iso2": "CK",
+      "iso3": "COK",
+      "c": "184",
+      "lang": {
+        "en": "Cook Islands"
+      }
+    },
+    {
+      "iso2": "CR",
+      "iso3": "CRI",
+      "c": "188",
+      "lang": {
+        "en": "Costa Rica"
+      }
+    },
+    {
+      "iso2": "CI",
+      "iso3": "CIV",
+      "c": "384",
+      "lang": {
+        "en": "Côte d'Ivoire"
+      }
+    },
+    {
+      "iso2": "HR",
+      "iso3": "HRV",
+      "c": "191",
+      "lang": {
+        "en": "Croatia"
+      }
+    },
+    {
+      "iso2": "CU",
+      "iso3": "CUB",
+      "c": "192",
+      "lang": {
+        "en": "Cuba"
+      }
+    },
+    {
+      "iso2": "CW",
+      "iso3": "CUW",
+      "c": "531",
+      "lang": {
+        "en": "Curaçao"
+      }
+    },
+    {
+      "currency": "Pounds",
+      "iso2": "CY",
+      "iso3": "CYP",
+      "c": "196",
+      "lang": {
+        "en": "Cyprus"
+      }
+    },
+    {
+      "iso2": "CZ",
+      "iso3": "CZE",
+      "c": "203",
+      "lang": {
+        "en": "Czechia"
+      }
+    },
+    {
+      "iso2": null,
+      "iso3": null,
+      "c": "200",
+      "lang": {
+        "en": "Czechoslovakia"
+      }
+    },
+    {
+      "iso2": "DK",
+      "iso3": "DNK",
+      "c": "208",
+      "lang": {
+        "en": "Denmark"
+      }
+    },
+    {
+      "iso2": "DJ",
+      "iso3": "DJI",
+      "c": "262",
+      "lang": {
+        "en": "Djibouti"
+      }
+    },
+    {
+      "iso2": "DO",
+      "iso3": "DOM",
+      "c": "214",
+      "lang": {
+        "en": "Dominican Republic"
+      }
+    },
+    {
+      "iso2": "EC",
+      "iso3": "ECU",
+      "c": "218",
+      "lang": {
+        "en": "Ecuador"
+      }
+    },
+    {
+      "iso2": "EG",
+      "iso3": "EGY",
+      "c": "818",
+      "lang": {
+        "en": "Egypt"
+      }
+    },
+    {
+      "iso2": "SV",
+      "iso3": "SLV",
+      "c": "222",
+      "lang": {
+        "en": "El Salvador"
+      }
+    },
+    {
+      "iso2": "ER",
+      "iso3": "ERI",
+      "c": "232",
+      "lang": {
+        "en": "Eritrea"
+      }
+    },
+    {
+      "iso2": "EE",
+      "iso3": "EST",
+      "c": "233",
+      "lang": {
+        "en": "Estonia"
+      }
+    },
+    {
+      "iso2": "SZ",
+      "iso3": "SWZ",
+      "c": "748",
+      "lang": {
+        "en": "Eswatini"
+      }
+    },
+    {
+      "iso2": "ET",
+      "iso3": "ETH",
+      "c": "231",
+      "lang": {
+        "en": "Ethiopia"
+      }
+    },
+    {
+      "iso2": null,
+      "iso3": null,
+      "c": "230",
+      "lang": {
+        "en": "Ethiopia and Eritrea"
+      }
+    },
+    {
+      "iso2": "FJ",
+      "iso3": "FJI",
+      "c": "242",
+      "lang": {
+        "en": "Fiji"
+      }
+    },
+    {
+      "iso2": "FI",
+      "iso3": "FIN",
+      "c": "246",
+      "lang": {
+        "en": "Finland"
+      }
+    },
+    {
+      "iso2": "NA",
+      "iso3": "NA ",
+      "c": "736",
+      "lang": {
+        "en": "Former Sudan"
+      }
+    },
+    {
+      "iso2": "FR",
+      "iso3": "FRA",
+      "c": "250",
+      "lang": {
+        "en": "France"
+      }
+    },
+    {
+      "iso2": "GA",
+      "iso3": "GAB",
+      "c": "266",
+      "lang": {
+        "en": "Gabon"
+      }
+    },
+    {
+      "iso2": "GM",
+      "iso3": "GMB",
+      "c": "270",
+      "lang": {
+        "en": "Gambia"
+      }
+    },
+    {
+      "iso2": "GE",
+      "iso3": "GEO",
+      "c": "268",
+      "lang": {
+        "en": "Georgia"
+      }
+    },
+    {
+      "iso2": "DE",
+      "iso3": "DEU",
+      "c": "276",
+      "lang": {
+        "en": "Germany"
+      }
+    },
+    {
+      "iso2": null,
+      "iso3": null,
+      "c": "278",
+      "lang": {
+        "en": "Germany, Dem Rep"
+      }
+    },
+    {
+      "iso2": null,
+      "iso3": null,
+      "c": "280",
+      "lang": {
+        "en": "Germany, Fed Rep"
+      }
+    },
+    {
+      "iso2": "GH",
+      "iso3": "GHA",
+      "c": "288",
+      "lang": {
+        "en": "Ghana"
+      }
+    },
+    {
+      "iso2": "GR",
+      "iso3": "GRC",
+      "c": "300",
+      "lang": {
+        "en": "Greece"
+      }
+    },
+    {
+      "iso2": "GT",
+      "iso3": "GTM",
+      "c": "320",
+      "lang": {
+        "en": "Guatemala"
+      }
+    },
+    {
+      "iso2": "GW",
+      "iso3": "GNB",
+      "c": "624",
+      "lang": {
+        "en": "Guinea-Bissau"
+      }
+    },
+    {
+      "iso2": "GY",
+      "iso3": "GUY",
+      "c": "328",
+      "lang": {
+        "en": "Guyana"
+      }
+    },
+    {
+      "iso2": "HT",
+      "iso3": "HTI",
+      "c": "332",
+      "lang": {
+        "en": "Haiti"
+      }
+    },
+    {
+      "iso2": "HN",
+      "iso3": "HND",
+      "c": "340",
+      "lang": {
+        "en": "Honduras"
+      }
+    },
+    {
+      "iso2": "HU",
+      "iso3": "HUN",
+      "c": "348",
+      "lang": {
+        "en": "Hungary"
+      }
+    },
+    {
+      "iso2": "IS",
+      "iso3": "ISL",
+      "c": "352",
+      "lang": {
+        "en": "Iceland"
+      }
+    },
+    {
+      "iso2": "IN",
+      "iso3": "IND",
+      "c": "356",
+      "lang": {
+        "en": "India"
+      }
+    },
+    {
+      "iso2": "ID",
+      "iso3": "IDN",
+      "c": "360",
+      "lang": {
+        "en": "Indonesia"
+      }
+    },
+    {
+      "iso2": "IR",
+      "iso3": "IRN",
+      "c": "364",
+      "lang": {
+        "en": "Iran (Islamic Republic of)"
+      }
+    },
+    {
+      "iso2": "IQ",
+      "iso3": "IRQ",
+      "c": "368",
+      "lang": {
+        "en": "Iraq"
+      }
+    },
+    {
+      "iso2": "IE",
+      "iso3": "IRL",
+      "c": "372",
+      "lang": {
+        "en": "Ireland"
+      }
+    },
+    {
+      "iso2": "IL",
+      "iso3": "ISR",
+      "c": "376",
+      "lang": {
+        "en": "Israel"
+      }
+    },
+    {
+      "iso2": "IT",
+      "iso3": "ITA",
+      "c": "380",
+      "lang": {
+        "en": "Italy"
+      }
+    },
+    {
+      "iso2": "JM",
+      "iso3": "JAM",
+      "c": "388",
+      "lang": {
+        "en": "Jamaica"
+      }
+    },
+    {
+      "iso2": "JP",
+      "iso3": "JPN",
+      "c": "392",
+      "lang": {
+        "en": "Japan"
+      }
+    },
+    {
+      "iso2": "JO",
+      "iso3": "JOR",
+      "c": "400",
+      "lang": {
+        "en": "Jordan"
+      }
+    },
+    {
+      "iso2": "KZ",
+      "iso3": "KAZ",
+      "c": "398",
+      "lang": {
+        "en": "Kazakhstan"
+      }
+    },
+    {
+      "iso2": "KE",
+      "iso3": "KEN",
+      "c": "404",
+      "lang": {
+        "en": "Kenya"
+      }
+    },
+    {
+      "iso2": "XK",
+      "iso3": "XKX",
+      "c": "412",
+      "lang": {
+        "en": "Kosovo"
+      }
+    },
+    {
+      "iso2": "KW",
+      "iso3": "KWT",
+      "c": "414",
+      "lang": {
+        "en": "Kuwait"
+      }
+    },
+    {
+      "iso2": "KG",
+      "iso3": "KGZ",
+      "c": "417",
+      "lang": {
+        "en": "Kyrgyzstan"
+      }
+    },
+    {
+      "iso2": "LA",
+      "iso3": "LAO",
+      "c": "418",
+      "lang": {
+        "en": "Lao People's Dem Rep"
+      }
+    },
+    {
+      "iso2": "LV",
+      "iso3": "LVA",
+      "c": "428",
+      "lang": {
+        "en": "Latvia"
+      }
+    },
+    {
+      "iso2": "LB",
+      "iso3": "LBN",
+      "c": "422",
+      "lang": {
+        "en": "Lebanon"
+      }
+    },
+    {
+      "iso2": "LS",
+      "iso3": "LSO",
+      "c": "426",
+      "lang": {
+        "en": "Lesotho"
+      }
+    },
+    {
+      "iso2": "LR",
+      "iso3": "LBR",
+      "c": "430",
+      "lang": {
+        "en": "Liberia"
+      }
+    },
+    {
+      "iso2": "LY",
+      "iso3": "LBY",
+      "c": "434",
+      "lang": {
+        "en": "Libya"
+      }
+    },
+    {
+      "iso2": "LI",
+      "iso3": "LIE",
+      "c": "438",
+      "lang": {
+        "en": "Liechtenstein"
+      }
+    },
+    {
+      "iso2": "LT",
+      "iso3": "LTU",
+      "c": "440",
+      "lang": {
+        "en": "Lithuania"
+      }
+    },
+    {
+      "iso2": "LU",
+      "iso3": "LUX",
+      "c": "442",
+      "lang": {
+        "en": "Luxembourg"
+      }
+    },
+    {
+      "iso2": "MG",
+      "iso3": "MDG",
+      "c": "450",
+      "lang": {
+        "en": "Madagascar"
+      }
+    },
+    {
+      "iso2": "MW",
+      "iso3": "MWI",
+      "c": "454",
+      "lang": {
+        "en": "Malawi"
+      }
+    },
+    {
+      "iso2": "MY",
+      "iso3": "MYS",
+      "c": "458",
+      "lang": {
+        "en": "Malaysia"
+      }
+    },
+    {
+      "iso2": "MV",
+      "iso3": "MDV",
+      "c": "462",
+      "lang": {
+        "en": "Maldives"
+      }
+    },
+    {
+      "iso2": "ML",
+      "iso3": "MLI",
+      "c": "466",
+      "lang": {
+        "en": "Mali"
+      }
+    },
+    {
+      "iso2": "MT",
+      "iso3": "MLT",
+      "c": "470",
+      "lang": {
+        "en": "Malta"
+      }
+    },
+    {
+      "iso2": "MH",
+      "iso3": "MHL",
+      "c": "584",
+      "lang": {
+        "en": "Marshall Islands"
+      }
+    },
+    {
+      "iso2": "MR",
+      "iso3": "MRT",
+      "c": "478",
+      "lang": {
+        "en": "Mauritania"
+      }
+    },
+    {
+      "iso2": "MU",
+      "iso3": "MUS",
+      "c": "480",
+      "lang": {
+        "en": "Mauritius"
+      }
+    },
+    {
+      "iso2": "MX",
+      "iso3": "MEX",
+      "c": "484",
+      "lang": {
+        "en": "Mexico"
+      }
+    },
+    {
+      "iso2": "MN",
+      "iso3": "MNG",
+      "c": "496",
+      "lang": {
+        "en": "Mongolia"
+      }
+    },
+    {
+      "iso2": "ME",
+      "iso3": "MNE",
+      "c": "499",
+      "lang": {
+        "en": "Montenegro"
+      }
+    },
+    {
+      "iso2": "MA",
+      "iso3": "MAR",
+      "c": "504",
+      "lang": {
+        "en": "Morocco"
+      }
+    },
+    {
+      "iso2": "MZ",
+      "iso3": "MOZ",
+      "c": "508",
+      "lang": {
+        "en": "Mozambique"
+      }
+    },
+    {
+      "iso2": "MM",
+      "iso3": "MMR",
+      "c": "104",
+      "lang": {
+        "en": "Myanmar"
+      }
+    },
+    {
+      "iso2": "NA",
+      "iso3": "NAM",
+      "c": "516",
+      "lang": {
+        "en": "Namibia"
+      }
+    },
+    {
+      "iso2": "NP",
+      "iso3": "NPL",
+      "c": "524",
+      "lang": {
+        "en": "Nepal"
+      }
+    },
+    {
+      "iso2": "NA",
+      "iso3": "NA ",
+      "c": "530",
+      "lang": {
+        "en": "Netherlands Antilles"
+      }
+    },
+    {
+      "iso2": "NL",
+      "iso3": "NLD",
+      "c": "528",
+      "lang": {
+        "en": "Netherlands (Kingdom of the)"
+      }
+    },
+    {
+      "iso2": "NZ",
+      "iso3": "NZL",
+      "c": "554",
+      "lang": {
+        "en": "New Zealand"
+      }
+    },
+    {
+      "iso2": "NI",
+      "iso3": "NIC",
+      "c": "558",
+      "lang": {
+        "en": "Nicaragua"
+      }
+    },
+    {
+      "iso2": "NE",
+      "iso3": "NER",
+      "c": "562",
+      "lang": {
+        "en": "Niger"
+      }
+    },
+    {
+      "iso2": "NG",
+      "iso3": "NGA",
+      "c": "566",
+      "lang": {
+        "en": "Nigeria"
+      }
+    },
+    {
+      "currency": "Denars",
+      "iso2": "MK",
+      "iso3": "MKD",
+      "c": "807",
+      "lang": {
+        "en": "North Macedonia"
+      }
+    },
+    {
+      "iso2": "NO",
+      "iso3": "NOR",
+      "c": "578",
+      "lang": {
+        "en": "Norway"
+      }
+    },
+    {
+      "iso2": "OM",
+      "iso3": "OMN",
+      "c": "512",
+      "lang": {
+        "en": "Oman"
+      }
+    },
+    {
+      "iso2": "PK",
+      "iso3": "PAK",
+      "c": "586",
+      "lang": {
+        "en": "Pakistan"
+      }
+    },
+    {
+      "iso2": "PA",
+      "iso3": "PAN",
+      "c": "591",
+      "lang": {
+        "en": "Panama"
+      }
+    },
+    {
+      "iso2": "PG",
+      "iso3": "PNG",
+      "c": "598",
+      "lang": {
+        "en": "Papua New Guinea"
+      }
+    },
+    {
+      "iso2": "PY",
+      "iso3": "PRY",
+      "c": "600",
+      "lang": {
+        "en": "Paraguay"
+      }
+    },
+    {
+      "iso2": "PE",
+      "iso3": "PER",
+      "c": "604",
+      "lang": {
+        "en": "Peru"
+      }
+    },
+    {
+      "iso2": "PH",
+      "iso3": "PHL",
+      "c": "608",
+      "lang": {
+        "en": "Philippines"
+      }
+    },
+    {
+      "iso2": "PL",
+      "iso3": "POL",
+      "c": "616",
+      "lang": {
+        "en": "Poland"
+      }
+    },
+    {
+      "iso2": "PT",
+      "iso3": "PRT",
+      "c": "620",
+      "lang": {
+        "en": "Portugal"
+      }
+    },
+    {
+      "iso2": "PR",
+      "iso3": "PRI",
+      "c": "630",
+      "lang": {
+        "en": "Puerto Rico"
+      }
+    },
+    {
+      "iso2": "QA",
+      "iso3": "QAT",
+      "c": "634",
+      "lang": {
+        "en": "Qatar"
+      }
+    },
+    {
+      "iso2": "KR",
+      "iso3": "KOR",
+      "c": "410",
+      "lang": {
+        "en": "Republic of Korea"
+      }
+    },
+    {
+      "iso2": "MD",
+      "iso3": "MDA",
+      "c": "498",
+      "lang": {
+        "en": "Republic of Moldova"
+      }
+    },
+    {
+      "iso2": "RO",
+      "iso3": "ROU",
+      "c": "642",
+      "lang": {
+        "en": "Romania"
+      }
+    },
+    {
+      "iso2": "RU",
+      "iso3": "RUS",
+      "c": "643",
+      "lang": {
+        "en": "Russian Federation"
+      }
+    },
+    {
+      "iso2": "RW",
+      "iso3": "RWA",
+      "c": "646",
+      "lang": {
+        "en": "Rwanda"
+      }
+    },
+    {
+      "iso2": "LC",
+      "iso3": "LCA",
+      "c": "662",
+      "lang": {
+        "en": "Saint Lucia"
+      }
+    },
+    {
+      "iso2": "SA",
+      "iso3": "SAU",
+      "c": "682",
+      "lang": {
+        "en": "Saudi Arabia"
+      }
+    },
+    {
+      "iso2": "SN",
+      "iso3": "SEN",
+      "c": "686",
+      "lang": {
+        "en": "Senegal"
+      }
+    },
+    {
+      "iso2": "RS",
+      "iso3": "SRB",
+      "c": "688",
+      "lang": {
+        "en": "Serbia"
+      }
+    },
+    {
+      "iso2": null,
+      "iso3": null,
+      "c": "891",
+      "lang": {
+        "en": "Serbia and Montenegro"
+      }
+    },
+    {
+      "iso2": "SL",
+      "iso3": "SLE",
+      "c": "694",
+      "lang": {
+        "en": "Sierra Leone"
+      }
+    },
+    {
+      "iso2": "SG",
+      "iso3": "SGP",
+      "c": "702",
+      "lang": {
+        "en": "Singapore"
+      }
+    },
+    {
+      "iso2": "SK",
+      "iso3": "SVK",
+      "c": "703",
+      "lang": {
+        "en": "Slovakia"
+      }
+    },
+    {
+      "iso2": "SI",
+      "iso3": "SVN",
+      "c": "705",
+      "lang": {
+        "en": "Slovenia"
+      }
+    },
+    {
+      "iso2": "SB",
+      "iso3": "SLB",
+      "c": "090",
+      "lang": {
+        "en": "Solomon Islands"
+      }
+    },
+    {
+      "iso2": "SO",
+      "iso3": "SOM",
+      "c": "706",
+      "lang": {
+        "en": "Somalia"
+      }
+    },
+    {
+      "iso2": "ZA",
+      "iso3": "ZAF",
+      "c": "710",
+      "lang": {
+        "en": "South Africa"
+      }
+    },
+    {
+      "iso2": "ES",
+      "iso3": "ESP",
+      "c": "724",
+      "lang": {
+        "en": "Spain"
+      }
+    },
+    {
+      "iso2": "LK",
+      "iso3": "LKA",
+      "c": "144",
+      "lang": {
+        "en": "Sri Lanka"
+      }
+    },
+    {
+      "iso2": "PS",
+      "iso3": "PSE",
+      "c": "275",
+      "lang": {
+        "en": "State of Palestine"
+      }
+    },
+    {
+      "currency": "Roubles",
+      "iso2": "SR",
+      "iso3": "SUR",
+      "c": "740",
+      "lang": {
+        "en": "Suriname"
+      }
+    },
+    {
+      "iso2": "SE",
+      "iso3": "SWE",
+      "c": "752",
+      "lang": {
+        "en": "Sweden"
+      }
+    },
+    {
+      "iso2": "CH",
+      "iso3": "CHE",
+      "c": "756",
+      "lang": {
+        "en": "Switzerland"
+      }
+    },
+    {
+      "iso2": "SY",
+      "iso3": "SYR",
+      "c": "760",
+      "lang": {
+        "en": "Syrian Arab Republic"
+      }
+    },
+    {
+      "iso2": "TJ",
+      "iso3": "TJK",
+      "c": "762",
+      "lang": {
+        "en": "Tajikistan"
+      }
+    },
+    {
+      "iso2": "TH",
+      "iso3": "THA",
+      "c": "764",
+      "lang": {
+        "en": "Thailand"
+      }
+    },
+    {
+      "iso2": "TG",
+      "iso3": "TGO",
+      "c": "768",
+      "lang": {
+        "en": "Togo"
+      }
+    },
+    {
+      "iso2": "TO",
+      "iso3": "TON",
+      "c": "776",
+      "lang": {
+        "en": "Tonga"
+      }
+    },
+    {
+      "iso2": "TT",
+      "iso3": "TTO",
+      "c": "780",
+      "lang": {
+        "en": "Trinidad and Tobago"
+      }
+    },
+    {
+      "iso2": "TN",
+      "iso3": "TUN",
+      "c": "788",
+      "lang": {
+        "en": "Tunisia"
+      }
+    },
+    {
+      "iso2": "TR",
+      "iso3": "TUR",
+      "c": "792",
+      "lang": {
+        "en": "Türkiye"
+      }
+    },
+    {
+      "iso2": "TM",
+      "iso3": "TKM",
+      "c": "795",
+      "lang": {
+        "en": "Turkmenistan"
+      }
+    },
+    {
+      "iso2": "UG",
+      "iso3": "UGA",
+      "c": "800",
+      "lang": {
+        "en": "Uganda"
+      }
+    },
+    {
+      "iso2": "UA",
+      "iso3": "UKR",
+      "c": "804",
+      "lang": {
+        "en": "Ukraine"
+      }
+    },
+    {
+      "iso2": "AE",
+      "iso3": "ARE",
+      "c": "784",
+      "lang": {
+        "en": "United Arab Emirates"
+      }
+    },
+    {
+      "iso2": "GB",
+      "iso3": "GBR",
+      "c": "826",
+      "lang": {
+        "en": "United Kingdom"
+      }
+    },
+    {
+      "iso2": "TZ",
+      "iso3": "TZA",
+      "c": "834",
+      "lang": {
+        "en": "United Republic of Tanzania"
+      }
+    },
+    {
+      "iso2": "US",
+      "iso3": "USA",
+      "c": "840",
+      "lang": {
+        "en": "United States of America"
+      }
+    },
+    {
+      "iso2": "UY",
+      "iso3": "URY",
+      "c": "858",
+      "lang": {
+        "en": "Uruguay"
+      }
+    },
+    {
+      "iso2": null,
+      "iso3": null,
+      "c": "810",
+      "lang": {
+        "en": "USSR"
+      }
+    },
+    {
+      "iso2": "UZ",
+      "iso3": "UZB",
+      "c": "860",
+      "lang": {
+        "en": "Uzbekistan"
+      }
+    },
+    {
+      "iso2": "VE",
+      "iso3": "VEN",
+      "c": "862",
+      "lang": {
+        "en": "Venezuela (Bolivarian Republic of)"
+      }
+    },
+    {
+      "iso2": "VN",
+      "iso3": "VNM",
+      "c": "704",
+      "lang": {
+        "en": "Viet Nam"
+      }
+    },
+    {
+      "iso2": "YE",
+      "iso3": "YEM",
+      "c": "887",
+      "lang": {
+        "en": "Yemen"
+      }
+    },
+    {
+      "iso2": null,
+      "iso3": null,
+      "c": "890",
+      "lang": {
+        "en": "Yugoslavia"
+      }
+    },
+    {
+      "iso2": "ZM",
+      "iso3": "ZMB",
+      "c": "894",
+      "lang": {
+        "en": "Zambia"
+      }
+    },
+    {
+      "iso2": "ZW",
+      "iso3": "ZWE",
+      "c": "716",
+      "lang": {
+        "en": "Zimbabwe"
+      }
+    }
+  ],
+  "groups": [],
+  "variables": [
+    {
+      "c": "01",
+      "lang": {
+        "en": "Establishments"
+      },
+      "type": "N"
+    },
+    {
+      "c": "04",
+      "lang": {
+        "en": "Employees"
+      },
+      "type": "N"
+    },
+    {
+      "c": "05",
+      "lang": {
+        "en": "Wages and salaries"
+      },
+      "type": "M"
+    },
+    {
+      "c": "14",
+      "lang": {
+        "en": "Output"
+      },
+      "type": "M"
+    },
+    {
+      "c": "20",
+      "lang": {
+        "en": "Value added"
+      },
+      "type": "M"
+    },
+    {
+      "c": "21",
+      "lang": {
+        "en": "Gross fixed capital formation"
+      },
+      "type": "M"
+    },
+    {
+      "c": "31",
+      "lang": {
+        "en": "Female employees"
+      },
+      "type": "N"
+    }
+  ],
+  "periods": [
+    "1963",
+    "1964",
+    "1965",
+    "1966",
+    "1967",
+    "1968",
+    "1969",
+    "1970",
+    "1971",
+    "1972",
+    "1973",
+    "1974",
+    "1975",
+    "1976",
+    "1977",
+    "1978",
+    "1979",
+    "1980",
+    "1981",
+    "1982",
+    "1983",
+    "1984",
+    "1985",
+    "1986",
+    "1987",
+    "1988",
+    "1989",
+    "1990",
+    "1991",
+    "1992",
+    "1993",
+    "1994",
+    "1995",
+    "1996",
+    "1997",
+    "1998",
+    "1999",
+    "2000",
+    "2001",
+    "2002",
+    "2003",
+    "2004",
+    "2005",
+    "2006",
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012",
+    "2013",
+    "2014",
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024"
+  ],
+  "activities": [
+    {
+      "c": "C",
+      "lang": {
+        "en": "Total mining and quarrying"
+      }
+    },
+    {
+      "c": "10",
+      "lang": {
+        "en": "Mining of coal and lignite; extraction of peat"
+      }
+    },
+    {
+      "c": "101",
+      "lang": {
+        "en": "Mining and agglomeration of hard coal"
+      }
+    },
+    {
+      "c": "102",
+      "lang": {
+        "en": "Mining and agglomeration of lignite"
+      }
+    },
+    {
+      "c": "103",
+      "lang": {
+        "en": "Extraction and agglomeration of peat"
+      }
+    },
+    {
+      "c": "11",
+      "lang": {
+        "en": "Extraction of crude oil and natural gas, etc."
+      }
+    },
+    {
+      "c": "111",
+      "lang": {
+        "en": "Extraction of crude oil and natural gas"
+      }
+    },
+    {
+      "c": "112",
+      "lang": {
+        "en": "Oil, gas service activities"
+      }
+    },
+    {
+      "c": "12",
+      "lang": {
+        "en": "Mining of uranium and thorium ores"
+      }
+    },
+    {
+      "c": "120",
+      "lang": {
+        "en": "Mining of uranium and thorium ores"
+      }
+    },
+    {
+      "c": "13",
+      "lang": {
+        "en": "Mining of metal ores"
+      }
+    },
+    {
+      "c": "131",
+      "lang": {
+        "en": "Iron ores"
+      }
+    },
+    {
+      "c": "132",
+      "lang": {
+        "en": "Non-ferrous metal ores,excl.uranium,thorium"
+      }
+    },
+    {
+      "c": "14",
+      "lang": {
+        "en": "Other mining and quarrying"
+      }
+    },
+    {
+      "c": "141",
+      "lang": {
+        "en": "Quarrying of stone, sand and clay"
+      }
+    },
+    {
+      "c": "142",
+      "lang": {
+        "en": "Mining and quarrying n.e.c."
+      }
+    },
+    {
+      "c": "D",
+      "lang": {
+        "en": "Total manufacturing"
+      }
+    },
+    {
+      "c": "15",
+      "lang": {
+        "en": "Food and beverages"
+      }
+    },
+    {
+      "c": "151",
+      "lang": {
+        "en": "Processed meat,fish,fruit,vegetables,fats"
+      }
+    },
+    {
+      "c": "1511",
+      "lang": {
+        "en": "Processing/preserving of meat"
+      }
+    },
+    {
+      "c": "1512",
+      "lang": {
+        "en": "Processing/preserving of fish"
+      }
+    },
+    {
+      "c": "1513",
+      "lang": {
+        "en": "Processing/preserving of fruit & vegetables"
+      }
+    },
+    {
+      "c": "1514",
+      "lang": {
+        "en": "Vegetable and animal oils and fats"
+      }
+    },
+    {
+      "c": "152",
+      "lang": {
+        "en": "Dairy products"
+      }
+    },
+    {
+      "c": "1520",
+      "lang": {
+        "en": "Dairy products"
+      }
+    },
+    {
+      "c": "153",
+      "lang": {
+        "en": "Grain mill products; starches; animal feeds"
+      }
+    },
+    {
+      "c": "1531",
+      "lang": {
+        "en": "Grain mill products"
+      }
+    },
+    {
+      "c": "1532",
+      "lang": {
+        "en": "Starches and starch products"
+      }
+    },
+    {
+      "c": "1533",
+      "lang": {
+        "en": "Prepared animal feeds"
+      }
+    },
+    {
+      "c": "154",
+      "lang": {
+        "en": "Other food products"
+      }
+    },
+    {
+      "c": "1541",
+      "lang": {
+        "en": "Bakery products"
+      }
+    },
+    {
+      "c": "1542",
+      "lang": {
+        "en": "Sugar"
+      }
+    },
+    {
+      "c": "1543",
+      "lang": {
+        "en": "Cocoa, chocolate and sugar confectionery"
+      }
+    },
+    {
+      "c": "1544",
+      "lang": {
+        "en": "Macaroni, noodles & similar products"
+      }
+    },
+    {
+      "c": "1549",
+      "lang": {
+        "en": "Other food products n.e.c."
+      }
+    },
+    {
+      "c": "155",
+      "lang": {
+        "en": "Beverages"
+      }
+    },
+    {
+      "c": "1551",
+      "lang": {
+        "en": "Distilling, rectifying & blending of spirits"
+      }
+    },
+    {
+      "c": "1552",
+      "lang": {
+        "en": "Wines"
+      }
+    },
+    {
+      "c": "1553",
+      "lang": {
+        "en": "Malt liquors and malt"
+      }
+    },
+    {
+      "c": "1554",
+      "lang": {
+        "en": "Soft drinks; mineral waters"
+      }
+    },
+    {
+      "c": "16",
+      "lang": {
+        "en": "Tobacco products"
+      }
+    },
+    {
+      "c": "1600",
+      "lang": {
+        "en": "Tobacco products"
+      }
+    },
+    {
+      "c": "160",
+      "lang": {
+        "en": "Tobacco products"
+      }
+    },
+    {
+      "c": "17",
+      "lang": {
+        "en": "Textiles"
+      }
+    },
+    {
+      "c": "171",
+      "lang": {
+        "en": "Spinning, weaving and finishing of textiles"
+      }
+    },
+    {
+      "c": "1711",
+      "lang": {
+        "en": "Textile fibre preparation; textile weaving"
+      }
+    },
+    {
+      "c": "1712",
+      "lang": {
+        "en": "Finishing of textiles"
+      }
+    },
+    {
+      "c": "172",
+      "lang": {
+        "en": "Other textiles"
+      }
+    },
+    {
+      "c": "1721",
+      "lang": {
+        "en": "Made-up textile articles, except apparel"
+      }
+    },
+    {
+      "c": "1722",
+      "lang": {
+        "en": "Carpets and rugs"
+      }
+    },
+    {
+      "c": "1723",
+      "lang": {
+        "en": "Cordage, rope, twine and netting"
+      }
+    },
+    {
+      "c": "1729",
+      "lang": {
+        "en": "Other textiles n.e.c."
+      }
+    },
+    {
+      "c": "173",
+      "lang": {
+        "en": "Knitted and crocheted fabrics and articles"
+      }
+    },
+    {
+      "c": "1730",
+      "lang": {
+        "en": "Knitted and crocheted fabrics and articles"
+      }
+    },
+    {
+      "c": "18",
+      "lang": {
+        "en": "Wearing apparel, fur"
+      }
+    },
+    {
+      "c": "181",
+      "lang": {
+        "en": "Wearing apparel, except fur apparel"
+      }
+    },
+    {
+      "c": "1810",
+      "lang": {
+        "en": "Wearing apparel, except fur apparel"
+      }
+    },
+    {
+      "c": "182",
+      "lang": {
+        "en": "Dressing & dyeing of fur; processing of fur"
+      }
+    },
+    {
+      "c": "1820",
+      "lang": {
+        "en": "Dressing & dyeing of fur; processing of fur"
+      }
+    },
+    {
+      "c": "19",
+      "lang": {
+        "en": "Leather, leather products and footwear"
+      }
+    },
+    {
+      "c": "191",
+      "lang": {
+        "en": "Tanning, dressing and processing of leather"
+      }
+    },
+    {
+      "c": "1911",
+      "lang": {
+        "en": "Tanning and dressing of leather"
+      }
+    },
+    {
+      "c": "1912",
+      "lang": {
+        "en": "Luggage, handbags, etc.; saddlery & harness"
+      }
+    },
+    {
+      "c": "192",
+      "lang": {
+        "en": "Footwear"
+      }
+    },
+    {
+      "c": "1920",
+      "lang": {
+        "en": "Footwear"
+      }
+    },
+    {
+      "c": "20",
+      "lang": {
+        "en": "Wood products (excl. furniture)"
+      }
+    },
+    {
+      "c": "201",
+      "lang": {
+        "en": "Sawmilling and planing of wood"
+      }
+    },
+    {
+      "c": "2010",
+      "lang": {
+        "en": "Sawmilling and planing of wood"
+      }
+    },
+    {
+      "c": "202",
+      "lang": {
+        "en": "Products of wood, cork, straw, etc."
+      }
+    },
+    {
+      "c": "2021",
+      "lang": {
+        "en": "Veneer sheets, plywood, particle board, etc."
+      }
+    },
+    {
+      "c": "2022",
+      "lang": {
+        "en": "Builders' carpentry and joinery"
+      }
+    },
+    {
+      "c": "2023",
+      "lang": {
+        "en": "Wooden containers"
+      }
+    },
+    {
+      "c": "2029",
+      "lang": {
+        "en": "Other wood products; articles of cork/straw"
+      }
+    },
+    {
+      "c": "21",
+      "lang": {
+        "en": "Paper and paper products"
+      }
+    },
+    {
+      "c": "2101",
+      "lang": {
+        "en": "Pulp, paper and paperboard"
+      }
+    },
+    {
+      "c": "210",
+      "lang": {
+        "en": "Paper and paper products"
+      }
+    },
+    {
+      "c": "2102",
+      "lang": {
+        "en": "Corrugated paper and paperboard"
+      }
+    },
+    {
+      "c": "2109",
+      "lang": {
+        "en": "Other articles of paper and paperboard"
+      }
+    },
+    {
+      "c": "22",
+      "lang": {
+        "en": "Printing and publishing"
+      }
+    },
+    {
+      "c": "221",
+      "lang": {
+        "en": "Publishing"
+      }
+    },
+    {
+      "c": "2211",
+      "lang": {
+        "en": "Publishing of books and other publications"
+      }
+    },
+    {
+      "c": "2212",
+      "lang": {
+        "en": "Publishing of newspapers, journals, etc."
+      }
+    },
+    {
+      "c": "2213",
+      "lang": {
+        "en": "Publishing of recorded media"
+      }
+    },
+    {
+      "c": "2219",
+      "lang": {
+        "en": "Other publishing"
+      }
+    },
+    {
+      "c": "222",
+      "lang": {
+        "en": "Printing and related service activities"
+      }
+    },
+    {
+      "c": "2221",
+      "lang": {
+        "en": "Printing"
+      }
+    },
+    {
+      "c": "2222",
+      "lang": {
+        "en": "Service activities related to printing"
+      }
+    },
+    {
+      "c": "223",
+      "lang": {
+        "en": "Reproduction of recorded media"
+      }
+    },
+    {
+      "c": "2230",
+      "lang": {
+        "en": "Reproduction of recorded media"
+      }
+    },
+    {
+      "c": "23",
+      "lang": {
+        "en": "Coke,refined petroleum products,nuclear fuel"
+      }
+    },
+    {
+      "c": "231",
+      "lang": {
+        "en": "Coke oven products"
+      }
+    },
+    {
+      "c": "2310",
+      "lang": {
+        "en": "Coke oven products"
+      }
+    },
+    {
+      "c": "232",
+      "lang": {
+        "en": "Refined petroleum products"
+      }
+    },
+    {
+      "c": "2320",
+      "lang": {
+        "en": "Refined petroleum products"
+      }
+    },
+    {
+      "c": "233",
+      "lang": {
+        "en": "Processing of nuclear fuel"
+      }
+    },
+    {
+      "c": "2330",
+      "lang": {
+        "en": "Processing of nuclear fuel"
+      }
+    },
+    {
+      "c": "24",
+      "lang": {
+        "en": "Chemicals and chemical products"
+      }
+    },
+    {
+      "c": "241",
+      "lang": {
+        "en": "Basic chemicals"
+      }
+    },
+    {
+      "c": "2411",
+      "lang": {
+        "en": "Basic chemicals, except fertilizers"
+      }
+    },
+    {
+      "c": "2412",
+      "lang": {
+        "en": "Fertilizers and nitrogen compounds"
+      }
+    },
+    {
+      "c": "2413",
+      "lang": {
+        "en": "Plastics in primary forms; synthetic rubber"
+      }
+    },
+    {
+      "c": "242",
+      "lang": {
+        "en": "Other chemicals"
+      }
+    },
+    {
+      "c": "2421",
+      "lang": {
+        "en": "Pesticides and other agro-chemical products"
+      }
+    },
+    {
+      "c": "2422",
+      "lang": {
+        "en": "Paints, varnishes, printing ink and mastics"
+      }
+    },
+    {
+      "c": "2423",
+      "lang": {
+        "en": "Pharmaceuticals, medicinal chemicals, etc."
+      }
+    },
+    {
+      "c": "2424",
+      "lang": {
+        "en": "Soap, cleaning & cosmetic preparations"
+      }
+    },
+    {
+      "c": "2429",
+      "lang": {
+        "en": "Other chemical products n.e.c."
+      }
+    },
+    {
+      "c": "243",
+      "lang": {
+        "en": "Man-made fibres"
+      }
+    },
+    {
+      "c": "2430",
+      "lang": {
+        "en": "Man-made fibres"
+      }
+    },
+    {
+      "c": "25",
+      "lang": {
+        "en": "Rubber and plastics products"
+      }
+    },
+    {
+      "c": "251",
+      "lang": {
+        "en": "Rubber products"
+      }
+    },
+    {
+      "c": "2511",
+      "lang": {
+        "en": "Rubber tyres and tubes"
+      }
+    },
+    {
+      "c": "2519",
+      "lang": {
+        "en": "Other rubber products"
+      }
+    },
+    {
+      "c": "252",
+      "lang": {
+        "en": "Plastic products"
+      }
+    },
+    {
+      "c": "2520",
+      "lang": {
+        "en": "Plastic products"
+      }
+    },
+    {
+      "c": "26",
+      "lang": {
+        "en": "Non-metallic mineral products"
+      }
+    },
+    {
+      "c": "261",
+      "lang": {
+        "en": "Glass and glass products"
+      }
+    },
+    {
+      "c": "2610",
+      "lang": {
+        "en": "Glass and glass products"
+      }
+    },
+    {
+      "c": "269",
+      "lang": {
+        "en": "Non-metallic mineral products n.e.c."
+      }
+    },
+    {
+      "c": "2691",
+      "lang": {
+        "en": "Pottery, china and earthenware"
+      }
+    },
+    {
+      "c": "2692",
+      "lang": {
+        "en": "Refractory ceramic products"
+      }
+    },
+    {
+      "c": "2693",
+      "lang": {
+        "en": "Struct.non-refractory clay; ceramic products"
+      }
+    },
+    {
+      "c": "2694",
+      "lang": {
+        "en": "Cement, lime and plaster"
+      }
+    },
+    {
+      "c": "2695",
+      "lang": {
+        "en": "Articles of concrete, cement and plaster"
+      }
+    },
+    {
+      "c": "2696",
+      "lang": {
+        "en": "Cutting, shaping & finishing of stone"
+      }
+    },
+    {
+      "c": "2699",
+      "lang": {
+        "en": "Other non-metallic mineral products n.e.c."
+      }
+    },
+    {
+      "c": "27",
+      "lang": {
+        "en": "Basic metals"
+      }
+    },
+    {
+      "c": "271",
+      "lang": {
+        "en": "Basic iron and steel"
+      }
+    },
+    {
+      "c": "2710",
+      "lang": {
+        "en": "Basic iron and steel"
+      }
+    },
+    {
+      "c": "272",
+      "lang": {
+        "en": "Basic precious and non-ferrous metals"
+      }
+    },
+    {
+      "c": "2720",
+      "lang": {
+        "en": "Basic precious and non-ferrous metals"
+      }
+    },
+    {
+      "c": "273",
+      "lang": {
+        "en": "Casting of metals"
+      }
+    },
+    {
+      "c": "2731",
+      "lang": {
+        "en": "Casting of iron and steel"
+      }
+    },
+    {
+      "c": "2732",
+      "lang": {
+        "en": "Casting of non-ferrous metals"
+      }
+    },
+    {
+      "c": "28",
+      "lang": {
+        "en": "Fabricated metal products"
+      }
+    },
+    {
+      "c": "281",
+      "lang": {
+        "en": "Struct.metal products;tanks;steam generators"
+      }
+    },
+    {
+      "c": "2811",
+      "lang": {
+        "en": "Structural metal products"
+      }
+    },
+    {
+      "c": "2812",
+      "lang": {
+        "en": "Tanks, reservoirs and containers of metal"
+      }
+    },
+    {
+      "c": "2813",
+      "lang": {
+        "en": "Steam generators"
+      }
+    },
+    {
+      "c": "289",
+      "lang": {
+        "en": "Other metal products; metal working services"
+      }
+    },
+    {
+      "c": "2891",
+      "lang": {
+        "en": "Metal forging/pressing/stamping/roll-forming"
+      }
+    },
+    {
+      "c": "2892",
+      "lang": {
+        "en": "Treatment & coating of metals"
+      }
+    },
+    {
+      "c": "2893",
+      "lang": {
+        "en": "Cutlery, hand tools and general hardware"
+      }
+    },
+    {
+      "c": "2899",
+      "lang": {
+        "en": "Other fabricated metal products n.e.c."
+      }
+    },
+    {
+      "c": "29",
+      "lang": {
+        "en": "Machinery and equipment n.e.c."
+      }
+    },
+    {
+      "c": "291",
+      "lang": {
+        "en": "General purpose machinery"
+      }
+    },
+    {
+      "c": "2911",
+      "lang": {
+        "en": "Engines & turbines (not for transport equipment)"
+      }
+    },
+    {
+      "c": "2912",
+      "lang": {
+        "en": "Pumps, compressors, taps and valves"
+      }
+    },
+    {
+      "c": "2913",
+      "lang": {
+        "en": "Bearings, gears, gearing & driving elements"
+      }
+    },
+    {
+      "c": "2914",
+      "lang": {
+        "en": "Ovens, furnaces and furnace burners"
+      }
+    },
+    {
+      "c": "2915",
+      "lang": {
+        "en": "Lifting and handling equipment"
+      }
+    },
+    {
+      "c": "2919",
+      "lang": {
+        "en": "Other general purpose machinery"
+      }
+    },
+    {
+      "c": "292",
+      "lang": {
+        "en": "Special purpose machinery"
+      }
+    },
+    {
+      "c": "2921",
+      "lang": {
+        "en": "Agricultural and forestry machinery"
+      }
+    },
+    {
+      "c": "2922",
+      "lang": {
+        "en": "Machine tools"
+      }
+    },
+    {
+      "c": "2923",
+      "lang": {
+        "en": "Machinery for metallurgy"
+      }
+    },
+    {
+      "c": "2924",
+      "lang": {
+        "en": "Machinery for mining & construction"
+      }
+    },
+    {
+      "c": "2925",
+      "lang": {
+        "en": "Food/beverage/tobacco processing machinery"
+      }
+    },
+    {
+      "c": "2926",
+      "lang": {
+        "en": "Machinery for textile, apparel and leather"
+      }
+    },
+    {
+      "c": "2927",
+      "lang": {
+        "en": "Weapons and ammunition"
+      }
+    },
+    {
+      "c": "2929",
+      "lang": {
+        "en": "Other special purpose machinery"
+      }
+    },
+    {
+      "c": "293",
+      "lang": {
+        "en": "Domestic appliances n.e.c."
+      }
+    },
+    {
+      "c": "2930",
+      "lang": {
+        "en": "Domestic appliances n.e.c."
+      }
+    },
+    {
+      "c": "30",
+      "lang": {
+        "en": "Office, accounting and computing machinery"
+      }
+    },
+    {
+      "c": "300",
+      "lang": {
+        "en": "Office, accounting and computing machinery"
+      }
+    },
+    {
+      "c": "3000",
+      "lang": {
+        "en": "Office, accounting and computing machinery"
+      }
+    },
+    {
+      "c": "31",
+      "lang": {
+        "en": "Electrical machinery and apparatus"
+      }
+    },
+    {
+      "c": "311",
+      "lang": {
+        "en": "Electric motors, generators and transformers"
+      }
+    },
+    {
+      "c": "3110",
+      "lang": {
+        "en": "Electric motors, generators and transformers"
+      }
+    },
+    {
+      "c": "312",
+      "lang": {
+        "en": "Electricity distribution & control apparatus"
+      }
+    },
+    {
+      "c": "3120",
+      "lang": {
+        "en": "Electricity distribution & control apparatus"
+      }
+    },
+    {
+      "c": "313",
+      "lang": {
+        "en": "Insulated wire and cable"
+      }
+    },
+    {
+      "c": "3130",
+      "lang": {
+        "en": "Insulated wire and cable"
+      }
+    },
+    {
+      "c": "314",
+      "lang": {
+        "en": "Accumulators, primary cells and batteries"
+      }
+    },
+    {
+      "c": "3140",
+      "lang": {
+        "en": "Accumulators, primary cells and batteries"
+      }
+    },
+    {
+      "c": "315",
+      "lang": {
+        "en": "Lighting equipment and electric lamps"
+      }
+    },
+    {
+      "c": "3150",
+      "lang": {
+        "en": "Lighting equipment and electric lamps"
+      }
+    },
+    {
+      "c": "319",
+      "lang": {
+        "en": "Other electrical equipment n.e.c."
+      }
+    },
+    {
+      "c": "3190",
+      "lang": {
+        "en": "Other electrical equipment n.e.c."
+      }
+    },
+    {
+      "c": "32",
+      "lang": {
+        "en": "Radio,television and communication equipment"
+      }
+    },
+    {
+      "c": "321",
+      "lang": {
+        "en": "Electronic valves, tubes, etc."
+      }
+    },
+    {
+      "c": "3210",
+      "lang": {
+        "en": "Electronic valves, tubes, etc."
+      }
+    },
+    {
+      "c": "322",
+      "lang": {
+        "en": "TV/radio transmitters; line comm. apparatus"
+      }
+    },
+    {
+      "c": "3220",
+      "lang": {
+        "en": "TV/radio transmitters; line comm. apparatus"
+      }
+    },
+    {
+      "c": "323",
+      "lang": {
+        "en": "TV and radio receivers and associated goods"
+      }
+    },
+    {
+      "c": "3230",
+      "lang": {
+        "en": "TV and radio receivers and associated goods"
+      }
+    },
+    {
+      "c": "33",
+      "lang": {
+        "en": "Medical, precision and optical instruments"
+      }
+    },
+    {
+      "c": "331",
+      "lang": {
+        "en": "Medical, measuring, testing appliances, etc."
+      }
+    },
+    {
+      "c": "3311",
+      "lang": {
+        "en": "Medical, surgical and orthopaedic equipment"
+      }
+    },
+    {
+      "c": "3312",
+      "lang": {
+        "en": "Measuring/testing/navigating appliances,etc."
+      }
+    },
+    {
+      "c": "3313",
+      "lang": {
+        "en": "Industrial process control equipment"
+      }
+    },
+    {
+      "c": "332",
+      "lang": {
+        "en": "Optical instruments & photographic equipment"
+      }
+    },
+    {
+      "c": "3320",
+      "lang": {
+        "en": "Optical instruments & photographic equipment"
+      }
+    },
+    {
+      "c": "333",
+      "lang": {
+        "en": "Watches and clocks"
+      }
+    },
+    {
+      "c": "3330",
+      "lang": {
+        "en": "Watches and clocks"
+      }
+    },
+    {
+      "c": "34",
+      "lang": {
+        "en": "Motor vehicles, trailers, semi-trailers"
+      }
+    },
+    {
+      "c": "341",
+      "lang": {
+        "en": "Motor vehicles"
+      }
+    },
+    {
+      "c": "3410",
+      "lang": {
+        "en": "Motor vehicles"
+      }
+    },
+    {
+      "c": "342",
+      "lang": {
+        "en": "Automobile bodies, trailers & semi-trailers"
+      }
+    },
+    {
+      "c": "3420",
+      "lang": {
+        "en": "Automobile bodies, trailers & semi-trailers"
+      }
+    },
+    {
+      "c": "343",
+      "lang": {
+        "en": "Parts/accessories for automobiles"
+      }
+    },
+    {
+      "c": "3430",
+      "lang": {
+        "en": "Parts/accessories for automobiles"
+      }
+    },
+    {
+      "c": "35",
+      "lang": {
+        "en": "Other transport equipment"
+      }
+    },
+    {
+      "c": "351",
+      "lang": {
+        "en": "Building and repairing of ships and boats"
+      }
+    },
+    {
+      "c": "3511",
+      "lang": {
+        "en": "Building and repairing of ships"
+      }
+    },
+    {
+      "c": "3512",
+      "lang": {
+        "en": "Building/repairing of pleasure/sport. boats"
+      }
+    },
+    {
+      "c": "352",
+      "lang": {
+        "en": "Railway/tramway locomotives & rolling stock"
+      }
+    },
+    {
+      "c": "3520",
+      "lang": {
+        "en": "Railway/tramway locomotives & rolling stock"
+      }
+    },
+    {
+      "c": "353",
+      "lang": {
+        "en": "Aircraft and spacecraft"
+      }
+    },
+    {
+      "c": "3530",
+      "lang": {
+        "en": "Aircraft and spacecraft"
+      }
+    },
+    {
+      "c": "359",
+      "lang": {
+        "en": "Transport equipment n.e.c."
+      }
+    },
+    {
+      "c": "3591",
+      "lang": {
+        "en": "Motorcycles"
+      }
+    },
+    {
+      "c": "3592",
+      "lang": {
+        "en": "Bicycles and invalid carriages"
+      }
+    },
+    {
+      "c": "3599",
+      "lang": {
+        "en": "Other transport equipment n.e.c."
+      }
+    },
+    {
+      "c": "36",
+      "lang": {
+        "en": "Furniture; manufacturing n.e.c."
+      }
+    },
+    {
+      "c": "361",
+      "lang": {
+        "en": "Furniture"
+      }
+    },
+    {
+      "c": "3610",
+      "lang": {
+        "en": "Furniture"
+      }
+    },
+    {
+      "c": "369",
+      "lang": {
+        "en": "Manufacturing n.e.c."
+      }
+    },
+    {
+      "c": "3691",
+      "lang": {
+        "en": "Jewellery and related articles"
+      }
+    },
+    {
+      "c": "3692",
+      "lang": {
+        "en": "Musical instruments"
+      }
+    },
+    {
+      "c": "3693",
+      "lang": {
+        "en": "Sports goods"
+      }
+    },
+    {
+      "c": "3694",
+      "lang": {
+        "en": "Games and toys"
+      }
+    },
+    {
+      "c": "3699",
+      "lang": {
+        "en": "Other manufacturing n.e.c."
+      }
+    },
+    {
+      "c": "37",
+      "lang": {
+        "en": "Recycling"
+      }
+    },
+    {
+      "c": "371",
+      "lang": {
+        "en": "Recycling of metal waste and scrap"
+      }
+    },
+    {
+      "c": "3710",
+      "lang": {
+        "en": "Recycling of metal waste and scrap"
+      }
+    },
+    {
+      "c": "372",
+      "lang": {
+        "en": "Recycling of non-metal waste and scrap"
+      }
+    },
+    {
+      "c": "3720",
+      "lang": {
+        "en": "Recycling of non-metal waste and scrap"
+      }
+    },
+    {
+      "c": "E",
+      "lang": {
+        "en": "Total electricity, gas and water supply"
+      }
+    },
+    {
+      "c": "40",
+      "lang": {
+        "en": "Electricity, gas, steam and hot water supply"
+      }
+    },
+    {
+      "c": "401",
+      "lang": {
+        "en": "Electricity production, collection, distribution"
+      }
+    },
+    {
+      "c": "402",
+      "lang": {
+        "en": "Gas production and distribution"
+      }
+    },
+    {
+      "c": "403",
+      "lang": {
+        "en": "Steam and hot water supply"
+      }
+    },
+    {
+      "c": "41",
+      "lang": {
+        "en": "Water collection, purification, distribution"
+      }
+    },
+    {
+      "c": "410",
+      "lang": {
+        "en": "Water collection, purification, distribution"
+      }
+    }
+  ],
+  "unitList": [],
+  "in_local_currency": true
+}

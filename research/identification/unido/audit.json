@@ -1,0 +1,82 @@
+[
+  {
+    "dataset": "INDSTAT/3",
+    "status": "ok",
+    "sha256": "3b584bdd609e18c3a9215b23a86f3e1855e770aed039374f9e4018adf40529ea",
+    "keys": [
+      "id",
+      "name",
+      "location",
+      "production_year",
+      "dat_ins",
+      "units",
+      "countries",
+      "groups",
+      "variables",
+      "periods",
+      "activities",
+      "unitList",
+      "in_local_currency"
+    ]
+  },
+  {
+    "dataset": "INDSTAT/4",
+    "status": "ok",
+    "sha256": "002dc5950061acba916b1edcb0e4a46dc5256575c75837baf66f59248beafc35",
+    "keys": [
+      "id",
+      "name",
+      "location",
+      "production_year",
+      "dat_ins",
+      "units",
+      "countries",
+      "groups",
+      "variables",
+      "periods",
+      "activities",
+      "unitList",
+      "in_local_currency"
+    ]
+  },
+  {
+    "dataset": "IDSB/4",
+    "status": "ok",
+    "sha256": "c16f89a4616846bbefc07026252789faaaf1ccb292a8edad25820d44b7e57a82",
+    "keys": [
+      "id",
+      "name",
+      "location",
+      "production_year",
+      "dat_ins",
+      "units",
+      "countries",
+      "groups",
+      "variables",
+      "periods",
+      "activities",
+      "unitList",
+      "in_local_currency"
+    ]
+  },
+  {
+    "dataset": "IIP",
+    "status": "ok",
+    "sha256": "917f8d59943498637d49fbe06f02ba2dccb778db3997c974fc7e0f5263a47627",
+    "keys": [
+      "id",
+      "name",
+      "location",
+      "production_year",
+      "dat_ins",
+      "units",
+      "countries",
+      "groups",
+      "variables",
+      "periods",
+      "activities",
+      "unitList",
+      "in_local_currency"
+    ]
+  }
+]

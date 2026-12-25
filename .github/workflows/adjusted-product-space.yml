@@ -1,0 +1,74 @@
+name: Intermediation adjusted diversification validation
+on:
+  push:
+    paths: ['.github/workflows/adjusted-product-space.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy==1.26.4 pandas==2.2.3 scipy==1.13.1 scikit-learn==1.5.2
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,pathlib
+          from sklearn.linear_model import LogisticRegression
+          from sklearn.metrics import roc_auc_score,brier_score_loss,log_loss,average_precision_score
+          p=pathlib.Path('research/identification');o=p/'adjusted_product_space';o.mkdir(exist_ok=True)
+          d=pd.read_csv(p/'product_space/panel.csv.gz',dtype={'hs2':str});d.hs2=d.hs2.str.zfill(2)
+          ov=pd.read_csv(p/'intermediation/product_overlap.csv.gz',dtype={'k':str});ov['hs2']=ov.k.str.zfill(6).str[:2]
+          ov=ov.groupby(['country','year','hs2']).overlap.sum()
+          countries=[51,268,498,688,807,398,417];data={}
+          for y in range(2010,2024):
+            a=pd.read_csv(p/'long_global'/f'network_{y}.csv.gz',dtype={'hs2':str});a.hs2=a.hs2.str.zfill(2)
+            data[y]=a.groupby(['exporter','hs2']).value_thousand_usd.sum().unstack(fill_value=0)
+          rows=[]
+          for y in range(2012,2022):
+            a=pd.concat([data[t].stack() for t in range(y-2,y+1)],axis=1).fillna(0).mean(axis=1).unstack(fill_value=0)
+            a=a.loc[a.sum(axis=1)>=100000,a.sum(axis=0)>=1000]
+            world=a.sum(axis=0)/a.to_numpy().sum()
+            rca=a.div(a.sum(axis=1),axis=0).div(world,axis=1)
+            M=(rca>=1).astype(float);B=M.drop(index=countries,errors='ignore').to_numpy();n=B.sum(axis=0)
+            den=np.maximum(n[:,None],n[None,:]);phi=np.divide(B.T@B,den,out=np.zeros_like(den),where=den>0);np.fill_diagonal(phi,0)
+            for c in countries:
+              if c not in a.index:continue
+              v=np.array([sum(ov.get((c,t,k),0) for t in range(y-2,y+1))/3 for k in a.columns])
+              x=a.loc[c].to_numpy();base=M.loc[c].to_numpy()
+              for discount in [.5,1.]:
+                adj=np.maximum(x-discount*v,0);r=adj/adj.sum()/world.to_numpy();m=(r>=1).astype(float)
+                density=np.divide(m@phi,phi.sum(axis=0),out=np.zeros(len(n)),where=phi.sum(axis=0)>0)
+                for j,k in enumerate(a.columns):
+                  rows.append(dict(year=y,country=c,hs2=k,discount=discount,adjusted_density=density[j],adjusted_rca=np.log1p(r[j]),adjusted_value=np.log1p(adj[j]),overlap_share=v[j]/x[j] if x[j]>0 else 0))
+          f=pd.DataFrame(rows);q=d.merge(f,on=['year','country','hs2'],validate='one_to_many');q.to_csv(o/'panel.csv.gz',index=False)
+          results=[]
+          for discount in [.5,1.]:
+            a=q[q.discount==discount]
+            for cutoff in [2017,2019,2021]:
+              train=a[a.year<=cutoff-3];test=a[a.year.between(cutoff,min(cutoff+1,2021))]
+              for outcome in ['entry','persistent']:
+                for model,cols in [('baseline',['log_rca','log_value','ubiquity']),('gross_network',['log_rca','log_value','ubiquity','density']),('adjusted_network',['log_rca','log_value','ubiquity','adjusted_density','adjusted_rca','adjusted_value','overlap_share'])]:
+                  fit=LogisticRegression(max_iter=2000).fit(train[cols],train[outcome])
+                  for group,b in [('all',test),('Armenia',test[test.country==51])]:
+                    if b[outcome].nunique()<2:continue
+                    pr=fit.predict_proba(b[cols])[:,1]
+                    results.append(dict(discount=discount,cutoff=cutoff,outcome=outcome,model=model,group=group,n=len(b),events=int(b[outcome].sum()),auc=roc_auc_score(b[outcome],pr),ap=average_precision_score(b[outcome],pr),brier=brier_score_loss(b[outcome],pr),logloss=log_loss(b[outcome],pr)))
+          pd.DataFrame(results).to_csv(o/'validation.csv',index=False)
+          (o/'DESIGN.md').write_text('Matched gross candidate universe; trailing three-year overlap discounts applied only to focal-country export baskets, fixed gross global reference and proximity excluding focal economies. Predicts gross future RCA, not domestic production. Strict training cutoff t-3 avoids outcome windows reaching test year. Overlap is a sensitivity proxy, not verified reexports. Compare baseline, gross network and adjusted features; adjusted model has more predictors. No causal inference.')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: adjusted-product-space
+          path: research/identification/adjusted_product_space/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/adjusted_product_space
+          git commit -m "Archive adjusted product space validation"
+          git pull --rebase origin main
+          git push origin HEAD:main

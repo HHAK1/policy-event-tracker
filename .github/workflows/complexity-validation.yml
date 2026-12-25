@@ -1,0 +1,103 @@
+name: Fixed complexity attribution and domestic validation
+on:
+  push:
+    paths: ['.github/workflows/complexity-validation.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pandas==2.2.3 numpy==1.26.4 scipy==1.13.1 statsmodels==0.14.4 requests
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,pathlib,requests,statsmodels.formula.api as smf,json
+          p=pathlib.Path('research/identification');o=p/'complexity_validation';o.mkdir(exist_ok=True)
+          pci=pd.read_csv(p/'complexity_sector/product_complexity.csv.gz',dtype={'hs2':str});pci.hs2=pci.hs2.str.zfill(2)
+          ref=pci[pci.year.between(2017,2019)].groupby('hs2').pci.agg(['mean','count']);ref=ref[ref['count']==3]['mean']
+          ov=pd.read_csv(p/'intermediation/product_overlap.csv.gz',dtype={'k':str});ov['hs2']=ov.k.str.zfill(6).str[:2];ov=ov.groupby(['country','year','hs2']).overlap.sum()
+          codes={51:'ARM',268:'GEO',498:'MDA',688:'SRB',807:'MKD',398:'KAZ',417:'KGZ'}
+          rows=[];att=[]
+          for y in range(2012,2024):
+            a=pd.read_csv(p/'long_global'/f'network_{y}.csv.gz',dtype={'hs2':str});a.hs2=a.hs2.str.zfill(2)
+            a=a[a.exporter.isin(codes)].groupby(['exporter','hs2']).value_thousand_usd.sum()
+            annual=pci[pci.year==y].set_index('hs2').pci
+            for c in codes:
+              raw=a.loc[c];x=raw.reindex(ref.index,fill_value=0);v=ov.loc[c,y].reindex(ref.index,fill_value=0)
+              for d in [0,.25,.5,.75,1]:
+                z=(x-d*v).clip(lower=0);w=x/x.sum();u=z/z.sum();g=(w-u)*ref
+                assert np.isclose(g.sum(),(w*ref).sum()-(u*ref).sum())
+                rows.append(dict(country=c,iso=codes[c],year=y,discount=d,gross=(w*ref).sum(),adjusted=(u*ref).sum(),gap=g.sum(),coverage=x.sum()/raw.sum(),overlap_share=v.sum()/x.sum(),exports=x.sum()))
+                for k in ref.index:att.append(dict(country=c,year=y,discount=d,hs2=k,gross_value=x[k],overlap=v[k],reference_pci=ref[k],contribution=g[k],gross_weight=w[k],adjusted_weight=u[k],annual_pci=annual.get(k,np.nan)))
+          d=pd.DataFrame(rows);d.to_csv(o/'fixed_scores.csv',index=False);pd.DataFrame(att).to_csv(o/'attribution.csv.gz',index=False)
+          # WDI annual domestic outcomes, with raw response and failure audit.
+          indicators={'manufacturing':'NV.IND.MANF.KD','manufacturing_share':'NV.IND.MANF.ZS','industry_employment':'SL.IND.EMPL.ZS','productivity':'SL.GDP.PCAP.EM.KD','industry_value_added':'NV.IND.TOTL.KD'}
+          macro=[];audit=[]
+          for name,code in indicators.items():
+            try:
+              url='https://api.worldbank.org/v2/country/'+';'.join(codes.values())+'/indicator/'+code
+              r=requests.get(url,params={'format':'json','date':'2012:2023','per_page':1000},timeout=60);r.raise_for_status();j=r.json();(o/f'wdi_{name}.json').write_text(json.dumps(j))
+              for v in j[1]:macro.append(dict(iso=v['countryiso3code'],year=int(v['date']),indicator=name,value=v['value']))
+              audit.append(dict(indicator=name,code=code,status='ok',observed=sum(v['value'] is not None for v in j[1])))
+            except Exception as e:audit.append(dict(indicator=name,code=code,status=repr(e),observed=0))
+          pd.DataFrame(audit).to_csv(o/'domestic_audit.csv',index=False)
+          estimates=[];pred=[];errors=[]
+          if macro:
+            m=pd.DataFrame(macro).pivot_table(index=['iso','year'],columns='indicator',values='value').reset_index();m.to_csv(o/'domestic_panel.csv',index=False)
+            for discount in [.5,1]:
+              q=d[d.discount==discount].merge(m,on=['iso','year'],how='left').sort_values(['iso','year'])
+              for name in indicators:
+                if name not in q:continue
+                q['outcome']=np.log(q[name].where(q[name]>0)) if name not in ['manufacturing_share','industry_employment'] else q[name]
+                q['growth']=q.groupby('iso').outcome.diff()
+                for metric in ['gross','adjusted']:
+                  q['lag']=q.groupby('iso')[metric].shift()
+                  a=q.dropna(subset=['growth','lag']).copy()
+                  try:
+                    fit=smf.ols('growth~lag+C(iso)+C(year)',a).fit(cov_type='HC3')
+                    estimates.append(dict(discount=discount,outcome=name,metric=metric,n=len(a),beta=fit.params['lag'],se=fit.bse['lag'],p=fit.pvalues['lag'],r2=fit.rsquared))
+                    train=a[a.year<=2019];test=a[a.year>=2020]
+                    if len(train)>10 and len(test)>0:
+                      f=smf.ols('growth~lag+C(iso)',train).fit();err=test.growth-f.predict(test)
+                      pred.append(dict(discount=discount,outcome=name,metric=metric,n=len(test),rmse=np.sqrt(np.mean(err**2)),mae=np.mean(abs(err))))
+                  except Exception as e:errors.append(str(e))
+          pd.DataFrame(estimates).to_csv(o/'validation.csv',index=False);pd.DataFrame(pred).to_csv(o/'prediction.csv',index=False)
+          # Country-level event study, descriptive; seven clusters are too few for conventional inference.
+          ev=[]
+          for discount in [.25,.5,.75,1]:
+            q=d[d.discount==discount].copy();q['eaeu']=q.country.isin([51,398,417]).astype(int)
+            terms=[]
+            for y in range(2012,2024):
+              if y==2021:continue
+              k=f'e{y}';q[k]=q.eaeu*q.year.eq(y);terms.append(k)
+            f=smf.ols('gap~'+'+'.join(terms)+'+C(iso)+C(year)',q).fit(cov_type='HC3')
+            for k in terms:ev.append(dict(discount=discount,year=int(k[1:]),beta=f.params[k],se_hc3=f.bse[k],p_hc3=f.pvalues[k]))
+          pd.DataFrame(ev).to_csv(o/'event_study.csv',index=False)
+          # Exact enumeration of all 35 three-country assignments, descriptive permutation diagnostic.
+          import itertools
+          perm=[]
+          for discount in [.25,.5,.75,1]:
+            q=d[d.discount==discount];a=q[q.year.isin([2021,2022,2023])].pivot(index='country',columns='year',values='gap')
+            change=a[[2022,2023]].mean(axis=1)-a[2021]
+            def stat(g):return change.loc[list(g)].mean()-change.drop(list(g)).mean()
+            actual=stat([51,398,417]);null=[stat(g) for g in itertools.combinations(change.index,3)]
+            perm.append(dict(discount=discount,contrast=actual,assignments=len(null),permutation_p=sum(abs(x)>=abs(actual)-1e-12 for x in null)/len(null)))
+          pd.DataFrame(perm).to_csv(o/'permutation.csv',index=False)
+          (o/'errors.json').write_text(json.dumps(errors))
+          (o/'DESIGN.md').write_text('''Fixed HS2 PCI averaged 2017–19, common sector support. Exact signed attribution. WDI manufacturing and industry value added in constant dollars, industry employment share (not manufacturing employment), GDP per employed person (economy-wide productivity). HC3 descriptive inference, no serial correlation correction; seven countries, nonrandom EAEU assignment, overlapping shocks. Permutation diagnostic assumes exchangeability and is not causal. Prediction uses lagged scores, training through 2019, test 2020–23, country effects only. Fixed reference uses future information for pre-2019 training observations, so retrospective benchmark not real-time forecast. No verified reexports or domestic origin. Domestic data failures explicitly audited.''')
+          print(d[(d.country==51)&(d.year>=2021)].to_string(index=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complexity-validation
+          path: research/identification/complexity_validation/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/complexity_validation
+          git commit -m "Archive fixed complexity attribution domestic validation and event study"
+          git pull --rebase origin main
+          git push origin HEAD:main

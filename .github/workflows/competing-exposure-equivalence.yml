@@ -1,0 +1,88 @@
+name: Competing exposure and equivalence tests
+on:
+  push:
+    paths: ['.github/workflows/competing-exposure-equivalence.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 scipy==1.13.1 pyfixest==0.30.2
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,pyfixest as pf,pathlib
+          from scipy.stats import t,chi2
+          p=pathlib.Path('research/identification');o=p/'competing_exposure';o.mkdir(exist_ok=True)
+          a=pd.concat([pd.read_csv('research/eu_access/comparators/'+f,dtype={'hs2017':str}) for f in ['annual_panel.csv.gz','eaeu_extension.csv.gz']],ignore_index=True)
+          a.hs2017=a.hs2017.str.zfill(6)
+          eu=[40,56,100,191,196,203,208,233,246,250,276,300,348,372,380,428,440,442,470,528,616,620,642,703,705,724,752]
+          a['region']=np.select([a.destination.isin(eu),a.destination.eq(643)],['eu','ru'],'other')
+          k=['exporter','hs2017']
+          b=a[a.year<=2019].groupby(k+['destination','region'],as_index=False).value_thousand_usd.sum()
+          b['w']=b.value_thousand_usd/b.groupby(k).value_thousand_usd.transform('sum')
+          b['eu']=b.w*b.region.eq('eu');b['ru']=b.w*b.region.eq('ru');b['hhi']=b.w**2
+          g=b.groupby(k,as_index=False).agg(eu=('eu','sum'),ru=('ru','sum'),hhi=('hhi','sum'),base=('value_thousand_usd','sum'))
+          g=g[g.base>=300].copy()
+          c=pd.read_csv(p/'sanctions/industrial_screen_codes.csv',dtype={'hs6_candidate':str})
+          g['screen']=g.hs2017.isin(c.hs6_candidate.str.zfill(6)).astype(int)
+          g['arm']=g.exporter.eq(51).astype(int);g['eaeu']=g.exporter.isin([51,398,417]).astype(int)
+          g['rs']=g.ru*g.screen;g['es']=g.eu*g.screen;g['as']=g.arm*g.screen;g['gs']=g.eaeu*g.screen
+          g['ae']=g.arm*g.eu;g['ar']=g.arm*g.ru;g['ge']=g.eaeu*g.eu;g['gr']=g.eaeu*g.ru
+          v=a.groupby(k+['year','region']).value_thousand_usd.sum().unstack(fill_value=0).reset_index()
+          d=g.merge(pd.DataFrame({'year':range(2017,2024)}),how='cross').merge(v,on=k+['year'],how='left',suffixes=('','_value'))
+          for region in ['eu','ru','other']:
+            col=region+'_value' if region in ['eu','ru'] else region
+            d[col]=d[col].fillna(0);d['y_'+region]=np.log1p(d[col])
+          d['y_total']=np.log1p(d.eu_value+d.ru_value+d.other)
+          d['ep']=d.exporter.astype(str)+'_'+d.hs2017;d['ey']=d.exporter.astype(str)+'_'+d.year.astype(str);d['py']=d.hs2017+'_'+d.year.astype(str);d['hs2']=d.hs2017.str[:2]
+          results=[];tests=[];errors=[]
+          for ref in [2019,2021]:
+            years=[y for y in range(2017,2024) if y!=ref]
+            for model,vs in [('exposure',['eu','ru','hhi']),('competing',['eu','ru','hhi','rs','es','as','gs','ae','ar','ge','gr'])]:
+              for y in years:
+                for v in vs:d[v+str(y)]=d[v]*(d.year==y)
+              terms=[v+str(y) for v in vs for y in years]
+              for sample,q in [('all',d),('no_commodities',d[~d.hs2.isin(['26','27','71','74'])]),('no_kazakhstan',d[d.exporter!=398])]:
+                for outcome in ['y_total','y_eu','y_ru','y_other']:
+                  try:
+                    m=pf.feols(outcome+'~'+'+'.join(terms)+'|ep+ey+py',q,vcov={'CRV1':'hs2'})
+                    z=m.tidy().reset_index();z['reference']=ref;z['model']=model;z['sample']=sample;z['outcome']=outcome
+                    df=q.hs2.nunique()-1
+                    for margin in [.05,.10,.20]:
+                      b=z.Estimate;se=z['Std. Error'];z['equiv_'+str(margin)]=np.maximum(t.sf((b+margin)/se,df),t.cdf((b-margin)/se,df))
+                    results.append(z)
+                    names=list(m.coef().index)
+                    for v in vs:
+                      ns=[v+str(y) for y in years if y<2022 and v+str(y) in names]
+                      if not ns:continue
+                      ix=[names.index(n) for n in ns];b=m.coef().to_numpy()[ix];V=np.asarray(m._vcov)[np.ix_(ix,ix)];rank=np.linalg.matrix_rank(V)
+                      tests.append(dict(reference=ref,model=model,sample=sample,outcome=outcome,term=v,p=chi2.sf(float(b@np.linalg.pinv(V)@b),rank),df=rank))
+                  except Exception as e:errors.append(dict(reference=ref,model=model,sample=sample,outcome=outcome,error=repr(e)))
+          z=pd.concat(results,ignore_index=True);z.to_csv(o/'estimates.csv',index=False)
+          pd.DataFrame(tests).to_csv(o/'pretrends.csv',index=False)
+          pd.DataFrame(errors,columns=['reference','model','sample','outcome','error']).to_csv(o/'errors.csv',index=False)
+          d.to_csv(o/'panel.csv.gz',index=False)
+          (o/'DESIGN.md').write_text('''# Competing exposures, exploratory robustness
+          Seven exporters, HS2017, 2017–23. Baseline 2017–19, minimum annual average USD100k. Joint EU/Russia exposures, concentration, sanctions candidate screen and institutional interactions. Reference years 2019 and 2021. Sector clustered inference. Equivalence thresholds 0.05, 0.10, 0.20 are sensitivity scenarios, not validated welfare thresholds. Pretrend tests are descriptive because baseline overlaps early outcomes. Sanctions screen is not exact legal treatment. EU exposure is not GSP tariff margin; harmonized tariff baseline is not present in repository and must be supplied separately. Missing trade cells assumed zero. No causal claim. No multiplicity adjustment for equivalence tests; exploratory only.
+          ''')
+          assert not errors,errors
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: competing-exposure-results
+          path: research/identification/competing_exposure/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/competing_exposure
+          git commit -m "Archive competing exposure and equivalence tests"
+          git pull --rebase origin main
+          git push origin HEAD:main

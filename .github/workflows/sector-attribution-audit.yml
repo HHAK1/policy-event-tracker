@@ -1,0 +1,62 @@
+name: Sector attribution and replication audit
+on:
+  push:
+    paths: ['.github/workflows/sector-attribution-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,pathlib,hashlib,subprocess,json
+          p=pathlib.Path('research/identification/complexity_validation')
+          a=pd.read_csv(p/'attribution.csv.gz',dtype={'hs2':str})
+          s=pd.read_csv(p/'fixed_scores.csv')
+          g=a.groupby(['country','year','discount']).contribution.sum().reset_index()
+          z=g.merge(s,on=['country','year','discount'],validate='one_to_one')
+          assert len(z)==420 and np.allclose(z.contribution,z.gap,atol=1e-10)
+          b=a[(a.country==51)&(a.discount==1)].copy()
+          b[b.year==2023].sort_values('contribution',ascending=False).to_csv(p/'armenia_sector_attribution_2023.csv',index=False)
+          x=b[b.year.isin([2021,2023])].pivot(index='hs2',columns='year',values='contribution')
+          x['change']=x[2023]-x[2021]
+          assert np.isclose(x.change.sum(),z.query('country==51 and discount==1 and year==2023').gap.iloc[0]-z.query('country==51 and discount==1 and year==2021').gap.iloc[0])
+          x.sort_values('change',ascending=False).to_csv(p/'armenia_sector_gap_change.csv')
+          print(x.sort_values('change',ascending=False).head(15).to_string())
+          # Independent replay of fixed scores from archived sector weights and values.
+          for _,q in a.groupby(['country','year','discount']):
+            w=q.gross_value/q.gross_value.sum()
+            v=(q.gross_value-q.discount*q.overlap).clip(lower=0);u=v/v.sum()
+            assert np.allclose((w-u)*q.reference_pci,q.contribution,atol=1e-10)
+          root=pathlib.Path('research/replication');root.mkdir(exist_ok=True)
+          files=subprocess.check_output(['git','ls-files','-z','research','data','.github/workflows']).decode().split('\0')
+          records=[]
+          for f in files:
+            if not f or f.startswith('research/replication/'):continue
+            t=pathlib.Path(f)
+            if t.is_file():
+              with t.open('rb') as h: digest=hashlib.file_digest(h,'sha256').hexdigest()
+              records.append(dict(path=f,bytes=t.stat().st_size,sha256=digest))
+          pd.DataFrame(records).to_csv(root/'tracked_manifest.csv',index=False)
+          (root/'audit.json').write_text(json.dumps({'snapshot_commit':subprocess.check_output(['git','rev-parse','HEAD']).decode().strip(),'tracked_files':len(records),'bytes':sum(r['bytes'] for r in records),'complexity_groups_verified':len(z),'scope':'tracked file inventory and independent arithmetic replay only; not full pipeline replication or license clearance'},indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: replication-audit
+          path: |
+            research/replication/
+            research/identification/complexity_validation/armenia_sector*.csv
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/replication research/identification/complexity_validation/armenia_sector*.csv
+          git commit -m "Archive sector attribution and checksum replication inventory"
+          git pull --rebase origin main
+          git push origin HEAD:main

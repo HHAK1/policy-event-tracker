@@ -1,0 +1,18 @@
+[
+  {
+    "query": "IC-ind-y",
+    "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='data.opendata.am', port=443): Max retries exceeded with url: /api/3/action/package_search?q=IC-ind-y&rows=100 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)')))\"))"
+  },
+  {
+    "query": "industrial production",
+    "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='data.opendata.am', port=443): Max retries exceeded with url: /api/3/action/package_search?q=industrial+production&rows=100 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)')))\"))"
+  },
+  {
+    "query": "employees economic activity",
+    "error": "ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='data.opendata.am', port=443): Read timed out. (read timeout=90)\"))"
+  },
+  {
+    "query": "employment economic activity",
+    "error": "HTTPError('502 Server Error: Bad Gateway for url: https://data.opendata.am/api/3/action/package_search?q=employment+economic+activity&rows=100')"
+  }
+]

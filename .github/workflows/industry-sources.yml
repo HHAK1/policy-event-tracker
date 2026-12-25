@@ -1,0 +1,44 @@
+name: Official concordance and industrial source discovery
+on:
+  push:
+    paths: ['.github/workflows/industry-sources.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sources:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests beautifulsoup4 pandas openpyxl
+      - run: |
+          python - <<'PY'
+          import requests, pathlib, pandas as pd, hashlib, json
+          from bs4 import BeautifulSoup
+          from urllib.parse import urljoin
+          from concurrent.futures import ThreadPoolExecutor
+          p=pathlib.Path('research/identification/industry_sources');p.mkdir(exist_ok=True)
+          urls=['https://wits.worldbank.org/product_concordance.html','https://unstats.un.org/unsd/econstats/classifications/econ']
+          links=[]
+          for u in urls:
+            r=requests.get(u,timeout=60);r.raise_for_status()
+            for a in BeautifulSoup(r.text,'html.parser').select('a[href]'):
+              h=urljoin(u,a['href']);label=a.get_text(' ',strip=True)
+              if any(x in (label+' '+h).lower() for x in ['isic','cpc','h0','hs1992','hs92']):
+                links.append(dict(source=u,label=label,url=h))
+          pd.DataFrame(links).to_csv(p/'concordance_links.csv',index=False)
+          def fetch(q):
+            try:
+              r=requests.get('https://data.opendata.am/api/3/action/package_search',params={'q':q,'rows':100},timeout=90);r.raise_for_status()
+              return [dict(query=q,name=x['name'],title=x['title'],license=x.get('license_id'),resources=x['resources'],notes=x.get('notes')) for x in r.json()['result']['results']]
+            except Exception as e:return [dict(query=q,error=repr(e))]
+          with ThreadPoolExecutor(max_workers=3) as ex: results=sum(ex.map(fetch,['IC-ind-y','industrial production','employees economic activity','employment economic activity']),[])
+          (p/'industrial_catalog.json').write_text(json.dumps(results,ensure_ascii=False,indent=2))
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/industry_sources
+          git commit -m "Archive official concordance links and industrial data catalog"
+          git pull --rebase origin main
+          git push origin HEAD:main

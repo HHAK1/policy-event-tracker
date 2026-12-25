@@ -1,0 +1,7 @@
+url,status
+https://unstats.un.org/unsd/classifications/Econ/tables/ISIC/ISIC3_ISIC31/ISIC3_ISIC31.csv,HTTPError('404 Client Error: Not Found for url: https://unstats.un.org/unsd/classifications/Econ/tables/ISIC/ISIC3_ISIC31/ISIC3_ISIC31.csv')
+https://unstats.un.org/unsd/classifications/Econ/tables/ISIC/ISIC31_ISIC3/ISIC31_ISIC3.txt,HTTPError('404 Client Error: Not Found for url: https://unstats.un.org/unsd/classifications/Econ/tables/ISIC/ISIC31_ISIC3/ISIC31_ISIC3.txt')
+https://unstats.un.org/unsd/classifications/Econ/tables/ISIC/ISIC31_ISIC3/ISIC31_ISIC3.csv,HTTPError('404 Client Error: Not Found for url: https://unstats.un.org/unsd/classifications/Econ/tables/ISIC/ISIC31_ISIC3/ISIC31_ISIC3.csv')
+https://unstats.un.org/unsd/classifications/Econ/tables/ISIC/ISIC3_ISIC31/ISIC3_ISIC31.xls,HTTPError('404 Client Error: Not Found for url: https://unstats.un.org/unsd/classifications/Econ/tables/ISIC/ISIC3_ISIC31/ISIC3_ISIC31.xls')
+https://unstats.un.org/unsd/classifications/Econ/tables/ISIC/ISIC31_ISIC3/ISIC31_ISIC3.xls,HTTPError('404 Client Error: Not Found for url: https://unstats.un.org/unsd/classifications/Econ/tables/ISIC/ISIC31_ISIC3/ISIC31_ISIC3.xls')
+https://unstats.un.org/unsd/classifications/Econ/tables/ISIC/ISIC3_ISIC4/ISIC3_ISIC4.txt,HTTPError('404 Client Error: Not Found for url: https://unstats.un.org/unsd/classifications/Econ/tables/ISIC/ISIC3_ISIC4/ISIC3_ISIC4.txt')

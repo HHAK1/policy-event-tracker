@@ -1,0 +1,1 @@
+Conditional diagnostic only. Numeric code identity between ISIC Rev3 and Rev3.1 is NOT verified equivalence. Rev3.1 to Rev4 division mappings retained only when all listed destinations share a division. Do not use for confirmatory inference until the first revision bridge is validated.

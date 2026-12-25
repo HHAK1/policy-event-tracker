@@ -1,0 +1,44 @@
+name: UN ISIC revision bridge
+on:
+  push:
+    paths: ['.github/workflows/isic-bridge.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  bridge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests beautifulsoup4 pandas openpyxl
+      - run: |
+          python - <<'PY'
+          import requests, pathlib, hashlib, pandas as pd
+          from bs4 import BeautifulSoup
+          from urllib.parse import urljoin
+          p=pathlib.Path('research/identification/isic_bridge');p.mkdir(exist_ok=True)
+          urls=['https://unstats.un.org/unsd/classifications/Econ/tables/ISIC/ISIC31_ISIC4/ISIC31_ISIC4.txt','https://unstats.un.org/unsd/classifications/Econ/tables/ISIC/ISIC3_ISIC31/ISIC3_ISIC31.txt','https://unstats.un.org/unsd/classifications/Econ/Detail/EN/27/','https://unstats.un.org/unsd/classifications/Econ/']
+          audit=[];links=[]
+          for i,u in enumerate(urls):
+            try:
+              r=requests.get(u,timeout=60);r.raise_for_status()
+              soup=BeautifulSoup(r.text,'html.parser')
+              for a in soup.select('a[href]'):
+                h=urljoin(u,a['href']);label=a.get_text(' ',strip=True)
+                if 'isic' in (h+' '+label).lower():links.append(dict(source=u,label=label,url=h))
+              audit.append(dict(url=u,status='ok',content_type=r.headers.get('Content-Type'),sha256=hashlib.sha256(r.content).hexdigest(),preview=r.text[:1000]))
+              if not soup.find('html'):(p/f'source_{i}.txt').write_bytes(r.content)
+            except Exception as e:audit.append(dict(url=u,status=repr(e)))
+          pd.DataFrame(audit).to_csv(p/'audit.csv',index=False);pd.DataFrame(links).to_csv(p/'links.csv',index=False)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: isic-bridge-source-audit
+          path: research/identification/isic_bridge/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/isic_bridge/*.csv
+          git commit -m "Archive UN revision bridge source audit"
+          git pull --rebase origin main
+          git push origin HEAD:main

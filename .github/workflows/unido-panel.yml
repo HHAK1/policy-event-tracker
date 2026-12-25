@@ -1,0 +1,52 @@
+name: UNIDO industry panel
+on:
+  push:
+    paths: ['.github/workflows/unido-panel.yml']
+permissions:
+  contents: write
+jobs:
+  panel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests pandas
+      - run: |
+          python - <<'PY'
+          import requests,pandas as pd,json,pathlib,gzip,hashlib
+          p=pathlib.Path('research/identification/unido_panel');p.mkdir(exist_ok=True)
+          b='https://stat.unido.org/portal/dataset/'
+          rows=[];audit=[]
+          for ds in ['INDSTAT/3','INDSTAT/4','IDSB/4']:
+            m=requests.get(b+'getDataset/'+ds,timeout=60).json()
+            for c in m['countries']:
+              if c['iso3'] not in ['ARM','GEO','MDA','KAZ','KGZ','SRB','MKD']:continue
+              for v in m['variables']:
+                try:
+                  r=requests.post(b+'getData',json=dict(datasetId=m['id'],datIns=m['dat_ins'],countryCode=c['c'],variableCode=v['c'],periods=[]),timeout=90);r.raise_for_status()
+                  j=r.json();d=j['data'];name=ds.replace('/','_')+'_'+c['iso3']+'_'+v['c']
+                  with gzip.open(p/(name+'.json.gz'),'wt') as f:json.dump(j,f)
+                  valid=[x for x in d if x.get('v') is not None]
+                  audit.append(dict(dataset=ds,country=c['iso3'],variable=v['c'],n=len(valid),first=min((x['p'] for x in valid),default=''),last=max((x['p'] for x in valid),default=''),sha256=hashlib.sha256(r.content).hexdigest()))
+                  for x in valid:
+                    rows.append(dict(dataset=ds,country=c['iso3'],variable=v['c'],year=x['p'],industry=x['a'],value=x['v'],usd=x.get('u'),combined=x.get('c'),notes=json.dumps(x.get('m',[]))))
+                except Exception as e:audit.append(dict(dataset=ds,country=c['iso3'],variable=v['c'],error=repr(e)))
+          pd.DataFrame(audit).to_csv(p/'coverage.csv',index=False)
+          d=pd.DataFrame(rows);d.to_csv(p/'panel.csv.gz',index=False,compression='gzip')
+          q=d[(d.dataset=='INDSTAT/4')&(d.country=='ARM')&d.industry.isin(['07','24','26','27','28','29','32'])&d.combined.isna()]
+          q=q[q.year.isin(['2021','2022','2023','2024'])]
+          q.to_csv(p/'armenia_recent.csv',index=False)
+          w=q.pivot_table(index=['industry','variable'],columns='year',values='value',aggfunc='first')
+          if '2021' in w and '2023' in w:w['growth_2021_23']=w['2023']/w['2021'].where(w['2021']>0)-1
+          w.to_csv(p/'armenia_growth.csv')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unido-panel
+          path: research/identification/unido_panel/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/unido_panel/*.csv
+          git commit -m "Archive industrial coverage and Armenian growth diagnostics"
+          git pull --rebase origin main
+          git push origin HEAD:main

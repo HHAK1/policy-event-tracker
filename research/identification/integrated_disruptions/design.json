@@ -1,0 +1,79 @@
+{
+  "events": [
+    [
+      "russia_2014",
+      2014,
+      [
+        643
+      ]
+    ],
+    [
+      "eaeu_2015",
+      2015,
+      [
+        643,
+        398,
+        417,
+        112
+      ]
+    ],
+    [
+      "covid_2020",
+      2020,
+      []
+    ],
+    [
+      "gsp_2022",
+      2022,
+      [
+        40,
+        56,
+        100,
+        191,
+        196,
+        203,
+        208,
+        233,
+        246,
+        250,
+        276,
+        300,
+        348,
+        372,
+        380,
+        428,
+        440,
+        442,
+        470,
+        528,
+        616,
+        620,
+        642,
+        703,
+        705,
+        724,
+        752
+      ]
+    ],
+    [
+      "sanctions_2022",
+      2022,
+      [
+        643
+      ]
+    ]
+  ],
+  "reference": -1,
+  "baseline": "t-6 to t-4, fixed within event",
+  "limitations": [
+    "Exposure event studies, not causal proof",
+    "GSP geographic exposure is not tariff treatment",
+    "Sanctions geographic exposure is not legal product treatment",
+    "COVID concentration is not exogenous assignment",
+    "EAEU exposure overlaps Russia crisis",
+    "Annual data cannot isolate within-year timing",
+    "Missing trade treated as zero",
+    "HS2 clustering does not establish independent shock assignment",
+    "Headroom is historical proxy, not capacity"
+  ]
+}

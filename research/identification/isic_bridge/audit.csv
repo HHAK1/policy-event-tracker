@@ -1,0 +1,41 @@
+url,status,content_type,sha256,preview
+https://unstats.un.org/unsd/classifications/Econ/tables/ISIC/ISIC31_ISIC4/ISIC31_ISIC4.txt,ok,text/plain,5edbf40aa5e75dd778782896dc2054a76bcd252c2fbad9f704d00a883a3f66a5,"""ISIC31code"",""partialISIC31"",""ISIC4code"",""partialISIC4"",""Detail""
+""0111"",1,""0111"",0,""""
+""0111"",1,""0112"",0,""""
+""0111"",1,""0113"",1,""Growing of sugar beet, roots and tubers""
+""0111"",1,""0114"",0,""""
+""0111"",1,""0115"",0,""""
+""0111"",1,""0116"",0,""""
+""0111"",1,""0119"",1,""Growing of forage crops and forage plant seeds, including grain sorghum""
+""0111"",1,""0126"",1,""Growing of oleaginous fruits, except coconuts or olives""
+""0111"",1,""0128"",1,""Growing of: hops; plants used chiefly in pharmacy or for insecticidal, fungicidal or similar purposes""
+""0111"",1,""0129"",1,""Growing of rubber trees; growing of vegetable materials primarily used for plaiting""
+""0111"",1,""0163"",1,""Preliminary processing of tobacco leaves""
+""0112"",1,""0113"",1,""Production of vegetable seeds, mushrooms and truffles; leafy or stem vegetables, fruit bearing vegetables, root, bulb or tuberous vegetables""
+""0112"",1,""0119"",1,""Growing of flowers, production of flower buds, flower seeds""
+""0112"",1,""0125"",1,""Growing of fruit seeds""
+""0112"",1,""0128"","
+https://unstats.un.org/unsd/classifications/Econ/tables/ISIC/ISIC3_ISIC31/ISIC3_ISIC31.txt,HTTPError('404 Client Error: Not Found for url: https://unstats.un.org/unsd/classifications/Econ/tables/ISIC/ISIC3_ISIC31/ISIC3_ISIC31.txt'),,,
+https://unstats.un.org/unsd/classifications/Econ/Detail/EN/27/,ok,text/html; charset=utf-8,e5f777bce5e4c66816d2417262475cffb69e7c340743748a6c1b7db4aeb8a238,"<!DOCTYPE html>
+<!--[if IE 8]> <html lang=""en"" class=""ie8""> <![endif]-->
+<!--[if IE 9]> <html lang=""en"" class=""ie9""> <![endif]-->
+<!--[if !IE]><!--> <html lang=""en""> <!--<![endif]-->
+<head>
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src=""https://www.googletagmanager.com/gtag/js?id=G-KBJ3WZK2G2""></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'G-KBJ3WZK2G2');  // ←  UNSD Tracking ID
+	  gtag('config', 'G-ZM6T0558N7');   // ← UNDESA Tracking ID
+	</script>
+	
+	<!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-LQCS"
+https://unstats.un.org/unsd/classifications/Econ/,ok,text/html,a22fb144c495c377fc4b873f325eca2e4db85c21164477a49ec36c4574c2e5d4,"<!doctype html><html lang=""en""><head><script>!function(e,t,a,n){e[n]=e[n]||[],e[n].push({""gtm.start"":(new Date).getTime(),event:""gtm.js""});var g=t.getElementsByTagName(a)[0],m=t.createElement(a);m.async=!0,m.src=""https://www.googletagmanager.com/gtm.js?id=GTM-LQCS"",g.parentNode.insertBefore(m,g)}(window,document,""script"",""dataLayer"")</script><meta charset=""utf-8""/><meta name=""viewport"" content=""width=device-width,initial-scale=1""/><meta name=""theme-color"" content=""#000000""/><base href=""/unsd/econstats/classifications/""/><meta http-equiv=""Content-Security-Policy"" content=""frame-src 'self' https://www.googletagmanager.com https://www.youtube.com https://unstats.un.org/""/><meta http-equiv=""X-XSS-Protection"" content=""1; mode=block""/><link rel=""manifest"" href=""/unsd/econstats/classifications/manifest.json""/><link rel=""shortcut icon"" href=""/unsd/econstats/classifications/favicon.ico""/><link rel=""preconnect"" href=""https://fonts.googleapis.com""/><link rel=""preconnect"" href=""https://fonts.gstat"

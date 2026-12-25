@@ -1,0 +1,43 @@
+name: Strict ISIC revision harmonization
+on:
+  push:
+    paths: ['.github/workflows/isic-bridge-apply.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  harmonize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pandas requests
+      - run: |
+          python - <<'PY'
+          import pandas as pd,requests,io,pathlib,hashlib
+          p=pathlib.Path('research/identification');o=p/'isic_harmonized';o.mkdir(exist_ok=True)
+          base='https://unstats.un.org/unsd/classifications/Econ/tables/ISIC/'
+          u=base+'ISIC31_ISIC4/ISIC31_ISIC4.txt'
+          r=requests.get(u,timeout=60);r.raise_for_status();assert hashlib.sha256(r.content).hexdigest()=='5edbf40aa5e75dd778782896dc2054a76bcd252c2fbad9f704d00a883a3f66a5'
+          m=pd.read_csv(io.BytesIO(r.content),dtype=str,encoding='latin1');m.to_csv(o/'isic31_isic4.csv',index=False)
+          audit=[]
+          for path in ['ISIC3_ISIC31/ISIC3_ISIC31.csv','ISIC31_ISIC3/ISIC31_ISIC3.txt','ISIC31_ISIC3/ISIC31_ISIC3.csv','ISIC3_ISIC31/ISIC3_ISIC31.xls','ISIC31_ISIC3/ISIC31_ISIC3.xls','ISIC3_ISIC4/ISIC3_ISIC4.txt']:
+            try:
+              z=requests.get(base+path,timeout=30);z.raise_for_status();audit.append(dict(url=base+path,status='ok',sha256=hashlib.sha256(z.content).hexdigest(),preview=z.text[:500]))
+            except Exception as e:audit.append(dict(url=base+path,status=repr(e)))
+          pd.DataFrame(audit).to_csv(o/'bridge_search.csv',index=False)
+          # Conditional diagnostic only: same numeric code across Rev3 and Rev3.1 is not verified equivalence.
+          m['division']=m.ISIC4code.str[:2];d=m[['ISIC31code','division']].drop_duplicates();d=d[~d.ISIC31code.duplicated(False)]
+          t=pd.read_csv(p/'concordance_applied/armenia_trade.csv.gz',dtype={'category':str});t=t[t.classification=='I3'].copy()
+          q=t.merge(d,left_on='category',right_on='ISIC31code',how='left',validate='many_to_one')
+          q['division']=q.division.fillna('UNMAPPED')
+          q.groupby(['year','division','destination'],as_index=False).value_thousand_usd.sum().to_csv(o/'conditional_trade.csv.gz',index=False)
+          q.assign(mapped=q.value_thousand_usd.where(q.division!='UNMAPPED',0)).groupby('year')[['value_thousand_usd','mapped']].sum().to_csv(o/'conditional_coverage.csv')
+          (o/'DESIGN.md').write_text('Conditional diagnostic only. Numeric code identity between ISIC Rev3 and Rev3.1 is NOT verified equivalence. Rev3.1 to Rev4 division mappings retained only when all listed destinations share a division. Do not use for confirmatory inference until the first revision bridge is validated.')
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/isic_harmonized
+          git commit -m "Archive UN correspondence and conditional harmonization diagnostics"
+          git pull --rebase origin main
+          git push origin HEAD:main

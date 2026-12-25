@@ -1,0 +1,73 @@
+code,url,archive_sha256,member,bytes,member_sha256,preview,status
+I3,https://wits.worldbank.org/data/public/concordance/Concordance_H0_to_I3.zip,c4a2c417465777fef3bcacd492438743702b427ca03353dca43076d9a27a632e,JobID-6_Concordance_H0_to_I3.CSV,549733,de4e7807351017d1716c59459231552d2185dfcca584af5ebb556e988a3a1324,"HS 1988/92 Product Code,HS 1988/92 Product Description,ISIC Revision 3 Product Code,ISIC Revision 3 Product Description
+010111,Live pure bred breeding horses,0121,""Farming of cattle, sheep, goats, horses, asses, mules and  hinnies; dairy farming""
+010119,""Live horses, other than for pure-bred breeding"",0121,""Farming of cattle, sheep, goats, horses, asses, mules and  hinnies; dairy farming""
+010120,Live asses mules and hinnies,0121,""Farming of cattle, sheep, goats, horses, asses, mules and  hinnies; dairy farming""
+010210,Live pure-bred breeding bovine animals,0121,""Farming of cattle, sheep, goats, horses, asses, mules and  hinnies; dairy farming""
+010290,""Live bovine animals, other than pure-bred breed"",0121,""Farming of cattle, sheep, goats, horses, asses, mules and  hinnies; dairy farming""
+010310,Live pure-bred breeding swine,0122,Other animal farming; production of animal products n.e.c.
+010391,Live swine weighing <50kg (excl. pure-bred bree,0122,Other animal farming; production of animal products n.e.c.
+010392,Live swine weighing >=50kg (excl. pure-bred bre,0122,Other animal farming; production of animal products n.e.c.
+010410,Live sheep,0121,""Farming of cattle, sheep, goats, horses, asses, mules and  hinnies; dairy farming""
+010420,Live goats,0121,""Farming of cattle, sheep, goats, horses, asses, mules and  hinnies; dairy farming""
+010511,""Live fowls of species Gallus domesticus, weighi"",0122,Other animal farming; production of animal products n.e.c.
+010519,""Live ducks, geese, turkeys and guinea fowls, we"",0122,Other animal farming; production of animal products n.e.c.
+010591,Live fowls of species Gallus domesticus (chicke,0122,Other animal farming; production of animal products n.e.c.
+010599,""Live ducks, geese, turkeys and guinea fowls, we"",0122,Other animal farming; production of animal products n.e.c.
+010600,""Other live animals, nes"",0122,Other animal farming; production of animal products n.e.c.
+020110,Fresh or chilled bovine carcasses and half carc",ok
+I3,https://wits.worldbank.org/data/public/concordance/Concordance_H0_to_I3.zip,c4a2c417465777fef3bcacd492438743702b427ca03353dca43076d9a27a632e,[Content_Types].xml,182,b4a035e69ebd565ad34dfb116616d84ed2528316f449b16707637b102651047d,,ok
+CP,https://wits.worldbank.org/data/public/concordance/Concordance_H0_to_CP.zip,583d56b6be90eab3c60905178677d29403522514633d45ea621489a7981ded31,JobID-3_Concordance_H0_to_CP.CSV,612185,7dad9d4e04b1c84528ad084fd2a2a75ea19a962f6f42fdca33755d9b5b72a047,"HS 1988/92 Product Code,HS 1988/92 Product Description,CPC Product Code,CPC Product Description
+010111,Live pure bred breeding horses,02113,""Horses, asses, mules and hinnies, live""
+010119,""Live horses, other than for pure-bred breeding"",02113,""Horses, asses, mules and hinnies, live""
+010120,Live asses mules and hinnies,02113,""Horses, asses, mules and hinnies, live""
+010210,Live pure-bred breeding bovine animals,02111,""Bovine cattle, live""
+010290,""Live bovine animals, other than pure-bred breed"",02111,""Bovine cattle, live""
+010310,Live pure-bred breeding swine,02121,""Swine, live""
+010391,Live swine weighing <50kg (excl. pure-bred bree,02121,""Swine, live""
+010392,Live swine weighing >=50kg (excl. pure-bred bre,02121,""Swine, live""
+010410,Live sheep,02112,""Sheep and goats, live""
+010420,Live goats,02112,""Sheep and goats, live""
+010511,""Live fowls of species Gallus domesticus, weighi"",02122,""Poultry, live""
+010519,""Live ducks, geese, turkeys and guinea fowls, we"",02122,""Poultry, live""
+010591,Live fowls of species Gallus domesticus (chicke,02122,""Poultry, live""
+010599,""Live ducks, geese, turkeys and guinea fowls, we"",02122,""Poultry, live""
+010600,""Other live animals, nes"",02129,Other live animals
+020110,Fresh or chilled bovine carcasses and half carc,21111,""Meat of bovine animals, fresh or chilled""
+020120,Fresh or chilled unboned bovine meat (excl. car,21111,""Meat of bovine animals, fresh or chilled""
+020130,Fresh or chilled boneless bovine meat,21111,""Meat of bovine animals, fresh or chilled""
+020210,Frozen bovine carcasses and half carcasses,21112,""Meat of bovine animals, frozen""
+020220,Frozen unboned bovine meat (excl. carcasses),21112,""Meat of bovine animals, frozen""
+020230,Frozen boneless bovine meat,21112,""Meat of bovine animals, frozen""
+020311,Fresh or chilled swine carcasses and half carca,21113,""Meat of swine, fresh or chilled""
+020312,""Fresh or chilled unboned hams, shoulders and cu"",21113,""Meat of swine, fresh or chilled""
+020319,""Fresh or chilled sw",ok
+CP,https://wits.worldbank.org/data/public/concordance/Concordance_H0_to_CP.zip,583d56b6be90eab3c60905178677d29403522514633d45ea621489a7981ded31,[Content_Types].xml,182,b4a035e69ebd565ad34dfb116616d84ed2528316f449b16707637b102651047d,,ok
+BE,https://wits.worldbank.org/data/public/concordance/Concordance_H0_to_BE.zip,fe5837a5358aa957d74e3946087cd4fc1c392b2d16286a0e2c4c486c10df7858,JobID-1_Concordance_H0_to_BE.CSV,352769,477d5efc8a0c9595cc4687b24436b8369a2650d60c014504ea51cada7c2b3da6,"HS 1988/92 Product Code,HS 1988/92 Product Description,BEC Product Code,BEC Product Description
+711810,Coin (other than gold coin) not being legal ten,7,Goods not elsewhere specified
+871000,""Tanks and other armoured fighting vehicles, mot"",7,Goods not elsewhere specified
+880400,Parachutes and parts and accessories thereof,7,Goods not elsewhere specified
+880510,Aircraft launching and deck-arrestor gear and p,7,Goods not elsewhere specified
+880520,Flight simulators and parts thereof,7,Goods not elsewhere specified
+890600,""Warships, lifeboats, hospital ships and vessels"",7,Goods not elsewhere specified
+930100,""Military weapons,oth than revolvers,pistols and"",7,Goods not elsewhere specified
+930200,""Revolvers and pistols, other than those of head"",7,Goods not elsewhere specified
+930510,Parts and accessories of revolvers or pistols o,7,Goods not elsewhere specified
+930590,Parts and accessories nes of heading Nos 93.01,7,Goods not elsewhere specified
+930610,Cartridges for riveting or sim tools or for cap,7,Goods not elsewhere specified
+930621,""Cartridges, shotgun"",7,Goods not elsewhere specified
+930629,Air gun pellets and parts of shotgun cartridges,7,Goods not elsewhere specified
+930630,Cartridges nes and parts thereof,7,Goods not elsewhere specified
+930690,Munitions of war&pts thereof and oth ammunition,7,Goods not elsewhere specified
+930700,""Swords,cutlasses,bayonets,lances&sim arms&parts"",7,Goods not elsewhere specified
+050100,""Human hair and waste, unworked"",21,Primary
+050210,""Pigs', hogs', or boars' bristles or hair"",21,Primary
+050290,Badger and other brush making hair,21,Primary
+050300,Horsehair and waste,21,Primary
+050400,""Guts, bladders and stomachs of animals (excl. f"",21,Primary
+050510,Raw feathers for stuffing; down,21,Primary
+050590,Skins and parts of birds (excl. feathers for st,21,Primary
+050610,Ossein and bones treated with acid,21,Primary
+050690,Bones and horn-cores (excl. ossein...),21,Primary
+050710,""Ivory, its powder and waste,",ok
+BE,https://wits.worldbank.org/data/public/concordance/Concordance_H0_to_BE.zip,fe5837a5358aa957d74e3946087cd4fc1c392b2d16286a0e2c4c486c10df7858,[Content_Types].xml,182,b4a035e69ebd565ad34dfb116616d84ed2528316f449b16707637b102651047d,,ok

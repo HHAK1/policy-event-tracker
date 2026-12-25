@@ -1,0 +1,45 @@
+name: UNIDO observations
+on:
+  push:
+    paths: ['.github/workflows/unido-observations.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - run: |
+          python - <<'PY'
+          import requests,json,pathlib,hashlib,gzip
+          p=pathlib.Path('research/identification/unido_observations');p.mkdir(exist_ok=True)
+          base='https://stat.unido.org/portal/dataset/'
+          audit=[]
+          for ds in ['INDSTAT/3','INDSTAT/4','IDSB/4','IIP']:
+            try:
+              m=requests.get(base+'getDataset/'+ds,timeout=60);m.raise_for_status();m=m.json()
+              for c in m['countries']:
+                if c['iso3'] not in ['ARM','GEO','MDA','KAZ','KGZ','SRB','MKD']:continue
+                payload=dict(datasetId=m['id'],countryCode=c['c'],fullPrecision=True,variableCodes=[v['c'] for v in m['variables']],activities=[a['c'] for a in m['activities']],periods=[y for y in m['periods'] if str(y)[:4].isdigit() and int(str(y)[:4])>=1995])
+                name=ds.replace('/','_')+'_'+c['iso3']
+                try:
+                  r=requests.post(base+'getData',json=payload,timeout=120);r.raise_for_status();j=r.json()
+                  with gzip.open(p/(name+'.json.gz'),'wt') as f:json.dump(j,f)
+                  audit.append(dict(name=name,status='ok',sha256=hashlib.sha256(r.content).hexdigest(),type=type(j).__name__,size=len(j),preview=str(j)[:1800],payload=payload))
+                except Exception as e:audit.append(dict(name=name,status=repr(e),payload=payload))
+            except Exception as e:audit.append(dict(dataset=ds,status=repr(e)))
+            (p/'audit.json').write_text(json.dumps(audit,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unido-observations
+          path: research/identification/unido_observations/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/unido_observations/audit.json
+          git commit -m "Archive UNIDO observation retrieval audit"
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -10,7 +10,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: pip install pandas==2.2.3 numpy==1.26.4 scipy==1.13.1 statsmodels==0.14.4 requests
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install --only-binary=:all: pandas==2.2.3 numpy==1.26.4 scipy==1.13.1 statsmodels==0.14.4 requests
       - run: |
           python - <<'PY'
           import pandas as pd,numpy as np,pathlib,requests,statsmodels.formula.api as smf,json
@@ -25,7 +28,7 @@ jobs:
             a=a[a.exporter.isin(codes)].groupby(['exporter','hs2']).value_thousand_usd.sum()
             annual=pci[pci.year==y].set_index('hs2').pci
             for c in codes:
-              raw=a.loc[c];x=raw.reindex(ref.index,fill_value=0);v=ov.loc[c,y].reindex(ref.index,fill_value=0)
+              raw=a.loc[c];x=raw.reindex(ref.index,fill_value=0);v=ov.get((c,y),0) if False else ov.reindex(pd.MultiIndex.from_product([[c],[y],ref.index],names=ov.index.names),fill_value=0).droplevel([0,1])
               for d in [0,.25,.5,.75,1]:
                 z=(x-d*v).clip(lower=0);w=x/x.sum();u=z/z.sum();g=(w-u)*ref
                 assert np.isclose(g.sum(),(w*ref).sum()-(u*ref).sum())

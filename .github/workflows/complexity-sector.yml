@@ -1,0 +1,81 @@
+name: Sector complexity and intermediation sensitivity
+on:
+  push:
+    paths: ['.github/workflows/complexity-sector.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install numpy pandas scipy
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,zipfile,pathlib
+          from scipy.linalg import eigh
+          p=pathlib.Path('research/identification/complexity_sector');p.mkdir(exist_ok=True)
+          countries=[51,268,498,688,807,398,417]
+          overlap=pd.read_csv('research/identification/intermediation/product_overlap.csv.gz',dtype={'k':str})
+          overlap.k=overlap.k.str.zfill(6)
+          hist=[];results=[];products=[];audit=[]
+          overlap['k']=overlap.k.str[:2]
+          overlap=overlap.groupby(['country','year','k'],as_index=False).overlap.sum()
+          if True:
+            for y in range(2010,2024):
+              raw=pd.read_csv(f'research/identification/long_global/network_{y}.csv.gz',dtype={'hs2':str})
+              raw.hs2=raw.hs2.str.zfill(2)
+              a=raw.groupby(['exporter','hs2']).value_thousand_usd.sum().unstack(fill_value=0)
+              hist.append(a)
+              if y<2012:continue
+              # Fixed country universe within each year, excluding very small exporters.
+              a=a.loc[a.sum(axis=1)>=100000]
+              a=a.loc[:,a.sum(axis=0)>=1000]
+              def rca(x):
+                return x.div(x.sum(axis=1).replace(0,np.nan),axis=0).div(x.sum(axis=0)/x.to_numpy().sum(),axis=1).fillna(0)
+              M=(rca(a)>=1).astype(float)
+              M=M.loc[M.sum(axis=1)>0,M.sum(axis=0)>0]
+              dc=M.sum(axis=1).to_numpy();dp=M.sum(axis=0).to_numpy()
+              B=M.to_numpy()/np.sqrt(dc[:,None]*dp[None,:])
+              vals,vec=eigh(B@B.T,subset_by_index=[len(dc)-2,len(dc)-1])
+              e=vec[:,0]/np.sqrt(dc)
+              if np.corrcoef(e,dc)[0,1]<0:e=-e
+              pci=(M.to_numpy().T@e)/dp
+              pci=(pci-pci.mean())/pci.std()
+              pci=pd.Series(pci,index=M.columns)
+              e=(e-e.mean())/e.std()
+              eci=pd.Series(e,index=M.index)
+              products.append(pd.DataFrame({'year':y,'hs2':pci.index,'pci':pci.values}))
+              prior=hist[-2].reindex(index=a.index,columns=a.columns,fill_value=0)
+              prior2=hist[-3].reindex(index=a.index,columns=a.columns,fill_value=0)
+              for c in countries:
+                if c not in M.index:continue
+                gross=a.loc[c];ov=overlap[(overlap.country==c)&(overlap.year==y)].set_index('k').overlap.reindex(gross.index,fill_value=0)
+                for mode,x in [('gross',gross),('persistent',(gross.where((prior.loc[c]>0)&(prior2.loc[c]>0),0))),*[(f'discount_{d}',(gross-d*ov).clip(lower=0)) for d in [.25,.5,.75,1]]]:
+                  # Keep global product shares and PCI fixed across scenarios.
+                  rr=(x/x.sum())/(a.sum(axis=0)/a.to_numpy().sum())
+                  sel=rr.reindex(pci.index)>=1
+                  weights=x.reindex(pci.index).fillna(0)
+                  results.append(dict(year=y,country=c,mode=mode,eci_gross=eci[c],export_value=x.sum(),diversity=int(sel.sum()),mean_pci_rca=pci[sel].mean(),value_weighted_pci=(weights*pci).sum()/weights.sum(),coverage=weights.sum()/x.sum()))
+              audit.append(dict(year=y,countries=len(dc),products=len(dp),second_eigenvalue=vals[0],top_eigenvalue=vals[1]))
+          pd.DataFrame(results).to_csv(p/'scores.csv',index=False)
+          pd.concat(products).to_csv(p/'product_complexity.csv.gz',index=False)
+          pd.DataFrame(audit).to_csv(p/'audit.csv',index=False)
+          (p/'DESIGN.md').write_text('''# Complexity sensitivity
+          Global annual HS92 HS2 sector RCA matrix (coarse fallback, not HS6 product complexity), second eigenvector of normalized country similarity, sign oriented by diversity. ECI standardized within year; PCI derived from country eigenvector and standardized. Adjusted scores are fixed-reference PCI averages, not recalculated ECI. Persistent basket requires positive exports in preceding two years, product-level not bilateral. Discount 0–100% of same-product non-Russian import/Russian export overlap; sensitivity only, not verified domestic origin. Annual global reference changes, so time comparisons are relative. Country threshold USD100m and product threshold USD1m. No causal inference or claim of novelty.
+          ''')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complexity
+          path: research/identification/complexity/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/complexity
+          git commit -m "Archive coarse sector complexity and intermediation sensitivity estimates"
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -1,0 +1,39 @@
+name: UNIDO industrial data acquisition
+on:
+  push:
+    paths: ['.github/workflows/unido-industry.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - run: |
+          python - <<'PY'
+          import requests,json,pathlib,hashlib
+          p=pathlib.Path('research/identification/unido');p.mkdir(exist_ok=True)
+          base='https://stat.unido.org/portal/dataset/'
+          audit=[]
+          for ds in ['INDSTAT/3','INDSTAT/4','IDSB/4','IIP']:
+            try:
+              r=requests.get(base+'getDataset/'+ds,timeout=90);r.raise_for_status();j=r.json()
+              name=ds.replace('/','_')
+              (p/(name+'_metadata.json')).write_text(json.dumps(j,ensure_ascii=False,indent=2))
+              audit.append(dict(dataset=ds,status='ok',sha256=hashlib.sha256(r.content).hexdigest(),keys=list(j) if isinstance(j,dict) else None))
+            except Exception as e:audit.append(dict(dataset=ds,status=repr(e)))
+          (p/'audit.json').write_text(json.dumps(audit,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unido-metadata
+          path: research/identification/unido/
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/unido
+          git commit -m "Archive UNIDO official industrial dataset discovery"
+          git pull --rebase origin main
+          git push origin HEAD:main

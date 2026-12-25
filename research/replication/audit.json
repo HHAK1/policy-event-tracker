@@ -1,0 +1,7 @@
+{
+  "snapshot_commit": "f8cdfcad2ca06903d69971b5fc689396c3fab073",
+  "tracked_files": 1694,
+  "bytes": 1355976856,
+  "complexity_groups_verified": 420,
+  "scope": "tracked file inventory and independent arithmetic replay only; not full pipeline replication or license clearance"
+}

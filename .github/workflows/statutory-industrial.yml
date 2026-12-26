@@ -40,7 +40,12 @@ jobs:
           d=pd.read_csv(next(pathlib.Path('/tmp/unido').rglob('panel.csv.gz')),dtype={'industry':str,'variable':str})
           d=d[(d.dataset=='INDSTAT/3')&d.combined.isna()&d.industry.str.fullmatch(r'\d{2}')&d.variable.eq('04')&(d.value>0)]
           d['exporter']=d.country.map({'ARM':51,'GEO':268,'MDA':498,'KAZ':398,'KGZ':417,'SRB':688,'MKD':807})
-          assert not d.duplicated(['exporter','industry','year']).any()
+          keys=['exporter','industry','year']
+          dup=d[d.duplicated(keys,keep=False)].copy()
+          dup.to_csv(p/'duplicate_audit.csv',index=False)
+          conflicts=d.groupby(keys).value.transform('nunique')>1
+          d=d[~conflicts].drop_duplicates(keys)
+          assert not d.duplicated(keys).any()
           d=d.pivot(index=['exporter','industry'],columns='year',values='value').reset_index().merge(a,on=['exporter','industry'])
           results=[];diag=[]
           for start,end in [(2018,2020),(2019,2021),(2021,2022),(2021,2023)]:

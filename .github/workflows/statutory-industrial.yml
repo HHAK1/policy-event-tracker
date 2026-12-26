@@ -1,0 +1,67 @@
+name: Statutory industrial exposure
+on:
+  push:
+    paths: ['.github/workflows/statutory-industrial.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: unido-panel
+          run-id: 51858278833
+          github-token: ${{ github.token }}
+          path: /tmp/unido
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 statsmodels==0.14.4 scipy==1.13.1
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,pathlib,statsmodels.api as sm,json
+          root=pathlib.Path('research/identification');p=root/'statutory_industrial';p.mkdir(exist_ok=True)
+          legal=pd.read_csv(root/'sanctions/deadline_original_headings.csv',dtype=str).cn8
+          # Conservative exact six-digit screen only; HS92 vs CN2022 mismatch remains.
+          codes=set(legal[legal.str.fullmatch(r'\d{6}')])
+          m=pd.read_csv(root/'concordance_applied/I3_mapping.csv',dtype=str);m['industry']=m.category.str[:2]
+          def flow(y):
+            d=pd.read_csv(root/f'long_baci/exports_{y}.csv.gz',dtype={'hs1992':str})
+            return d.merge(m,left_on='hs1992',right_on='hs',validate='many_to_one')
+          b=pd.concat([flow(y) for y in range(2015,2018)])
+          b['r']=b.value_thousand_usd.where(b.destination==643,0)
+          w=b.groupby(['exporter','industry','hs']).agg(r=('r','sum'),total=('value_thousand_usd','sum')).reset_index()
+          w['den']=w.groupby(['exporter','industry']).total.transform('sum');w=w[w.den>=300].copy();w['s']=w.r/w.den;w['g']=w.hs.isin(codes).astype(int);w['z']=w.s*w.g
+          a=w.groupby(['exporter','industry'])[['s','z']].sum().reset_index()
+          a.to_csv(p/'exposure.csv',index=False)
+          d=pd.read_csv(next(pathlib.Path('/tmp/unido').rglob('panel.csv.gz')),dtype={'industry':str,'variable':str})
+          d=d[(d.dataset=='INDSTAT/3')&d.combined.isna()&d.industry.str.fullmatch(r'\d{2}')&d.variable.eq('04')&(d.value>0)]
+          d['exporter']=d.country.map({'ARM':51,'GEO':268,'MDA':498,'KAZ':398,'KGZ':417,'SRB':688,'MKD':807})
+          assert not d.duplicated(['exporter','industry','year']).any()
+          d=d.pivot(index=['exporter','industry'],columns='year',values='value').reset_index().merge(a,on=['exporter','industry'])
+          results=[];diag=[]
+          for start,end in [(2018,2020),(2019,2021),(2021,2022),(2021,2023)]:
+            q=d.dropna(subset=[start,end]).copy();q['y']=np.log(q[end]/q[start])
+            X=pd.concat([q[['z','s']],pd.get_dummies(q.exporter.astype(str),drop_first=True,dtype=float),pd.get_dummies(q.industry,drop_first=True,dtype=float)],axis=1)
+            X=sm.add_constant(X);f=sm.OLS(q.y,X).fit(cov_type='cluster',cov_kwds={'groups':q.industry},use_t=True)
+            results.append(dict(start=start,end=end,n=len(q),beta=f.params['z'],se=f.bse['z'],p=f.pvalues['z'],clusters=q.industry.nunique()))
+            C=X.drop(columns='z');yr=sm.OLS(q.y,C).fit().resid;zr=sm.OLS(q.z,C).fit().resid
+            q['yr']=yr;q['zr']=zr
+            sw=w.merge(q[['exporter','industry','yr','zr']],on=['exporter','industry'])
+            sw['sy']=sw.s*sw.yr;sw['sz']=sw.s*sw.zr
+            g=sw.groupby(['hs','g'])[['s','sy','sz']].sum().reset_index()
+            g['chapter']=g.hs.str[:2];g.to_csv(p/f'shocks_{start}_{end}.csv',index=False)
+            diag.append(dict(start=start,end=end,effective_shocks=float(g.s.sum()**2/(g.s**2).sum()),max_share=float(g.s.max()/g.s.sum()),fwl_error=float(abs((g.g*g.sy).sum()-(q.z*q.yr).sum()))))
+          pd.DataFrame(results).to_csv(p/'employment.csv',index=False);pd.DataFrame(diag).to_csv(p/'diagnostics.csv',index=False)
+          (p/'DESIGN.md').write_text('Primary outcome employment. Frozen 2015–17 Russia export shares; total share control; country and industry FE in long differences. Original Annex XXIII exact six-digit screen only, HS92/CN2022 equivalence NOT established. Screening estimates only, not causal. Shock aggregation diagnostics follow BHJ 2022 doi:10.1093/restud/rdab030; no shock-level valid inference claimed. Placebos 2018–20 and 2019–21; post 2021–22 and 2021–23. No outcome-based model selection.')
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/statutory_industrial
+          git commit -m "Archive statutory exposure screening and shock diagnostics"
+          git pull --rebase origin main
+          git push origin HEAD:main

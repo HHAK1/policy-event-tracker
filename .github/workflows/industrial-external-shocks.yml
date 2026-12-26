@@ -1,0 +1,84 @@
+name: Industrial external shock tests
+on:
+  push:
+    paths: ['.github/workflows/industrial-external-shocks.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: unido-panel
+          run-id: 51858278833
+          github-token: ${{ github.token }}
+          path: /tmp/unido
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 statsmodels==0.14.4 scipy==1.13.1
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,pathlib,json,statsmodels.api as sm
+          root=pathlib.Path('research/identification');p=root/'industrial_external_shocks';p.mkdir(exist_ok=True)
+          eu=[40,56,100,191,196,203,208,233,246,250,276,300,348,372,380,428,440,442,470,528,616,620,642,703,705,724,752]
+          def net(y):
+            d=pd.read_csv(root/f'long_global/network_{y}.csv.gz',dtype={'hs2':str})
+            return d[(d.exporter.isin(eu))&(d.destination==643)].groupby('hs2').value_thousand_usd.sum()
+          base=pd.concat([net(y) for y in range(2015,2018)],axis=1).mean(axis=1)
+          # Realized external trade contraction, NOT a statutory sanctions instrument.
+          shock=pd.DataFrame({y:((base-net(y).reindex(base.index,fill_value=0))/(base+net(y).reindex(base.index,fill_value=0))).where(base>=1000) for y in [2018,2019,2020,2021,2022,2023]})
+          shock.to_csv(p/'external_shocks.csv')
+          m=pd.read_csv(root/'concordance_applied/I3_mapping.csv',dtype=str);m['hs']=m.hs.str.zfill(6);m['industry']=m.category.str[:2]
+          def flows(y):
+            d=pd.read_csv(root/f'long_baci/exports_{y}.csv.gz',dtype={'hs1992':str});d['hs']=d.hs1992.str.zfill(6);d['hs2']=d.hs.str[:2]
+            return d.merge(m[['hs','industry']],on='hs',validate='many_to_one')
+          b=pd.concat([flows(y) for y in range(2015,2018)])
+          b['rus']=b.value_thousand_usd.where(b.destination==643,0)
+          w=b.groupby(['exporter','industry','hs2'])[['rus','value_thousand_usd']].sum().reset_index()
+          w['total']=w.groupby(['exporter','industry']).value_thousand_usd.transform('sum')
+          w=w[w.total>=300].copy();w['weight']=w.rus/w.total
+          w.to_csv(p/'baseline_weights.csv',index=False)
+          z=[]
+          for y in shock:
+            a=w.merge(shock[y].rename('s'),left_on='hs2',right_index=True,how='left')
+            a['missing']=a.weight.where(a.s.isna(),0);a['z']=a.weight*a.s.fillna(0)
+            a=a.groupby(['exporter','industry'])[['z','missing','weight']].sum().reset_index();a['year']=y
+            z.append(a[a.missing<=.05*a.weight+1e-12])
+          z=pd.concat(z);z.to_csv(p/'exposure.csv',index=False)
+          d=pd.read_csv(next(pathlib.Path('/tmp/unido').rglob('panel.csv.gz')),dtype={'industry':str,'variable':str})
+          d=d[(d.dataset=='INDSTAT/3')&d.combined.isna()&d.industry.str.fullmatch(r'\d{2}')].copy()
+          d['exporter']=d.country.map({'ARM':51,'GEO':268,'MDA':498,'KAZ':398,'KGZ':417,'SRB':688,'MKD':807})
+          d=d.merge(z,on=['exporter','industry','year']);d['ep']=d.country+'_'+d.industry;d['cy']=d.country+'_'+d.year.astype(str);d['iy']=d.industry+'_'+d.year.astype(str)
+          results=[];errors=[]
+          for var in ['04','01','14','20','21']:
+            for period in ['pre','post','all']:
+              a=d[d.variable.eq(var)].copy()
+              if period=='pre':a=a[a.year<=2021]
+              if period=='post':a=a[a.year>=2021]
+              a['y']=np.log(a.value.where(a.value>0) if var in ['04','01'] else a.usd.where(a.usd>0))
+              a=a.dropna(subset=['y','z']);a=a.groupby('ep').filter(lambda g:len(g)>=2)
+              try:
+                x=a[['y','z']].to_numpy(float)
+                for _ in range(1000):
+                  old=x.copy()
+                  for g in ['ep','cy','iy']:x-=pd.DataFrame(x).groupby(a[g].to_numpy()).transform('mean').to_numpy()
+                  if np.max(np.abs(x-old))<1e-9:break
+                else:raise ValueError('FE convergence')
+                if np.linalg.norm(x[:,1])<1e-8:raise ValueError('no residual variation')
+                f=sm.OLS(x[:,0],x[:,1:]).fit(cov_type='cluster',cov_kwds={'groups':a.industry},use_t=True)
+                results.append(dict(variable=var,period=period,beta=f.params[0],se=f.bse[0],p=f.pvalues[0],n=len(a),clusters=a.industry.nunique()))
+              except Exception as e:errors.append(dict(variable=var,period=period,error=repr(e)))
+          pd.DataFrame(results).to_csv(p/'estimates.csv',index=False);(p/'errors.json').write_text(json.dumps(errors,indent=2))
+          (p/'DESIGN.md').write_text('Fixed 2015–17 Russia export weights within ISIC3 industries via WITS HS92 concordance. External EU27-Russia HS2 realized trade contraction, not statutory sanctions. Excludes focal economies from shock construction. Country-industry, country-year, industry-year FE. Pre-period diagnostic is not a formal parallel-trends test. Nominal USD outcomes. Industry clustering preliminary; shock-level inference and exclusion restriction unresolved. Reduced form only; no IV or causal claim.')
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/industrial_external_shocks
+          git commit -m "Archive external industrial shock estimates"
+          git pull --rebase origin main
+          git push origin HEAD:main

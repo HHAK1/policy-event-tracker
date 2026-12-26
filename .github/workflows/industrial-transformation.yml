@@ -1,0 +1,86 @@
+name: Industrial transformation tests
+on:
+  push:
+    paths: ['.github/workflows/industrial-transformation.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  estimate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: unido-panel
+          run-id: 51858278833
+          github-token: ${{ github.token }}
+          path: /tmp/unido
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas==2.2.3 numpy==1.26.4 scipy==1.13.1 statsmodels==0.14.4
+      - run: |
+          python - <<'PY'
+          import pandas as pd,numpy as np,statsmodels.formula.api as smf,pathlib,json
+          p=pathlib.Path('research/identification/industrial_transformation');p.mkdir(exist_ok=True)
+          d=pd.read_csv(next(pathlib.Path('/tmp/unido').rglob('panel.csv.gz')),dtype={'industry':str,'variable':str})
+          d=d[d.combined.isna()].copy()
+          d['year']=pd.to_numeric(d.year,errors='coerce')
+          # Harmonized four-digit IDSB trade and industrial production, no HS proxy.
+          t=d[(d.dataset=='IDSB/4')&d.industry.str.fullmatch(r'\d{4}')].copy()
+          t=t[t.variable.isin(['100','101','104'])]
+          assert not t.duplicated(['country','industry','year','variable']).any()
+          w=t.pivot(index=['country','industry','year'],columns='variable',values='value').reset_index()
+          b=w[w.year.between(2017,2019)].dropna(subset=['100','101','104'])
+          b=b.groupby(['country','industry']).filter(lambda g:len(g)==3).groupby(['country','industry'])[['100','101','104']].mean().reset_index()
+          b=b[(b['100']>=0)&(b['101']>=0)&(b['104']>=0)&((b['100']+b['101'])>=100000)]
+          b['import_intensity']=b['101']/(b['100']+b['101'])
+          b['export_intensity']=b['104']/(b['100']+b['101'])
+          b['export_intensity']=b.export_intensity.clip(upper=5)
+          q=d[(d.dataset=='INDSTAT/4')&d.industry.str.fullmatch(r'\d{4}')&d.year.between(2015,2023)].copy()
+          q=q.merge(b[['country','industry','import_intensity','export_intensity']],on=['country','industry'])
+          q['sector']=q.industry.str[:2];q['eaeu']=q.country.isin(['ARM','KAZ','KGZ']).astype(int);q['arm']=q.country.eq('ARM').astype(int)
+          q['ep']=q.country+'_'+q.industry;q['cy']=q.country+'_'+q.year.astype(str);q['iy']=q.industry+'_'+q.year.astype(str)
+          results=[];errors=[];coverage=[]
+          for var in ['01','04','14','20','21','05']:
+            a=q[(q.variable==var)&(q.value>0)].copy()
+            if var not in ['01','04']:a=a[a.usd>0].copy()
+            a['y']=np.log(a.value if var in ['01','04'] else a.usd)
+            a=a.groupby('ep').filter(lambda g:2021 in g.year.values and (g.year>=2022).any() and (g.year<2021).sum()>=2)
+            coverage.append(dict(variable=var,n=len(a),groups=a.ep.nunique(),armenia=int(a.arm.sum())))
+            terms=[]
+            for yr in [2018,2019,2020,2022,2023]:
+              for label,x in [('imp',a.import_intensity),('exp',a.export_intensity),('ei',a.eaeu*a.import_intensity),('ai',a.arm*a.import_intensity)]:
+                k=f'{label}{yr}';a[k]=x*(a.year==yr);terms.append(k)
+            # Absorb high dimensional FE by alternating projections.
+            try:
+              cols=['y']+terms
+              z=a[cols].to_numpy(float)
+              for _ in range(500):
+                old=z.copy()
+                for g in ['ep','cy','iy']:
+                  z-=pd.DataFrame(z).groupby(a[g].to_numpy()).transform('mean').to_numpy()
+                if np.max(np.abs(z-old))<1e-9:break
+              else:raise ValueError('FE convergence failure')
+              import statsmodels.api as sm
+              if np.linalg.matrix_rank(z[:,1:])<len(terms):raise ValueError('rank deficient')
+              fit=sm.OLS(z[:,0],z[:,1:]).fit(cov_type='cluster',cov_kwds={'groups':a.sector,'use_correction':True},use_t=True)
+              for k,v,se,pv in zip(terms,fit.params,fit.bse,fit.pvalues):results.append(dict(variable=var,term=k,beta=v,se=se,p=pv,n=len(a),clusters=a.sector.nunique()))
+              for label in ['imp','exp','ei','ai']:
+                R=np.zeros((3,len(terms)))
+                for i,yr in enumerate([2018,2019,2020]):R[i,terms.index(f'{label}{yr}')]=1
+                results.append(dict(variable=var,term=label+'_joint_pretrend',p=float(fit.f_test(R).pvalue),n=len(a),clusters=a.sector.nunique()))
+            except Exception as e:errors.append(dict(variable=var,error=repr(e)))
+          pd.DataFrame(results).to_csv(p/'estimates.csv',index=False)
+          pd.DataFrame(coverage).to_csv(p/'coverage.csv',index=False)
+          (p/'errors.json').write_text(json.dumps(errors,indent=2))
+          (p/'DESIGN.md').write_text('Four-digit ISIC Rev4 matched IDSB and INDSTAT. Fixed 2017–19 exposure, positive observed outcomes only, no imputed zeros. Country-industry, country-year and industry-year FE. Sector clustered inference. Nominal USD monetary outcomes, not real output. Baseline overlaps pretrend years; exposure is not exogenous; associations only. Armenia interaction incremental to EAEU. No causal claim. Years 2015–17 enter pooled reference with 2021; not a pure 2021 event study.')
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/identification/industrial_transformation
+          git commit -m "Archive industrial transformation estimates and diagnostics"
+          git pull --rebase origin main
+          git push origin HEAD:main

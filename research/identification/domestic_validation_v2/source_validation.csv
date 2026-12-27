@@ -1,0 +1,56 @@
+division,year,check,yearbook,archive,delta,pass_check
+26,2020,volume index yearbook vs Statbank,91.0,91.0,0.0,True
+26,2021,volume index yearbook vs Statbank,90.9,90.9,0.0,True
+26,2021,nominal output yearbook vs UNIDO (AMD million),10616.5,10616.513,0.01300000000082946,True
+26,2021,employment yearbook rounded vs UNIDO (persons),1100.0,1092.0,-8.0,True
+26,2022,volume index yearbook vs Statbank,65.8,65.8,0.0,True
+26,2022,nominal output yearbook vs UNIDO (AMD million),7308.5,7308.0,-0.5,True
+26,2022,employment yearbook rounded vs UNIDO (persons),600.0,633.0,33.0,True
+26,2023,volume index yearbook vs Statbank,108.7,108.7,0.0,True
+26,2023,nominal output yearbook vs UNIDO (AMD million),8529.9,8530.0,0.1000000000003638,True
+26,2023,employment yearbook rounded vs UNIDO (persons),500.0,538.0,38.0,True
+26,2024,volume index yearbook vs Statbank,128.7,128.7,0.0,True
+26,2021,UNIDO nominal VA <= nominal gross output (flag only),10616513000.0,1904757370.76073,-8711755629.23927,True
+26,2022,UNIDO nominal VA <= nominal gross output (flag only),7308000000.0,2428000000.0,-4880000000.0,True
+26,2023,UNIDO nominal VA <= nominal gross output (flag only),8530000000.0,8757000000.0,227000000.0,False
+27,2020,volume index yearbook vs Statbank,122.7,122.7,0.0,True
+27,2021,volume index yearbook vs Statbank,104.7,104.7,0.0,True
+27,2021,nominal output yearbook vs UNIDO (AMD million),24286.0,24286.026,0.02600000000165892,True
+27,2021,employment yearbook rounded vs UNIDO (persons),1300.0,1323.0,23.0,True
+27,2022,volume index yearbook vs Statbank,60.7,60.7,0.0,True
+27,2022,nominal output yearbook vs UNIDO (AMD million),16018.6,16019.0,0.3999999999996362,True
+27,2022,employment yearbook rounded vs UNIDO (persons),1200.0,1243.0,43.0,True
+27,2023,volume index yearbook vs Statbank,140.9,140.9,0.0,True
+27,2023,nominal output yearbook vs UNIDO (AMD million),24004.8,24005.0,0.2000000000007276,True
+27,2023,employment yearbook rounded vs UNIDO (persons),1300.0,1301.0,1.0,True
+27,2024,volume index yearbook vs Statbank,148.0,148.0,0.0,True
+27,2021,UNIDO nominal VA <= nominal gross output (flag only),24286026000.0,6399511309.65226,-17886514690.34774,True
+27,2022,UNIDO nominal VA <= nominal gross output (flag only),16019000000.0,5256000000.0,-10763000000.0,True
+27,2023,UNIDO nominal VA <= nominal gross output (flag only),24005000000.0,15165000000.0,-8840000000.0,True
+28,2020,volume index yearbook vs Statbank,103.9,103.9,0.0,True
+28,2021,volume index yearbook vs Statbank,214.5,214.5,0.0,True
+28,2021,nominal output yearbook vs UNIDO (AMD million),10319.5,10319.453,-0.04700000000048021,True
+28,2021,employment yearbook rounded vs UNIDO (persons),900.0,878.0,-22.0,True
+28,2022,volume index yearbook vs Statbank,177.7,177.7,0.0,True
+28,2022,nominal output yearbook vs UNIDO (AMD million),20738.0,20738.0,0.0,True
+28,2022,employment yearbook rounded vs UNIDO (persons),1100.0,1114.0,14.0,True
+28,2023,volume index yearbook vs Statbank,76.4,76.4,0.0,True
+28,2023,nominal output yearbook vs UNIDO (AMD million),16048.8,16049.0,0.2000000000007276,True
+28,2023,employment yearbook rounded vs UNIDO (persons),1000.0,975.0,-25.0,True
+28,2024,volume index yearbook vs Statbank,102.3,102.3,0.0,True
+28,2021,UNIDO nominal VA <= nominal gross output (flag only),10319453000.0,2532027893.9995,-7787425106.0005,True
+28,2022,UNIDO nominal VA <= nominal gross output (flag only),20738000000.0,8688000000.0,-12050000000.0,True
+28,2023,UNIDO nominal VA <= nominal gross output (flag only),16049000000.0,5192000000.0,-10857000000.0,True
+29,2021,volume index yearbook vs Statbank,27.3,27.3,0.0,True
+29,2021,nominal output yearbook vs UNIDO (AMD million),24.7,24.703,0.0030000000000001137,True
+29,2021,employment yearbook rounded vs UNIDO (persons),0.0,2.0,2.0,True
+29,2022,volume index yearbook vs Statbank,471.3,471.3,0.0,True
+29,2022,nominal output yearbook vs UNIDO (AMD million),121.1,121.0,-0.09999999999999432,True
+29,2022,employment yearbook rounded vs UNIDO (persons),0.0,42.0,42.0,True
+29,2023,volume index yearbook vs Statbank,250.0,252.8,2.8000000000000114,True
+29,2023,nominal output yearbook vs UNIDO (AMD million),317.6,318.0,0.39999999999997726,True
+29,2023,employment yearbook rounded vs UNIDO (persons),0.0,23.0,23.0,True
+29,2024,volume index yearbook vs Statbank,83.6,83.6,0.0,True
+29,2021,UNIDO nominal VA <= nominal gross output (flag only),24703000.0,15040379.9697128,-9662620.0302872,True
+29,2022,UNIDO nominal VA <= nominal gross output (flag only),121000000.0,30000000.0,-91000000.0,True
+29,2023,UNIDO nominal VA <= nominal gross output (flag only),318000000.0,103000000.0,-215000000.0,True

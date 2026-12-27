@@ -1,0 +1,6 @@
+outcome,n,countries,industries,positive_z,z_max
+employment,107,6,19,73,0.1740337591
+establishments,56,3,19,35,0.1299778439
+output_usd,107,6,19,72,0.1740337591
+value_added_usd,108,6,19,72,0.1740337591
+capital_formation_usd,45,3,19,31,0.06860994116

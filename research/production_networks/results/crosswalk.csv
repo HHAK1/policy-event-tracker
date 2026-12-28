@@ -1,0 +1,36 @@
+adb_code,adb_sector,harmonized
+c1,"Agriculture, hunting, forestry, and fishing",Agriculture
+c2,Mining and quarrying,Mining
+c3,"Food, beverages, and tobacco",Manufacturing
+c4,Textiles and textile products,Manufacturing
+c5,"Leather, leather products, and footwear",Manufacturing
+c6,Wood and products of wood and cork,Manufacturing
+c7,"Pulp, paper, paper products, printing, and publishing",Manufacturing
+c8,"Coke, refined petroleum, and nuclear fuel",Manufacturing
+c9,Chemicals and chemical products,Manufacturing
+c10,Rubber and plastics,Manufacturing
+c11,Other nonmetallic minerals,Manufacturing
+c12,Basic metals and fabricated metal,Manufacturing
+c13,"Machinery, nec",Manufacturing
+c14,Electrical and optical equipment,Manufacturing
+c15,Transport equipment,Manufacturing
+c16,"Manufacturing, nec; recycling",Manufacturing
+c17,"Electricity, gas, and water supply",Utilities
+c18,Construction,Construction
+c19,"Sale, maintenance, and repair of motor vehicles and motorcycles; retail sale of fuel",Trade
+c20,"Wholesale trade and commission trade, except of motor vehicles and motorcycles",Trade
+c21,"Retail trade, except of motor vehicles and motorcycles; repair of household goods",Trade
+c22,Hotels and restaurants,Accommodation & food
+c23,Inland transport,"Transport, ICT & business"
+c24,Water transport,"Transport, ICT & business"
+c25,Air transport,"Transport, ICT & business"
+c26,Other supporting and auxiliary transport activities; activities of travel agencies,"Transport, ICT & business"
+c27,Post and telecommunications,"Transport, ICT & business"
+c28,Financial intermediation,Finance
+c29,Real estate activities,"Transport, ICT & business"
+c30,Renting of M&Eq and other business activities,"Transport, ICT & business"
+c31,Public administration and defense; compulsory social security,Public administration
+c32,Education,Education
+c33,Health and social work,Health
+c34,"Other community, social, and personal services",Other services
+c35,Private households with employed persons,Other services

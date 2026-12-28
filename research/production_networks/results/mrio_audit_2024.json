@@ -1,0 +1,11 @@
+{
+  "year": 2024,
+  "active_industries": 2505,
+  "countries": 73,
+  "power_spectral_radius": 0.6338391443942518,
+  "solve_residual_usdm": 1.862645149230957e-09,
+  "output_identity_max_usdm": 2.0489096641540527e-08,
+  "arm_gva_usdm": 23374.699375936518,
+  "arm_gva_all_destinations_usdm": 23374.69937593652,
+  "arm_gva_foreign_final_demand_usdm": 12271.160047053469
+}

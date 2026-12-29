@@ -42,6 +42,8 @@
 .apw-filter output{grid-column:1/-1;color:#55727f;font-size:12px}
 .apw-hidden{display:none!important}
 .apw-global a,.apw-command a{touch-action:manipulation}
-@media(max-width:850px){.apw-global .apw-links{display:none}.apw-global .apw-inner{justify-content:space-between}.apw-global .apw-open{min-height:44px}.apw-key{display:none}}
+@media(max-width:1130px){.apw-global .apw-links{display:none}.apw-global .apw-inner{justify-content:space-between}.apw-global .apw-open{min-height:44px}.apw-key{display:none}}
 @media(max-width:400px){.apw-global .apw-brand small{display:none}.apw-global .apw-open{padding:8px 10px}.apw-mark{width:30px;height:30px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+
+.apw-skip{position:absolute;z-index:1000;left:8px;top:8px;padding:12px 16px;transform:translateY(-200%);background:#fff;color:#193648;border:2px solid #287e75;border-radius:4px;font:700 14px system-ui}.apw-skip:focus{transform:translateY(0)}

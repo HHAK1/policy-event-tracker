@@ -3,6 +3,7 @@
  const pages = [
  ['Overview','Political observatory, time window and national indicators','index.html','Explore','Գլխավոր'],
  ['Economy desk','Regional maps, industry indicators, empirical benchmarks','economy-desk.html','Explore','Տնտեսություն'],
+ ['Evidence catalogue','Datasets, sources, research status, limitations and downloads','catalogue.html','Evidence','Տվյալների գրացուցակ'],
  ['Regional allocation','Marz profiles, investment and illustrative allocation','regional-allocation.html','Explore','Մարզեր'],
  ['Publications','Evidence cases and working papers','publications.html','Research','Հրապարակումներ'],
  ['Productive autonomy','Employment validation, observed procurement, causal status','productive-autonomy.html','Research','Արտադրողական ինքնավարություն'],
@@ -29,6 +30,11 @@
  ['Regional indicators','Regional social and economic indicators','index.html#regions','Explore','Մարզային տվյալներ'],
  ['Research agenda','Model benchmarks and research progress','index.html#research','Research','Հետազոտություն'],
  ['Armenian discourse','Armenian political discourse research','armenian-research.html','Evidence','Հայերեն խոսույթ'],
+ ['Political profiles','Actor profiles, documented claims and statements','accountability.html','Politics','Քաղաքական գործիչներ'],
+ ['Discourse lab','Coverage, contextual evidence, model benchmark','discourse.html','Evidence','Խոսույթի հետազոտություն'],
+ ['Validation lab','Position ledger, claim review and model contrast','validation.html','Evidence','Վավերացում'],
+ ['Evidence register','Source-linked documentary records','evidence.html','Evidence','Փաստերի գրանցամատյան'],
+ ['Independent statement coding','Annotation and review workspace','statement-review.html','Evidence','Հայտարարությունների կոդավորում'],
  ['Streaming project','PSL data pipeline project','streaming.html','Evidence','Հոսքային նախագիծ']
  ];
  const hy=new URLSearchParams(location.search).get('lang')==='hy';
@@ -41,9 +47,11 @@
   const root=node('div','apw-global');root.setAttribute('role','navigation');root.setAttribute('aria-label',hy?'Կայքի գլխավոր բաժիններ':'Site workspaces');
   const inner=node('div','apw-inner');root.append(inner);
   const brand=node('a','apw-brand');brand.href=url('index.html');brand.append(node('span','apw-mark','AP'),node('span','','Armenia Policy Watch'));brand.lastChild.append(node('small','',hy?'Հետազոտական հարթակ':'Research workspaces'));inner.append(brand);
-  const links=node('div','apw-links');[0,1,2,3,8].forEach(i=>{const p=pages[i],a=node('a','',name(p));a.href=url(p[2]);if(file===p[2])a.setAttribute('aria-current','page');links.append(a)});inner.append(links);
+  const links=node('div','apw-links');['index.html','economy-desk.html','regional-allocation.html','publications.html','catalogue.html','observatory.html'].forEach(path=>{const p=pages.find(row=>row[2]===path),a=node('a','',name(p));a.href=url(p[2]);if(file===p[2])a.setAttribute('aria-current','page');links.append(a)});inner.append(links);
   const trigger=node('button','apw-open',hy?'Բաժիններ / որոնում':'Search workspaces');trigger.type='button';trigger.append(node('span','apw-key','Ctrl K'));trigger.setAttribute('aria-haspopup','dialog');inner.append(trigger);
   document.body.prepend(root);
+  const main=document.querySelector('main');
+  if(main){if(!main.id)main.id='apw-main';const skip=node('a','apw-skip',hy?'Անցնել բովանդակությանը':'Skip to main content');skip.href='#'+main.id;document.body.prepend(skip);}
   if(file==='index.html'){const local=document.querySelector('header .navlinks');if(local){document.body.classList.add('apw-home');const d=node('details','apw-local'),s=node('summary','',hy?'Քաղաքական դիտարկման բաժիններ':'Political observatory sections');local.before(d);d.append(s,local)}}
   const dialog=node('dialog','apw-command');dialog.setAttribute('aria-labelledby','apw-dialog-title');
   const hd=node('div','apw-dialoghead'),title=node('h2','',hy?'Գտնել բաժինը':'Find a workspace');title.id='apw-dialog-title';const close=node('button','',hy?'Փակել':'Close');close.type='button';hd.append(title,close);dialog.append(hd);

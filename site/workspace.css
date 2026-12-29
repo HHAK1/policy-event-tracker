@@ -1,0 +1,47 @@
+/* Armenia Policy Watch: shared navigation, keyboard and interaction foundations. */
+.apw-global{--apw-navy:#122c3b;--apw-ink:#193648;--apw-accent:#47b49d;--apw-muted:#a8bec8;position:relative;z-index:20;background:var(--apw-navy);color:#fff;font:14px/1.45 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;border-bottom:1px solid #335462}
+.apw-global *,.apw-command *{box-sizing:border-box}
+.apw-global .apw-inner{max-width:1480px;margin:auto;padding:10px clamp(14px,3vw,36px);display:flex;align-items:center;gap:14px;min-height:58px}
+.apw-global a,.apw-global button{font:inherit;color:#dce7eb;text-decoration:none;text-transform:none;letter-spacing:normal;border:0;border-radius:6px;background:transparent;white-space:nowrap;line-height:1.35}
+.apw-global a:focus-visible,.apw-global button:focus-visible,.apw-command :focus-visible{outline:3px solid #e6b96c;outline-offset:3px}
+.apw-global .apw-brand{display:flex;align-items:center;gap:8px;font-weight:800;color:#fff;padding:3px 4px;line-height:1.1}
+.apw-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:7px;background:#d9ece7;color:#153b3e;font-weight:900;letter-spacing:-.08em}
+.apw-brand small{display:block;color:#a8bec8;font-size:10px;letter-spacing:.04em;font-weight:600;margin-top:3px}
+.apw-global .apw-links{display:flex;gap:4px;align-items:center;flex:1}
+.apw-global .apw-links a{padding:9px 10px}
+.apw-global .apw-links a:hover,.apw-global .apw-links a[aria-current=page]{background:#244858;color:white}
+.apw-global .apw-links a[aria-current=page]{box-shadow:inset 0 -2px #62c6ab}
+.apw-global .apw-open{padding:9px 12px;border:1px solid #57717e;color:#fff;display:flex;gap:9px;align-items:center}
+.apw-global .apw-open:hover{background:#244858}
+.apw-key{font:11px ui-monospace,monospace;color:#c2d0d6;background:#254351;border-radius:4px;padding:2px 5px}
+.apw-command{max-width:min(660px,calc(100vw - 24px));width:660px;border:1px solid #c5d6d8;border-radius:14px;padding:0;color:#163041;background:#fff;font:14px/1.5 system-ui,sans-serif;box-shadow:0 24px 80px #102e4266;max-height:85vh}
+.apw-command::backdrop{background:#0b1b2c9e;backdrop-filter:blur(3px)}
+.apw-command .apw-dialoghead{display:flex;align-items:center;justify-content:space-between;padding:18px 20px 10px;gap:10px}
+.apw-command h2{font:700 20px system-ui;margin:0;color:#163041}
+.apw-command button{border:1px solid #c9d6d9;color:#193648;background:#fff;border-radius:7px;padding:8px 12px;cursor:pointer}
+.apw-command .apw-search{margin:0 20px 12px;display:block;width:calc(100% - 40px);padding:13px;border:1px solid #9aafb8;border-radius:7px;font:inherit;background:#f8fafb;color:#193648}
+.apw-command .apw-result{max-height:56vh;overflow-y:auto;padding:0 12px 12px}
+.apw-command .apw-group{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#57717e;margin:13px 10px 6px;font-weight:800}
+.apw-command .apw-item{display:flex;align-items:center;justify-content:space-between;gap:15px;text-decoration:none;padding:10px 12px;border-radius:7px;color:#163041;line-height:1.35}
+.apw-command .apw-item:hover,.apw-command .apw-item:focus{background:#e8f3f1;text-decoration:none}
+.apw-command .apw-item b{display:block;font-size:14px}
+.apw-command .apw-item small{display:block;color:#55727f;margin-top:3px;font-size:12px}
+.apw-command .apw-count{padding:8px 20px 14px;color:#57717e;font-size:12px;margin:0;border-top:1px solid #e0e8e9}
+.apw-command .apw-arrow{color:#377f7a}
+.apw-home header{position:relative!important;top:auto!important}
+.apw-home header nav.wrap{min-height:48px;gap:14px;flex-wrap:wrap}
+.apw-home header nav .brand{display:none}
+.apw-home .apw-local{flex:1;min-width:0;padding:5px 0}
+.apw-home .apw-local summary{cursor:pointer;font-weight:700;color:#244b5a;padding:8px 0}
+.apw-home .apw-local[open] .navlinks{display:flex;flex-wrap:wrap;gap:7px 15px;padding:5px 0 12px}
+.apw-home .apw-local .navlinks a{padding:5px 0}
+.apw-filter{padding:16px;border:1px solid #d5e0dc;border-radius:9px;background:#f2f7f6;margin:1.4rem 0;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;font:14px/1.5 system-ui,sans-serif}
+.apw-filter label{grid-column:1/-1;font-weight:750;color:#183748}
+.apw-filter input{width:100%;min-width:0;border:1px solid #aebfc2;padding:11px;border-radius:6px;background:white;color:#193648;font:inherit}
+.apw-filter button{border:1px solid #acbfc2;background:#fff;padding:10px 14px;border-radius:6px;color:#193648;font:inherit}
+.apw-filter output{grid-column:1/-1;color:#55727f;font-size:12px}
+.apw-hidden{display:none!important}
+.apw-global a,.apw-command a{touch-action:manipulation}
+@media(max-width:850px){.apw-global .apw-links{display:none}.apw-global .apw-inner{justify-content:space-between}.apw-global .apw-open{min-height:44px}.apw-key{display:none}}
+@media(max-width:400px){.apw-global .apw-brand small{display:none}.apw-global .apw-open{padding:8px 10px}.apw-mark{width:30px;height:30px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}

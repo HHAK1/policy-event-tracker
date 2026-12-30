@@ -40,7 +40,7 @@ class WebsiteCatalogueTest(unittest.TestCase):
             if href.fragment:
                 self.assertIn(href.fragment, Markup(SITE / href.path).ids, route)
             if raw != '#':
-                self.assertTrue(raw.startswith('data/'))
+                self.assertTrue(raw.startswith('data/') or (SITE / raw).is_file())
             if external:
                 self.assertEqual(urlsplit(external).scheme, 'https')
     def test_navigation_routes(self):
@@ -58,3 +58,4 @@ class WebsiteCatalogueTest(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+

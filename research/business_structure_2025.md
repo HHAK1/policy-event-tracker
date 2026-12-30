@@ -1,0 +1,15 @@
+# Armenia structural business statistics: capital, labour, and productive capacity
+
+Source: Statistical Committee of the Republic of Armenia, *Structural Business Statistics (SBS), 2025*, December 2026 release. [Official bilingual bulletin](https://www.armstat.am/file/article/sbs__2026_%282025%29.pdf).
+
+## Extraction and audit
+The accompanying site/business-structure-data.json transcribes tables 1 (entities), 2 (employees and self-employed, wage employees, FTE, hours, wages and social costs), 5 (turnover, output and value added), and 6 (investment and proceeds). Amounts in table 2 are in thousand AMD; tables 5 and 6 in million AMD. Categories are sections B–N excluding O, P–R and divisions S95/S96, under NACE Rev. 2. Source-specific coverage applies. Missing printed ellipses and dashes remain null; negative printed amounts remain signed. All 18 category sums reconcile with the printed totals at reported precision when undisclosed entries are excluded; reconciliation does not establish that the suppressed entries individually equal zero. The test verifies this mechanically. Source labels are shortened in English for display.
+
+## Descriptive comparison
+Manufacturing reports 99,046 persons engaged and 94,174 employees; information and communication, 50,820 and 41,469, respectively. Their respective nominal value added per person engaged is AMD 9.70 million and 12.33 million. Monthly wages per reported employee (annual wage bill / employee count / 12) are AMD 322,053 and 1,254,923. Reported tangible investment relative to value added is 11.89% and 4.09%. Neither category dominates every dimension; and the broad information and communication section is not a pure software industry classification. These are aggregate contemporaneous comparisons and not estimates of investment returns or marginal jobs.
+
+## Identification plan
+1. Retrieve earlier SBS vintages and reproduce the same sections with explicit break flags for coverage, disclosure, and classification. Deflate value added with a suitable sector-level price index and investments with a suitable capital-goods deflator; document unavailable deflators rather than imputing a false real series.
+2. Harmonize trade exposure using a frozen HS–NACE or HS–ISIC crosswalk, separate producer exports from customs re-exports, and preserve the pre-shock market shares. Examine whether foreign demand changes predict domestic real value added, wage employment, wages, and tangible capital formation over subsequent years.
+3. Validate shock construction, common support, pre-trends, shock-level inference and leave-one-market-out sensitivity. Neither the 2025 cross-section nor fixed-coefficient multipliers can distinguish causal effects from selection and simultaneous changes.
+4. Use firm-level Enterprise Survey microdata, if approved, for complementary weighted descriptions of constraints, investment, firm employment, and export participation; it is not a supplier registry or automatically linkable panel. Maintain separate firm and activity-level estimands.

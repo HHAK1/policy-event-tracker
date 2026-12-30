@@ -5,6 +5,7 @@
  ['Economy desk','Regional maps, industry indicators, empirical benchmarks','economy-desk.html','Explore','Տնտեսություն'],
  ['Evidence catalogue','Datasets, sources, research status, limitations and downloads','catalogue.html','Evidence','Տվյալների գրացուցակ'],
  ['Sector intelligence','Industry employment, exports, domestic value retention and modeled supplier contributions','sector-desk.html','Explore','Ոլորտային վերլուծություն'],
+ ['Capital & labour','2025 observed business jobs, wages, value added and capital investment','business-structure.html','Explore','Կապիտալ և աշխատանք'],
  ['Regional allocation','Marz profiles, investment and illustrative allocation','regional-allocation.html','Explore','Մարզեր'],
  ['Publications','Evidence cases and working papers','publications.html','Research','Հրապարակումներ'],
  ['Productive autonomy','Employment validation, observed procurement, causal status','productive-autonomy.html','Research','Արտադրողական ինքնավարություն'],

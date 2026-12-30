@@ -1,0 +1,18 @@
+# Armenia structural business statistics: transformation and edition audit, 2023–2025
+
+## Sources and provenance
+Four editions, not four time points, transcribed from the official Statistical Committee reports, tables 1, 2, 5 and 6:
+- 2023 first release: https://www.armstat.am/file/article/sbs-2023.pdf
+- 2023 later edition (default): https://www.armstat.am/file/article/sbs_2025_%282023%29.pdf
+- 2024: https://www.armstat.am/file/article/sbs_2024.pdf
+- 2025: https://www.armstat.am/file/article/sbs__2026_%282025%29.pdf
+
+Armstat announcement dated 21 October 2025 confirms the 2023 bulletin was the first: https://armstat.am/en/?id=1221&nid=157. The panel contains 54 default activity-years and 18 original-edition alternatives, not matched firm observations. Monetary units and missing/signed data follow the source; 2025 gross margin is not included in the existing snapshot. Audit differences are sums of disclosed rows minus printed totals; 2023 investment fields reconcile within AMD 0.1m. Original 2023 turnover differs by +20,945.6m; later edition reconciles. Later 2023 changes G turnover from AMD 6,738,412.2m to 6,676,155.5m and G entities from 55,032 to 55,031. K entity counts change 938 to 496 and employees from 19,074 to 18,896; later 2023 and 2024 exclude NACE 66.22 insurance agents/brokers. Later 2023 is preferred for coverage alignment, not an assumption that all revisions are correct. FTE exceeds reported employees in 2024 P (25,409 vs 24,005) and R (15,077 vs 12,871); preserve and avoid FTE-dependent interpretation until clarified. Missing investment values are not assumed zero.
+
+## Results
+Manufacturing: persons engaged +6.54% (+6,081), nominal VA -1.17%, VA per person -7.23%, tangible investment/VA +3.37 percentage points. Annual investment flow up from AMD 82,898.9m to 114,257.6m; not a capital stock. Manufacturing's 2023 figures are identical in both editions. Higher nominal investment intensity is consistent with but does not demonstrate capital deepening. Possible explanations for VA/person changes include price movements, employment growth and changes in activity composition; none is identified here.
+
+The nominal covered-activity VA/person rises from AMD 11.0065m to 11.7009m (+6.31%). Exact symmetric midpoint decomposition: sum average labour shares times sector VA/person differences (+0.7446m), plus sum average sector VA/person times labour-share changes (-0.0502m), total +0.6944m. This is descriptive accounting, not causal productivity analysis. Excluding S96 (large reported change in VA) yields +5.37%; excluding S96 and K yields +1.58%. These exclusions are sensitivity checks, not a basis for preferring any one estimate. S96 value added rises from 17,865.1m to 90,156.3m; national accounts coverage/measurement or classification changes need investigation before substantive conclusions. Construction VA/person falls 29.27%; information and communication rises 17.55%. These are current-price ratios.
+
+## Next empirical tests
+Obtain industry-level value-added deflators or volume series, reconcile SBS boundaries to national accounts, distinguish price effects from real volume, and examine investment lags, hours and capacity; no causal claims from three years. Join existing ADB input-output and trade panels using a documented crosswalk with separate coverage/revision flags. Avoid estimating a saturated event study from 3 annual observations; use longer outcome panels or higher-frequency series for pre-trends, shock validity and robust inference. Firm microdata could supplement weighted estimates, not establish firm supplier relationships.

@@ -1,0 +1,8 @@
+const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict');
+const d=require('../site/real-economy-data.json'),p=require('../site/business-panel-data.json'),{series,lfsProxy,reconcile}=require('../site/real-economy.js');
+const c=d.rows.find(x=>x.code==='C'),s=series(c,2023).at(-1);assert.ok(Math.abs(s.real-103.2247)<1e-10);assert.ok(Math.abs(s.nominal/s.real*100-s.price)<1e-10);assert.ok(Math.abs(lfsProxy(c,d.lfs).productivity-8.6992976295)<1e-8);assert.equal(reconcile(d.rows.find(x=>x.code==='S'),p.editions).length,0);
+class E{constructor(){this.value='';this.children=[];this.style={setProperty(){}};this.attrs={};this.textContent='';this.hidden=false;}append(...xs){this.children.push(...xs)}replaceChildren(...xs){this.children=xs}setAttribute(k,v){this.attrs[k]=String(v)}}
+const ns={},el=id=>ns[id]??=new E();
+const ctx={document:{getElementById:el,createElement:()=>new E(),createElementNS:()=>new E()},fetch:async url=>({ok:true,json:async()=>url.includes('real-economy')?d:p}),console};
+vm.createContext(ctx);vm.runInContext(fs.readFileSync('site/real-economy.js','utf8'),ctx);
+setImmediate(()=>{assert.equal(el('re-body').hidden,false);assert.equal(el('re-rows').children.length,20);assert.equal(el('re-summary').children[1].children[1].textContent,'+3.2%');assert.equal(el('re-lfs').children[2].children[1].textContent,'+8.7%');el('re-activity').value='S';el('re-activity').onchange();assert.match(el('re-warning').textContent,/No reconciliation/);el('re-activity').value='C';el('re-start').value='2012';el('re-start').onchange();assert.equal(el('re-summary').children.length,4);console.log('PASS: chain link, price identity, survey proxy, coverage gate and interaction')});

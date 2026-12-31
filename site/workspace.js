@@ -4,6 +4,7 @@
  ['Overview','Political observatory, time window and national indicators','index.html','Explore','Գլխավոր'],
  ['Economy desk','Regional maps, industry indicators, empirical benchmarks','economy-desk.html','Explore','Տնտեսություն'],
  ['Policy decision desk','Compare policy targets, input-access trade-offs and decision briefs','policy-decision.html','Explore','Քաղաքականության որոշումներ'],
+ ['Policy evaluation lab','Compare pilot costs, required additional jobs and statistical power','policy-evaluation.html','Explore','Քաղաքականության գնահատում'],
  ['Evidence catalogue','Datasets, sources, research status, limitations and downloads','catalogue.html','Evidence','Տվյալների գրացուցակ'],
  ['Sector intelligence','Industry employment, exports, domestic value retention and modeled supplier contributions','sector-desk.html','Explore','Ոլորտային վերլուծություն'],
  ['Capital & labour','2023–2025 business jobs, wages and investment; 2012–2025 national accounts real economy','business-structure.html','Explore','Կապիտալ և աշխատանք'],

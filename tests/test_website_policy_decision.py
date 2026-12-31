@@ -23,6 +23,14 @@ class PolicyDecision(unittest.TestCase):
   self.assertAlmostEqual(s['20']['grid']['90/90/90'][0],280.40886,places=4)
   self.assertAlmostEqual(s['20']['grid']['85/90/70'][0],0,places=4)
   self.assertAlmostEqual(s['30']['grid']['90/90/90'][0],1132.25897,places=4)
+ def test_evidence(self):
+  h=(P/"policy-decision.html").read_text()
+  self.assertIn('id="policy-evidence"',h)
+  for doi in ("10.1080/09535314.2021.1926934","10.1093/qje/qjw018","10.3982/ECTA15202","10.1257/aer.97.5.1611","10.1257/aer.20160034","10.1257/aer.20151730","10.1146/annurev-economics-081023-024638"):
+   self.assertIn(doi,h)
+  self.assertIn("IMF Country Report 25/152",h)
+  self.assertIn("No action",h)
+  self.assertIn("policy-decision.html#policy-evidence",(P/"policy-decision.js").read_text())
  def test_publish(self):
   b=(R/'build_site.py').read_text()
   for f in ('policy-decision.html','policy-decision.css','policy-decision.js','policy-decision-data.json','policy-decision-scenarios.csv'):

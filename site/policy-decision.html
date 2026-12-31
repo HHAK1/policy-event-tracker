@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Screen economic resilience decisions for Armenia with explicit policy targets and input-access scenarios."><title>Policy decision desk · Armenia Policy Watch</title>
+<link rel="stylesheet" href="workspace.css?v=__VERSION__"><link rel="stylesheet" href="sector-desk.css?v=__VERSION__"><link rel="stylesheet" href="policy-decision.css?v=__VERSION__"><script defer src="workspace.js?v=__VERSION__"></script><script defer src="policy-decision.js?v=__VERSION__"></script></head><body>
+<main id="main" class="sd-shell pd-shell">
+<header class="sd-intro"><div><p class="sd-kicker">Economic intelligence / Decision support</p><h1>Policy decision desk</h1><p>Set the economic outcomes to protect. Test whether existing input access is sufficient, estimate the minimum access to restore, and prepare a brief for verification.</p></div><aside><b>2025 baseline</b><span>Modeled ADB input-output accounts · not live monitoring</span></aside></header>
+<div class="pd-notice"><strong>Scenario screening, not an instruction to spend or procure.</strong> Results use fixed production recipes and historical modeled monetary flows. The restoration amount is neither a government budget nor an estimate of actual purchasing cost.</div>
+<p id="pd-status" role="status">Loading validated scenarios…</p>
+<noscript><p>Enable JavaScript to compare targets. <a href="policy-decision-scenarios.csv">Download scenario data</a>.</p></noscript>
+<div id="pd-content" hidden>
+<section class="pd-workspace" aria-label="Decision scenario">
+<div class="sd-panel pd-controls">
+<h2>Define the decision</h2>
+<label for="pd-input">Constrained imported intermediate</label><select id="pd-input"></select>
+<label for="pd-cut">Assumed availability reduction</label><select id="pd-cut"><option value="10">10%</option><option value="20" selected>20%</option><option value="30">30%</option></select>
+<h3>Minimum outcomes to retain</h3><div class="pd-presets" aria-label="Example target packages"><button type="button" data-floors="85/90/70">Domestic priority</button><button type="button" data-floors="90/80/90">Export continuity</button><button type="button" data-floors="90/90/90">Balanced</button></div>
+<p class="pd-hint">Editable illustrative targets, not government commitments. All floors must be met together.</p>
+<label for="pd-gva">Gross value added</label><select id="pd-gva"></select>
+<label for="pd-dom">Domestic final uses</label><select id="pd-dom"></select>
+<label for="pd-exp">Exports of domestic output</label><select id="pd-exp"></select>
+</div>
+<div class="sd-panel pd-results" aria-live="polite">
+<div class="pd-resulthead"><div><p class="sd-kicker">Scenario result</p><h2 id="pd-verdict"></h2></div><span class="pd-tag" id="pd-label"></span></div>
+<div class="pd-hero"><span>Minimum modeled input access to restore</span><strong id="pd-recovery"></strong><p id="pd-recovery-detail"></p></div>
+<div class="pd-meter" aria-hidden="true"><div id="pd-meter-fill"></div></div><div class="pd-meter-label"><span id="pd-restored-share"></span><span id="pd-remaining"></span></div>
+<h3>Selected floors and one feasible allocation</h3>
+<div id="pd-achieved"></div><p class="pd-hint">The solver can return multiple equally cheap allocations. Achieved outcomes and category mix are one feasible solution, not a unique prediction or recommendation.</p>
+<h3>Restoration candidates by modeled input category</h3><div id="pd-candidates"></div>
+</div></section>
+<section class="sd-panel"><h2>Stress sensitivity</h2><p class="pd-hint">Same targets, different assumed reductions. Values are minimum access restoration in modeled USD million.</p><div id="pd-sensitivity" class="pd-sensitivity"></div>
+<h3>Which target is raising the requirement?</h3><p class="pd-hint">Lower each target by one available step while keeping the others fixed. Changes are local to this scenario and not additive.</p><div id="pd-tradeoff"></div></section>
+<section class="sd-panel"><h2>Decision and implementation checklist</h2><p class="pd-hint">Before adopting any measure, distinguish the testable model claim from the real-world intervention. Mark items after verification; selections remain in this session.</p>
+<div class="pd-checklist">
+<label><input type="checkbox" class="pd-check"> Confirm whether an actual disruption exists; verify prices, volumes, inventories and delivery dates with customs and businesses.</label>
+<label><input type="checkbox" class="pd-check"> Obtain current supplier and alternative-source information. Check whether monetary categories correspond to substitutable physical inputs.</label>
+<label><input type="checkbox" class="pd-check"> Compare policy options: facilitate sourcing, logistics, targeted support or revised targets. Obtain quotes and assess fiscal and distributional effects.</label>
+<label><input type="checkbox" class="pd-check"> Assign an accountable institution, legal authority, funding limit, monitoring metrics and a review or expiry date.</label>
+</div><label for="pd-notes">Analyst notes / owner / next review</label><textarea id="pd-notes" rows="3" placeholder="Insert verified evidence, decision owner and review date…"></textarea>
+<div class="pd-actions"><button type="button" id="pd-download">Download decision brief</button><button type="button" id="pd-print">Print / save PDF</button><a href="policy-decision-scenarios.csv" download>Scenario data (CSV)</a></div></section>
+<section class="sd-panel"><details><summary>Evidence, equation and boundaries</summary><p>ADB modeled national IOT, 2025, 35 activities, current USD million. The optimizer minimizes recovered access subject to domestic input-output balances, imported intermediate use caps, baseline output and final-use ceilings, and all three selected retention floors. Recovery is capped by the imposed shortage; no extra capacity, substitution, inventory release or price responses are modeled. Targets allow USD 0.00001m numerical slack. A zero recovery result means model feasibility with existing hypothetical caps, not proof of resilience in reality. Domestic final uses combine domestic-produced household, public, capital and net-inventory uses; they are not household consumption alone. Dataset includes all inputs combined and selected individual categories: the five largest import-intermediate categories by value and additional sensitivity categories. No estimated employment or welfare effect, no fiscal cost, and no causal policy impact.</p><p><a href="https://kidb.adb.org/download/mrio-file/185">ADB source workbook</a> · <a href="business-structure.html#allocation-stress-panel">Allocation stress research</a> · <a href="https://github.com/HHAK1/policy-event-tracker/tree/main/research/policy_decision">Replication code and design</a></p></details></section>
+</div></main></body></html>

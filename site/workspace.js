@@ -3,6 +3,7 @@
  const pages = [
  ['Overview','Political observatory, time window and national indicators','index.html','Explore','Գլխավոր'],
  ['Economy desk','Regional maps, industry indicators, empirical benchmarks','economy-desk.html','Explore','Տնտեսություն'],
+ ['Policy decision desk','Compare policy targets, input-access trade-offs and decision briefs','policy-decision.html','Explore','Քաղաքականության որոշումներ'],
  ['Evidence catalogue','Datasets, sources, research status, limitations and downloads','catalogue.html','Evidence','Տվյալների գրացուցակ'],
  ['Sector intelligence','Industry employment, exports, domestic value retention and modeled supplier contributions','sector-desk.html','Explore','Ոլորտային վերլուծություն'],
  ['Capital & labour','2023–2025 business jobs, wages and investment; 2012–2025 national accounts real economy','business-structure.html','Explore','Կապիտալ և աշխատանք'],
@@ -49,7 +50,7 @@
   const root=node('div','apw-global');root.setAttribute('role','navigation');root.setAttribute('aria-label',hy?'Կայքի գլխավոր բաժիններ':'Site workspaces');
   const inner=node('div','apw-inner');root.append(inner);
   const brand=node('a','apw-brand');brand.href=url('index.html');brand.append(node('span','apw-mark','AP'),node('span','','Armenia Policy Watch'));brand.lastChild.append(node('small','',hy?'Հետազոտական հարթակ':'Research workspaces'));inner.append(brand);
-  const links=node('div','apw-links');['index.html','economy-desk.html','sector-desk.html','publications.html','catalogue.html','observatory.html'].forEach(path=>{const p=pages.find(row=>row[2]===path),a=node('a','',name(p));a.href=url(p[2]);if(file===p[2])a.setAttribute('aria-current','page');links.append(a)});inner.append(links);
+  const links=node('div','apw-links');['index.html','economy-desk.html','policy-decision.html','sector-desk.html','publications.html','catalogue.html','observatory.html'].forEach(path=>{const p=pages.find(row=>row[2]===path),a=node('a','',name(p));a.href=url(p[2]);if(file===p[2])a.setAttribute('aria-current','page');links.append(a)});inner.append(links);
   const trigger=node('button','apw-open',hy?'Բաժիններ / որոնում':'Search workspaces');trigger.type='button';trigger.append(node('span','apw-key','Ctrl K'));trigger.setAttribute('aria-haspopup','dialog');inner.append(trigger);
   document.body.prepend(root);
   const main=document.querySelector('main');

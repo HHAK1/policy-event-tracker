@@ -1,0 +1,8 @@
+const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict');
+const data=JSON.parse(fs.readFileSync('site/policy-decision-data.json'));
+class E{constructor(){this.value='';this.style={};this.textContent='';this.innerHTML='';this.events={};this.classList={toggle(){}};this.dataset={};}replaceChildren(...a){this.children=a}addEventListener(n,f){this.events[n]=f}setAttribute(){}appendChild(){}click(){}remove(){}}
+const nodes={},el=id=>nodes[id]??=new E(),p=new E();p.dataset.floors='85/90/70';
+el('pd-cut').value='20';
+const ctx={document:{getElementById:el,querySelectorAll:s=>s==='[data-floors]'?[p]:[],createElement:()=>new E(),body:new E()},Option:class{constructor(t,v){this.value=v;this.text=t}},fetch:async()=>({ok:true,json:async()=>data}),URL:{createObjectURL:()=> 'blob:test',revokeObjectURL(){}},Blob:class{constructor(a){ctx.brief=a[0]}},setTimeout:()=>{},window:{print(){ctx.printed=true}},console};
+vm.createContext(ctx);vm.runInContext(fs.readFileSync('site/policy-decision.js','utf8'),ctx);
+setImmediate(()=>{assert.equal(el('pd-content').hidden,false);assert.equal(el('pd-recovery').textContent,'US$ 280.41m');p.events.click();assert.equal(el('pd-recovery').textContent,'US$ 0.00m');assert.equal(el('pd-verdict').textContent,'Targets feasible within caps');el('pd-cut').value='30';el('pd-cut').events.change();assert.equal(el('pd-recovery').textContent,'US$ 263.20m');el('pd-notes').value='Verify imports';el('pd-download').events.click();assert.match(ctx.brief,/Verify imports/);assert.match(ctx.brief,/263.20m/);el('pd-print').events.click();assert.equal(ctx.printed,true); console.log('PASS decision changes, presets, download brief and print')});

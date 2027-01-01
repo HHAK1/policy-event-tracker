@@ -1,0 +1,130 @@
+{
+  "source": "https://docs.eaeunion.org/upload/iblock/47d/kc23lvsl5rbkoz22ai54as0qrd7eweva/itia_11102014_doc.pdf",
+  "pdf_sha256": "11dce86785092b4f46293a6382d661c3af987630170212d95b9dac5d5341289b",
+  "annex_pdf_pages": [
+    59,
+    133
+  ],
+  "lines": 770,
+  "hs6": 491,
+  "audit": [
+    {
+      "year": 2015,
+      "numeric": 770,
+      "first_cct": 0,
+      "comparable": 0,
+      "increases": 0,
+      "decreases": 0
+    },
+    {
+      "year": 2016,
+      "numeric": 762,
+      "first_cct": 8,
+      "comparable": 762,
+      "increases": 2,
+      "decreases": 0
+    },
+    {
+      "year": 2017,
+      "numeric": 754,
+      "first_cct": 8,
+      "comparable": 754,
+      "increases": 30,
+      "decreases": 0
+    },
+    {
+      "year": 2018,
+      "numeric": 740,
+      "first_cct": 14,
+      "comparable": 740,
+      "increases": 195,
+      "decreases": 17
+    },
+    {
+      "year": 2019,
+      "numeric": 699,
+      "first_cct": 41,
+      "comparable": 699,
+      "increases": 573,
+      "decreases": 0
+    },
+    {
+      "year": 2020,
+      "numeric": 179,
+      "first_cct": 520,
+      "comparable": 179,
+      "increases": 166,
+      "decreases": 0
+    },
+    {
+      "year": 2021,
+      "numeric": 79,
+      "first_cct": 100,
+      "comparable": 79,
+      "increases": 79,
+      "decreases": 0
+    },
+    {
+      "year": 2022,
+      "numeric": 0,
+      "first_cct": 79,
+      "comparable": 0,
+      "increases": 0,
+      "decreases": 0
+    }
+  ],
+  "examples": [
+    {
+      "code": "0202100008",
+      "pdf_page": 59,
+      "cct_first_year": 2022,
+      "2015": 10.0,
+      "2016": 10.0,
+      "2017": 10.0,
+      "2018": 10.0,
+      "2019": 12.5,
+      "2020": 15.0,
+      "2021": 25.0,
+      "2022": "CCT"
+    },
+    {
+      "code": "0207121009",
+      "pdf_page": 60,
+      "cct_first_year": 2022,
+      "2015": 10.0,
+      "2016": 10.0,
+      "2017": 14.0,
+      "2018": 18.0,
+      "2019": 22.0,
+      "2020": 25.0,
+      "2021": 50.0,
+      "2022": "CCT"
+    },
+    {
+      "code": "3906906000",
+      "pdf_page": 95,
+      "cct_first_year": 2021,
+      "2015": 0.0,
+      "2016": 0.0,
+      "2017": 0.0,
+      "2018": 0.0,
+      "2019": 2.0,
+      "2020": 4.0,
+      "2021": "CCT",
+      "2022": ""
+    },
+    {
+      "code": "9603210000",
+      "pdf_page": 133,
+      "cct_first_year": 2018,
+      "2015": 10.0,
+      "2016": 10.0,
+      "2017": 10.0,
+      "2018": "CCT",
+      "2019": "",
+      "2020": "",
+      "2021": "",
+      "2022": ""
+    }
+  ]
+}

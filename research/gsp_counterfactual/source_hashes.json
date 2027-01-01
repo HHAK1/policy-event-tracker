@@ -1,0 +1,10 @@
+{
+  "tariff_inputs/gsp_harmonized_baseline.csv": "05c6c3cae40b98e2eee98c489924636d27303016258cc2bf02285d013d07bb60",
+  "domestic_acquisition/UN_HS2017_HS1992.xlsx": "b80beee2454641e86287dd8a97964410e3e967080443482f40103d22e5feef48",
+  "demand_inputs/exports_2017.csv.gz": "6500e44f57671695ba4c566449df836f4cc0f4d3424d16a319c91edc6c0d2773",
+  "demand_inputs/exports_2018.csv.gz": "6ca9302d6d8a26a902146a46079b914f9b1f82641ae98a91e6e8900d3a7f2e3b",
+  "demand_inputs/exports_2019.csv.gz": "c1b522c0e7a9c491af3ef4974e9971dff033304cd2c29483089992e78b1a0a89",
+  "demand_inputs/exports_2020.csv.gz": "b6a2b0ac647fa9ad09adece1652090661cfa639c948254529818ab14076b1c6d",
+  "demand_inputs/exports_2021.csv.gz": "d2039e56b73674fa7b8f745158907f6927362fbb2df5bde26859fc3230dc6c93",
+  "demand_inputs/exports_2023.csv.gz": "26f133acd87d0b2bf2d6c4a4e2f5ab00fde9e7423ea58b4107b03d714ec7c097"
+}

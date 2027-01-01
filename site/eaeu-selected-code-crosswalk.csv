@@ -1,0 +1,15 @@
+decision,old_code,new_codes,operation,application,source,allocation_weight,status
+15kr0004,7103100000,7103100001|7103100009,Split,2015-02-27,https://www.alta.ru/tamdoc/15kr0004/,,selected legal crosswalk; trade weights not identified
+15kr0004,7103990000,7103990001|7103990009,Split,2015-02-27,https://www.alta.ru/tamdoc/15kr0004/,,selected legal crosswalk; trade weights not identified
+15kr0004,7104900000,7104900001|7104900009,Split,2015-02-27,https://www.alta.ru/tamdoc/15kr0004/,,selected legal crosswalk; trade weights not identified
+15sr0021,3920202100,3920202101|3920202109,Split,2015-07-03,https://www.alta.ru/tamdoc/15sr0021/,,selected legal crosswalk; trade weights not identified
+16sr0019,3906909009,3906909002|3906909003|3906909008,Split,2016-05-28,https://www.alta.ru/tamdoc/16sr0019/,,selected legal crosswalk; trade weights not identified
+16sr0039,1006306700,1006306709,Exception replacement; other child not automatically eligible,2016-07-02,https://www.alta.ru/tamdoc/16sr0039/,,selected legal crosswalk; trade weights not identified
+16sr0039,1006309800,1006309809,Exception replacement; other child not automatically eligible,2016-07-02,https://www.alta.ru/tamdoc/16sr0039/,,selected legal crosswalk; trade weights not identified
+16sr0053,8704900000,8704900001|8704900009,Split,2016-09-15,https://www.alta.ru/tamdoc/16sr0053/,,selected legal crosswalk; trade weights not identified
+17kr0012,3402901009,3402901002|3402901008,Split,2017-03-04,https://www.alta.ru/tamdoc/17kr0012/,,selected legal crosswalk; trade weights not identified
+17sr0047,3904220000,3904220001|3904220009,Split,2017-10-14,https://www.alta.ru/tamdoc/17sr0047/,,selected legal crosswalk; trade weights not identified
+17sr0047,3906909008,3906909004|3906909007,Split,2017-10-14,https://www.alta.ru/tamdoc/17sr0047/,,selected legal crosswalk; trade weights not identified
+18sr0051,3906909003,,Exception deletion; explicit CCT zero,2018-01-01,https://www.alta.ru/tamdoc/18sr0051/,,selected legal crosswalk; trade weights not identified
+18sr0097,3904220001,,Exception deletion; explicit CCT zero,2018-09-01,https://www.alta.ru/tamdoc/18sr0097/,,selected legal crosswalk; trade weights not identified
+19sr0087,5112200000,5112200001|5112200009,Split,2019-11-02,https://www.alta.ru/tamdoc/19sr0087/,,selected legal crosswalk; trade weights not identified

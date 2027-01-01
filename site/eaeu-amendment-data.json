@@ -1,0 +1,408 @@
+{
+  "original_lines": 770,
+  "decision62_lines": 981,
+  "exact_code_matches": 660,
+  "original_only": 110,
+  "decision62_only": 321,
+  "source_sha256": {
+    "original_csv": "3063ee366d6d1c5356610877d08b2cb76941b2a1371a2daf8937664ea344d973",
+    "decision62_zip": "c3d4e2fc76b640b55644a5a14ed8aa30135bcd17be0371746bd1c66b236f3432",
+    "decision113_zip": "b533ca7ae68622a044bc65ed2a8d469bce7b8f2c29c367ef4febd26a5f2b22ec",
+    "decision137_zip": "9d0ed76743f6f7e9b5470024cae5439b225706b1d63ed28b01d8100cb980eaae"
+  },
+  "decision62_notes": [
+    "ПЕРЕЧЕНЬ \nтоваров и ставок, в отношении которых в течение переходного периода Республикой Армения применяются ставки ввозных таможенных пошлин, отличные от ставок Единого таможенного тарифа Евразийского экономического союза",
+    "_________________",
+    "1 Ставки ввозных таможенных пошлин применяются с 1 января, в 2015 году – с даты вступления в силу Договора\nо присоединении Республики Армения к Договору о Евразийском экономическом союзе от 29 мая 2014 года, подписанного 10 октября 2014 года.",
+    "2 С 1 января 2020 г. по 31 декабря 2020 г. применяется ставка ввозной таможенной пошлины Единого таможенного тарифа Евразийского экономического союза.",
+    "3 С 1 января 2020 г. по 31 мая 2020 г. включительно применяется ставка ввозной таможенной пошлины Единого таможенного тарифа Евразийского экономического союза.",
+    "___________________"
+  ],
+  "original_vs_62": [
+    {
+      "year": 2015,
+      "counts": {
+        "same_numeric": 660,
+        "original_only": 110,
+        "revision_only": 321
+      },
+      "numeric_comparable": 660,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2016,
+      "counts": {
+        "same_numeric": 660,
+        "original_only": 110,
+        "revision_only": 321
+      },
+      "numeric_comparable": 660,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2017,
+      "counts": {
+        "same_numeric": 660,
+        "original_only": 110,
+        "revision_only": 321
+      },
+      "numeric_comparable": 660,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2018,
+      "counts": {
+        "same_numeric": 660,
+        "original_only": 110,
+        "revision_only": 321
+      },
+      "numeric_comparable": 660,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2019,
+      "counts": {
+        "same_numeric": 628,
+        "original_only": 110,
+        "revision_only": 321,
+        "same_cct": 32
+      },
+      "numeric_comparable": 628,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2020,
+      "counts": {
+        "lower": 145,
+        "same_numeric": 13,
+        "cct_to_numeric": 387,
+        "original_only": 110,
+        "revision_only": 321,
+        "same_cct": 114,
+        "unresolved": 1
+      },
+      "numeric_comparable": 158,
+      "mean_delta_pp": -2.518987341772152
+    },
+    {
+      "year": 2021,
+      "counts": {
+        "same_numeric": 73,
+        "same_cct": 587,
+        "original_only": 110,
+        "revision_only": 321
+      },
+      "numeric_comparable": 73,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2022,
+      "counts": {
+        "same_cct": 660,
+        "original_only": 110,
+        "revision_only": 321
+      },
+      "numeric_comparable": 0,
+      "mean_delta_pp": null
+    }
+  ],
+  "example_0202100008": {
+    "code": "0202100008",
+    "source_row": 3,
+    "2015": "10",
+    "raw_2015": "10",
+    "2016": "10",
+    "raw_2016": "10",
+    "2017": "10",
+    "raw_2017": "10",
+    "2018": "10",
+    "raw_2018": "10",
+    "2019": "12.5",
+    "raw_2019": "12,5",
+    "2020": "12.5",
+    "raw_2020": "12,5",
+    "2021": "25",
+    "raw_2021": "25",
+    "2022": "CCT",
+    "raw_2022": "ставка ЕТТ"
+  },
+  "first64_official_rows": {
+    "lower": 30,
+    "same_numeric": 13,
+    "cct_to_numeric": 17,
+    "revision_only": 1,
+    "same_cct": 3
+  },
+  "decision62_2020_footnotes": {
+    "2": 9,
+    "3": 3
+  },
+  "decision62_2021_split_cells": 2,
+  "decision113_lines": 779,
+  "original_vs_113": [
+    {
+      "year": 2015,
+      "counts": {
+        "same_numeric": 765,
+        "original_only": 5,
+        "revision_only": 14
+      },
+      "numeric_comparable": 765,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2016,
+      "counts": {
+        "same_numeric": 757,
+        "original_only": 5,
+        "revision_only": 14,
+        "same_cct": 8
+      },
+      "numeric_comparable": 757,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2017,
+      "counts": {
+        "same_numeric": 749,
+        "original_only": 5,
+        "revision_only": 14,
+        "same_cct": 16
+      },
+      "numeric_comparable": 749,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2018,
+      "counts": {
+        "same_numeric": 735,
+        "same_cct": 30,
+        "original_only": 5,
+        "revision_only": 14
+      },
+      "numeric_comparable": 735,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2019,
+      "counts": {
+        "same_numeric": 694,
+        "same_cct": 71,
+        "original_only": 5,
+        "revision_only": 14
+      },
+      "numeric_comparable": 694,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2020,
+      "counts": {
+        "same_numeric": 175,
+        "same_cct": 590,
+        "original_only": 5,
+        "revision_only": 14
+      },
+      "numeric_comparable": 175,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2021,
+      "counts": {
+        "same_numeric": 79,
+        "same_cct": 686,
+        "original_only": 5,
+        "revision_only": 14
+      },
+      "numeric_comparable": 79,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2022,
+      "counts": {
+        "same_cct": 765,
+        "original_only": 5,
+        "revision_only": 14
+      },
+      "numeric_comparable": 0,
+      "mean_delta_pp": null
+    }
+  ],
+  "decision113_vs_62": [
+    {
+      "year": 2015,
+      "counts": {
+        "same_numeric": 674,
+        "original_only": 105,
+        "revision_only": 307
+      },
+      "numeric_comparable": 674,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2016,
+      "counts": {
+        "same_numeric": 674,
+        "original_only": 105,
+        "revision_only": 307
+      },
+      "numeric_comparable": 674,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2017,
+      "counts": {
+        "same_numeric": 674,
+        "original_only": 105,
+        "revision_only": 307
+      },
+      "numeric_comparable": 674,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2018,
+      "counts": {
+        "same_numeric": 674,
+        "original_only": 105,
+        "revision_only": 307
+      },
+      "numeric_comparable": 674,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2019,
+      "counts": {
+        "same_numeric": 642,
+        "original_only": 105,
+        "revision_only": 307,
+        "same_cct": 32
+      },
+      "numeric_comparable": 642,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2020,
+      "counts": {
+        "lower": 154,
+        "same_numeric": 13,
+        "cct_to_numeric": 391,
+        "original_only": 105,
+        "revision_only": 307,
+        "same_cct": 114,
+        "numeric_to_cct": 1,
+        "unresolved": 1
+      },
+      "numeric_comparable": 167,
+      "mean_delta_pp": -2.532934131736527
+    },
+    {
+      "year": 2021,
+      "counts": {
+        "same_numeric": 73,
+        "same_cct": 601,
+        "original_only": 105,
+        "revision_only": 307
+      },
+      "numeric_comparable": 73,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2022,
+      "counts": {
+        "same_cct": 674,
+        "original_only": 105,
+        "revision_only": 307
+      },
+      "numeric_comparable": 0,
+      "mean_delta_pp": null
+    }
+  ],
+  "exact_113_62": 674,
+  "decision137_lines": 94,
+  "decision137_notes": [
+    "ИЗМЕНЕНИЯ,",
+    "вносимые в перечень товаров и ставок, в отношении которых в течение переходного периода\nРеспубликой Армения применяются ставки ввозных таможенных пошлин, отличные от ставок\nЕдиного таможенного тарифа Евразийского экономического союза",
+    "Перечень изложить в следующей редакции:",
+    "ПЕРЕЧЕНЬ \nтоваров и ставок, в отношении которых в течение переходного периода Республикой Армения применяются ставки ввозных таможенных пошлин, отличные от ставок Единого таможенного тарифа Евразийского экономического союза",
+    "_________________",
+    "1 Ставки ввозных таможенных пошлин применяются с 1 января, в 2015 году – с даты вступления в силу Договора\nо присоединении Республики Армения к Договору о Евразийском экономическом союзе от 29 мая 2014 года, подписанного 10 октября 2014 г.».",
+    "___________________"
+  ],
+  "decision62_vs_137": [
+    {
+      "year": 2015,
+      "counts": {
+        "same_numeric": 94,
+        "original_only": 887
+      },
+      "numeric_comparable": 94,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2016,
+      "counts": {
+        "same_numeric": 94,
+        "original_only": 887
+      },
+      "numeric_comparable": 94,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2017,
+      "counts": {
+        "same_numeric": 94,
+        "original_only": 887
+      },
+      "numeric_comparable": 94,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2018,
+      "counts": {
+        "same_numeric": 94,
+        "original_only": 887
+      },
+      "numeric_comparable": 94,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2019,
+      "counts": {
+        "same_numeric": 94,
+        "original_only": 887
+      },
+      "numeric_comparable": 94,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2020,
+      "counts": {
+        "same_numeric": 94,
+        "original_only": 887
+      },
+      "numeric_comparable": 94,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2021,
+      "counts": {
+        "same_numeric": 94,
+        "original_only": 887
+      },
+      "numeric_comparable": 94,
+      "mean_delta_pp": 0.0
+    },
+    {
+      "year": 2022,
+      "counts": {
+        "same_cct": 94,
+        "original_only": 887
+      },
+      "numeric_comparable": 0,
+      "mean_delta_pp": null
+    }
+  ],
+  "prior_amendment_provisions": 15,
+  "ledger_lines": 1091,
+  "wto_idb_status": "Not downloaded: official bulk tariff-line file/API requires account. No notified rate or realized tariff imputed.",
+  "employment_regression_gate": "BLOCKED: legal vintages, pre-2020 amendments, current CCT/national-line concordance and notified/applied rates not fully reconciled."
+}

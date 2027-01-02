@@ -1,0 +1,164 @@
+{
+  "sources": [
+    {
+      "year": 2014,
+      "status": "reported HS6 MFN",
+      "url": "https://wits.worldbank.org/API/V1/SDMX/V21/rest/data/DF_WITS_Tariff_TRAINS/.051.000..reported/?startperiod=2014&endperiod=2014",
+      "sha256": "f7280fcfba24cb4edc5aa27bafd485007f715f45c155499c6d9b4d720154493a",
+      "nomenclature": "H4",
+      "hs6_count": 5205,
+      "complete_numeric": 5172
+    },
+    {
+      "year": 2015,
+      "status": "reported HS6 MFN",
+      "url": "https://wits.worldbank.org/API/V1/SDMX/V21/rest/data/DF_WITS_Tariff_TRAINS/.051.000..reported/?startperiod=2015&endperiod=2015",
+      "sha256": "d50ee10d9342c7b7712d16361bd5ab860fafb5ad39b10655149db878d20db50a",
+      "nomenclature": "H4",
+      "hs6_count": 5205,
+      "complete_numeric": 4653
+    },
+    {
+      "year": 2016,
+      "status": "reported HS6 MFN",
+      "url": "https://wits.worldbank.org/API/V1/SDMX/V21/rest/data/DF_WITS_Tariff_TRAINS/.051.000..reported/?startperiod=2016&endperiod=2016",
+      "sha256": "0f98a46065cf30bb83845452988c4962f581f5e6a3d4b36b260f2a1fb433a434",
+      "nomenclature": "H4",
+      "hs6_count": 5205,
+      "complete_numeric": 4659
+    },
+    {
+      "year": 2017,
+      "status": "reported HS6 MFN",
+      "url": "https://wits.worldbank.org/API/V1/SDMX/V21/rest/data/DF_WITS_Tariff_TRAINS/.051.000..reported/?startperiod=2017&endperiod=2017",
+      "sha256": "f0491b27b5e37608214450b4160b7bc726e7c35eff2359ae7ffeae15bf496be2",
+      "nomenclature": "H5",
+      "hs6_count": 5387,
+      "complete_numeric": 4823
+    },
+    {
+      "year": 2018,
+      "status": "reported HS6 MFN",
+      "url": "https://wits.worldbank.org/API/V1/SDMX/V21/rest/data/DF_WITS_Tariff_TRAINS/.051.000..reported/?startperiod=2018&endperiod=2018",
+      "sha256": "ba1d6d93a83d5a0ed14c383bd8d4a5817d466750e37195283365d73eb92c1a51",
+      "nomenclature": "H5",
+      "hs6_count": 5387,
+      "complete_numeric": 5112
+    },
+    {
+      "year": 2019,
+      "status": "reported HS6 MFN",
+      "url": "https://wits.worldbank.org/API/V1/SDMX/V21/rest/data/DF_WITS_Tariff_TRAINS/.051.000..reported/?startperiod=2019&endperiod=2019",
+      "sha256": "63f263e48bcee315c23e373184a7df86db8d931d01dd353a6776ebd77527c6e9",
+      "nomenclature": "H5",
+      "hs6_count": 5388,
+      "complete_numeric": 5112
+    },
+    {
+      "year": 2020,
+      "status": "reported HS6 MFN",
+      "url": "https://wits.worldbank.org/API/V1/SDMX/V21/rest/data/DF_WITS_Tariff_TRAINS/.051.000..reported/?startperiod=2020&endperiod=2020",
+      "sha256": "f307165e3b982539acc62e1f7f7d1577555fa4175586fd3030b8348167d94902",
+      "nomenclature": "H5",
+      "hs6_count": 5388,
+      "complete_numeric": 4825
+    },
+    {
+      "year": 2021,
+      "status": "reported HS6 MFN",
+      "url": "https://wits.worldbank.org/API/V1/SDMX/V21/rest/data/DF_WITS_Tariff_TRAINS/.051.000..reported/?startperiod=2021&endperiod=2021",
+      "sha256": "678b802c505fe5c32a7af0f9ab16b0cc8094f395fd3e3ff38322990518305bd2",
+      "nomenclature": "H5",
+      "hs6_count": 5388,
+      "complete_numeric": 4825
+    },
+    {
+      "year": 2022,
+      "status": "no records",
+      "url": "https://wits.worldbank.org/API/V1/SDMX/V21/rest/data/DF_WITS_Tariff_TRAINS/.051.000..reported/?startperiod=2022&endperiod=2022",
+      "sha256": "d836decb17a79b5ebb6717afa53793baf3c76cc970cf31c13a0d5e18f17913b4"
+    },
+    {
+      "year": 2023,
+      "status": "reported HS6 MFN",
+      "url": "https://wits.worldbank.org/API/V1/SDMX/V21/rest/data/DF_WITS_Tariff_TRAINS/.051.000..reported/?startperiod=2023&endperiod=2023",
+      "sha256": "e2cd8a7b480a4c59a089aa896f7e803e3af56016f825c8843b8cf8b0403fff0f",
+      "nomenclature": "H6",
+      "hs6_count": 5613,
+      "complete_numeric": 5039
+    }
+  ],
+  "panel_observations": 48166,
+  "freeze_lines": 167,
+  "distinct_freeze_hs6": 104,
+  "baseline_status": {
+    "outside_reported_range": 154,
+    "inside_mixed_range": 13
+  },
+  "amended_status": {
+    "outside_reported_range": 95,
+    "incomplete_numeric_coverage": 46,
+    "inside_mixed_range": 26
+  },
+  "planned_status": {
+    "uniform_match": 66,
+    "incomplete_numeric_coverage": 46,
+    "inside_mixed_range": 55
+  },
+  "discrimination": {
+    "not_discriminating": 154,
+    "no_scheduled_increase": 13
+  },
+  "discriminating_hs6": {
+    "supports_amended_over_planned": 0,
+    "supports_planned_over_amended": 0
+  },
+  "hs6_pairs": 4820,
+  "hs6_changes": {
+    "unchanged": 3998,
+    "higher": 711,
+    "lower": 111
+  },
+  "hs6_mean_change_pp": 0.24850067226100256,
+  "hs6_same_line_count": 4796,
+  "gate": "BLOCKED: HS6 validation is not national-line WTO IDB validation or effective collections; industry treatment and outcomes not estimated",
+  "joint_original_uniform": 66,
+  "joint_original_uniform_hs6": 52,
+  "joint_original_uniform_single_line": 45,
+  "amended_outside_distinct_hs6": 77,
+  "freeze_hs6_pairs": 87,
+  "freeze_hs6_changes": {
+    "lower": 81,
+    "higher": 6
+  },
+  "freeze_hs6_mean_change_pp": -3.4223709325680787,
+  "sample_case": {
+    "code": "0202100008",
+    "hs2": "02",
+    "baseline_2019": "12.5",
+    "planned_2020": "15",
+    "amended_2020": "12.5",
+    "planned_change_pp": "2.5",
+    "amended_vs_original_2019_pp": "0.0",
+    "revision_pp": "-2.5",
+    "hs6": "020210",
+    "wits2019_status": "outside_reported_range",
+    "wits2020_amended_status": "outside_reported_range",
+    "wits2020_planned_status": "uniform_match",
+    "wits2019_mean": "23.3333339691162",
+    "wits2019_min": "15",
+    "wits2019_max": "40",
+    "wits2019_total": "3",
+    "wits2019_mfn": "3",
+    "wits2019_na": "0",
+    "wits2019_nomenclature": "H5",
+    "wits2020_mean": "15",
+    "wits2020_min": "15",
+    "wits2020_max": "15",
+    "wits2020_total": "4",
+    "wits2020_mfn": "4",
+    "wits2020_na": "0",
+    "wits2020_nomenclature": "H5",
+    "discriminating_evidence": "not_discriminating"
+  }
+}

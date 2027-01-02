@@ -1,0 +1,317 @@
+{
+  "sensitivity": {
+    "baseline_ex_hs71_usd": 161986753,
+    "mechanical_ex_hs71_usd": 4053733.25,
+    "selected_ex_hs71_lines": 109,
+    "other_ex_hs71_lines": 2111,
+    "series": [
+      {
+        "year": 2018,
+        "selected_value_usd": 153898532,
+        "other_value_usd": 1457309536
+      },
+      {
+        "year": 2019,
+        "selected_value_usd": 167317435,
+        "other_value_usd": 1421268561.1100001
+      },
+      {
+        "year": 2020,
+        "selected_value_usd": 134894600,
+        "other_value_usd": 1387550866
+      },
+      {
+        "year": 2021,
+        "selected_value_usd": 141693147,
+        "other_value_usd": 1566488652
+      }
+    ]
+  },
+  "audit": [
+    {
+      "year": 2018,
+      "url": "https://www.armstat.am/file/doc/99531973.xlsx",
+      "sha256": "949241b65cf6e42c9ffbde8e688e52ea9b1e4953ecc2c943730049f210382b8e",
+      "rows": 7796,
+      "duplicates": [],
+      "unknown_import_values": 0,
+      "leaf_import_usd": 4809614555,
+      "published_import_total": [
+        4809614542
+      ],
+      "positive_import_missing_mass": 0
+    },
+    {
+      "year": 2019,
+      "url": "https://www.armstat.am/file/doc/99531978.xlsx",
+      "sha256": "8e4184140825deb765da9da75c38dc969532f4f510763d281df24da847ea7ed5",
+      "rows": 7881,
+      "duplicates": [],
+      "unknown_import_values": 1,
+      "leaf_import_usd": 5062885567.68,
+      "published_import_total": [
+        5062885520
+      ],
+      "positive_import_missing_mass": 7
+    },
+    {
+      "year": 2020,
+      "url": "https://www.armstat.am/file/doc/99531983.xlsx",
+      "sha256": "2116f822419ffbcd0a8ebe729b0219be352121c7ea21cb16532f07f05ebc4e32",
+      "rows": 7733,
+      "duplicates": [],
+      "unknown_import_values": 0,
+      "leaf_import_usd": 4547329012,
+      "published_import_total": [
+        4547328985
+      ],
+      "positive_import_missing_mass": 44
+    },
+    {
+      "year": 2021,
+      "url": "https://www.armstat.am/file/doc/99535518.xlsx",
+      "sha256": "d335ab9db2837716ff4b05b2f0dd76c17a8659596ee241666e7f83a7a23cb84b",
+      "rows": 7795,
+      "duplicates": [
+        "7207121000"
+      ],
+      "unknown_import_values": 0,
+      "leaf_import_usd": 5324762156.012,
+      "published_import_total": [
+        5324762118
+      ],
+      "positive_import_missing_mass": 6
+    }
+  ],
+  "selected_lines": 167,
+  "reduced_lines": 154,
+  "baseline_complete_lines": 123,
+  "baseline_positive_lines": 123,
+  "baseline_trade_usd": 376064702,
+  "mechanical_usd": 10480774.795000002,
+  "weighted_pp": 2.786960525478938,
+  "baseline_2019_only_matched": 127,
+  "baseline_2019_only_trade_usd": 390062872,
+  "baseline_2019_only_mechanical_usd": 10884342.4,
+  "matched_by_year": [
+    {
+      "year": 2018,
+      "matched": 130,
+      "positive": 129,
+      "matched_import_usd": 362137848
+    },
+    {
+      "year": 2019,
+      "matched": 127,
+      "positive": 127,
+      "matched_import_usd": 390062872
+    },
+    {
+      "year": 2020,
+      "matched": 135,
+      "positive": 135,
+      "matched_import_usd": 220044431
+    },
+    {
+      "year": 2021,
+      "matched": 128,
+      "positive": 128,
+      "matched_import_usd": 287088094
+    }
+  ],
+  "chapter": [
+    {
+      "hs2": "71",
+      "lines": 4,
+      "baseline_usd": 214077949,
+      "mechanical_usd": 6427041.544999999
+    },
+    {
+      "hs2": "02",
+      "lines": 16,
+      "baseline_usd": 51235624,
+      "mechanical_usd": 1471935.9949999999
+    },
+    {
+      "hs2": "39",
+      "lines": 23,
+      "baseline_usd": 31260861,
+      "mechanical_usd": 625217.2200000001
+    },
+    {
+      "hs2": "15",
+      "lines": 2,
+      "baseline_usd": 21874941.5,
+      "mechanical_usd": 437498.83
+    },
+    {
+      "hs2": "76",
+      "lines": 5,
+      "baseline_usd": 17154070,
+      "mechanical_usd": 413418.82
+    },
+    {
+      "hs2": "52",
+      "lines": 27,
+      "baseline_usd": 9438470,
+      "mechanical_usd": 282867.68500000006
+    },
+    {
+      "hs2": "85",
+      "lines": 10,
+      "baseline_usd": 6488857,
+      "mechanical_usd": 188155.75
+    },
+    {
+      "hs2": "54",
+      "lines": 6,
+      "baseline_usd": 4992686,
+      "mechanical_usd": 140163.13
+    },
+    {
+      "hs2": "44",
+      "lines": 1,
+      "baseline_usd": 4052374,
+      "mechanical_usd": 121571.22
+    },
+    {
+      "hs2": "10",
+      "lines": 12,
+      "baseline_usd": 3225049.5,
+      "mechanical_usd": 96751.485
+    },
+    {
+      "hs2": "19",
+      "lines": 1,
+      "baseline_usd": 4285008,
+      "mechanical_usd": 85700.16
+    },
+    {
+      "hs2": "48",
+      "lines": 4,
+      "baseline_usd": 2770254.5,
+      "mechanical_usd": 83107.63500000001
+    },
+    {
+      "hs2": "21",
+      "lines": 2,
+      "baseline_usd": 2082220.5,
+      "mechanical_usd": 41644.41
+    },
+    {
+      "hs2": "84",
+      "lines": 1,
+      "baseline_usd": 869464,
+      "mechanical_usd": 26083.92
+    },
+    {
+      "hs2": "70",
+      "lines": 3,
+      "baseline_usd": 769259.5,
+      "mechanical_usd": 23077.785
+    },
+    {
+      "hs2": "07",
+      "lines": 2,
+      "baseline_usd": 1437041,
+      "mechanical_usd": 15022.03
+    },
+    {
+      "hs2": "51",
+      "lines": 4,
+      "baseline_usd": 50572.5,
+      "mechanical_usd": 1517.1750000000002
+    }
+  ],
+  "balanced_selected_lines": 113,
+  "balanced_other_lines": 2135,
+  "balanced_selected_quantity_lines": 112,
+  "series": [
+    {
+      "year": 2018,
+      "selected_value_usd": 360743290,
+      "other_value_usd": 1526237333,
+      "selected_quantity_tonnes": 97898.42500000002
+    },
+    {
+      "year": 2019,
+      "selected_value_usd": 388628575,
+      "other_value_usd": 1479946156.1100001,
+      "selected_quantity_tonnes": 127787.417
+    },
+    {
+      "year": 2020,
+      "selected_value_usd": 204827560,
+      "other_value_usd": 1452038365,
+      "selected_quantity_tonnes": 96292.354
+    },
+    {
+      "year": 2021,
+      "selected_value_usd": 286059445,
+      "other_value_usd": 1656763044,
+      "selected_quantity_tonnes": 85311.112
+    }
+  ],
+  "top_lines": [
+    {
+      "code": "7102390000",
+      "baseline_usd": 114258168,
+      "mechanical_usd": 3427745.04,
+      "revision_pp": -3
+    },
+    {
+      "code": "7108120001",
+      "baseline_usd": 98117938.5,
+      "mechanical_usd": 2943538.155,
+      "revision_pp": -3
+    },
+    {
+      "code": "0207141009",
+      "baseline_usd": 14054371,
+      "mechanical_usd": 421631.13,
+      "revision_pp": -3
+    },
+    {
+      "code": "1517909900",
+      "baseline_usd": 15599941,
+      "mechanical_usd": 311998.82,
+      "revision_pp": -2
+    },
+    {
+      "code": "0202309008",
+      "baseline_usd": 11515581.5,
+      "mechanical_usd": 287889.5375,
+      "revision_pp": -2.5
+    },
+    {
+      "code": "0207142009",
+      "baseline_usd": 9403160.5,
+      "mechanical_usd": 282094.815,
+      "revision_pp": -3
+    },
+    {
+      "code": "3901209009",
+      "baseline_usd": 11650044,
+      "mechanical_usd": 233000.88,
+      "revision_pp": -2
+    },
+    {
+      "code": "7607201000",
+      "baseline_usd": 6850542,
+      "mechanical_usd": 205516.26,
+      "revision_pp": -3
+    },
+    {
+      "code": "3902100000",
+      "baseline_usd": 8885821.5,
+      "mechanical_usd": 177716.43,
+      "revision_pp": -2
+    },
+    {
+      "code": "7616999008",
+      "baseline_usd": 8452509,
+      "mechanical_usd": 169050.18,
+      "revision_pp": -2
+    }
+  ]
+}

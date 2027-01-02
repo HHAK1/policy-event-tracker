@@ -1,0 +1,307 @@
+{
+  "sources": [
+    {
+      "reporter": "051",
+      "year": 2019,
+      "url": "https://wits.worldbank.org/API/V1/SDMX/V21/rest/data/DF_WITS_Tariff_TRAINS/.051.000..reported/?startperiod=2019&endperiod=2019",
+      "sha256": "63664059bccbd0bb01fefaf4a95463e3c60a5a5c584a63665a1edc5842f689cb"
+    },
+    {
+      "reporter": "051",
+      "year": 2020,
+      "url": "https://wits.worldbank.org/API/V1/SDMX/V21/rest/data/DF_WITS_Tariff_TRAINS/.051.000..reported/?startperiod=2020&endperiod=2020",
+      "sha256": "002e210e6d2a1863f22c3dbac10074d431d889bb55c0399fd11520b446ed0199"
+    },
+    {
+      "reporter": "643",
+      "year": 2019,
+      "url": "https://wits.worldbank.org/API/V1/SDMX/V21/rest/data/DF_WITS_Tariff_TRAINS/.643.000..reported/?startperiod=2019&endperiod=2019",
+      "sha256": "20e5216b312fc49442acddfe9b5023c733260bbdb2d2495905eb31fd0ce0245f"
+    },
+    {
+      "reporter": "643",
+      "year": 2020,
+      "url": "https://wits.worldbank.org/API/V1/SDMX/V21/rest/data/DF_WITS_Tariff_TRAINS/.643.000..reported/?startperiod=2020&endperiod=2020",
+      "sha256": "1c6ae3c8ac4b1d44180d84fc55790906b1e8c6084f05bd6a5a6d865fe1140d61"
+    },
+    {
+      "reporter": "112",
+      "year": 2019,
+      "url": "https://wits.worldbank.org/API/V1/SDMX/V21/rest/data/DF_WITS_Tariff_TRAINS/.112.000..reported/?startperiod=2019&endperiod=2019",
+      "sha256": "e5d4c2bd0c8b7b6c6ed9e2d2956a833c96fc3857878a6514b9b137cfb87bca14"
+    },
+    {
+      "reporter": "112",
+      "year": 2020,
+      "url": "https://wits.worldbank.org/API/V1/SDMX/V21/rest/data/DF_WITS_Tariff_TRAINS/.112.000..reported/?startperiod=2020&endperiod=2020",
+      "sha256": "0fca1fc280ce67e4f5c7ecc0b1cf1b21c3de986ff1985006c79a889f71bf8890"
+    }
+  ],
+  "selected_hs6": 104,
+  "comparisons": {
+    "051-643-2019-all": {
+      "n": 5078,
+      "equal_mean": 4278,
+      "equal_range_and_mean": 4278,
+      "equal_range_mean_count": 4278,
+      "mean_diff": -0.3845079137366696,
+      "mean_abs_diff": 0.4345596943457046,
+      "lower": 766,
+      "higher": 34
+    },
+    "051-643-2019-freeze": {
+      "n": 104,
+      "equal_mean": 74,
+      "equal_range_and_mean": 74,
+      "equal_range_mean_count": 74,
+      "mean_diff": -2.7502160118176384,
+      "mean_abs_diff": 2.771583525034097,
+      "lower": 29,
+      "higher": 1
+    },
+    "051-112-2019-all": {
+      "n": 5078,
+      "equal_mean": 4278,
+      "equal_range_and_mean": 4278,
+      "equal_range_mean_count": 4278,
+      "mean_diff": -0.39020619890900177,
+      "mean_abs_diff": 0.4402579795180367,
+      "lower": 766,
+      "higher": 34
+    },
+    "051-112-2019-freeze": {
+      "n": 104,
+      "equal_mean": 74,
+      "equal_range_and_mean": 74,
+      "equal_range_mean_count": 74,
+      "mean_diff": -2.9128762437747073,
+      "mean_abs_diff": 2.934243756991166,
+      "lower": 29,
+      "higher": 1
+    },
+    "643-112-2019-all": {
+      "n": 5085,
+      "equal_mean": 5074,
+      "equal_range_and_mean": 5074,
+      "equal_range_mean_count": 5074,
+      "mean_diff": -0.00569044092529058,
+      "mean_abs_diff": 0.009820234435615064,
+      "lower": 9,
+      "higher": 2
+    },
+    "643-112-2019-freeze": {
+      "n": 104,
+      "equal_mean": 98,
+      "equal_range_and_mean": 98,
+      "equal_range_mean_count": 98,
+      "mean_diff": -0.16266023195706922,
+      "mean_abs_diff": 0.3645833088801462,
+      "lower": 4,
+      "higher": 2
+    },
+    "051-643-2020-all": {
+      "n": 4823,
+      "equal_mean": 4684,
+      "equal_range_and_mean": 4684,
+      "equal_range_mean_count": 4684,
+      "mean_diff": -0.03327219836721276,
+      "mean_abs_diff": 0.10658796155400824,
+      "lower": 103,
+      "higher": 36
+    },
+    "051-643-2020-freeze": {
+      "n": 85,
+      "equal_mean": 0,
+      "equal_range_and_mean": 0,
+      "equal_range_mean_count": 0,
+      "mean_diff": -2.990790815914379,
+      "mean_abs_diff": 3.273143768310547,
+      "lower": 82,
+      "higher": 3
+    },
+    "051-112-2020-all": {
+      "n": 4823,
+      "equal_mean": 4726,
+      "equal_range_and_mean": 4726,
+      "equal_range_mean_count": 4726,
+      "mean_diff": -0.07084499304160621,
+      "mean_abs_diff": 0.08397651554117949,
+      "lower": 95,
+      "higher": 2
+    },
+    "051-112-2020-freeze": {
+      "n": 85,
+      "equal_mean": 0,
+      "equal_range_and_mean": 0,
+      "equal_range_mean_count": 0,
+      "mean_diff": -3.8806125640869147,
+      "mean_abs_diff": 3.896298834856819,
+      "lower": 84,
+      "higher": 1
+    },
+    "643-112-2020-all": {
+      "n": 4823,
+      "equal_mean": 4774,
+      "equal_range_and_mean": 4774,
+      "equal_range_mean_count": 4774,
+      "mean_diff": -0.03757279467439345,
+      "mean_abs_diff": 0.05198458826396071,
+      "lower": 37,
+      "higher": 12
+    },
+    "643-112-2020-freeze": {
+      "n": 85,
+      "equal_mean": 78,
+      "equal_range_and_mean": 78,
+      "equal_range_mean_count": 78,
+      "mean_diff": -0.8898217481725357,
+      "mean_abs_diff": 1.0435115814208984,
+      "lower": 5,
+      "higher": 2
+    },
+    "balance-051-643-2019-all": {
+      "n": 4818,
+      "equal_mean": 4120,
+      "equal_range_and_mean": 4120,
+      "equal_range_mean_count": 4120,
+      "mean_diff": -0.31402123443884383,
+      "mean_abs_diff": 0.3235687645343191,
+      "lower": 696,
+      "higher": 2
+    },
+    "balance-051-643-2020-all": {
+      "n": 4818,
+      "equal_mean": 4679,
+      "equal_range_and_mean": 4679,
+      "equal_range_mean_count": 4679,
+      "mean_diff": -0.03330672742321859,
+      "mean_abs_diff": 0.10669857587691609,
+      "lower": 103,
+      "higher": 36
+    },
+    "balance-change-051-643-all": {
+      "n": 4818,
+      "mean_change_gap_pp": 0.2807145070156252
+    },
+    "balance-051-112-2019-all": {
+      "n": 4818,
+      "equal_mean": 4120,
+      "equal_range_and_mean": 4120,
+      "equal_range_mean_count": 4120,
+      "mean_diff": -0.3140944108311295,
+      "mean_abs_diff": 0.32364194092660475,
+      "lower": 696,
+      "higher": 2
+    },
+    "balance-051-112-2020-all": {
+      "n": 4818,
+      "equal_mean": 4721,
+      "equal_range_and_mean": 4721,
+      "equal_range_mean_count": 4721,
+      "mean_diff": -0.07091851420499518,
+      "mean_abs_diff": 0.08406366427046673,
+      "lower": 95,
+      "higher": 2
+    },
+    "balance-change-051-112-all": {
+      "n": 4818,
+      "mean_change_gap_pp": 0.24317589662613429
+    },
+    "balance-051-643-2019-freeze": {
+      "n": 85,
+      "equal_mean": 70,
+      "equal_range_and_mean": 70,
+      "equal_range_mean_count": 70,
+      "mean_diff": -0.497323109121884,
+      "mean_abs_diff": 0.497323109121884,
+      "lower": 15,
+      "higher": 0
+    },
+    "balance-051-643-2020-freeze": {
+      "n": 85,
+      "equal_mean": 0,
+      "equal_range_and_mean": 0,
+      "equal_range_mean_count": 0,
+      "mean_diff": -2.990790815914379,
+      "mean_abs_diff": 3.273143768310547,
+      "lower": 82,
+      "higher": 3
+    },
+    "balance-change-051-643-freeze": {
+      "n": 85,
+      "mean_change_gap_pp": -2.4934677067924946
+    },
+    "balance-051-112-2019-freeze": {
+      "n": 85,
+      "equal_mean": 70,
+      "equal_range_and_mean": 70,
+      "equal_range_mean_count": 70,
+      "mean_diff": -0.497323109121884,
+      "mean_abs_diff": 0.497323109121884,
+      "lower": 15,
+      "higher": 0
+    },
+    "balance-051-112-2020-freeze": {
+      "n": 85,
+      "equal_mean": 0,
+      "equal_range_and_mean": 0,
+      "equal_range_mean_count": 0,
+      "mean_diff": -3.8806125640869147,
+      "mean_abs_diff": 3.896298834856819,
+      "lower": 84,
+      "higher": 1
+    },
+    "balance-change-051-112-freeze": {
+      "n": 85,
+      "mean_change_gap_pp": -3.3832894549650305
+    },
+    "balance-051-643-2019-other": {
+      "n": 4733,
+      "equal_mean": 4050,
+      "equal_range_and_mean": 4050,
+      "equal_range_mean_count": 4050,
+      "mean_diff": -0.31072931401880194,
+      "mean_abs_diff": 0.3204483083141748,
+      "lower": 681,
+      "higher": 2
+    },
+    "balance-051-643-2020-other": {
+      "n": 4733,
+      "equal_mean": 4679,
+      "equal_range_and_mean": 4679,
+      "equal_range_mean_count": 4679,
+      "mean_diff": 0.019806762439817247,
+      "mean_abs_diff": 0.04983235120823689,
+      "lower": 21,
+      "higher": 33
+    },
+    "balance-change-051-643-other": {
+      "n": 4733,
+      "mean_change_gap_pp": 0.33053607645861915
+    },
+    "balance-051-112-2019-other": {
+      "n": 4733,
+      "equal_mean": 4050,
+      "equal_range_and_mean": 4050,
+      "equal_range_mean_count": 4050,
+      "mean_diff": -0.31080380458673607,
+      "mean_abs_diff": 0.32052279888210894,
+      "lower": 681,
+      "higher": 2
+    },
+    "balance-051-112-2020-other": {
+      "n": 4733,
+      "equal_mean": 4721,
+      "equal_range_and_mean": 4721,
+      "equal_range_mean_count": 4721,
+      "mean_diff": -0.002500176102319681,
+      "mean_abs_diff": 0.015599690152604912,
+      "lower": 11,
+      "higher": 1
+    },
+    "balance-change-051-112-other": {
+      "n": 4733,
+      "mean_change_gap_pp": 0.30830362848441634
+    }
+  }
+}
